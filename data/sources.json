@@ -1,0 +1,31 @@
+{
+  "_comment": "Manifest aller Datenquellen. Pro Bundesland gibt es einen Ordner unter data/. Neue Daten = Datei im passenden Bundesland-Ordner ablegen und hier EINEN Eintrag ergaenzen. Felder: id (eindeutig), label (Anzeigename), file (Pfad relativ zu data/), format ('overpass' oder 'points'), category (Schluessel aus js/config.js -> categories, z. B. 'military' oder 'infrastructure'), riskRadiusMeters (Pufferradius in Metern).",
+  "_examples": [
+    {
+      "id": "brandenburg-military",
+      "label": "Brandenburg – Militärische Anlagen",
+      "file": "brandenburg/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "berlin-infrastructure",
+      "label": "Berlin – Kritische Infrastruktur",
+      "file": "berlin/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    }
+  ],
+  "sources": [
+    {
+      "id": "berlin-military",
+      "label": "Berlin – Militärische Anlagen",
+      "file": "berlin/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+/* Grund-Layout: Vollbildkarte mit Kopfleiste */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1a1a1a;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Kopfleiste */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  background: #7a0d0d;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+
+.info-toggle {
+  flex: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.info-toggle:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* Hinweis-Panel */
+.info-panel {
+  background: #fff5f5;
+  border-bottom: 1px solid #f0caca;
+  padding: 10px 16px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  max-height: 40vh;
+  overflow: auto;
+  z-index: 999;
+}
+
+.info-panel p {
+  margin: 6px 0;
+}
+
+.muted {
+  color: #777;
+  font-size: 0.78rem;
+}
+
+/* Karte */
+#map {
+  flex: 1;
+  width: 100%;
+  background: #aadaff;
+}
+
+/* Statusmeldung */
+.status {
+  position: absolute;
+  top: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  border: 1px solid #ccc;
+  border-left: 4px solid #888;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 0.88rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1200;
+  max-width: 80%;
+}
+
+.status-error {
+  border-left-color: #c81e1e;
+  background: #fff5f5;
+}
+
+/* Zoom-Hinweis unten links */
+.zoom-hint {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  color: #333;
+  z-index: 1000;
+  max-width: 320px;
+  pointer-events: none;
+}
+
+/* Legende */
+.legend {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.legend h4 {
+  margin: 0 0 6px;
+  font-size: 0.85rem;
+}
+
+.legend-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  border: 2px solid;
+  flex: none;
+}
+
+.legend-note {
+  color: #555;
+  font-size: 0.72rem;
+}
+
+.legend-count {
+  margin-top: 4px;
+  color: #888;
+  font-size: 0.72rem;
+}
+
+/* Popups */
+.popup-type {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #c81e1e;
+  font-weight: 600;
+}
+
+.popup-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 2px 0 6px;
+}
+
+.popup-row {
+  font-size: 0.85rem;
+  margin: 2px 0;
+}
+
+.popup-source {
+  margin-top: 6px;
+  font-size: 0.72rem;
+  color: #888;
+}
+
+/* Mobil */
+@media (max-width: 600px) {
+  .topbar h1 {
+    font-size: 1rem;
+  }
+  .subtitle {
+    display: none;
+  }
+}

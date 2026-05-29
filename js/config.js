@@ -1,0 +1,127 @@
+/*
+ * Zentrale Konfiguration der Risiko-Karte.
+ * Alles, was man ohne Code-Logik anpassen moechte (Farben, Zoom, Kategorien,
+ * Labels), liegt hier. Wird als globales CONFIG-Objekt bereitgestellt.
+ */
+const CONFIG = {
+  // ----- Karte -----
+  map: {
+    center: [51.163, 10.447], // geografische Mitte Deutschlands
+    zoom: 6,
+    minZoom: 5,
+    maxZoom: 18,
+    preferCanvas: true // bessere Performance bei vielen Vektor-Flaechen
+  },
+
+  // ----- Hintergrundkacheln (OpenStreetMap) -----
+  tiles: {
+    url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    attribution:
+      '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende (ODbL)',
+    maxZoom: 19
+  },
+
+  // ----- Datenquellen -----
+  manifestUrl: "data/sources.json",
+  dataDir: "data/",
+  defaultRiskRadiusMeters: 1000,
+
+  // Unterhalb dieser Zoomstufe: Heatmap-Ueberblick.
+  // Ab dieser Stufe: einzelne Pufferflaechen + Anlagenkonturen.
+  vectorZoomThreshold: 10,
+
+  // ----- Kategorien (Zieltypen) -----
+  // Pro Kategorie: Anzeigename + Farben. Spaeter einfach erweiterbar
+  // (z. B. power_plant, infrastructure, ...).
+  categories: {
+    military: {
+      label: "Militärische Anlage",
+      zoneColor: "#c81e1e", // Rand der Gefahrenzone (Puffer)
+      zoneFill: "#e23b3b", // Fuellung der Gefahrenzone
+      zoneFillOpacity: 0.25,
+      outlineColor: "#7a0d0d" // Kontur der eigentlichen Anlage
+    },
+    infrastructure: {
+      label: "Kritische Infrastruktur",
+      zoneColor: "#b45309",
+      zoneFill: "#f59e0b",
+      zoneFillOpacity: 0.25,
+      outlineColor: "#7c4a06"
+    }
+  },
+
+  // Fallback fuer unbekannte Kategorien
+  fallbackCategory: {
+    label: "Potenzielles Ziel",
+    zoneColor: "#c81e1e",
+    zoneFill: "#e23b3b",
+    zoneFillOpacity: 0.25,
+    outlineColor: "#7a0d0d"
+  },
+
+  // ----- Heatmap -----
+  heat: {
+    radius: 35,
+    blur: 25,
+    minOpacity: 0.35,
+    max: 1.0,
+    gradient: {
+      0.2: "#ffe08a",
+      0.4: "#ffae42",
+      0.6: "#ff6b35",
+      0.8: "#e23b3b",
+      1.0: "#9b0000"
+    }
+  },
+
+  // ----- Subtyp-Erkennung -----
+  // Welche OSM-Tag-Schluessel je Kategorie den Subtyp liefern (erster Treffer gewinnt).
+  subtypeTagKeys: {
+    military: ["military"],
+    infrastructure: [
+      "power",
+      "man_made",
+      "utility",
+      "amenity",
+      "pipeline",
+      "telecom",
+      "industrial"
+    ],
+    _default: ["military", "power", "man_made", "amenity"]
+  },
+
+  // ----- Deutsche Labels fuer OSM-Subtypen (military=* und Infrastruktur) -----
+  subtypeLabels: {
+    // military=*
+    barracks: "Kaserne",
+    range: "Schießplatz / Übungsanlage",
+    training_area: "Truppenübungsplatz",
+    airfield: "Militärflugplatz",
+    naval_base: "Marinestützpunkt",
+    radar_facility: "Radaranlage",
+    bunker: "Bunker",
+    depot: "Depot / Lager",
+    obstacle_course: "Hindernisparcours",
+    danger_area: "Gefahrengebiet",
+    checkpoint: "Kontrollpunkt",
+    nuclear_explosion_site: "Nukleares Testgelände",
+    // Kritische Infrastruktur (power=*, man_made=*, amenity=* u. a.)
+    plant: "Kraftwerk",
+    generator: "Kraftwerk / Generator",
+    substation: "Umspannwerk",
+    transformer: "Transformator",
+    water_works: "Wasserwerk",
+    water_tower: "Wasserturm",
+    reservoir: "Speicherbecken",
+    storage_tank: "Speichertank",
+    gasometer: "Gasspeicher",
+    pumping_station: "Pumpwerk",
+    wastewater_plant: "Klärwerk",
+    communications_tower: "Kommunikationsturm",
+    tower: "Turm / Mast",
+    pipeline: "Pipeline",
+    works: "Industrieanlage",
+    hospital: "Krankenhaus",
+    fuel_depot: "Treibstofflager"
+  }
+};
