@@ -26,6 +26,15 @@ const CONFIG = {
   dataDir: "data/",
   defaultRiskRadiusMeters: 1000,
 
+  // Kritische Infrastruktur: Anlagen mit einer Grundflaeche kleiner als dieser
+  // Schwellwert (in m²) werden standardmaessig ausgeblendet. Der Nutzer kann sie
+  // ueber eine Checkbox in der Kartenoberflaeche einblenden.
+  smallInfrastructureThresholdSqm: 50,
+
+  // Anzahl Features, die pro Chunk beim asynchronen Vektor-Layer-Build verarbeitet
+  // werden. Kleinere Werte = reaktionsfaehigerer Browser, aber langsamerer Gesamtbau.
+  vectorBuildChunkSize: 100,
+
   // Unterhalb dieser Zoomstufe: Heatmap-Ueberblick.
   // Ab dieser Stufe: einzelne Pufferflaechen + Anlagenkonturen.
   vectorZoomThreshold: 10,
@@ -47,6 +56,13 @@ const CONFIG = {
       zoneFill: "#f59e0b",
       zoneFillOpacity: 0.25,
       outlineColor: "#7c4a06"
+    },
+    rail: {
+      label: "Schienenknoten / Verladeanlage",
+      zoneColor: "#2563eb",
+      zoneFill: "#60a5fa",
+      zoneFillOpacity: 0.22,
+      outlineColor: "#1e3a8a"
     }
   },
 
@@ -87,7 +103,8 @@ const CONFIG = {
       "telecom",
       "industrial"
     ],
-    _default: ["military", "power", "man_made", "amenity"]
+    rail: ["railway", "area:railway", "amenity", "industrial", "landuse"],
+    _default: ["military", "power", "man_made", "amenity", "railway"]
   },
 
   // ----- Deutsche Labels fuer OSM-Subtypen (military=* und Infrastruktur) -----
@@ -122,6 +139,13 @@ const CONFIG = {
     pipeline: "Pipeline",
     works: "Industrieanlage",
     hospital: "Krankenhaus",
-    fuel_depot: "Treibstofflager"
+    fuel_depot: "Treibstofflager",
+    // Schieneninfrastruktur
+    yard: "Rangier- / Güterbahnhof",
+    station: "Bahnhof / Schienenknoten",
+    station_area: "Bahnhofsbereich",
+    container_terminal: "Containerterminal",
+    cargo_terminal: "Güterterminal",
+    railway: "Bahnfläche"
   }
 };

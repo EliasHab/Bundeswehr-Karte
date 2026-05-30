@@ -274,6 +274,134 @@
       "format": "overpass",
       "category": "infrastructure",
       "riskRadiusMeters": 1000
+    },
+    {
+      "id": "baden-wuerttemberg-rail",
+      "label": "Baden-Württemberg – Schienenknoten und Verladeanlagen",
+      "file": "baden-wuerttemberg/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "bayern-rail",
+      "label": "Bayern – Schienenknoten und Verladeanlagen",
+      "file": "bayern/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "berlin-rail",
+      "label": "Berlin – Schienenknoten und Verladeanlagen",
+      "file": "berlin/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "brandenburg-rail",
+      "label": "Brandenburg – Schienenknoten und Verladeanlagen",
+      "file": "brandenburg/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "bremen-rail",
+      "label": "Bremen – Schienenknoten und Verladeanlagen",
+      "file": "bremen/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hamburg-rail",
+      "label": "Hamburg – Schienenknoten und Verladeanlagen",
+      "file": "hamburg/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hessen-rail",
+      "label": "Hessen – Schienenknoten und Verladeanlagen",
+      "file": "hessen/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "mecklenburg-vorpommern-rail",
+      "label": "Mecklenburg-Vorpommern – Schienenknoten und Verladeanlagen",
+      "file": "mecklenburg-vorpommern/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "niedersachsen-rail",
+      "label": "Niedersachsen – Schienenknoten und Verladeanlagen",
+      "file": "niedersachsen/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "nordrhein-westfalen-rail",
+      "label": "Nordrhein-Westfalen – Schienenknoten und Verladeanlagen",
+      "file": "nordrhein-westfalen/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "rheinland-pfalz-rail",
+      "label": "Rheinland-Pfalz – Schienenknoten und Verladeanlagen",
+      "file": "rheinland-pfalz/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "saarland-rail",
+      "label": "Saarland – Schienenknoten und Verladeanlagen",
+      "file": "saarland/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-rail",
+      "label": "Sachsen – Schienenknoten und Verladeanlagen",
+      "file": "sachsen/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-anhalt-rail",
+      "label": "Sachsen-Anhalt – Schienenknoten und Verladeanlagen",
+      "file": "sachsen-anhalt/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "schleswig-holstein-rail",
+      "label": "Schleswig-Holstein – Schienenknoten und Verladeanlagen",
+      "file": "schleswig-holstein/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "thueringen-rail",
+      "label": "Thüringen – Schienenknoten und Verladeanlagen",
+      "file": "thueringen/rail.json",
+      "format": "overpass",
+      "category": "rail",
+      "riskRadiusMeters": 1000
     }
   ]
 }

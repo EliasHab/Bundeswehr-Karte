@@ -1,252 +1,496 @@
 /*
- * Hauptlogik: Karte initialisieren, Daten laden, Ebenen aufbauen
- * (Heatmap-Ueberblick + Vektor-Detailebene) und zoom-abhaengig umschalten.
+ * Hauptlogik: Karte initialisieren, Daten laden, Ebenen aufbauen.
+ *
+ * Performance-Strategie (wichtig bei > 10.000 Features):
+ *   - Heatmap wird sofort nach dem Laden gebaut (nur Array-Ops, < 1 s).
+ *   - Vektor-Ebene (turf.buffer-Berechnung) wird LAZY gebaut: erst wenn der
+ *     Nutzer auf Detailzoom (>= vectorZoomThreshold) zoomt.
+ *   - Der Bau laeuft in Chunks (je CONFIG.vectorBuildChunkSize Features) mit
+ *     await-Pausen dazwischen, damit der Browser reaktionsfaehig bleibt.
+ *   - Fertige Puffer werden am Feature gecacht (_buffer), sodass Rebuilds
+ *     nach einem Filter-Toggle nur neue Features neu berechnen muessen.
  */
 
 let map;
-let heatLayer = null;
-let vectorLayer = null;
+let heatLayer       = null;
+let vectorLayer     = null;
+let legendControl   = null;
+let filterControl   = null;
+let allFeatures     = [];
+let displayedFeatures = [];
+
+// Zustand des Vektor-Layer-Builds
+let vectorLayerReady    = false; // true: Layer ist vollstaendig gebaut
+let vectorLayerBuilding = false; // true: Build laeuft gerade (async)
+let vectorBuildAbort    = false; // true: laufenden Build abbrechen (bei Filter-Reset)
+
+// Steuert, ob kleine Infrastruktur-Anlagen (Flaeche <= Schwellwert) eingeblendet sind.
+let showSmallInfrastructure = false;
 
 document.addEventListener("DOMContentLoaded", init);
 
+// ---------------------------------------------------------------------------
+// Init
+// ---------------------------------------------------------------------------
+
 async function init() {
   map = L.map("map", {
-    center: CONFIG.map.center,
-    zoom: CONFIG.map.zoom,
-    minZoom: CONFIG.map.minZoom,
-    maxZoom: CONFIG.map.maxZoom,
+    center:      CONFIG.map.center,
+    zoom:        CONFIG.map.zoom,
+    minZoom:     CONFIG.map.minZoom,
+    maxZoom:     CONFIG.map.maxZoom,
     preferCanvas: CONFIG.map.preferCanvas,
     zoomControl: true
   });
 
   L.tileLayer(CONFIG.tiles.url, {
     attribution: CONFIG.tiles.attribution,
-    maxZoom: CONFIG.tiles.maxZoom
+    maxZoom:     CONFIG.tiles.maxZoom
   }).addTo(map);
 
   setStatus("Daten werden geladen …");
 
+  // Progressive Heatmap: wird nach jeder geladenen Quelldatei sofort aktualisiert.
+  // Kleine Infrastruktur-Features (_small=true) haben eine Bounds-Flaechenschaetzung
+  // als _area und kein vollstaendiges Polygon – spart ~80 % Speicher und Kopierzeit.
+  function onSourceProgress(feats, loaded, total) {
+    allFeatures = feats;
+    applyDisplayFilter();
+    buildHeatmap(displayedFeatures);
+    if (!map.hasLayer(heatLayer) && map.getZoom() < CONFIG.vectorZoomThreshold) {
+      if (heatLayer) heatLayer.addTo(map);
+    }
+    updateLegend();
+    setStatus("Lade Daten … " + loaded + " / " + total + " Quellen");
+  }
+
   let result;
   try {
-    result = await loadAllFeatures();
+    result = await loadAllFeatures(onSourceProgress);
   } catch (e) {
     console.error(e);
     setStatus(
-      "Fehler beim Laden der Daten: " +
-        e.message +
-        " — Wird die Seite ueber einen lokalen Server (http://) geoeffnet?",
+      "Fehler beim Laden der Daten: " + e.message +
+      " — Wird die Seite ueber einen lokalen Server (http://) geoeffnet?",
       true
     );
     return;
   }
 
-  const { features, errors } = result;
+  allFeatures = result.features;
+  const errors = result.errors;
 
-  if (features.length === 0) {
+  if (allFeatures.length === 0) {
     setStatus(
       "Keine Daten gefunden. Bitte data/sources.json und die Datendateien pruefen." +
-        (errors.length ? " (" + errors.length + " Quelle(n) mit Fehler)" : ""),
+      (errors.length ? " (" + errors.length + " Quelle(n) mit Fehler)" : ""),
       true
     );
     return;
   }
 
-  buildLayers(features);
-  updateLayerVisibility();
-  map.on("zoomend", updateLayerVisibility);
+  // Flaechenberechnung mit turf.area() nur fuer grosse Features (haben echte Polygone).
+  // Kleine Features (_small=true) behalten die Bounds-Schaetzung.
+  setStatus("Flächen werden berechnet …");
+  await computeAreasAsync(allFeatures);
 
-  addLegend(features);
-  setStatus(""); // Status ausblenden
+  applyDisplayFilter();
+  addFilterControl();
+  buildHeatmap(displayedFeatures);
+  updateLayerVisibility();
+  map.on("zoomend", handleZoom);
+  addLegend();
+  setStatus("");
 
   if (errors.length) {
     console.warn(errors.length + " Quelle(n) konnten nicht geladen werden.", errors);
   }
 }
 
-// Baut Heatmap- und Vektor-Ebene aus den Features.
-function buildLayers(features) {
-  // --- Puffer + Flaeche je Feature vorab berechnen ---
-  for (const f of features) {
-    f._buffer = bufferGeometry(f.geometry, f.riskRadiusMeters / 1000);
-    f._area = geometryAreaSqm(f.geometry);
-  }
+// ---------------------------------------------------------------------------
+// Zoom-Handler
+// ---------------------------------------------------------------------------
 
-  // --- Heatmap ---
+async function handleZoom() {
+  // Beim ersten Hineingzoomen Vektor-Layer starten (falls noch nicht bereit).
+  if (
+    map.getZoom() >= CONFIG.vectorZoomThreshold &&
+    !vectorLayerReady &&
+    !vectorLayerBuilding
+  ) {
+    await buildVectorLayerAsync(displayedFeatures);
+  }
+  updateLayerVisibility();
+}
+
+// ---------------------------------------------------------------------------
+// Heatmap  (synchron, sehr schnell)
+// ---------------------------------------------------------------------------
+
+function buildHeatmap(features) {
+  if (heatLayer && map.hasLayer(heatLayer)) map.removeLayer(heatLayer);
+
   const maxArea = Math.max(1, ...features.map((f) => f._area || 0));
   const heatPoints = features.map((f) => {
     const a = f._area || 0;
-    // Flaechen-gewichtete Intensitaet; reine Punkte (Flaeche 0) bekommen Mittelwert.
-    const intensity =
-      a > 0 ? Math.max(0.3, Math.sqrt(a) / Math.sqrt(maxArea)) : 0.5;
+    const intensity = a > 0 ? Math.max(0.3, Math.sqrt(a) / Math.sqrt(maxArea)) : 0.5;
     return [f.center[0], f.center[1], intensity];
   });
 
   if (typeof L.heatLayer === "function") {
     heatLayer = L.heatLayer(heatPoints, {
-      radius: CONFIG.heat.radius,
-      blur: CONFIG.heat.blur,
+      radius:     CONFIG.heat.radius,
+      blur:       CONFIG.heat.blur,
       minOpacity: CONFIG.heat.minOpacity,
-      max: CONFIG.heat.max,
-      gradient: CONFIG.heat.gradient
+      max:        CONFIG.heat.max,
+      gradient:   CONFIG.heat.gradient
     });
   } else {
     console.warn("Leaflet.heat nicht geladen – Heatmap deaktiviert.");
   }
+}
 
-  // --- Vektor-Ebene (Pufferflaeche + Anlagenkontur) ---
+// ---------------------------------------------------------------------------
+// Vektor-Layer  (asynchron, in Chunks, lazy)
+// ---------------------------------------------------------------------------
+
+async function buildVectorLayerAsync(features) {
+  vectorLayerBuilding = true;
+  vectorLayerReady    = false;
+  vectorBuildAbort    = false;
+
+  // Alten Layer entfernen
+  if (vectorLayer && map.hasLayer(vectorLayer)) map.removeLayer(vectorLayer);
   vectorLayer = L.layerGroup();
 
-  for (const f of features) {
-    const style = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
-    const parts = [];
+  const CHUNK = CONFIG.vectorBuildChunkSize || 100;
+  const total = features.length;
 
-    // Gefahrenzone (1-km-Puffer)
-    if (f._buffer) {
-      parts.push(
-        L.geoJSON(f._buffer, {
-          style: {
-            color: style.zoneColor,
-            weight: 1,
-            fillColor: style.zoneFill,
-            fillOpacity: style.zoneFillOpacity
-          }
-        })
-      );
+  for (let i = 0; i < total; i += CHUNK) {
+    if (vectorBuildAbort) {
+      vectorLayerBuilding = false;
+      return;
     }
 
-    // Eigentliche Anlagengrenze (nur Kontur, fuer Polygone/MultiPolygone)
-    if (f.geometry.type !== "Point") {
-      parts.push(
-        L.geoJSON(f.geometry, {
-          style: {
-            color: style.outlineColor,
-            weight: 1.5,
-            fill: false,
-            dashArray: "4 3"
-          }
-        })
-      );
+    const chunk = features.slice(i, Math.min(i + CHUNK, total));
+    for (const f of chunk) {
+      addFeatureToVectorLayer(f);
     }
 
-    if (parts.length === 0) continue;
-    const group = L.featureGroup(parts);
-    group.bindPopup(buildPopup(f), { maxWidth: 320 });
-    group.addTo(vectorLayer);
+    // Fortschritt anzeigen und Event-Loop freigeben
+    const pct = Math.round(Math.min(i + CHUNK, total) / total * 100);
+    setStatus(
+      "Gefahrenzonen werden berechnet … " +
+      Math.min(i + CHUNK, total) + " / " + total +
+      " (" + pct + " %)"
+    );
+    await yieldToUI();
+  }
+
+  vectorLayerBuilding = false;
+  vectorLayerReady    = true;
+  setStatus("");
+
+  // Jetzt Layer einblenden, falls wir noch in der Detailansicht sind
+  if (map.getZoom() >= CONFIG.vectorZoomThreshold) {
+    if (heatLayer && map.hasLayer(heatLayer)) map.removeLayer(heatLayer);
+    vectorLayer.addTo(map);
+    updateZoomHint(true);
+  }
+
+  updateLegend();
+}
+
+function addFeatureToVectorLayer(f) {
+  const style = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
+  const parts = [];
+
+  // Puffer (gecacht am Feature-Objekt)
+  if (!f._buffer) {
+    f._buffer = bufferGeometry(f.geometry, f.riskRadiusMeters / 1000);
+  }
+  if (f._buffer) {
+    parts.push(
+      L.geoJSON(f._buffer, {
+        style: {
+          color:       style.zoneColor,
+          weight:      1,
+          fillColor:   style.zoneFill,
+          fillOpacity: style.zoneFillOpacity
+        }
+      })
+    );
+  }
+
+  // Anlagengrenze (nur Kontur fuer Flaechen)
+  if (f.geometry.type !== "Point") {
+    parts.push(
+      L.geoJSON(f.geometry, {
+        style: {
+          color:     style.outlineColor,
+          weight:    1.5,
+          fill:      false,
+          dashArray: "4 3"
+        }
+      })
+    );
+  }
+
+  if (parts.length === 0) return;
+  const group = L.featureGroup(parts);
+  group.bindPopup(buildPopup(f), { maxWidth: 320 });
+  group.addTo(vectorLayer);
+}
+
+// ---------------------------------------------------------------------------
+// Flaechen-Vorausberechnung (async, in Chunks)
+// ---------------------------------------------------------------------------
+
+async function computeAreasAsync(features) {
+  const CHUNK = 500;
+  for (let i = 0; i < features.length; i += CHUNK) {
+    const chunk = features.slice(i, Math.min(i + CHUNK, features.length));
+    for (const f of chunk) {
+      // Kleine Features haben kein echtes Polygon – Bounds-Schaetzung beibehalten.
+      // Grosse Features (Polygon/MultiPolygon) mit turf.area() verfeinern.
+      if (!f._small && f._area === null && f.geometry.type !== "Point") {
+        f._area = geometryAreaSqm(f.geometry);
+      }
+      if (f._area === null) f._area = 0;
+    }
+    await yieldToUI();
   }
 }
 
-// Schaltet je nach Zoomstufe zwischen Heatmap und Vektor-Detailebene um.
+// ---------------------------------------------------------------------------
+// Filter
+// ---------------------------------------------------------------------------
+
+function applyDisplayFilter() {
+  const threshold = CONFIG.smallInfrastructureThresholdSqm;
+  displayedFeatures = allFeatures.filter((f) => {
+    if (f.category !== "infrastructure") return true; // Militaer o. a. immer zeigen
+    if ((f._area || 0) > threshold)       return true; // grosse Anlage immer zeigen
+    return showSmallInfrastructure;                    // kleine nur wenn Option aktiv
+  });
+}
+
+// Gibt true zurueck, wenn eine Infrastruktur-Anlage als "klein" gilt.
+function isSmallInfrastructure(f) {
+  return (
+    f &&
+    f.category === "infrastructure" &&
+    (f._area || 0) <= CONFIG.smallInfrastructureThresholdSqm
+  );
+}
+
+async function rebuildDisplayLayers() {
+  // Laufenden Vektor-Build abbrechen
+  if (vectorLayerBuilding) {
+    vectorBuildAbort = true;
+    // Kurz warten, bis der laufende Chunk abbricht
+    await yieldToUI();
+    await yieldToUI();
+  }
+  vectorLayerReady    = false;
+  vectorLayerBuilding = false;
+
+  applyDisplayFilter();
+  buildHeatmap(displayedFeatures);
+  updateLayerVisibility();
+  updateLegend();
+
+  // Wenn wir schon in der Detailansicht sind, sofort neu bauen
+  if (map.getZoom() >= CONFIG.vectorZoomThreshold) {
+    await buildVectorLayerAsync(displayedFeatures);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Layer-Sichtbarkeit
+// ---------------------------------------------------------------------------
+
 function updateLayerVisibility() {
   const detailed = map.getZoom() >= CONFIG.vectorZoomThreshold;
 
   if (detailed) {
     if (heatLayer && map.hasLayer(heatLayer)) map.removeLayer(heatLayer);
-    if (vectorLayer && !map.hasLayer(vectorLayer)) vectorLayer.addTo(map);
+    // Vektor-Layer nur einblenden wenn fertig gebaut
+    if (vectorLayerReady && vectorLayer && !map.hasLayer(vectorLayer)) {
+      vectorLayer.addTo(map);
+    }
   } else {
     if (vectorLayer && map.hasLayer(vectorLayer)) map.removeLayer(vectorLayer);
     if (heatLayer && !map.hasLayer(heatLayer)) heatLayer.addTo(map);
   }
 
+  updateZoomHint(detailed && vectorLayerReady);
+}
+
+function updateZoomHint(showDetail) {
   const hint = document.getElementById("zoom-hint");
-  if (hint) {
-    hint.textContent = detailed
-      ? "Detailansicht: Gefahrenzonen (1-km-Puffer) und Anlagengrenzen"
-      : "Überblick: rote Flächen zeigen Risiko-Schwerpunkte – hineinzoomen für Details";
+  if (!hint) return;
+  if (showDetail) {
+    hint.textContent = "Detailansicht: Gefahrenzonen (1-km-Puffer) und Anlagengrenzen";
+  } else if (map.getZoom() >= CONFIG.vectorZoomThreshold && vectorLayerBuilding) {
+    hint.textContent = "Gefahrenzonen werden berechnet …";
+  } else {
+    hint.textContent =
+      "Überblick: rote Flächen zeigen Risiko-Schwerpunkte – hineinzoomen für Details";
   }
 }
 
-// Erzeugt den Popup-Inhalt fuer eine Anlage.
+// ---------------------------------------------------------------------------
+// Popup
+// ---------------------------------------------------------------------------
+
 function buildPopup(f) {
-  const cat = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
+  const cat     = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
   const subtype = f.subtype ? CONFIG.subtypeLabels[f.subtype] || f.subtype : null;
-  const name = f.name || "Unbenannte " + cat.label.toLowerCase();
-  const t = f.tags || {};
+  const name    = f.name || "Unbenannte " + cat.label.toLowerCase();
+  const t       = f.tags || {};
 
   const rows = [];
-  rows.push('<div class="popup-type">' + escapeHtml(cat.label) + (subtype ? " · " + escapeHtml(subtype) : "") + "</div>");
+  rows.push(
+    '<div class="popup-type">' + escapeHtml(cat.label) +
+    (subtype ? " · " + escapeHtml(subtype) : "") + "</div>"
+  );
   rows.push('<div class="popup-title">' + escapeHtml(name) + "</div>");
 
-  // Adresse
   const street = [t["addr:street"], t["addr:housenumber"]].filter(Boolean).join(" ");
-  const city = [t["addr:postcode"], t["addr:city"]].filter(Boolean).join(" ");
-  const addr = [street, city].filter(Boolean).join(", ");
+  const city   = [t["addr:postcode"], t["addr:city"]].filter(Boolean).join(" ");
+  const addr   = [street, city].filter(Boolean).join(", ");
   if (addr) rows.push('<div class="popup-row">📍 ' + escapeHtml(addr) + "</div>");
 
   rows.push(
     '<div class="popup-row">⚠️ Gefahrenzone: ' +
-      Math.round(f.riskRadiusMeters) +
-      " m Puffer um die Anlage</div>"
+    Math.round(f.riskRadiusMeters) + " m Puffer um die Anlage</div>"
   );
 
-  // Wikipedia
   const wiki = wikipediaUrl(t.wikipedia);
   if (wiki) {
-    rows.push('<div class="popup-row"><a href="' + wiki + '" target="_blank" rel="noopener">Wikipedia ↗</a></div>');
+    rows.push(
+      '<div class="popup-row"><a href="' + wiki +
+      '" target="_blank" rel="noopener">Wikipedia ↗</a></div>'
+    );
   }
-  // Website
   if (t.website) {
-    rows.push('<div class="popup-row"><a href="' + escapeAttr(t.website) + '" target="_blank" rel="noopener">Website ↗</a></div>');
+    rows.push(
+      '<div class="popup-row"><a href="' + escapeAttr(t.website) +
+      '" target="_blank" rel="noopener">Website ↗</a></div>'
+    );
   }
-
   rows.push('<div class="popup-source">Quelle: ' + escapeHtml(f.sourceLabel) + "</div>");
 
   return rows.join("");
 }
 
-// "de:Titel (Zusatz)" -> https://de.wikipedia.org/wiki/Titel_(Zusatz)
 function wikipediaUrl(value) {
   if (!value || typeof value !== "string") return null;
   const m = value.match(/^([a-z]{2,3}):(.+)$/);
   if (!m) return null;
-  const lang = m[1];
+  const lang  = m[1];
   const title = m[2].trim().replace(/ /g, "_");
-  return "https://" + lang + ".wikipedia.org/wiki/" + encodeURIComponent(title).replace(/%2F/g, "/");
+  return "https://" + lang + ".wikipedia.org/wiki/" +
+    encodeURIComponent(title).replace(/%2F/g, "/");
 }
 
-// Legende aus den tatsaechlich geladenen Kategorien aufbauen.
-function addLegend(features) {
-  const usedCats = Array.from(new Set(features.map((f) => f.category)));
+// ---------------------------------------------------------------------------
+// Filter-Control
+// ---------------------------------------------------------------------------
 
-  const legend = L.control({ position: "bottomright" });
-  legend.onAdd = function () {
-    const div = L.DomUtil.create("div", "legend");
-    let html = "<h4>Legende</h4>";
+function addFilterControl() {
+  filterControl = L.control({ position: "topright" });
+  filterControl.onAdd = function () {
+    const div = L.DomUtil.create("div", "filter-control");
+    div.innerHTML =
+      '<label class="filter-control-label">' +
+      '<input id="small-infrastructure-toggle" type="checkbox" />' +
+      "<span>Kleine Infrastruktur-Anlagen anzeigen<br>" +
+      '<span class="filter-note">(&lt; ' +
+      CONFIG.smallInfrastructureThresholdSqm +
+      " m² Grundfläche)</span></span>" +
+      "</label>";
 
-    for (const catKey of usedCats) {
-      const cat = CONFIG.categories[catKey] || CONFIG.fallbackCategory;
-      html +=
-        '<div class="legend-row">' +
-        '<span class="legend-swatch" style="background:' +
-        cat.zoneFill +
-        ";border-color:" +
-        cat.zoneColor +
-        '"></span>' +
-        escapeHtml(cat.label) +
-        "</div>";
-    }
+    L.DomEvent.disableClickPropagation(div);
+    L.DomEvent.disableScrollPropagation(div);
 
-    html +=
-      '<div class="legend-row legend-note">Gefüllte Fläche = 1-km-Gefahrenzone</div>' +
-      '<div class="legend-row legend-note">Gestrichelte Linie = Anlagengrenze</div>' +
-      '<div class="legend-row legend-note">Heatmap = Risiko-Überblick (weit herausgezoomt)</div>' +
-      '<div class="legend-row legend-count">' +
-      features.length +
-      " Objekt(e) geladen</div>";
+    const input = div.querySelector("#small-infrastructure-toggle");
+    input.checked = showSmallInfrastructure;
+    input.addEventListener("change", function () {
+      showSmallInfrastructure = input.checked;
+      rebuildDisplayLayers();
+    });
 
-    div.innerHTML = html;
     return div;
   };
-  legend.addTo(map);
+  filterControl.addTo(map);
 }
 
-// --- kleine Helfer ---
+// ---------------------------------------------------------------------------
+// Legende
+// ---------------------------------------------------------------------------
+
+function addLegend() {
+  legendControl = L.control({ position: "bottomright" });
+  legendControl.onAdd = function () {
+    const div = L.DomUtil.create("div", "legend");
+    updateLegendHtml(div);
+    return div;
+  };
+  legendControl.addTo(map);
+}
+
+function updateLegend() {
+  const div = document.querySelector(".legend");
+  if (div) updateLegendHtml(div);
+}
+
+function updateLegendHtml(div) {
+  const usedCats   = Array.from(new Set(displayedFeatures.map((f) => f.category)));
+  const smallCount = allFeatures.filter(isSmallInfrastructure).length;
+  const hiddenCount = showSmallInfrastructure ? 0 : smallCount;
+
+  let html = "<h4>Legende</h4>";
+
+  for (const catKey of usedCats) {
+    const cat = CONFIG.categories[catKey] || CONFIG.fallbackCategory;
+    html +=
+      '<div class="legend-row">' +
+      '<span class="legend-swatch" style="background:' + cat.zoneFill +
+      ";border-color:" + cat.zoneColor + '"></span>' +
+      escapeHtml(cat.label) + "</div>";
+  }
+
+  html +=
+    '<div class="legend-row legend-note">Gefüllte Fläche = 1-km-Gefahrenzone</div>' +
+    '<div class="legend-row legend-note">Gestrichelte Linie = Anlagengrenze</div>' +
+    '<div class="legend-row legend-note">Heatmap = Risiko-Überblick (weit herausgezoomt)</div>' +
+    '<div class="legend-row legend-count">' + displayedFeatures.length +
+    " Objekt(e) angezeigt</div>";
+
+  if (hiddenCount > 0) {
+    html +=
+      '<div class="legend-row legend-count">' + hiddenCount +
+      " kleine Infrastruktur-Anlage(n) ausgeblendet<br>" +
+      '<span style="font-size:0.68rem">(Checkbox oben rechts zum Einblenden)</span></div>';
+  }
+
+  div.innerHTML = html;
+}
+
+// ---------------------------------------------------------------------------
+// Helfer
+// ---------------------------------------------------------------------------
+
+function yieldToUI() {
+  return new Promise((resolve) => setTimeout(resolve, 0));
+}
+
 function setStatus(text, isError) {
   const el = document.getElementById("status");
   if (!el) return;
-  if (!text) {
-    el.style.display = "none";
-    return;
-  }
+  if (!text) { el.style.display = "none"; return; }
   el.style.display = "block";
   el.textContent = text;
   el.classList.toggle("status-error", !!isError);
