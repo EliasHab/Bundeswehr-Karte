@@ -1,0 +1,44 @@
+{
+    "version":  0.6,
+    "generator":  "Overpass API 0.7.62.11 87bfad18",
+    "osm3s":  {
+                  "timestamp_osm_base":  "2026-05-30T07:50:15Z",
+                  "timestamp_areas_base":  "2026-05-30T03:31:40Z",
+                  "copyright":  "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+              },
+    "elements":  [
+                     {
+                         "type":  "relation",
+                         "id":  17868569,
+                         "bounds":  {
+                                        "minlat":  54.1024801,
+                                        "minlon":  13.3993875,
+                                        "maxlat":  54.1042545,
+                                        "maxlon":  13.4422428
+                                    },
+                         "members":  [
+                                         {
+                                             "type":  "node",
+                                             "ref":  10228125329,
+                                             "role":  "facility",
+                                             "lat":  54.1042545,
+                                             "lon":  13.3993875
+                                         },
+                                         {
+                                             "type":  "node",
+                                             "ref":  10228125328,
+                                             "role":  "facility",
+                                             "lat":  54.1024801,
+                                             "lon":  13.4422428
+                                         }
+                                     ],
+                         "tags":  {
+                                      "name":  "Ladebow",
+                                      "operator":  "Regio Infra Nord-Ost",
+                                      "railway":  "yard",
+                                      "train":  "yes",
+                                      "type":  "railway"
+                                  }
+                     }
+                 ]
+}

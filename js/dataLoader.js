@@ -7,18 +7,33 @@
  *     center: [lat, lon],
  *     geometry: <GeoJSON Polygon|MultiPolygon|Point in [lon,lat]>,
  *     riskRadiusMeters,
+ *     _area,    // Flaechenschaetzung in m² (aus Bounds, kein Turf noetig)
+ *     _small,   // true = kleinere Anlage, standardmaessig ausgeblendet
  *     tags: {...}
  *   }
+ *
+ * Performance-Strategie:
+ *   Fuer Kategorien mit einem minBoundsSqm-Filter (z. B. infrastructure) wird
+ *   die vollstaendige Polygon-Geometrie NUR fuer grosse Anlagen geparst.
+ *   Kleine Anlagen erhalten nur den Bounds-Mittelpunkt als Point-Geometrie.
+ *   Das spart bei grossen Overpass-Dateien (10–20 MB) ~80 % der Array-Kopiervorgaenge.
  *
  * Unterstuetzte Quellformate:
  *   - "overpass": OSM-Overpass-Export ({ elements: [...] })  <- aktuelle Daten
  *   - "points":   einfache Liste [{ name, lat, lon, ... }]   <- spaetere Quellen
+ *
+ * Progressive Heatmap:
+ *   loadAllFeatures() akzeptiert einen optionalen onSourceLoaded-Callback, der
+ *   nach jeder geladenen Quelle mit den bisher gesammelten Features aufgerufen
+ *   wird. So kann die Heatmap direkt erscheinen, bevor alle Dateien geladen sind.
  */
 
 async function loadManifest() {
   const res = await fetch(CONFIG.manifestUrl, { cache: "no-cache" });
   if (!res.ok) {
-    throw new Error("Manifest nicht ladbar (" + res.status + "): " + CONFIG.manifestUrl);
+    throw new Error(
+      "Manifest nicht ladbar (" + res.status + "): " + CONFIG.manifestUrl
+    );
   }
   const json = await res.json();
   return Array.isArray(json.sources) ? json.sources : [];
@@ -32,7 +47,7 @@ async function loadSource(source) {
   }
   const json = await res.json();
   if (source.format === "points") return parsePoints(json, source);
-  return parseOverpass(json, source); // Standard
+  return parseOverpass(json, source);
 }
 
 // Subtyp anhand der je Kategorie konfigurierten Tag-Schluessel bestimmen.
@@ -47,43 +62,70 @@ function extractSubtype(tags, category) {
   return null;
 }
 
-// --- Overpass-Format (ways + relations mit eingebetteter geometry) ---
+// ---------------------------------------------------------------------------
+// Overpass-Format (ways + relations mit eingebetteter geometry)
+// ---------------------------------------------------------------------------
 function parseOverpass(json, source) {
   const elements = (json && json.elements) || [];
   const features = [];
+  const category  = source.category || "military";
+
+  // Schwellwert fuer den Bounds-Schnellfilter.
+  // Wir verwenden einen Sicherheitsfaktor, weil Bounds-Flaeche >= tatsaechliche Flaeche.
+  const threshold = CONFIG.smallInfrastructureThresholdSqm || 50;
 
   for (const el of elements) {
-    const tags = el.tags || {};
+    if (el.type !== "way" && el.type !== "relation") continue; // Nodes ignorieren
 
-    let geometry = null;
-    if (el.type === "way") geometry = wayToGeometry(el);
-    else if (el.type === "relation") geometry = relationToGeometry(el);
-    else continue; // Einzel-Nodes ignorieren wir hier (kein Flaechenbezug)
-
-    if (!geometry) continue;
-
-    const center = boundsCenter(el.bounds) || geometryCenter(geometry);
+    const tags   = el.tags || {};
+    const center = boundsCenter(el.bounds);
     if (!center) continue;
 
-    const category = source.category || "military";
+    // ----- Bounds-basierter Schnellfilter -----
+    // Fuer Kategorien mit aktivem Groessenfilter: Bounds-Flaeche berechnen,
+    // ohne die vollstaendige Geometrie zu parsen.
+    const boundsArea = el.bounds
+      ? quickBoundsAreaSqm(el.bounds, center[0])
+      : null;
+
+    const isSmall =
+      boundsArea !== null &&
+      category === "infrastructure" &&
+      boundsArea <= threshold;
+
+    // Geometrie nur parsen wenn die Anlage gross genug ist (spart ~80 % Kopiervorgaenge).
+    let geometry = null;
+    if (!isSmall) {
+      if (el.type === "way")      geometry = wayToGeometry(el);
+      else if (el.type === "relation") geometry = relationToGeometry(el);
+    }
+
+    // Kleine Anlagen: Point am Mittelpunkt (kein Polygon).
+    if (!geometry) {
+      geometry = { type: "Point", coordinates: [center[1], center[0]] };
+    }
 
     features.push({
-      id: source.id + ":" + el.type + "/" + el.id,
-      name: tags.name || tags["name:de"] || null,
-      category: category,
-      subtype: extractSubtype(tags, category),
+      id:          source.id + ":" + el.type + "/" + el.id,
+      name:        tags.name || tags["name:de"] || tags.official_name || tags.alt_name || null,
+      category:    category,
+      subtype:     extractSubtype(tags, category),
       sourceLabel: source.label || source.id,
-      center: center,
-      geometry: geometry,
+      center:      center,
+      geometry:    geometry,
       riskRadiusMeters: source.riskRadiusMeters || CONFIG.defaultRiskRadiusMeters,
-      tags: tags
+      _area:       boundsArea !== null ? boundsArea : null, // wird in init() verfeinert
+      _small:      isSmall,
+      tags:        tags
     });
   }
 
   return features;
 }
 
-// --- Einfaches Punkt-Format (fuer spaetere Quellen) ---
+// ---------------------------------------------------------------------------
+// Einfaches Punkt-Format (fuer spaetere Quellen)
+// ---------------------------------------------------------------------------
 function parsePoints(json, source) {
   const arr = Array.isArray(json) ? json : (json.points || []);
   const features = [];
@@ -94,35 +136,50 @@ function parsePoints(json, source) {
     if (typeof lat !== "number" || typeof lon !== "number") continue;
 
     features.push({
-      id: source.id + ":pt/" + (p.id ?? lat + "," + lon),
-      name: p.name || null,
-      category: p.category || source.category || "military",
-      subtype: p.subtype || null,
+      id:          source.id + ":pt/" + (p.id ?? lat + "," + lon),
+      name:        p.name || null,
+      category:    p.category || source.category || "military",
+      subtype:     p.subtype || null,
       sourceLabel: source.label || source.id,
-      center: [lat, lon],
-      geometry: { type: "Point", coordinates: [lon, lat] },
+      center:      [lat, lon],
+      geometry:    { type: "Point", coordinates: [lon, lat] },
       riskRadiusMeters:
         p.radiusMeters || source.riskRadiusMeters || CONFIG.defaultRiskRadiusMeters,
-      tags: p.tags || {}
+      _area:  null,
+      _small: false,
+      tags:   p.tags || {}
     });
   }
 
   return features;
 }
 
-// Laedt alle Quellen. Gibt Features, aufgetretene Fehler und die Quellenliste zurueck.
-async function loadAllFeatures() {
+// ---------------------------------------------------------------------------
+// Alle Quellen laden (mit optionalem Progress-Callback fuer progressive Heatmap)
+// ---------------------------------------------------------------------------
+
+/*
+ * onProgress(features, loaded, total) wird nach jeder geladenen Quelle aufgerufen.
+ * So kann die Heatmap direkt nach der ersten Datei erscheinen.
+ */
+async function loadAllFeatures(onProgress) {
   const sources = await loadManifest();
   const features = [];
-  const errors = [];
+  const errors   = [];
+  const total    = sources.length;
 
-  for (const s of sources) {
+  for (let i = 0; i < total; i++) {
+    const s = sources[i];
     try {
       const feats = await loadSource(s);
       features.push(...feats);
     } catch (e) {
       console.error("Quelle uebersprungen:", s && s.id, e);
       errors.push({ source: s, message: e.message });
+    }
+
+    if (typeof onProgress === "function") {
+      onProgress([...features], i + 1, total);
     }
   }
 

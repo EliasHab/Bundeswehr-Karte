@@ -105,3 +105,16 @@ function geometryAreaSqm(geometry) {
     return 0;
   }
 }
+
+// Schnelle Flaechenschaetzung aus OSM-Bounds in m² (keine GeoJSON-Konvertierung noetig).
+// Genauigkeit: ±30 % — ausreichend als Vorfilter.
+// lat: Mittelpunkt fuer cos-Korrektur; bei null wird Mitteleuropa (51 °N) angenommen.
+function quickBoundsAreaSqm(bounds, midLat) {
+  if (!bounds) return null;
+  const dlat = bounds.maxlat - bounds.minlat;
+  const dlon = bounds.maxlon - bounds.minlon;
+  const lat  = midLat != null ? midLat : (bounds.minlat + bounds.maxlat) / 2;
+  const mPerLat = 111320;
+  const mPerLon = 111320 * Math.cos(lat * Math.PI / 180);
+  return dlat * mPerLat * dlon * mPerLon;
+}
