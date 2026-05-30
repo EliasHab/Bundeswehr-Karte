@@ -26,6 +26,254 @@
       "format": "overpass",
       "category": "military",
       "riskRadiusMeters": 1000
+    },
+    {
+      "id": "bayern-military",
+      "label": "Bayern – Militärische Anlagen",
+      "file": "bayern/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "baden-wuerttemberg-military",
+      "label": "Baden-Württemberg – Militärische Anlagen",
+      "file": "baden-wuerttemberg/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "brandenburg-military",
+      "label": "Brandenburg – Militärische Anlagen",
+      "file": "brandenburg/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "bremen-military",
+      "label": "Bremen – Militärische Anlagen",
+      "file": "bremen/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hessen-military",
+      "label": "Hessen – Militärische Anlagen",
+      "file": "hessen/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hamburg-military",
+      "label": "Hamburg – Militärische Anlagen",
+      "file": "hamburg/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "mecklenburg-vorpommern-military",
+      "label": "Mecklenburg-Vorpommern – Militärische Anlagen",
+      "file": "mecklenburg-vorpommern/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "niedersachsen-military",
+      "label": "Niedersachsen – Militärische Anlagen",
+      "file": "niedersachsen/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "nordrhein-westfalen-military",
+      "label": "Nordrhein-Westfalen – Militärische Anlagen",
+      "file": "nordrhein-westfalen/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "rheinland-pfalz-military",
+      "label": "Rheinland-Pfalz – Militärische Anlagen",
+      "file": "rheinland-pfalz/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "saarland-military",
+      "label": "Saarland – Militärische Anlagen",
+      "file": "saarland/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-military",
+      "label": "Sachsen – Militärische Anlagen",
+      "file": "sachsen/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-anhalt-military",
+      "label": "Sachsen-Anhalt – Militärische Anlagen",
+      "file": "sachsen-anhalt/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "schleswig-holstein-military",
+      "label": "Schleswig-Holstein – Militärische Anlagen",
+      "file": "schleswig-holstein/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "thueringen-military",
+      "label": "Thüringen – Militärische Anlagen",
+      "file": "thueringen/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "baden-wuerttemberg-infrastructure",
+      "label": "Baden-Württemberg – Energieanlagen",
+      "file": "baden-wuerttemberg/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "bayern-infrastructure",
+      "label": "Bayern – Energieanlagen",
+      "file": "bayern/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "berlin-infrastructure",
+      "label": "Berlin – Energieanlagen",
+      "file": "berlin/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "brandenburg-infrastructure",
+      "label": "Brandenburg – Energieanlagen",
+      "file": "brandenburg/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "bremen-infrastructure",
+      "label": "Bremen – Energieanlagen",
+      "file": "bremen/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hamburg-infrastructure",
+      "label": "Hamburg – Energieanlagen",
+      "file": "hamburg/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hessen-infrastructure",
+      "label": "Hessen – Energieanlagen",
+      "file": "hessen/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "mecklenburg-vorpommern-infrastructure",
+      "label": "Mecklenburg-Vorpommern – Energieanlagen",
+      "file": "mecklenburg-vorpommern/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "niedersachsen-infrastructure",
+      "label": "Niedersachsen – Energieanlagen",
+      "file": "niedersachsen/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "nordrhein-westfalen-infrastructure",
+      "label": "Nordrhein-Westfalen – Energieanlagen",
+      "file": "nordrhein-westfalen/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "rheinland-pfalz-infrastructure",
+      "label": "Rheinland-Pfalz – Energieanlagen",
+      "file": "rheinland-pfalz/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "saarland-infrastructure",
+      "label": "Saarland – Energieanlagen",
+      "file": "saarland/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-infrastructure",
+      "label": "Sachsen – Energieanlagen",
+      "file": "sachsen/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-anhalt-infrastructure",
+      "label": "Sachsen-Anhalt – Energieanlagen",
+      "file": "sachsen-anhalt/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "schleswig-holstein-infrastructure",
+      "label": "Schleswig-Holstein – Energieanlagen",
+      "file": "schleswig-holstein/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "thueringen-infrastructure",
+      "label": "Thüringen – Energieanlagen",
+      "file": "thueringen/infrastructure.json",
+      "format": "overpass",
+      "category": "infrastructure",
+      "riskRadiusMeters": 1000
     }
   ]
 }
