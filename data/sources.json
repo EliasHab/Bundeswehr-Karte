@@ -402,6 +402,134 @@
       "format": "overpass",
       "category": "rail",
       "riskRadiusMeters": 1000
+    },
+    {
+      "id": "baden-wuerttemberg-port",
+      "label": "Baden-Württemberg – Häfen und Verladehäfen",
+      "file": "baden-wuerttemberg/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "bayern-port",
+      "label": "Bayern – Häfen und Verladehäfen",
+      "file": "bayern/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "berlin-port",
+      "label": "Berlin – Häfen und Verladehäfen",
+      "file": "berlin/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "brandenburg-port",
+      "label": "Brandenburg – Häfen und Verladehäfen",
+      "file": "brandenburg/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "bremen-port",
+      "label": "Bremen – Häfen und Verladehäfen",
+      "file": "bremen/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hamburg-port",
+      "label": "Hamburg – Häfen und Verladehäfen",
+      "file": "hamburg/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hessen-port",
+      "label": "Hessen – Häfen und Verladehäfen",
+      "file": "hessen/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "mecklenburg-vorpommern-port",
+      "label": "Mecklenburg-Vorpommern – Häfen und Verladehäfen",
+      "file": "mecklenburg-vorpommern/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "niedersachsen-port",
+      "label": "Niedersachsen – Häfen und Verladehäfen",
+      "file": "niedersachsen/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "nordrhein-westfalen-port",
+      "label": "Nordrhein-Westfalen – Häfen und Verladehäfen",
+      "file": "nordrhein-westfalen/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "rheinland-pfalz-port",
+      "label": "Rheinland-Pfalz – Häfen und Verladehäfen",
+      "file": "rheinland-pfalz/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "saarland-port",
+      "label": "Saarland – Häfen und Verladehäfen",
+      "file": "saarland/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-port",
+      "label": "Sachsen – Häfen und Verladehäfen",
+      "file": "sachsen/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-anhalt-port",
+      "label": "Sachsen-Anhalt – Häfen und Verladehäfen",
+      "file": "sachsen-anhalt/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "schleswig-holstein-port",
+      "label": "Schleswig-Holstein – Häfen und Verladehäfen",
+      "file": "schleswig-holstein/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "thueringen-port",
+      "label": "Thüringen – Häfen und Verladehäfen",
+      "file": "thueringen/port.json",
+      "format": "overpass",
+      "category": "port",
+      "riskRadiusMeters": 1000
     }
   ]
 }

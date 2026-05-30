@@ -26,6 +26,7 @@ let vectorBuildAbort    = false; // true: laufenden Build abbrechen (bei Filter-
 
 // Steuert, ob kleine Infrastruktur-Anlagen (Flaeche <= Schwellwert) eingeblendet sind.
 let showSmallInfrastructure = false;
+let activeTargetGroup = "all";
 
 document.addEventListener("DOMContentLoaded", init);
 
@@ -269,10 +270,18 @@ async function computeAreasAsync(features) {
 function applyDisplayFilter() {
   const threshold = CONFIG.smallInfrastructureThresholdSqm;
   displayedFeatures = allFeatures.filter((f) => {
+    if (!matchesActiveTargetGroup(f)) return false;
     if (f.category !== "infrastructure") return true; // Militaer o. a. immer zeigen
     if ((f._area || 0) > threshold)       return true; // grosse Anlage immer zeigen
     return showSmallInfrastructure;                    // kleine nur wenn Option aktiv
   });
+}
+
+function matchesActiveTargetGroup(f) {
+  const groups = CONFIG.targetGroups || {};
+  const group = groups[activeTargetGroup] || groups.all;
+  if (!group || !Array.isArray(group.categories)) return true;
+  return group.categories.indexOf(f.category) !== -1;
 }
 
 // Gibt true zurueck, wenn eine Infrastruktur-Anlage als "klein" gilt.
@@ -404,6 +413,8 @@ function addFilterControl() {
   filterControl.onAdd = function () {
     const div = L.DomUtil.create("div", "filter-control");
     div.innerHTML =
+      '<div class="filter-title">Anzeigen</div>' +
+      buildTargetGroupControl() +
       '<label class="filter-control-label">' +
       '<input id="small-infrastructure-toggle" type="checkbox" />' +
       "<span>Kleine Infrastruktur-Anlagen anzeigen<br>" +
@@ -422,9 +433,42 @@ function addFilterControl() {
       rebuildDisplayLayers();
     });
 
+    const groupInputs = div.querySelectorAll('input[name="target-group"]');
+    groupInputs.forEach((groupInput) => {
+      groupInput.addEventListener("change", function () {
+        activeTargetGroup = groupInput.value;
+        rebuildDisplayLayers();
+      });
+    });
+
     return div;
   };
   filterControl.addTo(map);
+}
+
+function buildTargetGroupControl() {
+  const groups = CONFIG.targetGroups || {};
+  const order = ["all", "military", "power", "transport"];
+  let html = '<div class="filter-segments" role="radiogroup" aria-label="Zieltyp">';
+
+  for (const key of order) {
+    const group = groups[key];
+    if (!group) continue;
+    html +=
+      '<label class="filter-segment">' +
+      '<input type="radio" name="target-group" value="' +
+      escapeAttr(key) +
+      '"' +
+      (key === activeTargetGroup ? " checked" : "") +
+      " />" +
+      "<span>" +
+      escapeHtml(group.label) +
+      "</span>" +
+      "</label>";
+  }
+
+  html += "</div>";
+  return html;
 }
 
 // ---------------------------------------------------------------------------
@@ -448,10 +492,22 @@ function updateLegend() {
 
 function updateLegendHtml(div) {
   const usedCats   = Array.from(new Set(displayedFeatures.map((f) => f.category)));
-  const smallCount = allFeatures.filter(isSmallInfrastructure).length;
-  const hiddenCount = showSmallInfrastructure ? 0 : smallCount;
+  const hiddenCount = showSmallInfrastructure
+    ? 0
+    : allFeatures.filter((f) => isSmallInfrastructure(f) && matchesActiveTargetGroup(f)).length;
+  const groupLabel =
+    CONFIG.targetGroups &&
+    CONFIG.targetGroups[activeTargetGroup] &&
+    CONFIG.targetGroups[activeTargetGroup].label;
 
   let html = "<h4>Legende</h4>";
+
+  if (groupLabel && activeTargetGroup !== "all") {
+    html +=
+      '<div class="legend-row legend-count">Filter: ' +
+      escapeHtml(groupLabel) +
+      "</div>";
+  }
 
   for (const catKey of usedCats) {
     const cat = CONFIG.categories[catKey] || CONFIG.fallbackCategory;

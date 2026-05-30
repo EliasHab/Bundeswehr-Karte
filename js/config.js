@@ -26,6 +26,28 @@ const CONFIG = {
   dataDir: "data/",
   defaultRiskRadiusMeters: 1000,
 
+  // Zielgruppen fuer den Filter in der Kartenoberflaeche.
+  // "transport" umfasst die vorhandenen Bahnanlagen und ist fuer spaetere
+  // Hafen-/Transport-Kategorien vorbereitet.
+  targetGroups: {
+    all: {
+      label: "Alle",
+      categories: null
+    },
+    military: {
+      label: "Militär",
+      categories: ["military"]
+    },
+    power: {
+      label: "Strom",
+      categories: ["infrastructure"]
+    },
+    transport: {
+      label: "Verkehr",
+      categories: ["rail", "port", "harbour", "transport"]
+    }
+  },
+
   // Kritische Infrastruktur: Anlagen mit einer Grundflaeche kleiner als dieser
   // Schwellwert (in m²) werden standardmaessig ausgeblendet. Der Nutzer kann sie
   // ueber eine Checkbox in der Kartenoberflaeche einblenden.
@@ -51,14 +73,35 @@ const CONFIG = {
       outlineColor: "#7a0d0d" // Kontur der eigentlichen Anlage
     },
     infrastructure: {
-      label: "Kritische Infrastruktur",
+      label: "Strominfrastruktur",
       zoneColor: "#b45309",
       zoneFill: "#f59e0b",
       zoneFillOpacity: 0.25,
       outlineColor: "#7c4a06"
     },
     rail: {
-      label: "Schienenknoten / Verladeanlage",
+      label: "Verkehrsinfrastruktur",
+      zoneColor: "#2563eb",
+      zoneFill: "#60a5fa",
+      zoneFillOpacity: 0.22,
+      outlineColor: "#1e3a8a"
+    },
+    port: {
+      label: "Hafenanlage",
+      zoneColor: "#0f766e",
+      zoneFill: "#2dd4bf",
+      zoneFillOpacity: 0.22,
+      outlineColor: "#134e4a"
+    },
+    harbour: {
+      label: "Hafenanlage",
+      zoneColor: "#0f766e",
+      zoneFill: "#2dd4bf",
+      zoneFillOpacity: 0.22,
+      outlineColor: "#134e4a"
+    },
+    transport: {
+      label: "Verkehrsinfrastruktur",
       zoneColor: "#2563eb",
       zoneFill: "#60a5fa",
       zoneFillOpacity: 0.22,
@@ -104,6 +147,17 @@ const CONFIG = {
       "industrial"
     ],
     rail: ["railway", "area:railway", "amenity", "industrial", "landuse"],
+    port: [
+      "industrial",
+      "port",
+      "port:type",
+      "seamark:harbour:category",
+      "landuse",
+      "waterway",
+      "water",
+      "harbour",
+      "amenity"
+    ],
     _default: ["military", "power", "man_made", "amenity", "railway"]
   },
 
@@ -146,6 +200,18 @@ const CONFIG = {
     station_area: "Bahnhofsbereich",
     container_terminal: "Containerterminal",
     cargo_terminal: "Güterterminal",
-    railway: "Bahnfläche"
+    railway: "Bahnfläche",
+    // Hafeninfrastruktur
+    port: "Hafen / Port",
+    harbour: "Hafenanlage",
+    dock: "Dock / Hafenbecken",
+    cargo: "Güterhafen",
+    roro: "RoRo-Terminal",
+    bulk: "Massengut-Terminal",
+    tanker: "Tank-/Ölhafen",
+    container: "Containerterminal",
+    inland_port: "Binnenhafen",
+    inland: "Binnenhafen",
+    yes: "Hafenanlage"
   }
 };
