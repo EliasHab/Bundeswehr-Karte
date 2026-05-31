@@ -7,7 +7,7 @@
       "file": "brandenburg/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "berlin-infrastructure",
@@ -25,7 +25,7 @@
       "file": "berlin/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "bayern-military",
@@ -33,7 +33,7 @@
       "file": "bayern/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "baden-wuerttemberg-military",
@@ -41,7 +41,7 @@
       "file": "baden-wuerttemberg/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "brandenburg-military",
@@ -49,7 +49,7 @@
       "file": "brandenburg/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "bremen-military",
@@ -57,7 +57,7 @@
       "file": "bremen/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "hessen-military",
@@ -65,7 +65,7 @@
       "file": "hessen/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "hamburg-military",
@@ -73,7 +73,7 @@
       "file": "hamburg/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "mecklenburg-vorpommern-military",
@@ -81,7 +81,7 @@
       "file": "mecklenburg-vorpommern/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "niedersachsen-military",
@@ -89,7 +89,7 @@
       "file": "niedersachsen/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "nordrhein-westfalen-military",
@@ -97,7 +97,7 @@
       "file": "nordrhein-westfalen/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "rheinland-pfalz-military",
@@ -105,7 +105,7 @@
       "file": "rheinland-pfalz/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "saarland-military",
@@ -113,7 +113,7 @@
       "file": "saarland/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "sachsen-military",
@@ -121,7 +121,7 @@
       "file": "sachsen/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "sachsen-anhalt-military",
@@ -129,7 +129,7 @@
       "file": "sachsen-anhalt/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "schleswig-holstein-military",
@@ -137,7 +137,7 @@
       "file": "schleswig-holstein/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "thueringen-military",
@@ -145,7 +145,7 @@
       "file": "thueringen/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 1000
+      "riskRadiusMeters": 0
     },
     {
       "id": "baden-wuerttemberg-infrastructure",
