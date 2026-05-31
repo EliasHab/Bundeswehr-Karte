@@ -105,6 +105,15 @@ Gleichzeitig wurde der Pufferradius für alle 16 militaerischen Quellen in `data
 
 Bewusst behalten: Alle Einrichtungen der Bundeswehr (inkl. Bundeswehr-Schulen, Bundeswehrkrankenhäuser, Bundeswehr-Sportanlagen), da diese genuine Bundeswehr-Liegenschaften sind.
 
+## Bestaetigte Fehlstelle: Kaufbeuren
+
+Die Bundeswehr-Standortkarte listet KAUFBEUREN (matchCount: 0). In den lokalen
+OSM-Militaerdaten gibt es keinen Eintrag mit `military=*` oder `landuse=military`
+innerhalb von 0,25 Grad um das Stadtzentrum (47,88°N / 10,62°E). Das
+Logistikzentrum der Bundeswehr am ehemaligen Fliegerhorst Kaufbeuren (Kemptener Str.)
+ist in OSM vermutlich nicht als militaerische Liegenschaft getaggt. Empfehlung:
+Overpass-Abfrage fuer den Standort wiederholen oder manuellen Punkt-Eintrag ergaenzen.
+
 ## Noch offen
 
 - Der konservative Standortkarten-Abgleich ergab 157 Orts-Treffer und 127 offene Prueforte. Die Bundeswehr-Standortkarte listet Orte, nicht immer einzelne Flaechen. Ein fehlender Ortsname ist daher nur ein Pruefhinweis, kein automatischer Karteneintrag.

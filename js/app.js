@@ -206,8 +206,8 @@ function addFeatureToVectorLayer(f) {
   const style = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
   const parts = [];
 
-  // Puffer (gecacht am Feature-Objekt)
-  if (!f._buffer) {
+  // Puffer (gecacht am Feature-Objekt); bei 0 m keinen Puffer zeichnen
+  if (!f._buffer && f.riskRadiusMeters > 0) {
     f._buffer = bufferGeometry(f.geometry, f.riskRadiusMeters / 1000);
   }
   if (f._buffer) {
@@ -340,7 +340,7 @@ function updateZoomHint(showDetail) {
   const hint = document.getElementById("zoom-hint");
   if (!hint) return;
   if (showDetail) {
-    hint.textContent = "Detailansicht: Gefahrenzonen (1-km-Puffer) und Anlagengrenzen";
+    hint.textContent = "Detailansicht: Anlagengrenzen (militärische Flächen ohne Puffer)";
   } else if (map.getZoom() >= CONFIG.vectorZoomThreshold && vectorLayerBuilding) {
     hint.textContent = "Gefahrenzonen werden berechnet …";
   } else {
@@ -356,7 +356,6 @@ function updateZoomHint(showDetail) {
 function buildPopup(f) {
   const cat     = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
   const subtype = f.subtype ? CONFIG.subtypeLabels[f.subtype] || f.subtype : null;
-  const name    = f.name || unnamedFeatureTitle(cat, subtype, f.tags);
   const t       = f.tags || {};
 
   const rows = [];
@@ -364,7 +363,9 @@ function buildPopup(f) {
     '<div class="popup-type">' + escapeHtml(cat.label) +
     (subtype ? " · " + escapeHtml(subtype) : "") + "</div>"
   );
-  rows.push('<div class="popup-title">' + escapeHtml(name) + "</div>");
+  if (f.name) {
+    rows.push('<div class="popup-title">' + escapeHtml(f.name) + "</div>");
+  }
 
   const street = [t["addr:street"], t["addr:housenumber"]].filter(Boolean).join(" ");
   const city   = [t["addr:postcode"], t["addr:city"]].filter(Boolean).join(" ");
@@ -374,10 +375,12 @@ function buildPopup(f) {
   const detail = publicTagDetail(t);
   if (detail) rows.push('<div class="popup-row">' + escapeHtml(detail) + "</div>");
 
-  rows.push(
-    '<div class="popup-row">⚠️ Gefahrenzone: ' +
-    Math.round(f.riskRadiusMeters) + " m Puffer um die Anlage</div>"
-  );
+  if (f.riskRadiusMeters > 0) {
+    rows.push(
+      '<div class="popup-row">⚠️ Gefahrenzone: ' +
+      Math.round(f.riskRadiusMeters) + " m Puffer um die Anlage</div>"
+    );
+  }
 
   const wiki = wikipediaUrl(t.wikipedia);
   if (wiki) {
@@ -554,7 +557,7 @@ function updateLegendHtml(div) {
   }
 
   html +=
-    '<div class="legend-row legend-note">Gefüllte Fläche = 1-km-Gefahrenzone</div>' +
+    '<div class="legend-row legend-note">Gefüllte Fläche = Gefahrenzone (Puffer je Kategorie)</div>' +
     '<div class="legend-row legend-note">Gestrichelte Linie = Anlagengrenze</div>' +
     '<div class="legend-row legend-note">Heatmap = Risiko-Überblick (weit herausgezoomt)</div>' +
     '<div class="legend-row legend-count">' + displayedFeatures.length +

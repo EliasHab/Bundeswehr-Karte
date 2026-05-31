@@ -77,7 +77,7 @@ function normalizeMilitarySubtype(value, tags) {
   if (subtype === "radar") return "radar_facility";
   if (subtype === "communications" || subtype === "airfield radio") return "communications_facility";
   if (subtype === "storage") return "depot";
-  if (subtype.indexOf("au\u00dfenlandeplatz") !== -1 || subtype.indexOf("aussenlandeplatz") !== -1) return "airfield";
+  if (subtype.indexOf("au\u00dfenlandeplatz") !== -1 || subtype.indexOf("aussenlandeplatz") !== -1 || subtype.indexOf("landeplatz") !== -1) return "airfield";
   return subtype;
 }
 
@@ -98,6 +98,7 @@ function inferMilitarySubtype(tags) {
   if (/(treibstoff|betriebsstoff|tanklager|fuel)/.test(text)) return "fuel_depot";
   if (/(munitionsdepot|munitionslager|muna|materiallager|depot|lager)/.test(text)) return "depot";
   if (/(radar|funk|fernmeld|sendestelle|technischer zug)/.test(text)) return "communications_facility";
+  if (/(wehrwissenschaft|wiweb|institut|pruefstelle|prüfstelle|baainbw)/.test(text)) return "research_facility";
   if (/(schie\u00df|schiess|shooting|range)/.test(text)) return "range";
   if (/(\u00fcbungsplatz|uebungsplatz|truppen\u00fcbungsplatz|standort\u00fcbungsplatz|training)/.test(text)) return "training_area";
   if (/(kaserne|barracks)/.test(text)) return "barracks";
@@ -159,7 +160,7 @@ function parseOverpass(json, source) {
       sourceLabel: source.label || source.id,
       center:      center,
       geometry:    geometry,
-      riskRadiusMeters: source.riskRadiusMeters || CONFIG.defaultRiskRadiusMeters,
+      riskRadiusMeters: source.riskRadiusMeters ?? CONFIG.defaultRiskRadiusMeters,
       _area:       boundsArea !== null ? boundsArea : null, // wird in init() verfeinert
       _small:      isSmall,
       tags:        tags
