@@ -1,0 +1,191 @@
+{
+  "points": [
+    {
+      "id": "wikipedia-bayern-altenstadt",
+      "name": "Franz-Josef-Strauß-Kaserne (Altenstadt)",
+      "lat": 47.81666666666667,
+      "lon": 10.866666666666667,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Altenstadt (Landkreis Weilheim-Schongau)",
+        "wikipedia_facilities": "Franz-Josef-Strauß-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-bayerisch-eisenstein",
+      "name": "Abgesetzter Technischer Zug 358 (Bayerisch Eisenstein)",
+      "lat": 49.11666666666667,
+      "lon": 13.2,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Bayerisch Eisenstein",
+        "wikipedia_facilities": "Abgesetzter Technischer Zug 358",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-dillingen-an-der-donau",
+      "name": "Luitpold-Kaserne (Dillingen an der Donau)",
+      "lat": 48.583333333333336,
+      "lon": 10.5,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Dillingen an der Donau",
+        "wikipedia_facilities": "Luitpold-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-donauworth",
+      "name": "Systemzentrum Drehflügler Heer (Donauwörth)",
+      "lat": 48.71666666666667,
+      "lon": 10.783333333333333,
+      "category": "military",
+      "subtype": "research_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Donauwörth",
+        "wikipedia_facilities": "Systemzentrum Drehflügler Heer",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-freising",
+      "name": "Abgesetzter Technischer Zug 248 (Freising)",
+      "lat": 48.4,
+      "lon": 11.75,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Freising",
+        "wikipedia_facilities": "Abgesetzter Technischer Zug 248",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-kummersbruck",
+      "name": "Schweppermann-Kaserne (Kümmersbruck)",
+      "lat": 49.416666666666664,
+      "lon": 11.883333333333333,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Kümmersbruck",
+        "wikipedia_facilities": "Schweppermann-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-nurnberg",
+      "name": "Karrierecenter der Bundeswehr (Nürnberg)",
+      "lat": 49.45,
+      "lon": 11.083333333333334,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Nürnberg",
+        "wikipedia_facilities": "Karrierecenter der Bundeswehr",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-ottobrunn",
+      "name": "Planungsamt der Bundeswehr (Ottobrunn)",
+      "lat": 48.06666666666667,
+      "lon": 11.666666666666666,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Ottobrunn",
+        "wikipedia_facilities": "Planungsamt der Bundeswehr",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-schneizlreuth",
+      "name": "Kaserne (Schneizlreuth)",
+      "lat": 47.68333333333333,
+      "lon": 12.8,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Schneizlreuth",
+        "wikipedia_facilities": "Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-schwarzenbach-am-wald",
+      "name": "Radarstellung Schwarzenbach am Wald (Schwarzenbach am Wald)",
+      "lat": 50.28333333333333,
+      "lon": 11.616666666666667,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Schwarzenbach am Wald",
+        "wikipedia_facilities": "Radarstellung Schwarzenbach am Wald",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-volkach",
+      "name": "Mainfranken-Kaserne (Volkach)",
+      "lat": 49.85,
+      "lon": 10.244444444444444,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Volkach",
+        "wikipedia_facilities": "Mainfranken-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    }
+  ]
+}

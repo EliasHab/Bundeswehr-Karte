@@ -1,0 +1,21 @@
+{
+  "points": [
+    {
+      "id": "wikipedia-sachsen-konigsbruck",
+      "name": "Flugmedizinisches Institut der Luftwaffe – Abteilung Flugphysiologie (Königsbrück)",
+      "lat": 51.266666666666666,
+      "lon": 13.9,
+      "category": "military",
+      "subtype": "research_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Sachsen",
+        "bundesland": "Sachsen",
+        "wikipedia_location": "Königsbrück",
+        "wikipedia_facilities": "Flugmedizinisches Institut der Luftwaffe – Abteilung Flugphysiologie",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    }
+  ]
+}

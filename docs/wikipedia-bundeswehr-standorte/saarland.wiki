@@ -1,0 +1,145 @@
+Die '''Liste der Bundeswehrstandorte im Saarland''' zeigt alle derzeit aktuellen Standorte, in denen Einheiten oder Posten der Bundeswehr im Bundesland [[Saarland]] stationiert sind. Verlegungen der Einheiten zu anderen Standorten, Umbenennung und Auflösungen sowie Schließungen von Liegenschaften bzw. Standorten,<ref name="SchließungenKonzept2011">{{Internetquelle |url=http://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ |titel=Stationierungsplanung nach Bundesländern |titelerg=Letzte Änderung der Tabellen: 18. November 2015 |werk=Stationierungskonzept 2011 |hrsg=Bundesministerium der Verteidigung |datum=2013-04-29 |archiv-url=https://web.archive.org/web/20160703045907/http://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ |archiv-datum=2016-07-03 |zugriff=2013-10-26 |kommentar=Schließungen}}</ref> sind in Klammern beschrieben. Die Abkürzungen, welche in Klammern hinter der jeweiligen Dienststelle bzw. Teilen von einer solchen aufgeführt sind, kennzeichnen die Zugehörigkeit zur jeweiligen Teilstreitkraft bzw. zum jeweiligen Organisationsbereich und stehen für:
+
+# Teilstreitkräfte und Zentrale Organisationsbereiche: [[Heer (Bundeswehr)|Heer]] (H), [[Luftwaffe (Bundeswehr)|Luftwaffe]] (L), [[Deutsche Marine|Marine]] (M), [[Unterstützungsbereich]] (U), [[Cyber- und Informationsraum]] (CIR), [[Zentraler Sanitätsdienst der Bundeswehr|Zentraler Sanitätsdienst]] (ZSan).
+# [[Organisationsbereich Ausrüstung, Informationstechnik und Nutzung]] (AIN).
+# [[Organisationsbereich Personal]] (P).
+# [[Organisationsbereich Infrastruktur, Umweltschutz und Dienstleistungen]] (IUD).
+
+Die Abkürzung ''ZMZ'' steht für die [[Zivil-Militärische Zusammenarbeit]]. Verbindungs-Dienststellen der ZMZ sind teilaktiv. Sie werden durch einen Stabsoffizier geführt, welcher als Vertreter der Bundeswehr im Kreis bzw. im Regierungsbezirk fungiert. Er ist mit dem Truppenausweis als Dienstausweis ausgerüstet.
+
+Die Liste enthält außerdem Standorte, die von der Bundeswehr wegen ihrer geringen Dienstpostenanzahl offiziell nicht mehr als „Bundeswehrstandort“ bezeichnet werden. Jedoch sind dort weiterhin Bundeswehrangehörige stationiert. Die Standorte verbleiben lediglich zu Informationszwecken in der Liste. Sie sind in der Auflistung mit dem Zusatz „weniger als 15 Dienstposten“ versehen.
+
+== Standorte ==
+
+{{Positionskarte+
+ | Deutschland Saarland| width=400
+ | float=right
+ | caption=Bundeswehrstandorte im Saarland
+ | places=
+ {{Positionskarte~
+  | Deutschland Saarland
+  | label=[[Eft-Hellendorf|Eft‑Hellendorf]]
+  | label_size=70
+  | marksize=6
+  | position=top
+  | long=6/28
+  | lat=49/29
+  | region=DE-SL
+ }}
+ {{Positionskarte~
+  | Deutschland Saarland
+  | label=[[Freisen]]
+  | label_size=70
+  | marksize=6
+  | position=2
+  | long=7/15/
+  | lat=49/33/
+  | region=DE-SL
+ }}
+ {{Positionskarte~
+  | Deutschland Saarland
+  | label=[[Lebach]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=6/55/
+  | lat=49/25/
+  | region=DE-SL
+ }}
+ {{Positionskarte~
+  | Deutschland Saarland
+  | label=[[Merzig]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=6/38/
+  | lat=49/27/
+  | region=DE-SL
+ }}
+ {{Positionskarte~
+  | Deutschland Saarland
+  | label=[[Nonnweiler]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=6/58
+  | lat=49/37/
+  | region=DE-SL
+ }}
+ {{Positionskarte~
+  | Deutschland Saarland
+  | label=[[Saarbrücken]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/0
+  | lat=49/14
+  | region=DE-SL 
+ }}
+ {{Positionskarte~
+  | Deutschland Saarland
+  | label=[[Saarlouis]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=6/45
+  | lat=49/19
+  | region=DE-SL
+ }}
+ {{Positionskarte~
+  | Deutschland Saarland
+  | label=[[Sankt Wendel]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=7/10
+  | lat=49/28
+  | region=DE-SL }}
+  }}
+* [[Eft-Hellendorf]]
+** Munitionsdepot (U)
+** [[Bundeswehrfeuerwehr]] Munitionsdepot (IUD)
+
+* [[Freisen]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Freisen (AIN)
+
+* [[Lebach]]
+** [[Graf-Haeseler-Kaserne (Lebach)|Graf-Haeseler-Kaserne]]
+*** [[Luftlandeaufklärungskompanie 260]] (H)
+*** Fernmeldekompanie [[Eurokorps]] (H)
+*** weitere Dienststellen
+
+* [[Merzig]]
+** Kaserne Auf der Ell
+*** 8./[[Fallschirmjägerregiment 26]] (H)
+*** 9./Fallschirmjägerregiment 26 (H)
+*** 10./Fallschirmjägerregiment 26 (H)
+*** [[Sanitätsversorgungszentrum]] Merzig (ZSan)
+*** weitere Dienststellen
+
+* [[Nonnweiler]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Freisen (AIN)
+
+* [[Saarbrücken]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Saarlouis]]
+** [[Graf-Werder-Kaserne]]
+*** Stab [[Luftlandebrigade 1]] (H)
+*** Stabs-/Fernmeldekompanie Luftlandebrigade 1 (H)
+*** [[Luftlandepionierkompanie 260]] (H)
+*** [[Landeskommando Saarland]] (U)
+*** Familienbetreuungszentrum Saarlouis (U)
+*** Sanitätsversorgungszentrum Saarlouis (ZSan)
+*** [[Karrierecenter der Bundeswehr]] (P)
+*** weitere Dienststellen
+
+* [[Sankt Wendel]] (weniger als 15 Dienstposten)
+** Ausbildungswerkstatt (U)
+** weitere Dienststellen
+
+== Einzelnachweise ==
+<references />
+{{Navigationsleiste Bundeswehrstandorte in Deutschland}}
+
+[[Kategorie:Liste (militärische Einrichtungen)|Bundeswehrstandorte #Saarland]]

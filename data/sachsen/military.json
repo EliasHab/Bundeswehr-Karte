@@ -725,7 +725,7 @@
                 "alt_name": "Unteroffiziersschule des Heeres",
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "school",
                 "name": "Feldwebel-Boldt-Kaserne",
                 "phone": "+49 34202 77-2004",
                 "source:addr": "http://www.deutschesheer.de/portal/poc/ha?uri=ci:bw.heer_ha.dienststell.uffzschu.uberu.anfahr",
@@ -4157,7 +4157,7 @@
                 "addr:street": "Landsberger StraÃŸe",
                 "email": "ausbkdopressestelle@bundeswehr.org",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "school",
                 "name": "General-Olbricht-Kaserne",
                 "note": "Sitz vom: Ausbildungskommando Heer (AusbKdo) AuÃŸenstelle der MAD-Stelle 7 Familienbetreuungszentrum Leipzig Kraftfahrausbildungszentrum Leipzig 9. Kompanie des FeldjÃ¤gerregiment 1 (9./FJgRgt 1) SanitÃ¤tsversorgungszentrum Leipzig\n\nehem. Kavallerie-Kaserne",
                 "phone": "+49 341 5950",
@@ -5335,7 +5335,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Gerätehauptdepot Zeithain"
+                "name": "Gerätehauptdepot Zeithain",
+                "military": "depot"
             }
         },
         {
@@ -5863,53 +5864,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "Militärhistorisches Museum der Bundeswehr, Haupt-Depot",
-                "operator": "Bundeswehr"
-            }
-        },
-        {
-            "type": "way",
-            "id": 472667674,
-            "bounds": {
-                "minlat": 51.3558492,
-                "minlon": 12.5160178,
-                "maxlat": 51.3558988,
-                "maxlon": 12.5161068
-            },
-            "nodes": [
-                4668646748,
-                4668646749,
-                4668646750,
-                4668646751,
-                4668646748
-            ],
-            "geometry": [
-                {
-                    "lat": 51.3558853,
-                    "lon": 12.5160178
-                },
-                {
-                    "lat": 51.3558988,
-                    "lon": 12.5160878
-                },
-                {
-                    "lat": 51.3558637,
-                    "lon": 12.5161068
-                },
-                {
-                    "lat": 51.3558492,
-                    "lon": 12.516036
-                },
-                {
-                    "lat": 51.3558853,
-                    "lon": 12.5160178
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker",
-                "name": "Luftbeobachtungsbunker",
-                "note": "GrÃ¶ÃŸe ca. 5x6m"
+                "operator": "Bundeswehr",
+                "military": "depot"
             }
         },
         {
@@ -6279,7 +6235,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "ammunition",
+                "military": "depot",
                 "name": "Munitionslager"
             }
         },

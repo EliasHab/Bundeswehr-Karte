@@ -1,5 +1,5 @@
 {
-  "_comment": "Manifest aller Datenquellen. Pro Bundesland gibt es einen Ordner unter data/. Neue Daten = Datei im passenden Bundesland-Ordner ablegen und hier EINEN Eintrag ergaenzen. Felder: id (eindeutig), label (Anzeigename), file (Pfad relativ zu data/), format ('overpass' oder 'points'), category (Schluessel aus js/config.js -> categories, z. B. 'military' oder 'infrastructure'), riskRadiusMeters (Pufferradius in Metern).",
+  "_comment": "Manifest aller Datenquellen. Pro Bundesland gibt es einen Ordner unter data/. Neue Daten = Datei im passenden Bundesland-Ordner ablegen und hier EINEN Eintrag ergaenzen. Felder: id (eindeutig), label (Anzeigename), file (Pfad relativ zu data/), format ('overpass' oder 'points'), category (Schluessel aus js/config.js -> categories, z. B. 'military'), riskRadiusMeters (Pufferradius in Metern).",
   "_examples": [
     {
       "id": "brandenburg-military",
@@ -7,25 +7,33 @@
       "file": "brandenburg/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
     },
     {
-      "id": "berlin-infrastructure",
-      "label": "Berlin – Kritische Infrastruktur",
-      "file": "berlin/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
+      "id": "bayern-military-wikipedia-points",
+      "label": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "file": "bayern/military_wikipedia_points.json",
+      "format": "points",
+      "category": "military",
       "riskRadiusMeters": 1000
     }
   ],
   "sources": [
     {
-      "id": "berlin-military",
-      "label": "Berlin – Militärische Anlagen",
-      "file": "berlin/military.json",
+      "id": "baden-wuerttemberg-military",
+      "label": "Baden-Württemberg – Militärische Anlagen",
+      "file": "baden-wuerttemberg/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "baden-wuerttemberg-military-wikipedia-points",
+      "label": "Baden-Württemberg – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "file": "baden-wuerttemberg/military_wikipedia_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
     },
     {
       "id": "bayern-military",
@@ -33,15 +41,23 @@
       "file": "bayern/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
     },
     {
-      "id": "baden-wuerttemberg-military",
-      "label": "Baden-Württemberg – Militärische Anlagen",
-      "file": "baden-wuerttemberg/military.json",
+      "id": "bayern-military-wikipedia-points",
+      "label": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "file": "bayern/military_wikipedia_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "berlin-military",
+      "label": "Berlin – Militärische Anlagen",
+      "file": "berlin/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
     },
     {
       "id": "brandenburg-military",
@@ -49,7 +65,15 @@
       "file": "brandenburg/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "brandenburg-military-wikipedia-points",
+      "label": "Brandenburg – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "file": "brandenburg/military_wikipedia_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
     },
     {
       "id": "bremen-military",
@@ -57,15 +81,7 @@
       "file": "bremen/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
-    },
-    {
-      "id": "hessen-military",
-      "label": "Hessen – Militärische Anlagen",
-      "file": "hessen/military.json",
-      "format": "overpass",
-      "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
     },
     {
       "id": "hamburg-military",
@@ -73,7 +89,23 @@
       "file": "hamburg/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hessen-military",
+      "label": "Hessen – Militärische Anlagen",
+      "file": "hessen/military.json",
+      "format": "overpass",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hessen-military-wikipedia-points",
+      "label": "Hessen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "file": "hessen/military_wikipedia_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
     },
     {
       "id": "mecklenburg-vorpommern-military",
@@ -81,7 +113,15 @@
       "file": "mecklenburg-vorpommern/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "mecklenburg-vorpommern-military-wikipedia-points",
+      "label": "Mecklenburg-Vorpommern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "file": "mecklenburg-vorpommern/military_wikipedia_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
     },
     {
       "id": "niedersachsen-military",
@@ -89,7 +129,15 @@
       "file": "niedersachsen/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "niedersachsen-military-wikipedia-points",
+      "label": "Niedersachsen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "file": "niedersachsen/military_wikipedia_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
     },
     {
       "id": "nordrhein-westfalen-military",
@@ -97,7 +145,15 @@
       "file": "nordrhein-westfalen/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points",
+      "label": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
     },
     {
       "id": "rheinland-pfalz-military",
@@ -105,7 +161,15 @@
       "file": "rheinland-pfalz/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "rheinland-pfalz-military-wikipedia-points",
+      "label": "Rheinland-Pfalz – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "file": "rheinland-pfalz/military_wikipedia_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
     },
     {
       "id": "saarland-military",
@@ -113,7 +177,7 @@
       "file": "saarland/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
     },
     {
       "id": "sachsen-military",
@@ -121,7 +185,15 @@
       "file": "sachsen/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-military-wikipedia-points",
+      "label": "Sachsen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "file": "sachsen/military_wikipedia_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
     },
     {
       "id": "sachsen-anhalt-military",
@@ -129,7 +201,15 @@
       "file": "sachsen-anhalt/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-anhalt-military-wikipedia-points",
+      "label": "Sachsen-Anhalt – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "file": "sachsen-anhalt/military_wikipedia_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
     },
     {
       "id": "schleswig-holstein-military",
@@ -137,7 +217,15 @@
       "file": "schleswig-holstein/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "schleswig-holstein-military-wikipedia-points",
+      "label": "Schleswig-Holstein – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "file": "schleswig-holstein/military_wikipedia_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
     },
     {
       "id": "thueringen-military",
@@ -145,518 +233,6 @@
       "file": "thueringen/military.json",
       "format": "overpass",
       "category": "military",
-      "riskRadiusMeters": 0
-    },
-    {
-      "id": "baden-wuerttemberg-infrastructure",
-      "label": "Baden-Württemberg – Energieanlagen",
-      "file": "baden-wuerttemberg/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "bayern-infrastructure",
-      "label": "Bayern – Energieanlagen",
-      "file": "bayern/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "berlin-infrastructure",
-      "label": "Berlin – Energieanlagen",
-      "file": "berlin/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "brandenburg-infrastructure",
-      "label": "Brandenburg – Energieanlagen",
-      "file": "brandenburg/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "bremen-infrastructure",
-      "label": "Bremen – Energieanlagen",
-      "file": "bremen/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "hamburg-infrastructure",
-      "label": "Hamburg – Energieanlagen",
-      "file": "hamburg/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "hessen-infrastructure",
-      "label": "Hessen – Energieanlagen",
-      "file": "hessen/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "mecklenburg-vorpommern-infrastructure",
-      "label": "Mecklenburg-Vorpommern – Energieanlagen",
-      "file": "mecklenburg-vorpommern/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "niedersachsen-infrastructure",
-      "label": "Niedersachsen – Energieanlagen",
-      "file": "niedersachsen/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "nordrhein-westfalen-infrastructure",
-      "label": "Nordrhein-Westfalen – Energieanlagen",
-      "file": "nordrhein-westfalen/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "rheinland-pfalz-infrastructure",
-      "label": "Rheinland-Pfalz – Energieanlagen",
-      "file": "rheinland-pfalz/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "saarland-infrastructure",
-      "label": "Saarland – Energieanlagen",
-      "file": "saarland/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "sachsen-infrastructure",
-      "label": "Sachsen – Energieanlagen",
-      "file": "sachsen/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "sachsen-anhalt-infrastructure",
-      "label": "Sachsen-Anhalt – Energieanlagen",
-      "file": "sachsen-anhalt/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "schleswig-holstein-infrastructure",
-      "label": "Schleswig-Holstein – Energieanlagen",
-      "file": "schleswig-holstein/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "thueringen-infrastructure",
-      "label": "Thüringen – Energieanlagen",
-      "file": "thueringen/infrastructure.json",
-      "format": "overpass",
-      "category": "infrastructure",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "baden-wuerttemberg-rail",
-      "label": "Baden-Württemberg – Schienenknoten und Verladeanlagen",
-      "file": "baden-wuerttemberg/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "bayern-rail",
-      "label": "Bayern – Schienenknoten und Verladeanlagen",
-      "file": "bayern/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "berlin-rail",
-      "label": "Berlin – Schienenknoten und Verladeanlagen",
-      "file": "berlin/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "brandenburg-rail",
-      "label": "Brandenburg – Schienenknoten und Verladeanlagen",
-      "file": "brandenburg/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "bremen-rail",
-      "label": "Bremen – Schienenknoten und Verladeanlagen",
-      "file": "bremen/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "hamburg-rail",
-      "label": "Hamburg – Schienenknoten und Verladeanlagen",
-      "file": "hamburg/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "hessen-rail",
-      "label": "Hessen – Schienenknoten und Verladeanlagen",
-      "file": "hessen/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "mecklenburg-vorpommern-rail",
-      "label": "Mecklenburg-Vorpommern – Schienenknoten und Verladeanlagen",
-      "file": "mecklenburg-vorpommern/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "niedersachsen-rail",
-      "label": "Niedersachsen – Schienenknoten und Verladeanlagen",
-      "file": "niedersachsen/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "nordrhein-westfalen-rail",
-      "label": "Nordrhein-Westfalen – Schienenknoten und Verladeanlagen",
-      "file": "nordrhein-westfalen/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "rheinland-pfalz-rail",
-      "label": "Rheinland-Pfalz – Schienenknoten und Verladeanlagen",
-      "file": "rheinland-pfalz/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "saarland-rail",
-      "label": "Saarland – Schienenknoten und Verladeanlagen",
-      "file": "saarland/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "sachsen-rail",
-      "label": "Sachsen – Schienenknoten und Verladeanlagen",
-      "file": "sachsen/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "sachsen-anhalt-rail",
-      "label": "Sachsen-Anhalt – Schienenknoten und Verladeanlagen",
-      "file": "sachsen-anhalt/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "schleswig-holstein-rail",
-      "label": "Schleswig-Holstein – Schienenknoten und Verladeanlagen",
-      "file": "schleswig-holstein/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "thueringen-rail",
-      "label": "Thüringen – Schienenknoten und Verladeanlagen",
-      "file": "thueringen/rail.json",
-      "format": "overpass",
-      "category": "rail",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "baden-wuerttemberg-port",
-      "label": "Baden-Württemberg – Häfen und Verladehäfen",
-      "file": "baden-wuerttemberg/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "bayern-port",
-      "label": "Bayern – Häfen und Verladehäfen",
-      "file": "bayern/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "berlin-port",
-      "label": "Berlin – Häfen und Verladehäfen",
-      "file": "berlin/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "brandenburg-port",
-      "label": "Brandenburg – Häfen und Verladehäfen",
-      "file": "brandenburg/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "bremen-port",
-      "label": "Bremen – Häfen und Verladehäfen",
-      "file": "bremen/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "hamburg-port",
-      "label": "Hamburg – Häfen und Verladehäfen",
-      "file": "hamburg/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "hessen-port",
-      "label": "Hessen – Häfen und Verladehäfen",
-      "file": "hessen/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "mecklenburg-vorpommern-port",
-      "label": "Mecklenburg-Vorpommern – Häfen und Verladehäfen",
-      "file": "mecklenburg-vorpommern/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "niedersachsen-port",
-      "label": "Niedersachsen – Häfen und Verladehäfen",
-      "file": "niedersachsen/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "nordrhein-westfalen-port",
-      "label": "Nordrhein-Westfalen – Häfen und Verladehäfen",
-      "file": "nordrhein-westfalen/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "rheinland-pfalz-port",
-      "label": "Rheinland-Pfalz – Häfen und Verladehäfen",
-      "file": "rheinland-pfalz/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "saarland-port",
-      "label": "Saarland – Häfen und Verladehäfen",
-      "file": "saarland/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "sachsen-port",
-      "label": "Sachsen – Häfen und Verladehäfen",
-      "file": "sachsen/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "sachsen-anhalt-port",
-      "label": "Sachsen-Anhalt – Häfen und Verladehäfen",
-      "file": "sachsen-anhalt/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "schleswig-holstein-port",
-      "label": "Schleswig-Holstein – Häfen und Verladehäfen",
-      "file": "schleswig-holstein/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "thueringen-port",
-      "label": "Thüringen – Häfen und Verladehäfen",
-      "file": "thueringen/port.json",
-      "format": "overpass",
-      "category": "port",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "baden-wuerttemberg-defense-industry",
-      "label": "Baden-Württemberg – Rüstungsindustrie",
-      "file": "baden-wuerttemberg/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "bayern-defense-industry",
-      "label": "Bayern – Rüstungsindustrie",
-      "file": "bayern/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "berlin-defense-industry",
-      "label": "Berlin – Rüstungsindustrie",
-      "file": "berlin/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "brandenburg-defense-industry",
-      "label": "Brandenburg – Rüstungsindustrie",
-      "file": "brandenburg/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "bremen-defense-industry",
-      "label": "Bremen – Rüstungsindustrie",
-      "file": "bremen/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "hamburg-defense-industry",
-      "label": "Hamburg – Rüstungsindustrie",
-      "file": "hamburg/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "hessen-defense-industry",
-      "label": "Hessen – Rüstungsindustrie",
-      "file": "hessen/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "mecklenburg-vorpommern-defense-industry",
-      "label": "Mecklenburg-Vorpommern – Rüstungsindustrie",
-      "file": "mecklenburg-vorpommern/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "niedersachsen-defense-industry",
-      "label": "Niedersachsen – Rüstungsindustrie",
-      "file": "niedersachsen/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "nordrhein-westfalen-defense-industry",
-      "label": "Nordrhein-Westfalen – Rüstungsindustrie",
-      "file": "nordrhein-westfalen/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "rheinland-pfalz-defense-industry",
-      "label": "Rheinland-Pfalz – Rüstungsindustrie",
-      "file": "rheinland-pfalz/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "saarland-defense-industry",
-      "label": "Saarland – Rüstungsindustrie",
-      "file": "saarland/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "sachsen-defense-industry",
-      "label": "Sachsen – Rüstungsindustrie",
-      "file": "sachsen/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "sachsen-anhalt-defense-industry",
-      "label": "Sachsen-Anhalt – Rüstungsindustrie",
-      "file": "sachsen-anhalt/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "schleswig-holstein-defense-industry",
-      "label": "Schleswig-Holstein – Rüstungsindustrie",
-      "file": "schleswig-holstein/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
-      "riskRadiusMeters": 1000
-    },
-    {
-      "id": "thueringen-defense-industry",
-      "label": "Thüringen – Rüstungsindustrie",
-      "file": "thueringen/defense_industry.json",
-      "format": "overpass",
-      "category": "defense_industry",
       "riskRadiusMeters": 1000
     }
   ]

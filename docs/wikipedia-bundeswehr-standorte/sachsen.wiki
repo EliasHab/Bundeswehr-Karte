@@ -1,0 +1,218 @@
+Die '''Liste der Bundeswehrstandorte in Sachsen''' zeigt alle derzeit aktuellen Standorte, in denen Einheiten oder Posten der Bundeswehr im Bundesland [[Sachsen]] stationiert sind. Verlegungen der Einheiten zu anderen Standorten, Umbenennung und Auflösungen sowie Schließungen von Liegenschaften bzw. Standorten,<ref name="SchließungenKonzept2011">{{Internetquelle | url=http://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ | titel=Stationierungsplanung nach Bundesländern | titelerg=Letzte Änderung der Tabellen: 17. April 2013 | hrsg=Bundesministerium der Verteidigung | werk=Stationierungskonzept 2011 | datum=2013-04-29 | zugriff=2013-10-26 | kommentar=Schließungen}}</ref> sind in Klammern beschrieben. Die Abkürzungen, welche in Klammern hinter der jeweiligen Dienststelle bzw. Teilen von einer solchen aufgeführt sind, kennzeichnen die Zugehörigkeit zur jeweiligen Teilstreitkraft bzw. zum jeweiligen Organisationsbereich und stehen für:
+
+1. Teilstreitkräfte und Zentrale Organisationsbereiche:
+[[Heer (Bundeswehr)|Heer]] (H),
+[[Luftwaffe (Bundeswehr)|Luftwaffe]] (L),
+[[Deutsche Marine|Marine]] (M),
+[[Streitkräftebasis]] (SKB),
+[[Cyber- und Informationsraum]] (CIR),
+[[Zentraler Sanitätsdienst der Bundeswehr|Zentraler Sanitätsdienst]] (ZSan).
+
+2. [[Organisationsbereich Ausrüstung, Informationstechnik und Nutzung]] (AIN).
+
+3. [[Organisationsbereich Personal]] (P).
+
+4. [[Organisationsbereich Infrastruktur, Umweltschutz und Dienstleistungen]] (IUD).
+
+Die Abkürzung ''ZMZ'' steht für die [[Zivil-Militärische Zusammenarbeit]]. Verbindungs-Dienststellen der ZMZ sind teilaktiv. Sie werden durch einen Stabsoffizier geführt, welcher als Vertreter der Bundeswehr im Kreis bzw. im Regierungsbezirk fungiert. Er ist mit dem Truppenausweis als Dienstausweis ausgerüstet.
+
+Die Liste enthält außerdem Standorte, die von der Bundeswehr wegen ihrer geringen Dienstpostenanzahl offiziell nicht mehr als „Bundeswehrstandort“ bezeichnet werden. Jedoch sind dort weiterhin Bundeswehrangehörige stationiert. Die Standorte verbleiben lediglich zu Informationszwecken in der Liste. Sie sind in der Auflistung mit dem Zusatz „weniger als 15 Dienstposten“ versehen.
+
+== Standorte ==
+{{Positionskarte+
+ | Deutschland Sachsen 
+ | width=700
+ | float=right
+ | caption=Bundeswehrstandorte in Sachsen
+ | places=
+ {{Positionskarte~
+  | Deutschland Sachsen
+  | label=[[Zeithain]]
+  | label_size=70
+  | marksize=6
+  | position=top
+  | long=13/21/
+  | lat=51/20/
+  | region=DE-SN
+ }}
+ {{Positionskarte~
+  | Deutschland Sachsen
+  | label=[[Marienberg]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=13/10/
+  | lat=50/39/
+  | region=DE-SN
+ }}
+ {{Positionskarte~
+  | Deutschland Sachsen
+  | label=[[Weißkeißel]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=14/43/
+  | lat=51/29/
+  | region=DE-SN
+ }}
+ {{Positionskarte~
+  | Deutschland Sachsen
+  | label=[[Mockrehna]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=12/49/
+  | lat=51/31/
+  | region=DE-SN
+ }}
+ {{Positionskarte~
+  | Deutschland Sachsen
+  | label=[[Dresden]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=13/44/
+  | lat=51/3/
+  | region=DE-SN
+ }}
+ {{Positionskarte~
+  | Deutschland Sachsen
+  | label=[[Delitzsch]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=12/21/
+  | lat=51/32/
+  | region=DE-SN
+ }}
+ {{Positionskarte~
+  | Deutschland Sachsen
+  | label=[[Leipzig]]
+  | label_size=70
+  | marksize=6
+  | position=top
+  | long=12/22
+  | lat=51/20
+  | region=DE-SN
+ }}
+ {{Positionskarte~
+  | Deutschland Sachsen
+  | label=[[Frankenberg/Sachsen]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=13/2/
+  | lat=50/55/
+  | region=DE-SN
+ }}
+ {{Positionskarte~
+  | Deutschland Sachsen
+  | label=[[Königstein (Sächsische Schweiz)|Königstein]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=14/4
+  | lat=50/55
+  | region=DE-SN
+ }}
+ {{Positionskarte~
+  | Deutschland Sachsen
+  | label=[[Königsbrück]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=13/54/
+  | lat=51/16/
+  | region=DE-SN
+  }}
+  {{Positionskarte~
+  | Deutschland Sachsen
+  | label=[[Bernsdorf (Oberlausitz)|Bernsdorf]] (geplant)
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=14/4/
+  | lat=51/22/
+  | region=DE-SN
+ }}
+ }}
+
+* [[Delitzsch]]
+** [[Feldwebel-Boldt-Kaserne]]
+*** [[Unteroffizierschule des Heeres]] (H)
+*** Sanitätsversorgungszentrum Delitzsch (ZSan)
+*** weitere Dienststellen
+
+* [[Dresden]]
+** [[Graf-Stauffenberg-Kaserne (Dresden)|Graf-Stauffenberg-Kaserne]]
+*** [[Offizierschule des Heeres]] (H)
+*** [[Taktikzentrum des Heeres]] (H)
+*** [[Landeskommando Sachsen]] (SKB)
+*** Sanitätsversorgungszentrum Dresden (ZSan)
+*** Teile [[Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr]] (AIN)
+*** weitere Dienststellen
+** Liegenschaft August-Bebel-Straße 19
+*** Bundeswehr-Dienstleistungszentrum Dresden (IUD)
+*** Karrierecenter der Bundeswehr (P)
+** [[Militärhistorisches Museum der Bundeswehr]] (SKB)
+
+* [[Frankenberg/Sachsen]]
+** [[Wettiner Kaserne]]
+*** Stab [[Panzergrenadierbrigade 37]] (H)
+*** Stabs-/Fernmeldekompanie Panzergrenadierbrigade 37 (H)
+*** Ausbildungs- und Unterstützungskompanie 371 (H)
+*** [[Sportfördergruppe der Bundeswehr Frankenberg]] ([[TerrFüKdoBw]])
+*** Familienbetreuungszentrum Frankenberg (TerrFüKdoBw)
+*** Sanitätsstaffel Einsatz Frankenberg (ZSan)
+*** Sanitätsversorgungszentrum Frankenberg (ZSan)
+*** weitere Dienststellen
+* [[Königsbrück]]
+** Teile [[Flugmedizinisches Institut der Luftwaffe]] – Abteilung Flugphysiologie (L)
+** weitere Dienststellen
+
+* [[Königstein (Sächsische Schweiz)]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Leipzig]]
+** [[General-Olbricht-Kaserne]]
+*** [[Ausbildungskommando]] (H)
+*** Kraftfahrausbildungszentrum Leipzig (SKB)
+*** 9./[[Feldjägerregiment 1]] (SKB)
+*** Familienbetreuungszentrum Leipzig (TerrFüKdoBw)
+*** Sanitätsversorgungszentrum Leipzig (ZSan)
+*** Facharztzentrum Leipzig (ZSan)
+*** Teile [[Militärischer Abschirmdienst|MAD]]-Stelle 7
+*** weitere Dienststellen
+** Der [[Bundeswehrdisziplinaranwalt]] beim [[Bundesverwaltungsgericht (Deutschland)|Bundesverwaltungsgericht]] (R)
+
+* [[Marienberg]]
+** [[Erzgebirgskaserne]]
+*** [[Panzergrenadierbataillon 371]] (ZMZ) (H)
+*** [[Panzergrenadierbataillon 909]] (na) (H)
+*** Sanitätsversorgungszentrum Marienberg (ZSan)
+*** weitere Dienststellen
+
+* [[Mockrehna]] (Prüfung Nutzungskonzept bis vrsl. Ende 2019)
+** Munitionslager Mockrehna (SKB)
+
+* [[Weißkeißel]]
+** [[Truppenübungsplatz Oberlausitz]] (SKB)
+** Bundeswehrfeuerwehr Truppenübungsplatz (IUD)
+** weitere Dienststellen
+
+* [[Zeithain]]
+** Kaserne Zeithain
+*** Materiallager (SKB)
+*** weitere Dienststellen
+
+== Geplante Standorte ==
+* [[Bernsdorf (Oberlausitz)]]
+** geplanter Neubau einer Kaserne mit [[Standortübungsplatz]] und [[Standortschießanlage|-schießanlage]] im Ortsteil [[Straßgräbchen]]
+*** Logistikbataillon 471 (geplante Neuaufstellung, vorübergehender Standort Camp [[Oerbke]] auf dem [[Truppenübungsplatz Bergen]])<ref>{{Internetquelle |url=https://www.bmvg.de/de/presse/neu-aufstellung-logistikbataillon-landkreis-bautzen-5722612 |titel=Neuaufstellung eines Logistikbataillons im Landkreis Bautzen |werk=bmvg.de |datum=2023-12-21 |abruf=2023-12-23}}</ref>
+
+== Einzelnachweise ==
+<references />
+
+{{Navigationsleiste Bundeswehrstandorte in Deutschland}}
+
+[[Kategorie:Liste (militärische Einrichtungen)|Bundeswehrstandorte #Sachsen]]

@@ -868,6 +868,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "barracks",
                 "name": "Aukamm Housing Area",
                 "operator": "U.S. Army",
                 "website": "www.wiesbaden.army.mil"
@@ -2693,7 +2694,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "FBG-Tanklager Aschaffenburg",
-                "source": "landsat"
+                "source": "landsat",
+                "military": "fuel_depot"
             }
         },
         {
@@ -2860,6 +2862,7 @@
                 "addr:postcode": "65187",
                 "addr:street": "Konrad-Adenauer-Ring",
                 "landuse": "military",
+                "military": "barracks",
                 "name": "Amelia Earhart Center"
             }
         },
@@ -5814,7 +5817,7 @@
                 "alt_name": "Mainz-Kastel Storage Area",
                 "country": "US",
                 "landuse": "military",
-                "military": "base",
+                "military": "barracks",
                 "military_service": "us_army",
                 "name": "Mainz-Kastel Station"
             }
@@ -5960,7 +5963,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "FBG-Tanklager Pfungstadt",
-                "operator": "FBG"
+                "operator": "FBG",
+                "military": "fuel_depot"
             }
         },
         {
@@ -6874,7 +6878,8 @@
             "tags": {
                 "description": "Monitionsbelastetes Gebiet",
                 "landuse": "military",
-                "military": "danger_area"
+                "military": "danger_area",
+                "name": "Munitionsbelastetes Gebiet im Gutsbezirk Reinhardswald"
             }
         },
         {
@@ -7037,55 +7042,6 @@
                 "landuse": "military",
                 "note": "Ãœbungs-Checkpoint \"Lager KnÃ¼ll\"",
                 "military": "depot"
-            }
-        },
-        {
-            "type": "way",
-            "id": 1289299832,
-            "bounds": {
-                "minlat": 50.1670436,
-                "minlon": 8.7415929,
-                "maxlat": 50.1682202,
-                "maxlon": 8.743366
-            },
-            "nodes": [
-                11955331678,
-                11955331679,
-                11955331680,
-                11955331681,
-                11955331682,
-                11955331678
-            ],
-            "geometry": [
-                {
-                    "lat": 50.1670436,
-                    "lon": 8.7422936
-                },
-                {
-                    "lat": 50.1677215,
-                    "lon": 8.7415929
-                },
-                {
-                    "lat": 50.1682202,
-                    "lon": 8.7427821
-                },
-                {
-                    "lat": 50.1681386,
-                    "lon": 8.7428811
-                },
-                {
-                    "lat": 50.1675038,
-                    "lon": 8.743366
-                },
-                {
-                    "lat": 50.1670436,
-                    "lon": 8.7422936
-                }
-            ],
-            "tags": {
-                "description": "Betreten des Erdwalls verboten! Vermutung von alten Kriegswaffen! Gefahrenschild vorort beachten",
-                "landuse": "military",
-                "military": "danger_area"
             }
         },
         {
@@ -7435,7 +7391,7 @@
                 "alt_name": "Munitionsdepot Köppern",
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "ammunition",
+                "military": "depot",
                 "name": "Munitionslager Köppern",
                 "short_name": "MunLgr Köppern",
                 "source": "yahoo/ALKIS",
@@ -8101,6 +8057,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "training_area",
                 "name": "Rheinblick Golf Course"
             }
         },
@@ -13049,7 +13006,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "base",
+                "military": "barracks",
                 "military_service": "army",
                 "name": "Hainerberg Housing Area",
                 "type": "multipolygon"

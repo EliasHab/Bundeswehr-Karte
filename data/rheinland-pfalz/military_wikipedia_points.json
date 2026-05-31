@@ -1,0 +1,38 @@
+{
+  "points": [
+    {
+      "id": "wikipedia-rheinland-pfalz-cochem",
+      "name": "Brauheck-Kaserne (Cochem)",
+      "lat": 50.15,
+      "lon": 7.166666666666667,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Rheinland-Pfalz",
+        "bundesland": "Rheinland-Pfalz",
+        "wikipedia_location": "Cochem",
+        "wikipedia_facilities": "Brauheck-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-rheinland-pfalz-gerolstein",
+      "name": "Eifel-Kaserne (Gerolstein)",
+      "lat": 50.21666666666667,
+      "lon": 6.666666666666667,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Rheinland-Pfalz",
+        "bundesland": "Rheinland-Pfalz",
+        "wikipedia_location": "Gerolstein",
+        "wikipedia_facilities": "Eifel-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    }
+  ]
+}

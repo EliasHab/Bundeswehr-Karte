@@ -26,27 +26,22 @@ const CONFIG = {
   dataDir: "data/",
   defaultRiskRadiusMeters: 1000,
 
-  // Zielgruppen fuer den Filter in der Kartenoberflaeche.
-  // "transport" umfasst die vorhandenen Bahnanlagen und ist fuer spaetere
-  // Hafen-/Transport-Kategorien vorbereitet.
-  targetGroups: {
-    all: {
-      label: "Alle",
-      categories: null
-    },
-    military: {
-      label: "Militär",
-      categories: ["military", "defense_industry"]
-    },
-    power: {
-      label: "Strom",
-      categories: ["infrastructure"]
-    },
-    transport: {
-      label: "Verkehr",
-      categories: ["rail", "port", "harbour", "transport"]
-    }
-  },
+  // Filter fuer militaerische Anlagentypen in der Kartenoberflaeche.
+  militarySubtypeFilters: [
+    { id: "all", label: "Alle", subtypes: null },
+    { id: "airfield", label: "Flugplätze", subtypes: ["airfield"] },
+    { id: "barracks", label: "Kasernen", subtypes: ["barracks"] },
+    { id: "training", label: "Übungsplätze", subtypes: ["training_area", "range", "obstacle_course"] },
+    { id: "radar", label: "Radar / Funk", subtypes: ["radar_facility", "communications_facility"] },
+    { id: "naval", label: "Häfen / Marine", subtypes: ["naval_base"] },
+    { id: "hospital", label: "Krankenhäuser", subtypes: ["hospital"] },
+    { id: "school", label: "Schulen", subtypes: ["school"] },
+    { id: "depot", label: "Depots / Lager", subtypes: ["depot"] },
+    { id: "fuel", label: "Tanklager", subtypes: ["fuel_depot"] },
+    { id: "technical_test_center", label: "Wehrtechnische Dienststellen", subtypes: ["technical_test_center"] },
+    { id: "office", label: "Dienststellen", subtypes: ["office", "research_facility", "support"] },
+    { id: "other", label: "Sonstige", subtypes: ["base", "military_area", "danger_area", "checkpoint", "prison", "exclusion_zone", "missile_base", "apartments", "nuclear_explosion_site"] }
+  ],
 
   // Kritische Infrastruktur: Anlagen mit einer Grundflaeche kleiner als dieser
   // Schwellwert (in m²) werden standardmaessig ausgeblendet. Der Nutzer kann sie
@@ -188,6 +183,8 @@ const CONFIG = {
     checkpoint: "Kontrollpunkt",
     office: "Militärische Dienststelle",
     research_facility: "Militärische Forschungs- / Prüfstelle",
+    technical_test_center: "Wehrtechnische Dienststelle",
+    school: "Bundeswehrschule / Ausbildungszentrum",
     support: "Unterstützungseinrichtung",
     shelter: "Schutzbau",
     prison: "Militärgefängnis",

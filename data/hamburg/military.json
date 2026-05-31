@@ -345,7 +345,7 @@
             "tags": {
                 "description": "Führungsakademie der Bundeswehr",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "school",
                 "name": "Generalleutnant-Graf-von-Baudissin-Kaserne",
                 "phone": "+49 40 86674714",
                 "website": "https://www.fueakbw.de/index.php/de/"
@@ -717,7 +717,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Bundeswehr-Dienstleistungszentrum"
+                "name": "Bundeswehr-Dienstleistungszentrum",
+                "military": "office"
             }
         },
         {
@@ -1032,7 +1033,7 @@
                 "barrier": "fence",
                 "description": "Führungsakademie der Bundeswehr",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "school",
                 "name": "Clausewitz-Kaserne",
                 "phone": "+49 40 86675201",
                 "website": "https://www.bundeswehr.de/de/organisation/weitere-bmvg-dienststellen/fuehrungsakademie-der-bundeswehr",

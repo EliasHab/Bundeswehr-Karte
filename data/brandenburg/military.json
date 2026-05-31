@@ -1630,7 +1630,8 @@
                 "boundary": "protected_area",
                 "landuse": "military",
                 "name": "Sanitätsmateriallager der Bundeswehr",
-                "protect_class": "25"
+                "protect_class": "25",
+                "military": "depot"
             }
         },
         {
@@ -6526,126 +6527,6 @@
         },
         {
             "type": "way",
-            "id": 535201439,
-            "bounds": {
-                "minlat": 52.1832345,
-                "minlon": 13.4689129,
-                "maxlat": 52.1832855,
-                "maxlon": 13.4689961
-            },
-            "nodes": [
-                5188309426,
-                5188309427,
-                5188309428,
-                5188309429,
-                5188309430,
-                5188309431,
-                5188309432,
-                5188309433,
-                5188309434,
-                5188309435,
-                5188308117,
-                5188308120,
-                5188309421,
-                5188309422,
-                5188309423,
-                5188309424,
-                5188309425,
-                5188308118,
-                5188308119,
-                5188309426
-            ],
-            "geometry": [
-                {
-                    "lat": 52.1832446,
-                    "lon": 13.4689879
-                },
-                {
-                    "lat": 52.1832386,
-                    "lon": 13.4689775
-                },
-                {
-                    "lat": 52.1832351,
-                    "lon": 13.4689643
-                },
-                {
-                    "lat": 52.1832345,
-                    "lon": 13.4689499
-                },
-                {
-                    "lat": 52.183237,
-                    "lon": 13.4689361
-                },
-                {
-                    "lat": 52.1832422,
-                    "lon": 13.4689244
-                },
-                {
-                    "lat": 52.1832495,
-                    "lon": 13.4689164
-                },
-                {
-                    "lat": 52.183258,
-                    "lon": 13.4689129
-                },
-                {
-                    "lat": 52.1832668,
-                    "lon": 13.4689143
-                },
-                {
-                    "lat": 52.1832748,
-                    "lon": 13.4689205
-                },
-                {
-                    "lat": 52.183281,
-                    "lon": 13.4689308
-                },
-                {
-                    "lat": 52.1832843,
-                    "lon": 13.4689421
-                },
-                {
-                    "lat": 52.1832855,
-                    "lon": 13.4689545
-                },
-                {
-                    "lat": 52.1832843,
-                    "lon": 13.468967
-                },
-                {
-                    "lat": 52.1832809,
-                    "lon": 13.4689783
-                },
-                {
-                    "lat": 52.1832756,
-                    "lon": 13.4689874
-                },
-                {
-                    "lat": 52.1832688,
-                    "lon": 13.4689935
-                },
-                {
-                    "lat": 52.1832613,
-                    "lon": 13.4689961
-                },
-                {
-                    "lat": 52.1832525,
-                    "lon": 13.4689944
-                },
-                {
-                    "lat": 52.1832446,
-                    "lon": 13.4689879
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker",
-                "start_date": "1940"
-            }
-        },
-        {
-            "type": "way",
             "id": 696491185,
             "bounds": {
                 "minlat": 52.2396117,
@@ -8091,7 +7972,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "exclusion_zone"
+                "military": "exclusion_zone",
+                "name": "Militärischer Sperrbereich bei Züllsdorf"
             }
         },
         {
@@ -8387,7 +8269,8 @@
                 "addr:street": "Am Mühlenweg",
                 "landuse": "military",
                 "name": "Munitionsversorgungszentrum Ost Munitionsdepot Schneeberg",
-                "type": "multipolygon"
+                "type": "multipolygon",
+                "military": "depot"
             }
         },
         {

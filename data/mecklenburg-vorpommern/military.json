@@ -595,7 +595,7 @@
                 "addr:street": "Seltzer StraÃŸe",
                 "alt_name": "Bundeswehrdienststelle Seltz",
                 "landuse": "military",
-                "military": "ammunition",
+                "military": "depot",
                 "name": "Munitionslager Seltz",
                 "operator": "Bundeswehr",
                 "website": "https://www.bundeswehr.de/de/munitionslager-seltz-173072"
@@ -1562,7 +1562,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "danger_area"
+                "military": "danger_area",
+                "name": "Gefahrenbereich bei Hagenow"
             }
         },
         {
@@ -3279,7 +3280,7 @@
                 "access": "no",
                 "description": "Einziges Depot der Bundeswehr für Betriebsstoffe",
                 "landuse": "military",
-                "military": "depot",
+                "military": "fuel_depot",
                 "name": "Bundeswehrdepot Ost Utzedel",
                 "operator": "Bundeswehr",
                 "source": "https://www.bundeswehr-journal.de/2022/rund-30-millionen-fuer-betriebsstofflager-in-utzedel/"
@@ -6918,50 +6919,6 @@
         },
         {
             "type": "way",
-            "id": 610742649,
-            "bounds": {
-                "minlat": 53.3032275,
-                "minlon": 11.8300428,
-                "maxlat": 53.3036542,
-                "maxlon": 11.8306537
-            },
-            "nodes": [
-                5783695272,
-                5783695273,
-                5783695274,
-                5783695275,
-                5783695272
-            ],
-            "geometry": [
-                {
-                    "lat": 53.3032275,
-                    "lon": 11.8303212
-                },
-                {
-                    "lat": 53.3035525,
-                    "lon": 11.8300428
-                },
-                {
-                    "lat": 53.3036542,
-                    "lon": 11.8303753
-                },
-                {
-                    "lat": 53.3033292,
-                    "lon": 11.8306537
-                },
-                {
-                    "lat": 53.3032275,
-                    "lon": 11.8303212
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
             "id": 652421213,
             "bounds": {
                 "minlat": 53.4375145,
@@ -7196,7 +7153,8 @@
                 "military": "apartments",
                 "military_service": "army",
                 "operator": "Bundeswehr",
-                "operator:wikidata": "Q56010"
+                "operator:wikidata": "Q56010",
+                "name": "Bundeswehr-Wohnheim Neubrandenburg"
             }
         },
         {
@@ -14591,7 +14549,7 @@
             "tags": {
                 "description": "military-school",
                 "landuse": "military",
-                "military": "naval_base",
+                "military": "school",
                 "name": "Marinetechnikschule Parow",
                 "operator": "Deutsche Marine",
                 "type": "multipolygon",

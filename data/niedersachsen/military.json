@@ -1173,7 +1173,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "FBG-Tanklager Hodenhagen",
-                "source:geometry": "Bing 2012"
+                "source:geometry": "Bing 2012",
+                "military": "fuel_depot"
             }
         },
         {
@@ -1540,7 +1541,7 @@
                 "addr:street": "Bremerhavener HeerstraÃŸe",
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "school",
                 "name": "Lucius-D.-Clay-Kaserne",
                 "operator": "Logistikschule der Bundeswehr",
                 "wikidata": "Q20618243",
@@ -3251,7 +3252,7 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "depot",
                 "name": "Materialdepot Wilhelmshaven"
             }
         },
@@ -5502,7 +5503,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Munitionsdepot"
+                "name": "Munitionsdepot",
+                "military": "depot"
             }
         },
         {
@@ -5608,7 +5610,7 @@
                 "historic": "fort",
                 "historic:period": "-1994",
                 "landuse": "military",
-                "military": "training_area",
+                "military": "airfield",
                 "name": "AuÃŸenlandeplatz Internationales Hubschrauberausbildungszentrum BÃ¼ckeburg (ETHB)",
                 "note": "AuÃŸenlandeplatz Internationales Hubschrauberausbildungszentrum\n\nEhemalige Raketenstation",
                 "operator": "bundeswehr"
@@ -6582,7 +6584,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "Bundeswehr-Materiallager"
+                "name": "Bundeswehr-Materiallager",
+                "military": "depot"
             }
         },
         {
@@ -6720,7 +6723,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "depot",
                 "name": "Munitionshauptdepot Walsrode"
             }
         },
@@ -7512,7 +7515,7 @@
                 "access": "no",
                 "alt_name": "NATO VLF / MSK Marinefunksendestelle Rhauderfehn",
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "communications_facility",
                 "name": "Marinefunksendestelle Saterland-Ramsloh",
                 "note": "Es gibt zwei offizielle Bezeichnungen fÃ¼r diesen Standort. National heiÃŸt die Station \"Marinefunksendestelle Rhauderfehn\", die offizielle NATO Bezeichnung lautet \"NATO VLF / MSK Marinefunksendestelle Rhauderfehn\".\nDas Rufzeichen lautet DHO38.",
                 "operator": "Deutsche Marine",
@@ -7649,7 +7652,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Bundeswehr Depot"
+                "name": "Bundeswehr Depot",
+                "military": "depot"
             }
         },
         {
@@ -13601,7 +13605,7 @@
                 "barrier": "fence",
                 "fence_type": "chain_link",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "school",
                 "name": "Panzertruppenschule",
                 "source:addr": "http://www.deutschesheer.de/portal/poc/ha?uri=ci:bw.heer_ha.dienststell.aubzmunster.ueberuns.anfahrt",
                 "wikidata": "Q28799899",
@@ -13995,7 +13999,8 @@
                 "barrier": "fence",
                 "fence_type": "chain_link",
                 "landuse": "military",
-                "name": "Munitionslager"
+                "name": "Munitionslager",
+                "military": "depot"
             }
         },
         {
@@ -14290,7 +14295,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "ammunition",
+                "military": "depot",
                 "name": "Munitionslager",
                 "operator": "Hansa-Express Logistics GmbH"
             }
@@ -14420,7 +14425,8 @@
                 "height": "2.2",
                 "landuse": "military",
                 "name": "AuÃŸenlandeplatz Heeresfliegerwaffenschule BÃ¼ckeburg",
-                "operator": "Bundeswehr"
+                "operator": "Bundeswehr",
+                "military": "airfield"
             }
         },
         {
@@ -14498,7 +14504,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Munitionslager Lorup"
+                "name": "Munitionslager Lorup",
+                "military": "depot"
             }
         },
         {
@@ -14983,7 +14990,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "BW-Ausbildungszentrum Technik"
+                "name": "BW-Ausbildungszentrum Technik",
+                "military": "school"
             }
         },
         {
@@ -15473,7 +15481,8 @@
                 "name": "Munitionslager Aurich",
                 "url": "http://www.relikte.com/tannenhausen/",
                 "wikidata": "Q110775897",
-                "wikipedia": "de:Munitionslager Aurich"
+                "wikipedia": "de:Munitionslager Aurich",
+                "military": "depot"
             }
         },
         {
@@ -18753,56 +18762,8 @@
                 "short_name": "WTD 91",
                 "website": "https://www.bundeswehr.de/de/organisation/ausruestung-baainbw/organisation/wtd-91",
                 "wikidata": "Q1661817",
-                "wikipedia": "de:Wehrtechnische Dienststelle für Waffen und Munition"
-            }
-        },
-        {
-            "type": "way",
-            "id": 180344216,
-            "bounds": {
-                "minlat": 53.1552789,
-                "minlon": 8.2371123,
-                "maxlat": 53.1556601,
-                "maxlon": 8.2374532
-            },
-            "nodes": [
-                1907805675,
-                3116257711,
-                3116257707,
-                1907805674,
-                1907805675
-            ],
-            "geometry": [
-                {
-                    "lat": 53.1556601,
-                    "lon": 8.2374105
-                },
-                {
-                    "lat": 53.1552912,
-                    "lon": 8.2374532
-                },
-                {
-                    "lat": 53.1552789,
-                    "lon": 8.2371617
-                },
-                {
-                    "lat": 53.1556458,
-                    "lon": 8.2371123
-                },
-                {
-                    "lat": 53.1556601,
-                    "lon": 8.2374105
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "bunker_type": "communication",
-                "landuse": "military",
-                "layer": "-1",
-                "location": "underground",
-                "military": "bunker",
-                "note": "now it's used by music bands (since it's soundproofed)",
-                "source": "survey"
+                "wikipedia": "de:Wehrtechnische Dienststelle für Waffen und Munition",
+                "military": "technical_test_center"
             }
         },
         {
@@ -18867,7 +18828,8 @@
                 "barrier": "fence",
                 "fence_type": "barbed_wire",
                 "landuse": "military",
-                "military": "danger_area"
+                "military": "danger_area",
+                "name": "Gefahrenbereich bei Deinstedt"
             }
         },
         {
@@ -21546,51 +21508,6 @@
         },
         {
             "type": "way",
-            "id": 218906335,
-            "bounds": {
-                "minlat": 52.8120576,
-                "minlon": 7.4033581,
-                "maxlat": 52.8121519,
-                "maxlon": 7.4035024
-            },
-            "nodes": [
-                2281098388,
-                2281098368,
-                2281098398,
-                2281098373,
-                2281098388
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8120868,
-                    "lon": 7.4033581
-                },
-                {
-                    "lat": 52.8121519,
-                    "lon": 7.4034331
-                },
-                {
-                    "lat": 52.8121227,
-                    "lon": 7.4035024
-                },
-                {
-                    "lat": 52.8120576,
-                    "lon": 7.4034274
-                },
-                {
-                    "lat": 52.8120868,
-                    "lon": 7.4033581
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "bunker_type": "observation",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
             "id": 218906337,
             "bounds": {
                 "minlat": 52.7623933,
@@ -23322,7 +23239,8 @@
                 "landuse": "military",
                 "name": "FBG-Tanklager Bramsche",
                 "operator": "Fernleitungsbetriebsgesellschaft",
-                "source:geometry": "Bing 2012"
+                "source:geometry": "Bing 2012",
+                "military": "fuel_depot"
             }
         },
         {
@@ -23534,7 +23452,8 @@
                 "fence_type": "chain_link",
                 "height": "2.2",
                 "landuse": "military",
-                "military": "danger_area"
+                "military": "danger_area",
+                "name": "Gefahrenbereich bei Bottendorf"
             }
         },
         {
@@ -23665,7 +23584,8 @@
                 "description": "Kerosin-Tanklager der NATO/Bundeswehr. Einsenbahn-Umfüllstation.",
                 "landuse": "military",
                 "name": "Umschlagstation FBG-Tanklager Bramsche",
-                "operator": "Fernleitungs-Betriebsgesellschaft mbH"
+                "operator": "Fernleitungs-Betriebsgesellschaft mbH",
+                "military": "fuel_depot"
             }
         },
         {
@@ -24436,7 +24356,8 @@
                 "landuse": "military",
                 "name": "Bundeswehr-Dienstleistungszentrum Munster",
                 "phone": "+49 5192120",
-                "website": "https://www.bund.de/Content/DE/DEBehoerden/B/BwDLZ/BwDLZ-Munster/Bundeswehr-Dienstleistungszentrum-Munster.html?nn=4641496"
+                "website": "https://www.bund.de/Content/DE/DEBehoerden/B/BwDLZ/BwDLZ-Munster/Bundeswehr-Dienstleistungszentrum-Munster.html?nn=4641496",
+                "military": "office"
             }
         },
         {
@@ -25184,1106 +25105,6 @@
         },
         {
             "type": "way",
-            "id": 475315114,
-            "bounds": {
-                "minlat": 52.8557934,
-                "minlon": 10.3084122,
-                "maxlat": 52.8560057,
-                "maxlon": 10.30878
-            },
-            "nodes": [
-                4690782346,
-                4690782347,
-                4690782348,
-                4690782349,
-                4690782346
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8560057,
-                    "lon": 10.3086502
-                },
-                {
-                    "lat": 52.8558981,
-                    "lon": 10.30878
-                },
-                {
-                    "lat": 52.8557934,
-                    "lon": 10.308542
-                },
-                {
-                    "lat": 52.855901,
-                    "lon": 10.3084122
-                },
-                {
-                    "lat": 52.8560057,
-                    "lon": 10.3086502
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315115,
-            "bounds": {
-                "minlat": 52.8562428,
-                "minlon": 10.3091989,
-                "maxlat": 52.8564078,
-                "maxlon": 10.3094951
-            },
-            "nodes": [
-                4690782350,
-                4690782351,
-                4690782352,
-                4690782353,
-                4690782350
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8563266,
-                    "lon": 10.3091989
-                },
-                {
-                    "lat": 52.8562428,
-                    "lon": 10.3092899
-                },
-                {
-                    "lat": 52.856324,
-                    "lon": 10.3094951
-                },
-                {
-                    "lat": 52.8564078,
-                    "lon": 10.3094041
-                },
-                {
-                    "lat": 52.8563266,
-                    "lon": 10.3091989
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315116,
-            "bounds": {
-                "minlat": 52.8566528,
-                "minlon": 10.3099675,
-                "maxlat": 52.8568231,
-                "maxlon": 10.3102731
-            },
-            "nodes": [
-                4690782354,
-                4690782355,
-                4690782356,
-                4690782357,
-                4690782354
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8567382,
-                    "lon": 10.3099675
-                },
-                {
-                    "lat": 52.8566528,
-                    "lon": 10.3100614
-                },
-                {
-                    "lat": 52.8567377,
-                    "lon": 10.3102731
-                },
-                {
-                    "lat": 52.8568231,
-                    "lon": 10.3101791
-                },
-                {
-                    "lat": 52.8567382,
-                    "lon": 10.3099675
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315117,
-            "bounds": {
-                "minlat": 52.856084,
-                "minlon": 10.310165,
-                "maxlat": 52.856257,
-                "maxlon": 10.3104468
-            },
-            "nodes": [
-                4690782358,
-                4690782359,
-                4690782360,
-                4690782361,
-                4690782358
-            ],
-            "geometry": [
-                {
-                    "lat": 52.856257,
-                    "lon": 10.310336
-                },
-                {
-                    "lat": 52.8561944,
-                    "lon": 10.3104468
-                },
-                {
-                    "lat": 52.856084,
-                    "lon": 10.3102758
-                },
-                {
-                    "lat": 52.8561466,
-                    "lon": 10.310165
-                },
-                {
-                    "lat": 52.856257,
-                    "lon": 10.310336
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315118,
-            "bounds": {
-                "minlat": 52.8564707,
-                "minlon": 10.3108859,
-                "maxlat": 52.856629,
-                "maxlon": 10.3111444
-            },
-            "nodes": [
-                4690782362,
-                4690782363,
-                4690782364,
-                4690782365,
-                4690782362
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8565274,
-                    "lon": 10.3108859
-                },
-                {
-                    "lat": 52.8564707,
-                    "lon": 10.3109851
-                },
-                {
-                    "lat": 52.8565723,
-                    "lon": 10.3111444
-                },
-                {
-                    "lat": 52.856629,
-                    "lon": 10.3110452
-                },
-                {
-                    "lat": 52.8565274,
-                    "lon": 10.3108859
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315120,
-            "bounds": {
-                "minlat": 52.8567272,
-                "minlon": 10.311725,
-                "maxlat": 52.8568503,
-                "maxlon": 10.3119143
-            },
-            "nodes": [
-                4690782372,
-                4690782373,
-                4690782374,
-                4690782375,
-                4690782372
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8568503,
-                    "lon": 10.3118061
-                },
-                {
-                    "lat": 52.8567644,
-                    "lon": 10.3119143
-                },
-                {
-                    "lat": 52.8567272,
-                    "lon": 10.3118331
-                },
-                {
-                    "lat": 52.8568131,
-                    "lon": 10.311725
-                },
-                {
-                    "lat": 52.8568503,
-                    "lon": 10.3118061
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315121,
-            "bounds": {
-                "minlat": 52.8572246,
-                "minlon": 10.3122799,
-                "maxlat": 52.8573753,
-                "maxlon": 10.3125308
-            },
-            "nodes": [
-                4690782376,
-                4690782377,
-                4690782378,
-                4690782379,
-                4690782376
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8573753,
-                    "lon": 10.312392
-                },
-                {
-                    "lat": 52.8573004,
-                    "lon": 10.3125308
-                },
-                {
-                    "lat": 52.8572246,
-                    "lon": 10.3124187
-                },
-                {
-                    "lat": 52.8572995,
-                    "lon": 10.3122799
-                },
-                {
-                    "lat": 52.8573753,
-                    "lon": 10.312392
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315122,
-            "bounds": {
-                "minlat": 52.8570819,
-                "minlon": 10.3107397,
-                "maxlat": 52.8572155,
-                "maxlon": 10.3109499
-            },
-            "nodes": [
-                4690782380,
-                4690782381,
-                4690782382,
-                4690782383,
-                4690782380
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8570819,
-                    "lon": 10.3108439
-                },
-                {
-                    "lat": 52.8571279,
-                    "lon": 10.3109499
-                },
-                {
-                    "lat": 52.8572155,
-                    "lon": 10.3108456
-                },
-                {
-                    "lat": 52.8571695,
-                    "lon": 10.3107397
-                },
-                {
-                    "lat": 52.8570819,
-                    "lon": 10.3108439
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315191,
-            "bounds": {
-                "minlat": 52.8503991,
-                "minlon": 10.3181833,
-                "maxlat": 52.8504952,
-                "maxlon": 10.3184185
-            },
-            "nodes": [
-                4690782781,
-                4690782782,
-                4690782783,
-                4690782784,
-                4690782781
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8504952,
-                    "lon": 10.3183911
-                },
-                {
-                    "lat": 52.8504624,
-                    "lon": 10.3181833
-                },
-                {
-                    "lat": 52.8503991,
-                    "lon": 10.3182107
-                },
-                {
-                    "lat": 52.850432,
-                    "lon": 10.3184185
-                },
-                {
-                    "lat": 52.8504952,
-                    "lon": 10.3183911
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315192,
-            "bounds": {
-                "minlat": 52.8502341,
-                "minlon": 10.3172436,
-                "maxlat": 52.8503614,
-                "maxlon": 10.3174965
-            },
-            "nodes": [
-                4690782785,
-                4690782786,
-                4690782787,
-                4690782788,
-                4690782785
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8503254,
-                    "lon": 10.3172436
-                },
-                {
-                    "lat": 52.8503614,
-                    "lon": 10.3174535
-                },
-                {
-                    "lat": 52.8502702,
-                    "lon": 10.3174965
-                },
-                {
-                    "lat": 52.8502341,
-                    "lon": 10.3172866
-                },
-                {
-                    "lat": 52.8503254,
-                    "lon": 10.3172436
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315193,
-            "bounds": {
-                "minlat": 52.8500719,
-                "minlon": 10.316318,
-                "maxlat": 52.8501886,
-                "maxlon": 10.3165495
-            },
-            "nodes": [
-                4690782889,
-                4690782890,
-                4690782891,
-                4690782892,
-                4690782889
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8501886,
-                    "lon": 10.316506
-                },
-                {
-                    "lat": 52.8501508,
-                    "lon": 10.316318
-                },
-                {
-                    "lat": 52.8500719,
-                    "lon": 10.3163616
-                },
-                {
-                    "lat": 52.8501097,
-                    "lon": 10.3165495
-                },
-                {
-                    "lat": 52.8501886,
-                    "lon": 10.316506
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315194,
-            "bounds": {
-                "minlat": 52.8498618,
-                "minlon": 10.3179259,
-                "maxlat": 52.8499862,
-                "maxlon": 10.318187
-            },
-            "nodes": [
-                4690782893,
-                4690782894,
-                4690782895,
-                4690782896,
-                4690782893
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8499862,
-                    "lon": 10.3181487
-                },
-                {
-                    "lat": 52.8499516,
-                    "lon": 10.3179259
-                },
-                {
-                    "lat": 52.8498618,
-                    "lon": 10.3179642
-                },
-                {
-                    "lat": 52.8498964,
-                    "lon": 10.318187
-                },
-                {
-                    "lat": 52.8499862,
-                    "lon": 10.3181487
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315195,
-            "bounds": {
-                "minlat": 52.8496967,
-                "minlon": 10.316992,
-                "maxlat": 52.849821,
-                "maxlon": 10.3172388
-            },
-            "nodes": [
-                4690782897,
-                4690782898,
-                4690782899,
-                4690782900,
-                4690782897
-            ],
-            "geometry": [
-                {
-                    "lat": 52.849821,
-                    "lon": 10.3171954
-                },
-                {
-                    "lat": 52.8497334,
-                    "lon": 10.3172388
-                },
-                {
-                    "lat": 52.8496967,
-                    "lon": 10.3170355
-                },
-                {
-                    "lat": 52.8497842,
-                    "lon": 10.316992
-                },
-                {
-                    "lat": 52.849821,
-                    "lon": 10.3171954
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315196,
-            "bounds": {
-                "minlat": 52.8495331,
-                "minlon": 10.3160347,
-                "maxlat": 52.8496666,
-                "maxlon": 10.3162985
-            },
-            "nodes": [
-                4690782901,
-                4690782902,
-                4690782903,
-                4690782904,
-                4690782901
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8496666,
-                    "lon": 10.316255
-                },
-                {
-                    "lat": 52.8495688,
-                    "lon": 10.3162985
-                },
-                {
-                    "lat": 52.8495331,
-                    "lon": 10.3160782
-                },
-                {
-                    "lat": 52.8496309,
-                    "lon": 10.3160347
-                },
-                {
-                    "lat": 52.8496666,
-                    "lon": 10.316255
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315197,
-            "bounds": {
-                "minlat": 52.8499182,
-                "minlon": 10.3154021,
-                "maxlat": 52.8500254,
-                "maxlon": 10.3156028
-            },
-            "nodes": [
-                4690782905,
-                4690782906,
-                4690782907,
-                4690782908,
-                4690782905
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8500254,
-                    "lon": 10.3155609
-                },
-                {
-                    "lat": 52.8499506,
-                    "lon": 10.3156028
-                },
-                {
-                    "lat": 52.8499182,
-                    "lon": 10.3154439
-                },
-                {
-                    "lat": 52.8499931,
-                    "lon": 10.3154021
-                },
-                {
-                    "lat": 52.8500254,
-                    "lon": 10.3155609
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315198,
-            "bounds": {
-                "minlat": 52.8497602,
-                "minlon": 10.3144472,
-                "maxlat": 52.8498761,
-                "maxlon": 10.3146694
-            },
-            "nodes": [
-                4690782909,
-                4690782910,
-                4690782911,
-                4690782912,
-                4690782909
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8498761,
-                    "lon": 10.3146281
-                },
-                {
-                    "lat": 52.849793,
-                    "lon": 10.3146694
-                },
-                {
-                    "lat": 52.8497602,
-                    "lon": 10.3144885
-                },
-                {
-                    "lat": 52.8498433,
-                    "lon": 10.3144472
-                },
-                {
-                    "lat": 52.8498761,
-                    "lon": 10.3146281
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315199,
-            "bounds": {
-                "minlat": 52.8493623,
-                "minlon": 10.3151143,
-                "maxlat": 52.8495177,
-                "maxlon": 10.315401
-            },
-            "nodes": [
-                4690782913,
-                4690782914,
-                4690782915,
-                4690782916,
-                4690782913
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8494742,
-                    "lon": 10.3151143
-                },
-                {
-                    "lat": 52.8493623,
-                    "lon": 10.3151729
-                },
-                {
-                    "lat": 52.8494059,
-                    "lon": 10.315401
-                },
-                {
-                    "lat": 52.8495177,
-                    "lon": 10.3153424
-                },
-                {
-                    "lat": 52.8494742,
-                    "lon": 10.3151143
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315200,
-            "bounds": {
-                "minlat": 52.8492215,
-                "minlon": 10.3141861,
-                "maxlat": 52.8493644,
-                "maxlon": 10.3144803
-            },
-            "nodes": [
-                4690782917,
-                4690782918,
-                4690782919,
-                4690782920,
-                4690782917
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8493644,
-                    "lon": 10.3144387
-                },
-                {
-                    "lat": 52.8492573,
-                    "lon": 10.3144803
-                },
-                {
-                    "lat": 52.8492215,
-                    "lon": 10.3142277
-                },
-                {
-                    "lat": 52.8493287,
-                    "lon": 10.3141861
-                },
-                {
-                    "lat": 52.8493644,
-                    "lon": 10.3144387
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315201,
-            "bounds": {
-                "minlat": 52.8496061,
-                "minlon": 10.3134791,
-                "maxlat": 52.8497764,
-                "maxlon": 10.3138057
-            },
-            "nodes": [
-                4690782921,
-                4690782922,
-                4690782923,
-                4690782924,
-                4690782921
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8497764,
-                    "lon": 10.3137521
-                },
-                {
-                    "lat": 52.8496474,
-                    "lon": 10.3138057
-                },
-                {
-                    "lat": 52.8496061,
-                    "lon": 10.3135327
-                },
-                {
-                    "lat": 52.8497351,
-                    "lon": 10.3134791
-                },
-                {
-                    "lat": 52.8497764,
-                    "lon": 10.3137521
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315202,
-            "bounds": {
-                "minlat": 52.8494585,
-                "minlon": 10.3125333,
-                "maxlat": 52.8495897,
-                "maxlon": 10.31279
-            },
-            "nodes": [
-                4690782925,
-                4690782926,
-                4690782927,
-                4690782928,
-                4690782925
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8495897,
-                    "lon": 10.3127463
-                },
-                {
-                    "lat": 52.849494,
-                    "lon": 10.31279
-                },
-                {
-                    "lat": 52.8494585,
-                    "lon": 10.3125771
-                },
-                {
-                    "lat": 52.8495542,
-                    "lon": 10.3125333
-                },
-                {
-                    "lat": 52.8495897,
-                    "lon": 10.3127463
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315203,
-            "bounds": {
-                "minlat": 52.8488763,
-                "minlon": 10.312197,
-                "maxlat": 52.8490123,
-                "maxlon": 10.3124553
-            },
-            "nodes": [
-                4690782929,
-                4690782930,
-                4690782931,
-                4690782932,
-                4690782929
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8490123,
-                    "lon": 10.3124055
-                },
-                {
-                    "lat": 52.8489154,
-                    "lon": 10.3124553
-                },
-                {
-                    "lat": 52.8488763,
-                    "lon": 10.3122469
-                },
-                {
-                    "lat": 52.8489731,
-                    "lon": 10.312197
-                },
-                {
-                    "lat": 52.8490123,
-                    "lon": 10.3124055
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315205,
-            "bounds": {
-                "minlat": 52.849263,
-                "minlon": 10.3095815,
-                "maxlat": 52.8493606,
-                "maxlon": 10.3098426
-            },
-            "nodes": [
-                4690782936,
-                4690782937,
-                4690782938,
-                4690782939,
-                4690782936
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8493606,
-                    "lon": 10.309598
-                },
-                {
-                    "lat": 52.8492816,
-                    "lon": 10.3095815
-                },
-                {
-                    "lat": 52.849263,
-                    "lon": 10.3098261
-                },
-                {
-                    "lat": 52.8493419,
-                    "lon": 10.3098426
-                },
-                {
-                    "lat": 52.8493606,
-                    "lon": 10.309598
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315206,
-            "bounds": {
-                "minlat": 52.8491162,
-                "minlon": 10.3105334,
-                "maxlat": 52.8492458,
-                "maxlon": 10.3107966
-            },
-            "nodes": [
-                4690782940,
-                4690782941,
-                4690782942,
-                4690782943,
-                4690782940
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8492058,
-                    "lon": 10.3105334
-                },
-                {
-                    "lat": 52.8491162,
-                    "lon": 10.3105785
-                },
-                {
-                    "lat": 52.8491563,
-                    "lon": 10.3107966
-                },
-                {
-                    "lat": 52.8492458,
-                    "lon": 10.3107515
-                },
-                {
-                    "lat": 52.8492058,
-                    "lon": 10.3105334
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 475315207,
-            "bounds": {
-                "minlat": 52.8485557,
-                "minlon": 10.3102351,
-                "maxlat": 52.8487236,
-                "maxlon": 10.3105202
-            },
-            "nodes": [
-                4690782944,
-                4690782945,
-                4690782946,
-                4690782947,
-                4690782944
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8487236,
-                    "lon": 10.3104202
-                },
-                {
-                    "lat": 52.8486569,
-                    "lon": 10.3105202
-                },
-                {
-                    "lat": 52.8485557,
-                    "lon": 10.3103351
-                },
-                {
-                    "lat": 52.8486224,
-                    "lon": 10.3102351
-                },
-                {
-                    "lat": 52.8487236,
-                    "lon": 10.3104202
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 477535218,
-            "bounds": {
-                "minlat": 52.8556935,
-                "minlon": 10.3094746,
-                "maxlat": 52.8558268,
-                "maxlon": 10.3096985
-            },
-            "nodes": [
-                4708686808,
-                4708686809,
-                4708686810,
-                4708686811,
-                4708686808
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8558268,
-                    "lon": 10.3096064
-                },
-                {
-                    "lat": 52.8557641,
-                    "lon": 10.3096985
-                },
-                {
-                    "lat": 52.8556935,
-                    "lon": 10.3095667
-                },
-                {
-                    "lat": 52.8557563,
-                    "lon": 10.3094746
-                },
-                {
-                    "lat": 52.8558268,
-                    "lon": 10.3096064
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
             "id": 542441206,
             "bounds": {
                 "minlat": 52.5785004,
@@ -26385,793 +25206,6 @@
                 "description": "AuÃŸenlandeplatz des Heeresflugplatzes BÃ¼ckeburg-Achum",
                 "landuse": "military",
                 "military": "airfield"
-            }
-        },
-        {
-            "type": "way",
-            "id": 545932660,
-            "bounds": {
-                "minlat": 52.8650148,
-                "minlon": 7.445984,
-                "maxlat": 52.8651123,
-                "maxlon": 7.4461517
-            },
-            "nodes": [
-                5276278509,
-                5276278510,
-                5276278511,
-                5276278512,
-                5276278509
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8651123,
-                    "lon": 7.4460933
-                },
-                {
-                    "lat": 52.8650708,
-                    "lon": 7.4461517
-                },
-                {
-                    "lat": 52.8650148,
-                    "lon": 7.4460424
-                },
-                {
-                    "lat": 52.8650563,
-                    "lon": 7.445984
-                },
-                {
-                    "lat": 52.8651123,
-                    "lon": 7.4460933
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 545936641,
-            "bounds": {
-                "minlat": 52.9037723,
-                "minlon": 7.4673199,
-                "maxlat": 52.9038641,
-                "maxlon": 7.4674469
-            },
-            "nodes": [
-                5276330130,
-                5276330131,
-                5276330132,
-                5276330133,
-                5276330130
-            ],
-            "geometry": [
-                {
-                    "lat": 52.9038641,
-                    "lon": 7.4673633
-                },
-                {
-                    "lat": 52.9038462,
-                    "lon": 7.4674469
-                },
-                {
-                    "lat": 52.9037723,
-                    "lon": 7.4674035
-                },
-                {
-                    "lat": 52.9037901,
-                    "lon": 7.4673199
-                },
-                {
-                    "lat": 52.9038641,
-                    "lon": 7.4673633
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "bunker_type": "observation",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 549989994,
-            "bounds": {
-                "minlat": 52.7617404,
-                "minlon": 7.3481033,
-                "maxlat": 52.7618256,
-                "maxlon": 7.3482224
-            },
-            "nodes": [
-                5312659841,
-                5312659842,
-                5312659843,
-                5312659844,
-                5312659841
-            ],
-            "geometry": [
-                {
-                    "lat": 52.7617593,
-                    "lon": 7.3481033
-                },
-                {
-                    "lat": 52.7618256,
-                    "lon": 7.348152
-                },
-                {
-                    "lat": 52.7618067,
-                    "lon": 7.3482224
-                },
-                {
-                    "lat": 52.7617404,
-                    "lon": 7.3481736
-                },
-                {
-                    "lat": 52.7617593,
-                    "lon": 7.3481033
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 624136028,
-            "bounds": {
-                "minlat": 52.8971351,
-                "minlon": 7.4512019,
-                "maxlat": 52.8972433,
-                "maxlon": 7.4513412
-            },
-            "nodes": [
-                5893597917,
-                5893597918,
-                5893597919,
-                5893597920,
-                5893597917
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8972433,
-                    "lon": 7.4512593
-                },
-                {
-                    "lat": 52.8972241,
-                    "lon": 7.4513412
-                },
-                {
-                    "lat": 52.8971351,
-                    "lon": 7.4512838
-                },
-                {
-                    "lat": 52.8971543,
-                    "lon": 7.4512019
-                },
-                {
-                    "lat": 52.8972433,
-                    "lon": 7.4512593
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 624136030,
-            "bounds": {
-                "minlat": 52.9094851,
-                "minlon": 7.4405093,
-                "maxlat": 52.9095767,
-                "maxlon": 7.4406452
-            },
-            "nodes": [
-                5893597950,
-                5893597951,
-                5893597952,
-                5893597953,
-                5893597950
-            ],
-            "geometry": [
-                {
-                    "lat": 52.9095767,
-                    "lon": 7.4405592
-                },
-                {
-                    "lat": 52.9095541,
-                    "lon": 7.4406452
-                },
-                {
-                    "lat": 52.9094851,
-                    "lon": 7.4405952
-                },
-                {
-                    "lat": 52.9095077,
-                    "lon": 7.4405093
-                },
-                {
-                    "lat": 52.9095767,
-                    "lon": 7.4405592
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "bunker_type": "observation",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 624136443,
-            "bounds": {
-                "minlat": 52.8423314,
-                "minlon": 7.3903726,
-                "maxlat": 52.8424324,
-                "maxlon": 7.3905191
-            },
-            "nodes": [
-                5893601885,
-                5893601886,
-                5893601887,
-                5893601888,
-                5893601889,
-                5893601890,
-                5893601885
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8424324,
-                    "lon": 7.3904176
-                },
-                {
-                    "lat": 52.8424099,
-                    "lon": 7.3905191
-                },
-                {
-                    "lat": 52.8423434,
-                    "lon": 7.3904788
-                },
-                {
-                    "lat": 52.8423314,
-                    "lon": 7.390464
-                },
-                {
-                    "lat": 52.8423419,
-                    "lon": 7.390385
-                },
-                {
-                    "lat": 52.8423583,
-                    "lon": 7.3903726
-                },
-                {
-                    "lat": 52.8424324,
-                    "lon": 7.3904176
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "bunker_type": "observation",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 624136526,
-            "bounds": {
-                "minlat": 52.8331379,
-                "minlon": 7.4079989,
-                "maxlat": 52.8332403,
-                "maxlon": 7.4081417
-            },
-            "nodes": [
-                5893603691,
-                5893603692,
-                5893603693,
-                5893603694,
-                5893603695,
-                5893603696,
-                5893603691
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8332252,
-                    "lon": 7.4081417
-                },
-                {
-                    "lat": 52.8331549,
-                    "lon": 7.4081167
-                },
-                {
-                    "lat": 52.8331379,
-                    "lon": 7.4080868
-                },
-                {
-                    "lat": 52.8331436,
-                    "lon": 7.4080157
-                },
-                {
-                    "lat": 52.8331662,
-                    "lon": 7.4079989
-                },
-                {
-                    "lat": 52.8332403,
-                    "lon": 7.4080253
-                },
-                {
-                    "lat": 52.8332252,
-                    "lon": 7.4081417
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 624137667,
-            "bounds": {
-                "minlat": 52.7990727,
-                "minlon": 7.3644342,
-                "maxlat": 52.7991653,
-                "maxlon": 7.3645703
-            },
-            "nodes": [
-                5893610560,
-                5893610561,
-                5893610562,
-                5893610563,
-                5893610560
-            ],
-            "geometry": [
-                {
-                    "lat": 52.7991414,
-                    "lon": 7.3645703
-                },
-                {
-                    "lat": 52.7990727,
-                    "lon": 7.3645138
-                },
-                {
-                    "lat": 52.7990966,
-                    "lon": 7.3644342
-                },
-                {
-                    "lat": 52.7991653,
-                    "lon": 7.3644907
-                },
-                {
-                    "lat": 52.7991414,
-                    "lon": 7.3645703
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 624137730,
-            "bounds": {
-                "minlat": 52.7935629,
-                "minlon": 7.3624336,
-                "maxlat": 52.793652,
-                "maxlon": 7.3625621
-            },
-            "nodes": [
-                5893616288,
-                5893616289,
-                5893616290,
-                5893616291,
-                5893616288
-            ],
-            "geometry": [
-                {
-                    "lat": 52.7936322,
-                    "lon": 7.3625621
-                },
-                {
-                    "lat": 52.7935629,
-                    "lon": 7.3625175
-                },
-                {
-                    "lat": 52.7935827,
-                    "lon": 7.3624336
-                },
-                {
-                    "lat": 52.793652,
-                    "lon": 7.3624782
-                },
-                {
-                    "lat": 52.7936322,
-                    "lon": 7.3625621
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "bunker_type": "observation",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 624137849,
-            "bounds": {
-                "minlat": 52.7822247,
-                "minlon": 7.3549108,
-                "maxlat": 52.7823169,
-                "maxlon": 7.3550531
-            },
-            "nodes": [
-                5893617071,
-                5893617072,
-                5893617073,
-                5893617074,
-                5893617071
-            ],
-            "geometry": [
-                {
-                    "lat": 52.7823169,
-                    "lon": 7.3549791
-                },
-                {
-                    "lat": 52.7822874,
-                    "lon": 7.3550531
-                },
-                {
-                    "lat": 52.7822247,
-                    "lon": 7.3549849
-                },
-                {
-                    "lat": 52.7822542,
-                    "lon": 7.3549108
-                },
-                {
-                    "lat": 52.7823169,
-                    "lon": 7.3549791
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "bunker_type": "observation",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 624270851,
-            "bounds": {
-                "minlat": 52.7878006,
-                "minlon": 7.3894021,
-                "maxlat": 52.7879025,
-                "maxlon": 7.3895531
-            },
-            "nodes": [
-                5895025943,
-                5895025944,
-                5895025945,
-                5895025946,
-                5895025947,
-                5895025948,
-                5895025943
-            ],
-            "geometry": [
-                {
-                    "lat": 52.7879025,
-                    "lon": 7.3894739
-                },
-                {
-                    "lat": 52.7878665,
-                    "lon": 7.3895531
-                },
-                {
-                    "lat": 52.7878107,
-                    "lon": 7.3894837
-                },
-                {
-                    "lat": 52.7878006,
-                    "lon": 7.3894477
-                },
-                {
-                    "lat": 52.7878209,
-                    "lon": 7.3894057
-                },
-                {
-                    "lat": 52.7878449,
-                    "lon": 7.3894021
-                },
-                {
-                    "lat": 52.7879025,
-                    "lon": 7.3894739
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "bunker_type": "observation",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 624462667,
-            "bounds": {
-                "minlat": 52.8297708,
-                "minlon": 7.3720755,
-                "maxlat": 52.8298738,
-                "maxlon": 7.3722383
-            },
-            "nodes": [
-                5896916602,
-                5896916603,
-                5896916604,
-                5896916605,
-                5896916606,
-                5896916607,
-                5896916602
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8298649,
-                    "lon": 7.3722383
-                },
-                {
-                    "lat": 52.8297708,
-                    "lon": 7.3722009
-                },
-                {
-                    "lat": 52.829789,
-                    "lon": 7.3720755
-                },
-                {
-                    "lat": 52.8298669,
-                    "lon": 7.3721064
-                },
-                {
-                    "lat": 52.8298576,
-                    "lon": 7.3721703
-                },
-                {
-                    "lat": 52.8298738,
-                    "lon": 7.3721767
-                },
-                {
-                    "lat": 52.8298649,
-                    "lon": 7.3722383
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 625129193,
-            "bounds": {
-                "minlat": 52.8862036,
-                "minlon": 7.4402479,
-                "maxlat": 52.8863003,
-                "maxlon": 7.4403867
-            },
-            "nodes": [
-                5902426215,
-                5902426216,
-                5902426217,
-                5902426218,
-                5902426215
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8862773,
-                    "lon": 7.4403867
-                },
-                {
-                    "lat": 52.8863003,
-                    "lon": 7.4403044
-                },
-                {
-                    "lat": 52.8862266,
-                    "lon": 7.4402479
-                },
-                {
-                    "lat": 52.8862036,
-                    "lon": 7.4403303
-                },
-                {
-                    "lat": 52.8862773,
-                    "lon": 7.4403867
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 625131493,
-            "bounds": {
-                "minlat": 52.8745235,
-                "minlon": 7.4586758,
-                "maxlat": 52.8747297,
-                "maxlon": 7.4590896
-            },
-            "nodes": [
-                5902439870,
-                5902439871,
-                5902439872,
-                5902439873,
-                5902439874,
-                5902439875,
-                5902439870
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8745798,
-                    "lon": 7.4590896
-                },
-                {
-                    "lat": 52.8747297,
-                    "lon": 7.4588271
-                },
-                {
-                    "lat": 52.8746332,
-                    "lon": 7.4586758
-                },
-                {
-                    "lat": 52.8745621,
-                    "lon": 7.4588002
-                },
-                {
-                    "lat": 52.8746023,
-                    "lon": 7.4588631
-                },
-                {
-                    "lat": 52.8745235,
-                    "lon": 7.4590012
-                },
-                {
-                    "lat": 52.8745798,
-                    "lon": 7.4590896
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
-            "id": 659369146,
-            "bounds": {
-                "minlat": 53.7523334,
-                "minlon": 8.0242661,
-                "maxlat": 53.7524286,
-                "maxlon": 8.0244484
-            },
-            "nodes": [
-                6173410796,
-                6173410797,
-                6173410798,
-                6173410799,
-                6173410796
-            ],
-            "geometry": [
-                {
-                    "lat": 53.7524286,
-                    "lon": 8.0243948
-                },
-                {
-                    "lat": 53.7523969,
-                    "lon": 8.0244484
-                },
-                {
-                    "lat": 53.7523334,
-                    "lon": 8.0243412
-                },
-                {
-                    "lat": 53.7524096,
-                    "lon": 8.0242661
-                },
-                {
-                    "lat": 53.7524286,
-                    "lon": 8.0243948
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker",
-                "name": "Bunkerreste"
-            }
-        },
-        {
-            "type": "way",
-            "id": 659369147,
-            "bounds": {
-                "minlat": 53.7576401,
-                "minlon": 8.0215872,
-                "maxlat": 53.7578463,
-                "maxlon": 8.0219521
-            },
-            "nodes": [
-                6173410800,
-                11512063733,
-                6173410801,
-                11512063731,
-                11512063730,
-                6173410802,
-                6173410803,
-                11512063732,
-                6173410804,
-                6173410800
-            ],
-            "geometry": [
-                {
-                    "lat": 53.7577903,
-                    "lon": 8.0216677
-                },
-                {
-                    "lat": 53.7578463,
-                    "lon": 8.0217683
-                },
-                {
-                    "lat": 53.7578089,
-                    "lon": 8.0219221
-                },
-                {
-                    "lat": 53.7577678,
-                    "lon": 8.0219521
-                },
-                {
-                    "lat": 53.7577353,
-                    "lon": 8.0218944
-                },
-                {
-                    "lat": 53.757685,
-                    "lon": 8.0219411
-                },
-                {
-                    "lat": 53.7576401,
-                    "lon": 8.021806
-                },
-                {
-                    "lat": 53.7577012,
-                    "lon": 8.0216396
-                },
-                {
-                    "lat": 53.7577332,
-                    "lon": 8.0215872
-                },
-                {
-                    "lat": 53.7577903,
-                    "lon": 8.0216677
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker",
-                "name": "Bunkerreste"
             }
         },
         {
@@ -27969,50 +26003,6 @@
         },
         {
             "type": "way",
-            "id": 737355177,
-            "bounds": {
-                "minlat": 52.8977076,
-                "minlon": 7.452177,
-                "maxlat": 52.8979248,
-                "maxlon": 7.4526574
-            },
-            "nodes": [
-                6903393200,
-                6903393201,
-                6903393202,
-                6903393203,
-                6903393200
-            ],
-            "geometry": [
-                {
-                    "lat": 52.8979248,
-                    "lon": 7.4522581
-                },
-                {
-                    "lat": 52.8978129,
-                    "lon": 7.452177
-                },
-                {
-                    "lat": 52.8977076,
-                    "lon": 7.4525763
-                },
-                {
-                    "lat": 52.8978194,
-                    "lon": 7.4526574
-                },
-                {
-                    "lat": 52.8979248,
-                    "lon": 7.4522581
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
-            }
-        },
-        {
-            "type": "way",
             "id": 799033246,
             "bounds": {
                 "minlat": 51.8295789,
@@ -28282,7 +26272,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "FBG-Tanklager Bramsche",
-                "operator": "Fernleitungs Betriebsgesellschaft mbH"
+                "operator": "Fernleitungs Betriebsgesellschaft mbH",
+                "military": "fuel_depot"
             }
         },
         {
@@ -28634,7 +26625,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "ammunition",
+                "military": "depot",
                 "name": "Munitionsdepot Hörsten"
             }
         },
@@ -28758,7 +26749,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "ammunition",
+                "military": "depot",
                 "name": "Niederländisches Munitionsdepot"
             }
         },
@@ -29123,7 +27114,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Tanklager"
+                "name": "Tanklager",
+                "military": "fuel_depot"
             }
         },
         {
@@ -29282,7 +27274,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "fuel_depot",
                 "name": "Tanklager"
             }
         },
@@ -29764,7 +27756,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Tanklager 2"
+                "name": "Tanklager 2",
+                "military": "fuel_depot"
             }
         },
         {
@@ -29980,7 +27973,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "base"
+                "military": "base",
+                "name": "Militärische Anlage bei Meppen-Hemsen"
             }
         },
         {
@@ -30487,7 +28481,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "base"
+                "military": "base",
+                "name": "Militärische Anlage bei Meppen-Hemsen Nord"
             }
         },
         {
@@ -30771,7 +28766,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "base"
+                "military": "base",
+                "name": "Militärische Anlage bei Meppen-Borken"
             }
         },
         {
@@ -31046,7 +29042,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Tanklager 1"
+                "name": "Tanklager 1",
+                "military": "fuel_depot"
             }
         },
         {
@@ -35059,7 +33056,8 @@
             "tags": {
                 "landuse": "military",
                 "military": "danger_area",
-                "type": "multipolygon"
+                "type": "multipolygon",
+                "name": "Gefahrenbereich bei Westerkappeln"
             }
         },
         {

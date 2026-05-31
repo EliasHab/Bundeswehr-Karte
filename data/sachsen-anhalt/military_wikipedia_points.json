@@ -1,0 +1,55 @@
+{
+  "points": [
+    {
+      "id": "wikipedia-sachsen-anhalt-gardelegen-letzlingen",
+      "name": "Altmark-Kaserne (Gardelegen Letzlingen)",
+      "lat": 52.4468421,
+      "lon": 11.533344,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Sachsen-Anhalt",
+        "bundesland": "Sachsen-Anhalt",
+        "wikipedia_location": "Hansestadt Gardelegen, Ortsteil Letzlingen",
+        "wikipedia_facilities": "Altmark-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-sachsen-anhalt-magdeburg",
+      "name": "Liegenschaft Am Buckauer Tor 2 (Magdeburg)",
+      "lat": 52.13333333333333,
+      "lon": 11.616666666666667,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Sachsen-Anhalt",
+        "bundesland": "Sachsen-Anhalt",
+        "wikipedia_location": "Magdeburg",
+        "wikipedia_facilities": "Liegenschaft Am Buckauer Tor 2; Liegenschaft August-Bebel-Damm 12",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-sachsen-anhalt-naumburg",
+      "name": "Liegenschaft Kösener Straße 41–47, 50–52 (Naumburg)",
+      "lat": 51.15,
+      "lon": 11.816666666666666,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Sachsen-Anhalt",
+        "bundesland": "Sachsen-Anhalt",
+        "wikipedia_location": "Naumburg (Saale)",
+        "wikipedia_facilities": "Liegenschaft Kösener Straße 41–47, 50–52",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    }
+  ]
+}

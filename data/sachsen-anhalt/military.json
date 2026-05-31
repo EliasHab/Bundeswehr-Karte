@@ -4123,7 +4123,8 @@
             "tags": {
                 "hazard": "ammunition",
                 "landuse": "military",
-                "military": "danger_area"
+                "military": "danger_area",
+                "name": "Munitionsbelastetes Gebiet bei Güsen"
             }
         },
         {
@@ -4381,7 +4382,8 @@
                 "hazard": "ammunition",
                 "landuse": "military",
                 "military": "danger_area",
-                "source": "https://de.wikipedia.org/wiki/Polte-Werke#Beteiligungen;https://www.volksstimme.de/lokal/genthin/waldbrand-gefaehrliches-kriegserbe"
+                "source": "https://de.wikipedia.org/wiki/Polte-Werke#Beteiligungen;https://www.volksstimme.de/lokal/genthin/waldbrand-gefaehrliches-kriegserbe",
+                "name": "Munitionsbelastetes Gebiet Genthin-Wald"
             }
         },
         {

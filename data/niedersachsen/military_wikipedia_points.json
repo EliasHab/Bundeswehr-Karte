@@ -1,0 +1,55 @@
+{
+  "points": [
+    {
+      "id": "wikipedia-niedersachsen-bremervorde",
+      "name": "Elbe-Weser-Kaserne (Bremervörde)",
+      "lat": 53.483333333333334,
+      "lon": 9.133333333333333,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Niedersachsen",
+        "bundesland": "Niedersachsen",
+        "wikipedia_location": "Bremervörde",
+        "wikipedia_facilities": "Elbe-Weser-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-niedersachsen-visselhovede",
+      "name": "Abgesetzter Technischer Zug 243 (Visselhövede)",
+      "lat": 52.983333333333334,
+      "lon": 9.583333333333334,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Niedersachsen",
+        "bundesland": "Niedersachsen",
+        "wikipedia_location": "Visselhövede",
+        "wikipedia_facilities": "Abgesetzter Technischer Zug 243",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-niedersachsen-westerstede",
+      "name": "Bundeswehrkrankenhaus Westerstede (Westerstede)",
+      "lat": 53.25,
+      "lon": 7.916666666666667,
+      "category": "military",
+      "subtype": "hospital",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Niedersachsen",
+        "bundesland": "Niedersachsen",
+        "wikipedia_location": "Westerstede",
+        "wikipedia_facilities": "Bundeswehrkrankenhaus Westerstede",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    }
+  ]
+}

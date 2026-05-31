@@ -17,7 +17,7 @@ Der Abgleich dieser Ortsliste mit den lokalen OSM-Daten liegt in
 
 ## Ergebnis der Bereinigung
 
-- Aktuell in der Karte nutzbar: 1210 militaerische OSM-Flaechen (`way`/`relation`; einzelne OSM-`node`-Objekte werden vom Loader ignoriert).
+- Aktuell in der Karte nutzbar: 1199 militaerische OSM-Flaechen (`way`/`relation`; einzelne OSM-`node`-Objekte werden vom Loader ignoriert) plus 52 grobe Wikipedia-Punktstandorte.
 - Doppelte OSM-IDs: 0.
 - `military=abandoned`: 0.
 - Alle aktuell enthaltenen Objekte waren beim ID-Abgleich weiterhin in OSM vorhanden.
@@ -52,25 +52,36 @@ Bewusst behalten:
 
 Die exakte Grenzgeometrie wird nicht als entscheidend behandelt. Relevant ist die grobe genutzte Flaeche und der erkennbare Anlagentyp. Die Karte leitet den Subtyp jetzt auch aus oeffentlichen OSM-Hinweisen wie `name`, `description`, `designation`, `note` und `operator` ab, wenn kein aussagekraeftiges `military=*` vorhanden ist.
 
+## Wikipedia-Standortabgleich
+
+- Quelle: Wikipedia `Liste der Bundeswehrstandorte in Deutschland` und die verlinkten Bundeslandlisten.
+- Filter: nur aktuelle Inlandsstandorte; Eintraege mit `weniger als 15` wurden ausgeschlossen.
+- Ergebnis vor Ergaenzung: 295 Wikipedia-Standorte, davon 243 bereits durch lokale OSM-Militaerdaten abgedeckt und 52 fehlend.
+- Ergaenzt wurden 52 grobe Punktstandorte in separaten `military_wikipedia_points.json`-Dateien je betroffenem Bundesland.
+- Ergebnis nach Ergaenzung: 295 von 295 Wikipedia-Standorten abgedeckt.
+- Details: `docs/wikipedia-bundeswehr-audit.md`, `docs/wikipedia-bundeswehr-abgleich.json`, `docs/wikipedia-bundeswehr-missing-added.json`.
+
 Aktuelle Subtyp-Verteilung:
 
-- Truppenuebungsplatz: 301
-- Kaserne: 291
-- Militaerische Flaeche: 227
+- Truppenuebungsplatz: 348
+- Kaserne: 304
+- Militaerische Flaeche: 165
 - Bunker: 96
-- Depot / Lager: 75
+- Depot / Lager: 74
+- Militaerflugplatz: 46
 - Gefahrengebiet: 42
-- Militaerflugplatz: 40
-- Radar- / Funkanlage: 33
+- Radar- / Funkanlage: 41
+- Militaerische Dienststelle: 28
 - Treibstofflager: 22
+- Militaerstuetzpunkt: 21
 - Hindernisparcours: 20
-- Militaerstuetzpunkt: 16
 - Marinestuetzpunkt: 14
-- Militaerische Dienststelle: 10
-- Schiessplatz / Uebungsanlage: 8
+- Schiessplatz / Uebungsanlage: 11
 - Radaranlage: 5
+- Militaerische Forschungs- / Pruefstelle: 4
 - Sperrgebiet: 2
-- Einzelne Sondertypen: Kontrollpunkt, Schutzbau, Unterstuetzungseinrichtung, Raketenstellung, Militaergefaengnis, militaerische Wohnanlage, Krankenhaus, militaerische Forschungs-/Pruefstelle.
+- Krankenhaus: 2
+- Einzelne Sondertypen: Kontrollpunkt, Schutzbau, Unterstuetzungseinrichtung, Raketenstellung, Militaergefaengnis, militaerische Wohnanlage.
 
 ## Unbenannte Eintraege
 

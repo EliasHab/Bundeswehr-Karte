@@ -243,7 +243,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "base",
+                "military": "barracks",
                 "military_service": "army",
                 "name": "McCully Barracks",
                 "old_name": "Graf-Haeseler-Kaserne"
@@ -5644,7 +5644,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Miesau Army Depot"
+                "name": "Miesau Army Depot",
+                "military": "depot"
             }
         },
         {
@@ -6273,7 +6274,8 @@
                 "industrial": "oil",
                 "landuse": "military",
                 "name": "FBG-Tanklager Bellheim",
-                "operator": "Fernleitungs-Betriebsgesellschaft mbH Bereichsverwaltung Süd Idar-Oberstein"
+                "operator": "Fernleitungs-Betriebsgesellschaft mbH Bereichsverwaltung Süd Idar-Oberstein",
+                "military": "fuel_depot"
             }
         },
         {
@@ -6367,8 +6369,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "base",
-                "name": "US-Army-ÃœbungsgelÃ¤nde"
+                "military": "training_area",
+                "name": "US-Army-Übungsgelände"
             }
         },
         {
@@ -6427,6 +6429,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "training_area",
                 "name": "US Army"
             }
         },
@@ -10437,7 +10440,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "school",
                 "name": "Artillerieschule",
                 "wikidata": "Q712974",
                 "wikipedia": "de:Ausbildungsbereich Streitkräftegemeinsame Taktische Feuerunterstützung/Indirektes Feuer"
@@ -11286,6 +11289,7 @@
                 "addr:postcode": "67346",
                 "addr:street": "Franz Kirrmeier StraÃŸe",
                 "landuse": "military",
+                "military": "training_area",
                 "name": "Wasserplatz Reffenthal",
                 "old_name": "Quartier Riberpray"
             }
@@ -11966,6 +11970,7 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "MAEWTF POLYGONE - Stellung Oberauerbach",
+                "military": "radar",
                 "natural": "grassland"
             }
         },
@@ -13089,7 +13094,8 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "FBG-Tanklager Zweibrücken",
-                "operator": "FBG"
+                "operator": "FBG",
+                "military": "fuel_depot"
             }
         },
         {
@@ -13247,7 +13253,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Bundeswehrgelände Speyer Süd (Polygongelände)"
+                "military": "training_area",
+                "name": "Bundeswehrgelände Speyer Süd"
             }
         },
         {
@@ -13392,6 +13399,7 @@
                 "barrier": "fence",
                 "fenced": "yes",
                 "landuse": "military",
+                "military": "radar",
                 "name": "Radio Relay Site Rummelberg"
             }
         },
@@ -14265,6 +14273,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "radar",
                 "name": "BW Satellitenbodenstation F20 Bad Bergzabern"
             }
         },
@@ -14439,7 +14448,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Bundeswehr-Dienstleistungszentrum Mayen - AuÃŸenstelle Ulmen"
+                "military": "office",
+                "name": "Bundeswehr-Dienstleistungszentrum Mayen - Außenstelle Ulmen"
             }
         },
         {
@@ -14817,7 +14827,8 @@
                 "landuse": "military",
                 "name": "Gräfin von Maltzan-Kaserne",
                 "website:de": "http://www.kommando.streitkraeftebasis.de/portal/a/kdoskb/!ut/p/c4/04_SB8K8xLLM9MSSzPy8xBz9CP3I5EyrpHK94uyk-OyUfCCdqFecUlySkVSuX5DtqAgAspQ5FA!!/diensth",
-                "wikipedia": "de:Schule für Diensthundewesen der Bundeswehr"
+                "wikipedia": "de:Schule für Diensthundewesen der Bundeswehr",
+                "military": "school"
             }
         },
         {
@@ -14989,7 +15000,8 @@
                 "barrier": "fence",
                 "fence_type": "chain",
                 "landuse": "military",
-                "name": "Bundeswehrdepot Kappel"
+                "name": "Bundeswehrdepot Kappel",
+                "military": "depot"
             }
         },
         {
@@ -15263,6 +15275,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "office",
                 "name": "Elektronikzentrum der Bundeswehr",
                 "old_name": "Mackensen-Kaserne",
                 "short_name": "EloZBw",
@@ -16379,7 +16392,8 @@
                 "barrier": "fence",
                 "fence_type": "barbed_wire",
                 "landuse": "military",
-                "name": "FBG Tanklager Fürfeld"
+                "name": "FBG Tanklager Fürfeld",
+                "military": "fuel_depot"
             }
         },
         {
@@ -16676,7 +16690,8 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "FBG-Tanklager Niederstedem",
-                "operator": "North Atlantic Treaty Organization"
+                "operator": "North Atlantic Treaty Organization",
+                "military": "fuel_depot"
             }
         },
         {
@@ -16726,76 +16741,8 @@
                 "barrier": "fence",
                 "description": "Vorsicht Schusswaffengebrauch",
                 "landuse": "military",
+                "military": "radar",
                 "name": "BW SatCom III F20 Transmitterturm"
-            }
-        },
-        {
-            "type": "way",
-            "id": 230853388,
-            "bounds": {
-                "minlat": 49.5684546,
-                "minlon": 7.4770284,
-                "maxlat": 49.5696166,
-                "maxlon": 7.4779081
-            },
-            "nodes": [
-                2392886014,
-                2392886019,
-                2392886020,
-                2392886012,
-                2392886016,
-                2392886015,
-                2392886013,
-                2392886011,
-                2392886017,
-                2392886014
-            ],
-            "geometry": [
-                {
-                    "lat": 49.5696166,
-                    "lon": 7.4775004
-                },
-                {
-                    "lat": 49.5695192,
-                    "lon": 7.4770284
-                },
-                {
-                    "lat": 49.5691991,
-                    "lon": 7.4771786
-                },
-                {
-                    "lat": 49.5688234,
-                    "lon": 7.4774039
-                },
-                {
-                    "lat": 49.5687468,
-                    "lon": 7.4775541
-                },
-                {
-                    "lat": 49.568719,
-                    "lon": 7.4777257
-                },
-                {
-                    "lat": 49.5684755,
-                    "lon": 7.4778116
-                },
-                {
-                    "lat": 49.5684546,
-                    "lon": 7.4779081
-                },
-                {
-                    "lat": 49.5687816,
-                    "lon": 7.4778545
-                },
-                {
-                    "lat": 49.5696166,
-                    "lon": 7.4775004
-                }
-            ],
-            "tags": {
-                "designation": "AsB-Bedesbach",
-                "landuse": "military",
-                "name": "Bunker Bedesbach"
             }
         },
         {
@@ -16904,6 +16851,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "radar",
                 "name": "MAEWTF POLYGONE - Stellung Bann Bravo"
             }
         },
@@ -16974,6 +16922,7 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "MAEWTF POLYGONE - Stellung Breitenbach",
+                "military": "radar",
                 "operator": "US Air Force"
             }
         },
@@ -17268,6 +17217,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "communications_facility",
                 "name": "MAEWTF POLYGONE - Stellung Pirmasens",
                 "operator": "United States Air Force",
                 "wikipedia": "de:Multinational Aircrew Electronic Warfare Tactics Facility Polygone"
@@ -17862,6 +17812,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "radar",
                 "name": "Landstuhl SATCOM Facility"
             }
         },
@@ -18703,6 +18654,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "depot",
                 "name": "Zentrales Langzeitlager Pirmasens"
             }
         },
@@ -18886,6 +18838,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "radar",
                 "name": "Bann Communication Station"
             }
         },
@@ -19752,6 +19705,7 @@
                 "fence_type": "barbed_wire",
                 "height": "3",
                 "landuse": "military",
+                "military": "depot",
                 "name": "Sonderwaffenlager Büchel",
                 "name:en": "nuclear weapons storage Büchel",
                 "name:ru": "ÐÑ€ÑÐµÐ½Ð°Ð» Ð±Ð°Ð·Ñ‹ Ð‘ÑŽÑ…ÐµÐ»ÑŒ",
@@ -20070,7 +20024,8 @@
                 "name": "AAFES Depot Grünstadt",
                 "operator": "AAFES",
                 "wikidata": "Q4649858",
-                "wikipedia": "en:AAFES Depot Grünstadt"
+                "wikipedia": "en:AAFES Depot Grünstadt",
+                "military": "depot"
             }
         },
         {
@@ -20424,6 +20379,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "office",
                 "name": "Bundeswehr-Dienstleistungszentrum Idar-Oberstein"
             }
         },
@@ -21042,7 +20998,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Baumholder Hospital and Quartermaster Area"
+                "name": "Baumholder Hospital and Quartermaster Area",
+                "military": "hospital"
             }
         },
         {
@@ -21926,6 +21883,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "fuel_depot",
                 "name": "Tankwagen-Verladestation Niederstedem"
             }
         },
@@ -22195,7 +22153,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "ammunition",
+                "military": "depot",
                 "note": "Vermutlich Munitionslager"
             }
         },
@@ -23861,6 +23819,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "barracks",
                 "name": "Lager Aulenbach"
             }
         },
@@ -24023,7 +23982,7 @@
                 "addr:postcode": "56072",
                 "addr:street": "Rübenacher Forstweg",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "technical_test_center",
                 "name": "WTD 41, AuÃŸenstelle Koblenz, AuÃŸenplatz 1"
             }
         },
@@ -24106,7 +24065,7 @@
                 "addr:postcode": "56072",
                 "addr:street": "Rübenacher Forstweg",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "technical_test_center",
                 "name": "WTD 41, AuÃŸenstelle Koblenz, AuÃŸenplatz 2"
             }
         },
@@ -24793,7 +24752,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "training_area",
                 "name": "Alter Sprengplatz"
             }
         },
@@ -25340,7 +25299,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "NATO Tanklager Bedesbach"
+                "name": "NATO Tanklager Bedesbach",
+                "military": "fuel_depot"
             }
         },
         {
@@ -26837,7 +26797,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "BW-Depot"
+                "name": "BW-Depot",
+                "military": "depot"
             }
         },
         {
@@ -28052,6 +28013,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "depot",
                 "name": "Lager Wilhelmswald"
             }
         },
@@ -28680,6 +28642,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "training_area",
                 "name": "Raketenbasis Pydna"
             }
         },
@@ -32873,7 +32836,7 @@
                 "alt_name": "WTD 41",
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "base",
+                "military": "technical_test_center",
                 "name": "Wehrtechnische Dienststelle 41 AuÃŸenstelle Koblenz",
                 "type": "multipolygon"
             }
@@ -33775,7 +33738,7 @@
                 "contact:phone": "+49 651 9129-0",
                 "contact:website": "http://www.baainbw.de/portal/a/baain/start/diensts/wtd41",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "technical_test_center",
                 "name": "Wehrtechnische Dienststelle für landgebundene Fahrzeugsysteme, Pionier- und Truppentechnik",
                 "operator": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
                 "ref": "WTD41",
@@ -34092,7 +34055,8 @@
                 "landuse": "military",
                 "name": "Germersheim Army Depot",
                 "type": "multipolygon",
-                "wikipedia": "de:Ausländische_Militärbasen_in_Deutschland#Germersheim"
+                "wikipedia": "de:Ausländische_Militärbasen_in_Deutschland#Germersheim",
+                "military": "depot"
             }
         },
         {

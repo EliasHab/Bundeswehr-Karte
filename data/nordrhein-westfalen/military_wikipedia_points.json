@@ -1,0 +1,259 @@
+{
+  "points": [
+    {
+      "id": "wikipedia-nordrhein-westfalen-ahlen",
+      "name": "Westfalen-Kaserne (Ahlen)",
+      "lat": 51.766666666666666,
+      "lon": 7.883333333333333,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Ahlen",
+        "wikipedia_facilities": "Westfalen-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-arnsberg",
+      "name": "Dienstgebäude Clemens-August-Straße 15 (Arnsberg)",
+      "lat": 51.4,
+      "lon": 8.066666666666666,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Arnsberg",
+        "wikipedia_facilities": "Dienstgebäude Clemens-August-Straße 15",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-bochum",
+      "name": "Dienstgebäude Universitätsstraße 90 (Bochum)",
+      "lat": 51.483333333333334,
+      "lon": 7.216666666666667,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Bochum",
+        "wikipedia_facilities": "Dienstgebäude Universitätsstraße 90",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-detmold",
+      "name": "Dienstgebäude Heidenoldendorfer Straße 136 (Detmold)",
+      "lat": 51.94194444444444,
+      "lon": 8.842777777777778,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Detmold",
+        "wikipedia_facilities": "Dienstgebäude Heidenoldendorfer Straße 136",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-dortmund",
+      "name": "Dienstgebäude Ostenhellweg 35 (Dortmund)",
+      "lat": 51.516666666666666,
+      "lon": 7.466666666666667,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Dortmund",
+        "wikipedia_facilities": "Dienstgebäude Ostenhellweg 35",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-hagen",
+      "name": "Dienstgebäude Körnerstraße 40 (Hagen)",
+      "lat": 51.36666666666667,
+      "lon": 7.483333333333333,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Hagen",
+        "wikipedia_facilities": "Dienstgebäude Körnerstraße 40",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-hamm",
+      "name": "Dienstgebäude Bismarckstraße 2 (Hamm)",
+      "lat": 51.666666666666664,
+      "lon": 7.816666666666666,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Hamm",
+        "wikipedia_facilities": "Dienstgebäude Bismarckstraße 2",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-herford",
+      "name": "Dienstgebäude Bäckerstraße 9 (Herford)",
+      "lat": 52.12222222222222,
+      "lon": 8.681111111111111,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Herford",
+        "wikipedia_facilities": "Dienstgebäude Bäckerstraße 9",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-julich",
+      "name": "Liegenschaft Wilhelm-Johnen-Straße 1 (Jülich)",
+      "lat": 50.916666666666664,
+      "lon": 6.35,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Jülich",
+        "wikipedia_facilities": "Liegenschaft Wilhelm-Johnen-Straße 1; Dienstgebäude Poststraße 18",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-monchengladbach",
+      "name": "Dienstgebäude Hardter Straße 9 (Mönchengladbach)",
+      "lat": 51.18333333333333,
+      "lon": 6.45,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Mönchengladbach",
+        "wikipedia_facilities": "Dienstgebäude Hardter Straße 9; Dienstgebäude Lürriper Straße 52",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-recklinghausen",
+      "name": "Dienstgebäude Herner Straße 33–39 (Recklinghausen)",
+      "lat": 51.61666666666667,
+      "lon": 7.2,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Recklinghausen",
+        "wikipedia_facilities": "Dienstgebäude Herner Straße 33–39",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-siegen",
+      "name": "Dienstgebäude Emilienstraße 45 (Siegen)",
+      "lat": 50.86666666666667,
+      "lon": 8.016666666666667,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Siegen",
+        "wikipedia_facilities": "Dienstgebäude Emilienstraße 45; Dienstgebäude Spandauer Straße 5",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-stolberg",
+      "name": "Güteprüfstelle Bundeswehr Köln (Stolberg)",
+      "lat": 50.766666666666666,
+      "lon": 6.233333333333333,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Stolberg (Rheinland)",
+        "wikipedia_facilities": "Güteprüfstelle Bundeswehr Köln",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-uedem",
+      "name": "Luftverteidigungs-Anlage Uedem (Uedem)",
+      "lat": 51.666666666666664,
+      "lon": 6.283333333333333,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Uedem",
+        "wikipedia_facilities": "Luftverteidigungs-Anlage Uedem; Abgesetzter Technischer Zug 241 – Radar-Gerätestellung Marienbaum",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-winterberg",
+      "name": "Bundeswehrstandort Winterberg",
+      "lat": 51.2,
+      "lon": 8.533333333333333,
+      "category": "military",
+      "subtype": "base",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Winterberg",
+        "wikipedia_facilities": "",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    }
+  ]
+}

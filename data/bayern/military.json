@@ -2540,8 +2540,9 @@
                 "access": "no",
                 "description": "Blindgänger und Gefahr für Leib und Leben; Unbefugtes Betreten verboten",
                 "landuse": "military",
+                "military":"training_area",
                 "note": "Sign: Militärischer Sicherheitsbereich; Gebiet ist nicht mehr abgesperrt.",
-                "military": "danger_area"
+                "name": "Gefahrenbereich bei Garching-Hochbrück"
             }
         },
         {
@@ -3350,6 +3351,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "barracks",
                 "name": "Camp Algiers"
             }
         },
@@ -3606,7 +3608,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "communications_facility",
                 "name": "Luftverteidigungsradaranlage Haindlfing",
                 "note": "http://www.bayern.landtag.de/www/ElanTextAblage_WP16/Drucksachen/Schriftliche%20Anfragen/16_0009396.pdf",
                 "operator": "Bundeswehr"
@@ -3737,7 +3739,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Bundeswehr ÃœbungsgelÃ¤nde"
+                "military": "training_area",
+                "name": "Bundeswehr Übungsgelände"
             }
         },
         {
@@ -4153,6 +4156,7 @@
                 "access": "private",
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "training_area",
                 "name": "Bundeswehrsportplatz"
             }
         },
@@ -4892,6 +4896,7 @@
             "tags": {
                 "description": "MOUT Site",
                 "landuse": "military",
+                "military": "training_area",
                 "name": "Uebungsdorf",
                 "source": "DOP_LVA_BY_01"
             }
@@ -6135,63 +6140,6 @@
                 "name": "General-Fellgiebel-Kaserne",
                 "wikidata": "Q1501513",
                 "wikipedia": "de:General-Fellgiebel-Kaserne"
-            }
-        },
-        {
-            "type": "way",
-            "id": 29371407,
-            "bounds": {
-                "minlat": 47.9856922,
-                "minlon": 11.3024237,
-                "maxlat": 47.9865207,
-                "maxlon": 11.3043253
-            },
-            "nodes": [
-                2683584778,
-                3511490585,
-                3511490584,
-                2683584784,
-                2683584781,
-                2683584780,
-                2683584778
-            ],
-            "geometry": [
-                {
-                    "lat": 47.9862631,
-                    "lon": 11.3024237
-                },
-                {
-                    "lat": 47.9865207,
-                    "lon": 11.3040346
-                },
-                {
-                    "lat": 47.986174,
-                    "lon": 11.3043253
-                },
-                {
-                    "lat": 47.9857568,
-                    "lon": 11.3043227
-                },
-                {
-                    "lat": 47.9857264,
-                    "lon": 11.3034514
-                },
-                {
-                    "lat": 47.9856922,
-                    "lon": 11.3024613
-                },
-                {
-                    "lat": 47.9862631,
-                    "lon": 11.3024237
-                }
-            ],
-            "tags": {
-                "access": "private",
-                "amenity": "parking",
-                "fee": "no",
-                "landuse": "military",
-                "name": "Parkplatz Lehrgangsteilnehmer",
-                "parking": "surface"
             }
         },
         {
@@ -8440,7 +8388,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "FBG-Tanklager Neuburg",
-                "operator": "Fernleitungs-Betriebsgesellschaft mbH"
+                "operator": "Fernleitungs-Betriebsgesellschaft mbH",
+                "military": "fuel_depot"
             }
         },
         {
@@ -8758,6 +8707,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "training_area",
                 "name": "Camp Albertshof"
             }
         },
@@ -9171,7 +9121,8 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "danger_area",
-                "note:de": "Militärischer Sicherheitsbereich"
+                "note:de": "Militärischer Sicherheitsbereich",
+                "name": "Gefahrenbereich bei Hof-Hohensaas"
             }
         },
         {
@@ -11160,7 +11111,7 @@
                 "barrier": "fence",
                 "description:de": "Fachschule der Bundeswehr für Informationstechnik",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "school",
                 "name": "Ulrich-Kaserne"
             }
         },
@@ -12347,7 +12298,7 @@
                 "barrier": "fence",
                 "description": "Abhöranlage des BND, Tarnname Pferdestall",
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "communications_facility",
                 "name": "Funkanlage",
                 "note:de": "Militärischer Sicherheitsbereich",
                 "operator": "Bundesnachrichtendienst"
@@ -12399,7 +12350,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "communications_facility",
                 "name": "Funkanlage"
             }
         },
@@ -12444,7 +12395,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "communications_facility",
                 "name": "Funkanlage"
             }
         },
@@ -13212,6 +13163,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "obstacle_course",
                 "leisure": "sports_centre",
                 "name": "Bundeswehr Sportplatz",
                 "source": "Yahoo"
@@ -14624,7 +14576,8 @@
                 "barrier": "fence",
                 "est_accuracy": "4m",
                 "landuse": "military",
-                "name": "Bundesnachrichtendienst: AuÃŸenstelle Gablingen",
+                "military": "communications_facility",
+                "name": "Bundesnachrichtendienst: Außenstelle Gablingen",
                 "note": "might also be barrier=wall",
                 "old_name": "Flugplatz Gersthofen-Gablingen",
                 "short_name": "BND",
@@ -15008,7 +14961,7 @@
                 "alt_name": "Muna",
                 "fixme": "Muna ist eigentlich keine Militär-Area mehr. Aber was dann?",
                 "landuse": "military",
-                "military": "ammunition",
+                "military": "depot",
                 "name": "Heeresmunitionsanstalt Bamberg",
                 "name:en": "Bamberg Army Munitions Facility"
             }
@@ -15454,6 +15407,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "technical_test_center",
                 "name": "Wehrtechnische Dienststelle für Informationstechnologie und Elektronik",
                 "short_name": "WTD 81",
                 "website": "https://www.bundeswehr.de/de/organisation/ausruestung-baainbw/organisation/wtd-81"
@@ -15593,7 +15547,8 @@
             "tags": {
                 "landuse": "military",
                 "military": "danger_area",
-                "source": "Yahoo / YWMS"
+                "source": "Yahoo / YWMS",
+                "name": "Gefahrenbereich bei Wippenhausen"
             }
         },
         {
@@ -19629,7 +19584,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz HohenpeiÃŸenberg-Guselried"
+                "military": "training_area",
+                "name": "StandortÜbungsplatz Hohenpeißenberg-Guselried"
             }
         },
         {
@@ -19801,7 +19757,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Ãœbungsanlage Nesselgraben"
+                "military": "training_area",
+                "name": "Übungsanlage Nesselgraben"
             }
         },
         {
@@ -20081,6 +20038,7 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "WTD 52",
+                "military": "technical_test_center",
                 "source": "Bing"
             }
         },
@@ -20242,6 +20200,7 @@
                 "landuse": "military",
                 "long_name": "Wehrtechnische Dienststelle für Schutz- und Sondertechnik",
                 "name": "WTD 52",
+                "military": "technical_test_center",
                 "source": "Bing",
                 "website": "https://www.bundeswehr.de/de/organisation/ausruestung-baainbw/organisation/wtd-52",
                 "wikidata": "Q21680692",
@@ -20640,7 +20599,8 @@
                 "old_name:1936-1945": "SS-Kaserne Freimann",
                 "wikidata": "Q1357252",
                 "wikimedia_commons": "Category:Ernst-von-Bergmann-Kaserne",
-                "wikipedia": "de:Ernst-von-Bergmann-Kaserne"
+                "wikipedia": "de:Ernst-von-Bergmann-Kaserne",
+                "military": "school"
             }
         },
         {
@@ -23554,6 +23514,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "training_area",
                 "name": "Am Esel"
             }
         },
@@ -23612,7 +23573,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Munitionsdepot Bergheim"
+                "name": "Munitionsdepot Bergheim",
+                "military": "depot"
             }
         },
         {
@@ -23732,6 +23694,7 @@
                 "building": "yes",
                 "description": "WIKIPEDIA: Die Luftwaffe lieÃŸ 1938 einen 35 Meter hohen Holzturm errichten, dessen Verwendungszweck als geheim galt. 1942 brannte er aus â€žunerklÃ¤rlichen GrÃ¼ndenâ€œ nieder. Am 14. November 1951 requirierten US-StreitkrÃ¤fte einen Teil des Gipfels und errichte",
                 "landuse": "military",
+                "military": "communications_facility",
                 "name": "Fernmeldeturm Fernmeldesektor E",
                 "wikidata": "Q106540602"
             }
@@ -24832,6 +24795,7 @@
                 "barrier": "fence",
                 "icao": "ETSR",
                 "landuse": "military",
+                "military": "airfield",
                 "name": "Sonderlandeplatz Roth",
                 "note": "the area Grundstueck remains military but the aerodrome isn't, cfr website",
                 "website": "https://bwfsg.de/flugplatz/",
@@ -25035,7 +24999,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "fuel_depot",
                 "name": "Treibstoffdepot"
             }
         },
@@ -25919,6 +25883,7 @@
                 "barrier": "fence",
                 "fence_type": "chain_link",
                 "landuse": "military",
+                "military": "technical_test_center",
                 "name": "WTD 52"
             }
         },
@@ -26998,6 +26963,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "technical_test_center",
                 "name": "WTD 81 Nebengelände"
             }
         },
@@ -35001,7 +34967,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "danger_area"
+                "military": "danger_area",
+                "name": "Gefahrenbereich bei Fürstenfeldbruck-Lindach"
             }
         },
         {
@@ -35229,7 +35196,7 @@
                 "addr:street": "Tutzinger StraÃŸe",
                 "description": "Kaserne heiÃŸt Fernmeldeschule",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "school",
                 "name": "Schule Informationstechnik der Bundeswehr",
                 "ref": "Fernmeldeschule",
                 "website": "https://www.bundeswehr.de/de/organisation/cyber-und-informationsraum/kommando-und-organisation-cir/kommando-cyber-und-informationsraum/schule-informationstechnik-der-bundeswehr",
@@ -36380,6 +36347,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "office",
                 "name": "Dienstleistungszentrum"
             }
         },
@@ -37254,6 +37222,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "training_area",
                 "name": "Sportplatz der Bundeswehr"
             }
         },
@@ -38159,6 +38128,7 @@
                 "addr:postcode": "82487",
                 "addr:street": "Am Rainenbichl",
                 "landuse": "military",
+                "military": "school",
                 "name": "NATO School Oberammergau (NSO)",
                 "operator": "Allied Command Transformation",
                 "start_date": "1953",
@@ -38380,6 +38350,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "technical_test_center",
                 "name": "Wehrtechnische Dienststelle für Schutz- und Sondertechnik (WTD 52)",
                 "ref": "WTD 52",
                 "website": "https://www.baainbw.de/portal/a/baain/start/diensts/wtd52/"
@@ -40846,7 +40817,8 @@
                 "landuse": "military",
                 "name": "Bundeswehr Taucherausbildungszentrum Percha",
                 "website": "https://www.deutschesheer.de/portal/a/heer/start/dienstst/ausbkdo/ausbeinrichtungen/ausbzpi/auftrag/!ut/p/z1/",
-                "wikipedia": "de:Starnberg#Taucherausbildungszentrum_Percha"
+                "wikipedia": "de:Starnberg#Taucherausbildungszentrum_Percha",
+                "military": "school"
             }
         },
         {
@@ -45218,6 +45190,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "training_area",
                 "name": "JMRC Simulation Center"
             }
         },
@@ -45282,6 +45255,7 @@
             "tags": {
                 "description": "MOUT Site",
                 "landuse": "military",
+                "military": "training_area",
                 "name": "Enslwang"
             }
         },
@@ -46373,1048 +46347,9 @@
                 }
             ],
             "tags": {
-                "description": "Kernbereich ist militÃ¤rischer Sicherheitsbereich; dort nur FuÃŸgÃ¤nger auf markierten Wanderwegen (kÃ¶nnen zeitweise aber gesperrt werden). Im sÃ¼dlichen Rand militÃ¤rischer Bereich; dort keine wesentlichen EinschrÃ¤nkungen.",
+                "description": "Kernbereich ist militärischer Sicherheitsbereich; dort nur Fußgänger auf markierten Wanderwegen (kÃ¶nnen zeitweise aber gesperrt werden). Im sÃ¼dlichen Rand militÃ¤rischer Bereich; dort keine wesentlichen EinschrÃ¤nkungen.",
                 "landuse": "military",
                 "name": "Standortübungsplatz Mittenwald"
-            }
-        },
-        {
-            "type": "way",
-            "id": 800620738,
-            "bounds": {
-                "minlat": 48.8728246,
-                "minlon": 10.6649321,
-                "maxlat": 48.8789321,
-                "maxlon": 10.6787552
-            },
-            "nodes": [
-                1517742550,
-                1517742551,
-                1517742558,
-                1517742560,
-                1517742557,
-                1517742552,
-                1517742555,
-                1517742568,
-                1517742566,
-                1517742576,
-                1517742574,
-                1517742579,
-                1517742581,
-                1517742593,
-                1517742594,
-                1358196202,
-                1358196249,
-                1358196235,
-                1155024920,
-                7488014657,
-                7488014656,
-                7488014655,
-                7488014654,
-                1358196306,
-                7488014653,
-                7488014652,
-                7488014651,
-                7488014650,
-                7488014649,
-                7488014648,
-                7488014647,
-                7488014646,
-                7488014641,
-                7488014640,
-                7488014639,
-                7488014638,
-                7488014637,
-                7488014636,
-                7488014635,
-                7488014634,
-                7488014633,
-                7488014632,
-                7488014631,
-                7488014630,
-                7488014629,
-                7488014628,
-                7488014627,
-                7488014626,
-                7488014625,
-                7488014624,
-                7488014623,
-                7488014622,
-                7488014621,
-                7488014620,
-                7488014619,
-                7488014618,
-                7488014617,
-                7488014616,
-                7488014615,
-                7488014614,
-                7488014613,
-                7488014612,
-                7488014611,
-                7488014610,
-                7488014609,
-                7488014608,
-                7488014607,
-                7488014606,
-                7488014605,
-                7488014604,
-                7488014603,
-                7488014602,
-                7488014601,
-                7488014600,
-                7488014599,
-                7488014598,
-                7488014597,
-                7488014596,
-                7488014595,
-                7488014594,
-                7488014593,
-                7488014592,
-                7488014591,
-                7488014590,
-                7488014589,
-                7488014588,
-                7488014587,
-                7488014586,
-                7488014585,
-                7488014584,
-                7488014583,
-                7488014582,
-                7488014581,
-                7488014580,
-                7488014579,
-                7488014578,
-                7488014577,
-                7488014576,
-                7488014575,
-                7488014574,
-                7488014573,
-                7488014572,
-                7488014571,
-                7488014570,
-                7488014569,
-                7488014568,
-                7488014567,
-                7488014566,
-                7488014565,
-                7488014564,
-                7488014563,
-                7488014562,
-                7488014561,
-                7488014560,
-                7488014559,
-                7488014558,
-                7488014557,
-                7488014556,
-                7488014555,
-                7488014554,
-                7488014553,
-                7488014552,
-                7488014551,
-                7488014550,
-                7488014549,
-                7488014548,
-                7488014547,
-                7488014546,
-                7488014545,
-                7488014544,
-                7488014543,
-                7488014542,
-                7488014541,
-                7488014540,
-                7488014539,
-                7488014538,
-                7488014537,
-                7488014536,
-                7488014535,
-                7488014534,
-                7488014533,
-                7488014532,
-                7488014531,
-                7488014530,
-                7488014529,
-                7488014528,
-                7488014527,
-                7488014526,
-                7488014525,
-                7488014524,
-                7488014523,
-                7488014522,
-                7488014521,
-                7488014520,
-                7488014519,
-                7488014518,
-                7488014517,
-                7488014516,
-                7488014515,
-                7488014514,
-                7488014513,
-                7488014512,
-                7488014511,
-                7488014510,
-                7488014509,
-                7488014508,
-                7488014507,
-                7488014506,
-                7488014505,
-                7488014504,
-                7488014503,
-                7488014502,
-                7488014501,
-                7488014500,
-                7488014499,
-                7488014498,
-                7488014497,
-                7488014496,
-                7488014495,
-                7488014494,
-                7488014493,
-                7488014492,
-                7488014491,
-                7488014490,
-                7488014489,
-                7488014488,
-                7488014487,
-                7488014486,
-                7488014485,
-                7487974784,
-                7487974783,
-                7487974782,
-                7487974781,
-                7487974780,
-                7487974779,
-                7487974778,
-                1155034901,
-                1155034981,
-                1155033454,
-                1155025775,
-                7487889911,
-                1155023183,
-                1155030378,
-                1517742550
-            ],
-            "geometry": [
-                {
-                    "lat": 48.872914,
-                    "lon": 10.6735802
-                },
-                {
-                    "lat": 48.8734732,
-                    "lon": 10.6733044
-                },
-                {
-                    "lat": 48.8739683,
-                    "lon": 10.6730228
-                },
-                {
-                    "lat": 48.874109,
-                    "lon": 10.6768484
-                },
-                {
-                    "lat": 48.8736619,
-                    "lon": 10.6768888
-                },
-                {
-                    "lat": 48.8735101,
-                    "lon": 10.6769095
-                },
-                {
-                    "lat": 48.8735422,
-                    "lon": 10.6785046
-                },
-                {
-                    "lat": 48.8748244,
-                    "lon": 10.6787552
-                },
-                {
-                    "lat": 48.874736,
-                    "lon": 10.6767445
-                },
-                {
-                    "lat": 48.8753108,
-                    "lon": 10.676659
-                },
-                {
-                    "lat": 48.8751902,
-                    "lon": 10.6741839
-                },
-                {
-                    "lat": 48.8754032,
-                    "lon": 10.67397
-                },
-                {
-                    "lat": 48.875552,
-                    "lon": 10.673585
-                },
-                {
-                    "lat": 48.8758775,
-                    "lon": 10.6731205
-                },
-                {
-                    "lat": 48.8759981,
-                    "lon": 10.6730411
-                },
-                {
-                    "lat": 48.8766447,
-                    "lon": 10.6750786
-                },
-                {
-                    "lat": 48.8770328,
-                    "lon": 10.6752254
-                },
-                {
-                    "lat": 48.8769085,
-                    "lon": 10.6726138
-                },
-                {
-                    "lat": 48.8783287,
-                    "lon": 10.6734408
-                },
-                {
-                    "lat": 48.8783052,
-                    "lon": 10.6708383
-                },
-                {
-                    "lat": 48.8783128,
-                    "lon": 10.6703615
-                },
-                {
-                    "lat": 48.8783117,
-                    "lon": 10.6701497
-                },
-                {
-                    "lat": 48.8783107,
-                    "lon": 10.6699604
-                },
-                {
-                    "lat": 48.8783104,
-                    "lon": 10.6698992
-                },
-                {
-                    "lat": 48.8783798,
-                    "lon": 10.6698989
-                },
-                {
-                    "lat": 48.8784495,
-                    "lon": 10.6698987
-                },
-                {
-                    "lat": 48.8785191,
-                    "lon": 10.6698984
-                },
-                {
-                    "lat": 48.8786037,
-                    "lon": 10.6698981
-                },
-                {
-                    "lat": 48.8786883,
-                    "lon": 10.6698978
-                },
-                {
-                    "lat": 48.8787978,
-                    "lon": 10.6698974
-                },
-                {
-                    "lat": 48.8789073,
-                    "lon": 10.669897
-                },
-                {
-                    "lat": 48.8789321,
-                    "lon": 10.6698017
-                },
-                {
-                    "lat": 48.8789245,
-                    "lon": 10.6696721
-                },
-                {
-                    "lat": 48.8789216,
-                    "lon": 10.6695867
-                },
-                {
-                    "lat": 48.8789127,
-                    "lon": 10.6695283
-                },
-                {
-                    "lat": 48.8789068,
-                    "lon": 10.6694519
-                },
-                {
-                    "lat": 48.8789039,
-                    "lon": 10.669398
-                },
-                {
-                    "lat": 48.8788891,
-                    "lon": 10.6692947
-                },
-                {
-                    "lat": 48.8788743,
-                    "lon": 10.6692138
-                },
-                {
-                    "lat": 48.8788566,
-                    "lon": 10.669124
-                },
-                {
-                    "lat": 48.8788389,
-                    "lon": 10.6690386
-                },
-                {
-                    "lat": 48.8788211,
-                    "lon": 10.6689712
-                },
-                {
-                    "lat": 48.8788034,
-                    "lon": 10.6688813
-                },
-                {
-                    "lat": 48.8787886,
-                    "lon": 10.668796
-                },
-                {
-                    "lat": 48.8787768,
-                    "lon": 10.6686882
-                },
-                {
-                    "lat": 48.878765,
-                    "lon": 10.6685938
-                },
-                {
-                    "lat": 48.8787295,
-                    "lon": 10.668468
-                },
-                {
-                    "lat": 48.8787029,
-                    "lon": 10.6683737
-                },
-                {
-                    "lat": 48.8786852,
-                    "lon": 10.6682658
-                },
-                {
-                    "lat": 48.8786557,
-                    "lon": 10.6681535
-                },
-                {
-                    "lat": 48.8786291,
-                    "lon": 10.6680771
-                },
-                {
-                    "lat": 48.8786084,
-                    "lon": 10.6680097
-                },
-                {
-                    "lat": 48.8785848,
-                    "lon": 10.6679289
-                },
-                {
-                    "lat": 48.8785582,
-                    "lon": 10.6678615
-                },
-                {
-                    "lat": 48.8785257,
-                    "lon": 10.6677806
-                },
-                {
-                    "lat": 48.8784872,
-                    "lon": 10.6677312
-                },
-                {
-                    "lat": 48.8784459,
-                    "lon": 10.6676818
-                },
-                {
-                    "lat": 48.8784134,
-                    "lon": 10.6676683
-                },
-                {
-                    "lat": 48.8783809,
-                    "lon": 10.6676593
-                },
-                {
-                    "lat": 48.8783454,
-                    "lon": 10.6676368
-                },
-                {
-                    "lat": 48.87831,
-                    "lon": 10.6676189
-                },
-                {
-                    "lat": 48.8782745,
-                    "lon": 10.6675829
-                },
-                {
-                    "lat": 48.878242,
-                    "lon": 10.667556
-                },
-                {
-                    "lat": 48.8782125,
-                    "lon": 10.667502
-                },
-                {
-                    "lat": 48.8781829,
-                    "lon": 10.6674751
-                },
-                {
-                    "lat": 48.8781415,
-                    "lon": 10.6674167
-                },
-                {
-                    "lat": 48.878109,
-                    "lon": 10.6673583
-                },
-                {
-                    "lat": 48.8780677,
-                    "lon": 10.6673044
-                },
-                {
-                    "lat": 48.8780381,
-                    "lon": 10.6672729
-                },
-                {
-                    "lat": 48.8780027,
-                    "lon": 10.6672325
-                },
-                {
-                    "lat": 48.8779702,
-                    "lon": 10.6671786
-                },
-                {
-                    "lat": 48.8779288,
-                    "lon": 10.6671336
-                },
-                {
-                    "lat": 48.8778874,
-                    "lon": 10.6670932
-                },
-                {
-                    "lat": 48.877849,
-                    "lon": 10.6670528
-                },
-                {
-                    "lat": 48.8777899,
-                    "lon": 10.6669988
-                },
-                {
-                    "lat": 48.8777426,
-                    "lon": 10.6669494
-                },
-                {
-                    "lat": 48.8777072,
-                    "lon": 10.666918
-                },
-                {
-                    "lat": 48.8776658,
-                    "lon": 10.6668686
-                },
-                {
-                    "lat": 48.8776245,
-                    "lon": 10.6668326
-                },
-                {
-                    "lat": 48.8775594,
-                    "lon": 10.6667652
-                },
-                {
-                    "lat": 48.8775151,
-                    "lon": 10.6667158
-                },
-                {
-                    "lat": 48.8774708,
-                    "lon": 10.6666709
-                },
-                {
-                    "lat": 48.8774294,
-                    "lon": 10.6666259
-                },
-                {
-                    "lat": 48.877391,
-                    "lon": 10.6665945
-                },
-                {
-                    "lat": 48.8773437,
-                    "lon": 10.6665361
-                },
-                {
-                    "lat": 48.8772965,
-                    "lon": 10.6664867
-                },
-                {
-                    "lat": 48.8772551,
-                    "lon": 10.6664372
-                },
-                {
-                    "lat": 48.8772137,
-                    "lon": 10.6664103
-                },
-                {
-                    "lat": 48.8771635,
-                    "lon": 10.6663788
-                },
-                {
-                    "lat": 48.8771221,
-                    "lon": 10.6663429
-                },
-                {
-                    "lat": 48.8770778,
-                    "lon": 10.6663159
-                },
-                {
-                    "lat": 48.8770335,
-                    "lon": 10.666289
-                },
-                {
-                    "lat": 48.8770069,
-                    "lon": 10.666262
-                },
-                {
-                    "lat": 48.8769714,
-                    "lon": 10.666244
-                },
-                {
-                    "lat": 48.8769419,
-                    "lon": 10.6662126
-                },
-                {
-                    "lat": 48.8769005,
-                    "lon": 10.6661901
-                },
-                {
-                    "lat": 48.8768592,
-                    "lon": 10.6661587
-                },
-                {
-                    "lat": 48.8768266,
-                    "lon": 10.6661317
-                },
-                {
-                    "lat": 48.8767882,
-                    "lon": 10.6661138
-                },
-                {
-                    "lat": 48.8767587,
-                    "lon": 10.6660868
-                },
-                {
-                    "lat": 48.8767262,
-                    "lon": 10.6660554
-                },
-                {
-                    "lat": 48.8767025,
-                    "lon": 10.6660194
-                },
-                {
-                    "lat": 48.8766641,
-                    "lon": 10.665988
-                },
-                {
-                    "lat": 48.8766228,
-                    "lon": 10.665952
-                },
-                {
-                    "lat": 48.8765578,
-                    "lon": 10.6659116
-                },
-                {
-                    "lat": 48.8765282,
-                    "lon": 10.6658846
-                },
-                {
-                    "lat": 48.8764957,
-                    "lon": 10.6658577
-                },
-                {
-                    "lat": 48.8764573,
-                    "lon": 10.6658217
-                },
-                {
-                    "lat": 48.8764218,
-                    "lon": 10.6657858
-                },
-                {
-                    "lat": 48.8763893,
-                    "lon": 10.6657498
-                },
-                {
-                    "lat": 48.876345,
-                    "lon": 10.6657094
-                },
-                {
-                    "lat": 48.8763095,
-                    "lon": 10.665678
-                },
-                {
-                    "lat": 48.8762741,
-                    "lon": 10.6656375
-                },
-                {
-                    "lat": 48.8762445,
-                    "lon": 10.6656061
-                },
-                {
-                    "lat": 48.8762061,
-                    "lon": 10.6655342
-                },
-                {
-                    "lat": 48.8761766,
-                    "lon": 10.6654713
-                },
-                {
-                    "lat": 48.8761352,
-                    "lon": 10.6654129
-                },
-                {
-                    "lat": 48.8760998,
-                    "lon": 10.6653949
-                },
-                {
-                    "lat": 48.8760229,
-                    "lon": 10.6653814
-                },
-                {
-                    "lat": 48.8759875,
-                    "lon": 10.665359
-                },
-                {
-                    "lat": 48.875955,
-                    "lon": 10.665341
-                },
-                {
-                    "lat": 48.8759165,
-                    "lon": 10.665314
-                },
-                {
-                    "lat": 48.8758693,
-                    "lon": 10.6652691
-                },
-                {
-                    "lat": 48.875822,
-                    "lon": 10.6652332
-                },
-                {
-                    "lat": 48.8757688,
-                    "lon": 10.6651927
-                },
-                {
-                    "lat": 48.8757038,
-                    "lon": 10.6651658
-                },
-                {
-                    "lat": 48.8756565,
-                    "lon": 10.6651388
-                },
-                {
-                    "lat": 48.8756092,
-                    "lon": 10.6650984
-                },
-                {
-                    "lat": 48.875562,
-                    "lon": 10.665049
-                },
-                {
-                    "lat": 48.8755147,
-                    "lon": 10.6650175
-                },
-                {
-                    "lat": 48.8754792,
-                    "lon": 10.6649861
-                },
-                {
-                    "lat": 48.8754349,
-                    "lon": 10.6649636
-                },
-                {
-                    "lat": 48.8753847,
-                    "lon": 10.6649321
-                },
-                {
-                    "lat": 48.8753315,
-                    "lon": 10.6649321
-                },
-                {
-                    "lat": 48.8752872,
-                    "lon": 10.6649636
-                },
-                {
-                    "lat": 48.8752487,
-                    "lon": 10.6650085
-                },
-                {
-                    "lat": 48.8752044,
-                    "lon": 10.6650669
-                },
-                {
-                    "lat": 48.875169,
-                    "lon": 10.6651388
-                },
-                {
-                    "lat": 48.8751424,
-                    "lon": 10.6651927
-                },
-                {
-                    "lat": 48.8751128,
-                    "lon": 10.6652601
-                },
-                {
-                    "lat": 48.8750921,
-                    "lon": 10.665305
-                },
-                {
-                    "lat": 48.8750419,
-                    "lon": 10.6654129
-                },
-                {
-                    "lat": 48.8750064,
-                    "lon": 10.6654758
-                },
-                {
-                    "lat": 48.8749326,
-                    "lon": 10.6656285
-                },
-                {
-                    "lat": 48.874903,
-                    "lon": 10.665669
-                },
-                {
-                    "lat": 48.8748705,
-                    "lon": 10.6657184
-                },
-                {
-                    "lat": 48.874838,
-                    "lon": 10.6657498
-                },
-                {
-                    "lat": 48.8747996,
-                    "lon": 10.6657948
-                },
-                {
-                    "lat": 48.8747671,
-                    "lon": 10.6658442
-                },
-                {
-                    "lat": 48.8747257,
-                    "lon": 10.6659026
-                },
-                {
-                    "lat": 48.8746814,
-                    "lon": 10.6659745
-                },
-                {
-                    "lat": 48.8746518,
-                    "lon": 10.6660194
-                },
-                {
-                    "lat": 48.8746223,
-                    "lon": 10.6660733
-                },
-                {
-                    "lat": 48.8745898,
-                    "lon": 10.6661138
-                },
-                {
-                    "lat": 48.8745425,
-                    "lon": 10.6661677
-                },
-                {
-                    "lat": 48.8745011,
-                    "lon": 10.6662306
-                },
-                {
-                    "lat": 48.8744509,
-                    "lon": 10.66628
-                },
-                {
-                    "lat": 48.8744095,
-                    "lon": 10.6663339
-                },
-                {
-                    "lat": 48.8743859,
-                    "lon": 10.6663833
-                },
-                {
-                    "lat": 48.8743475,
-                    "lon": 10.6664417
-                },
-                {
-                    "lat": 48.8743031,
-                    "lon": 10.6664956
-                },
-                {
-                    "lat": 48.87425,
-                    "lon": 10.666563
-                },
-                {
-                    "lat": 48.8742027,
-                    "lon": 10.6666304
-                },
-                {
-                    "lat": 48.8741584,
-                    "lon": 10.6667113
-                },
-                {
-                    "lat": 48.8740933,
-                    "lon": 10.6668057
-                },
-                {
-                    "lat": 48.8740283,
-                    "lon": 10.666882
-                },
-                {
-                    "lat": 48.8739456,
-                    "lon": 10.6669988
-                },
-                {
-                    "lat": 48.8738954,
-                    "lon": 10.6670483
-                },
-                {
-                    "lat": 48.873854,
-                    "lon": 10.6671246
-                },
-                {
-                    "lat": 48.8738185,
-                    "lon": 10.6671561
-                },
-                {
-                    "lat": 48.8737772,
-                    "lon": 10.66721
-                },
-                {
-                    "lat": 48.8737476,
-                    "lon": 10.6672639
-                },
-                {
-                    "lat": 48.8737151,
-                    "lon": 10.6673223
-                },
-                {
-                    "lat": 48.8736796,
-                    "lon": 10.6673987
-                },
-                {
-                    "lat": 48.8736471,
-                    "lon": 10.6674571
-                },
-                {
-                    "lat": 48.873588,
-                    "lon": 10.6675425
-                },
-                {
-                    "lat": 48.8735614,
-                    "lon": 10.6675784
-                },
-                {
-                    "lat": 48.873526,
-                    "lon": 10.6676278
-                },
-                {
-                    "lat": 48.8734846,
-                    "lon": 10.6676997
-                },
-                {
-                    "lat": 48.8734462,
-                    "lon": 10.6677671
-                },
-                {
-                    "lat": 48.8734166,
-                    "lon": 10.66783
-                },
-                {
-                    "lat": 48.87339,
-                    "lon": 10.6678839
-                },
-                {
-                    "lat": 48.8733516,
-                    "lon": 10.6679648
-                },
-                {
-                    "lat": 48.8733043,
-                    "lon": 10.6680097
-                },
-                {
-                    "lat": 48.8732837,
-                    "lon": 10.6680547
-                },
-                {
-                    "lat": 48.8732571,
-                    "lon": 10.6681086
-                },
-                {
-                    "lat": 48.8732305,
-                    "lon": 10.6681715
-                },
-                {
-                    "lat": 48.8732009,
-                    "lon": 10.6682613
-                },
-                {
-                    "lat": 48.8731743,
-                    "lon": 10.6683197
-                },
-                {
-                    "lat": 48.8731566,
-                    "lon": 10.6683557
-                },
-                {
-                    "lat": 48.8731359,
-                    "lon": 10.6684096
-                },
-                {
-                    "lat": 48.8731152,
-                    "lon": 10.668477
-                },
-                {
-                    "lat": 48.8730916,
-                    "lon": 10.6685354
-                },
-                {
-                    "lat": 48.8730739,
-                    "lon": 10.6685983
-                },
-                {
-                    "lat": 48.8730561,
-                    "lon": 10.6686747
-                },
-                {
-                    "lat": 48.8730443,
-                    "lon": 10.6687511
-                },
-                {
-                    "lat": 48.8730439,
-                    "lon": 10.6688243
-                },
-                {
-                    "lat": 48.8730752,
-                    "lon": 10.6695566
-                },
-                {
-                    "lat": 48.8730752,
-                    "lon": 10.6698424
-                },
-                {
-                    "lat": 48.8728716,
-                    "lon": 10.6702591
-                },
-                {
-                    "lat": 48.8728432,
-                    "lon": 10.6706116
-                },
-                {
-                    "lat": 48.8728246,
-                    "lon": 10.6708426
-                },
-                {
-                    "lat": 48.8729081,
-                    "lon": 10.673534
-                },
-                {
-                    "lat": 48.872914,
-                    "lon": 10.6735802
-                }
-            ],
-            "tags": {
-                "landuse": "military",
-                "military": "danger_area",
-                "name": "Bodenbrüter - Betretungsverbot März - Juni"
             }
         },
         {
@@ -47480,7 +46415,7 @@
                 "description": "Munitionsdepot",
                 "landuse": "military",
                 "natural": "wood",
-                "military": "ammunition"
+                "military": "depot"
             }
         },
         {
@@ -48190,372 +47125,6 @@
                 "landuse": "military",
                 "name": "Standortübungsplatz Silberg",
                 "official_name": "StOÃœbPl SILBERG"
-            }
-        },
-        {
-            "type": "way",
-            "id": 955389512,
-            "bounds": {
-                "minlat": 48.747154,
-                "minlon": 11.7813885,
-                "maxlat": 48.7644016,
-                "maxlon": 11.8149958
-            },
-            "nodes": [
-                8842486500,
-                8842486499,
-                9371036713,
-                8842486498,
-                9371036714,
-                9371036712,
-                9371036715,
-                8842486497,
-                9371059118,
-                8842486496,
-                9371059119,
-                9371059120,
-                9371036716,
-                9371059117,
-                8842486495,
-                8842486494,
-                8842486493,
-                8842486491,
-                8842486490,
-                8842486489,
-                8842486488,
-                8842486487,
-                8842486486,
-                8842486485,
-                8842486484,
-                8842486483,
-                8842486482,
-                8842486481,
-                8842486480,
-                8842486479,
-                8842486478,
-                8842486477,
-                8842486476,
-                8842486475,
-                8842486474,
-                8842486473,
-                8842486472,
-                8842486471,
-                8842486470,
-                8842486469,
-                8842486468,
-                8842486467,
-                8842486466,
-                8842486465,
-                8842486464,
-                8842486463,
-                8842486462,
-                8842486461,
-                8842486460,
-                8842486459,
-                8842486458,
-                8842486457,
-                8842486456,
-                8842486455,
-                8842486454,
-                8842486453,
-                8842486452,
-                8842486451,
-                8842486450,
-                8842486449,
-                8842486448,
-                8842486447,
-                8842486446,
-                8842486445,
-                8842486444,
-                8842486443,
-                8842486442,
-                8842486441,
-                8842486500
-            ],
-            "geometry": [
-                {
-                    "lat": 48.7626843,
-                    "lon": 11.8068901
-                },
-                {
-                    "lat": 48.7621803,
-                    "lon": 11.807944
-                },
-                {
-                    "lat": 48.7615273,
-                    "lon": 11.8092308
-                },
-                {
-                    "lat": 48.7609151,
-                    "lon": 11.8104282
-                },
-                {
-                    "lat": 48.7606048,
-                    "lon": 11.8108984
-                },
-                {
-                    "lat": 48.7608033,
-                    "lon": 11.8123395
-                },
-                {
-                    "lat": 48.7601899,
-                    "lon": 11.8143205
-                },
-                {
-                    "lat": 48.759973,
-                    "lon": 11.8146789
-                },
-                {
-                    "lat": 48.7595956,
-                    "lon": 11.8149253
-                },
-                {
-                    "lat": 48.7585952,
-                    "lon": 11.8149958
-                },
-                {
-                    "lat": 48.756932,
-                    "lon": 11.8148305
-                },
-                {
-                    "lat": 48.7567425,
-                    "lon": 11.8148491
-                },
-                {
-                    "lat": 48.7565966,
-                    "lon": 11.8149789
-                },
-                {
-                    "lat": 48.7561399,
-                    "lon": 11.8147372
-                },
-                {
-                    "lat": 48.7553995,
-                    "lon": 11.8144867
-                },
-                {
-                    "lat": 48.7537708,
-                    "lon": 11.8127713
-                },
-                {
-                    "lat": 48.7522781,
-                    "lon": 11.8113113
-                },
-                {
-                    "lat": 48.7517623,
-                    "lon": 11.8108132
-                },
-                {
-                    "lat": 48.7503523,
-                    "lon": 11.8094624
-                },
-                {
-                    "lat": 48.7501079,
-                    "lon": 11.8083204
-                },
-                {
-                    "lat": 48.7502215,
-                    "lon": 11.8075953
-                },
-                {
-                    "lat": 48.7502307,
-                    "lon": 11.8065581
-                },
-                {
-                    "lat": 48.7503915,
-                    "lon": 11.8048476
-                },
-                {
-                    "lat": 48.7505123,
-                    "lon": 11.8028104
-                },
-                {
-                    "lat": 48.7504875,
-                    "lon": 11.8024382
-                },
-                {
-                    "lat": 48.7501916,
-                    "lon": 11.8017039
-                },
-                {
-                    "lat": 48.7500048,
-                    "lon": 11.8001444
-                },
-                {
-                    "lat": 48.7497665,
-                    "lon": 11.7990942
-                },
-                {
-                    "lat": 48.7494868,
-                    "lon": 11.7977795
-                },
-                {
-                    "lat": 48.7491092,
-                    "lon": 11.7952497
-                },
-                {
-                    "lat": 48.7487609,
-                    "lon": 11.793581
-                },
-                {
-                    "lat": 48.7485033,
-                    "lon": 11.7924832
-                },
-                {
-                    "lat": 48.7476797,
-                    "lon": 11.790375
-                },
-                {
-                    "lat": 48.7473209,
-                    "lon": 11.788657
-                },
-                {
-                    "lat": 48.747154,
-                    "lon": 11.787966
-                },
-                {
-                    "lat": 48.7472024,
-                    "lon": 11.787507
-                },
-                {
-                    "lat": 48.7482708,
-                    "lon": 11.785892
-                },
-                {
-                    "lat": 48.7492187,
-                    "lon": 11.7844714
-                },
-                {
-                    "lat": 48.7500645,
-                    "lon": 11.7831804
-                },
-                {
-                    "lat": 48.750271,
-                    "lon": 11.7827584
-                },
-                {
-                    "lat": 48.7508964,
-                    "lon": 11.7822313
-                },
-                {
-                    "lat": 48.7515291,
-                    "lon": 11.7817985
-                },
-                {
-                    "lat": 48.7521853,
-                    "lon": 11.7814434
-                },
-                {
-                    "lat": 48.7523893,
-                    "lon": 11.7813885
-                },
-                {
-                    "lat": 48.7527094,
-                    "lon": 11.7814513
-                },
-                {
-                    "lat": 48.7540208,
-                    "lon": 11.7819529
-                },
-                {
-                    "lat": 48.7555618,
-                    "lon": 11.7825032
-                },
-                {
-                    "lat": 48.7564619,
-                    "lon": 11.7827891
-                },
-                {
-                    "lat": 48.7567111,
-                    "lon": 11.7832483
-                },
-                {
-                    "lat": 48.7570547,
-                    "lon": 11.7847516
-                },
-                {
-                    "lat": 48.7574706,
-                    "lon": 11.7871531
-                },
-                {
-                    "lat": 48.7578048,
-                    "lon": 11.7884181
-                },
-                {
-                    "lat": 48.7585236,
-                    "lon": 11.7900693
-                },
-                {
-                    "lat": 48.7586157,
-                    "lon": 11.7923001
-                },
-                {
-                    "lat": 48.7586922,
-                    "lon": 11.7926166
-                },
-                {
-                    "lat": 48.7586421,
-                    "lon": 11.7933091
-                },
-                {
-                    "lat": 48.7586251,
-                    "lon": 11.7943964
-                },
-                {
-                    "lat": 48.7586717,
-                    "lon": 11.7955187
-                },
-                {
-                    "lat": 48.7588102,
-                    "lon": 11.7968375
-                },
-                {
-                    "lat": 48.7590148,
-                    "lon": 11.7968133
-                },
-                {
-                    "lat": 48.7592971,
-                    "lon": 11.7969043
-                },
-                {
-                    "lat": 48.7631982,
-                    "lon": 11.8013933
-                },
-                {
-                    "lat": 48.7640579,
-                    "lon": 11.8023917
-                },
-                {
-                    "lat": 48.7643683,
-                    "lon": 11.8028366
-                },
-                {
-                    "lat": 48.7644016,
-                    "lon": 11.8031496
-                },
-                {
-                    "lat": 48.764134,
-                    "lon": 11.8038979
-                },
-                {
-                    "lat": 48.7636809,
-                    "lon": 11.8048058
-                },
-                {
-                    "lat": 48.7632705,
-                    "lon": 11.8057096
-                },
-                {
-                    "lat": 48.7626843,
-                    "lon": 11.8068901
-                }
-            ],
-            "tags": {
-                "access": "no",
-                "description": "Sperrbereich des Nationalen Naturerbes \"Siegenburg\" (Kampfmittelbelastung)",
-                "hazard": "ammunition",
-                "landuse": "military",
-                "military": "danger_area"
             }
         },
         {
@@ -49454,63 +48023,6 @@
                 "access": "no",
                 "landuse": "military",
                 "military": "training_area"
-            }
-        },
-        {
-            "type": "way",
-            "id": 997172929,
-            "bounds": {
-                "minlat": 47.9855684,
-                "minlon": 11.3052455,
-                "maxlat": 47.9860912,
-                "maxlon": 11.3075509
-            },
-            "nodes": [
-                9207753086,
-                9207753107,
-                9207753087,
-                8305605020,
-                9207753088,
-                8305605019,
-                9207753086
-            ],
-            "geometry": [
-                {
-                    "lat": 47.9858551,
-                    "lon": 11.3052792
-                },
-                {
-                    "lat": 47.9860912,
-                    "lon": 11.3056128
-                },
-                {
-                    "lat": 47.9860471,
-                    "lon": 11.3075509
-                },
-                {
-                    "lat": 47.9855684,
-                    "lon": 11.3075253
-                },
-                {
-                    "lat": 47.9855912,
-                    "lon": 11.3066346
-                },
-                {
-                    "lat": 47.9856456,
-                    "lon": 11.3052455
-                },
-                {
-                    "lat": 47.9858551,
-                    "lon": 11.3052792
-                }
-            ],
-            "tags": {
-                "access": "private",
-                "amenity": "parking",
-                "fee": "no",
-                "landuse": "military",
-                "name": "Parkplatz Lehrgangsteilnehmer",
-                "parking": "surface"
             }
         },
         {
@@ -50571,7 +49083,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "base",
+                "military": "barracks",
                 "military_service": "army",
                 "name": "Camp Aachen"
             }
@@ -52067,6 +50579,7 @@
             "tags": {
                 "landuse": "military",
                 "name": "U.S. Edelweiss Lodge and Resort",
+                "military": "school",
                 "type": "multipolygon"
             }
         },
@@ -54034,8 +52547,9 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Bundesnachrichtendienst, AuÃŸenstelle Pullach im Isartal",
-                "name:de": "Bundesnachrichtendienst, AuÃŸenstelle Pullach im Isartal",
+                "military": "communications_facility",
+                "name": "Bundesnachrichtendienst, Außenstelle Pullach im Isartal",
+                "name:de": "Bundesnachrichtendienst, Außenstelle Pullach im Isartal",
                 "name:en": "Federal Intelligence Service",
                 "name:es": "Servicio Federal de Inteligencia",
                 "name:fr": "Service fédéral de renseignement",

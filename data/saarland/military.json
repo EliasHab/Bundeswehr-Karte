@@ -1087,7 +1087,8 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "Bundeswehrmunitionsdepot Eft-Hellendorf",
-                "operator:wikidata": "Q56010"
+                "operator:wikidata": "Q56010",
+                "military": "depot"
             }
         },
         {
@@ -1433,7 +1434,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "WTD 41 - AuÃŸenerprobungsgelÃ¤nde Fraulautern"
+                "military": "technical_test_center",
+                "name": "WTD 41 - Außenerprobungsgelände Fraulautern"
             }
         },
         {
@@ -1840,50 +1842,6 @@
             "tags": {
                 "landuse": "military",
                 "name": "BW-Service"
-            }
-        },
-        {
-            "type": "way",
-            "id": 510422641,
-            "bounds": {
-                "minlat": 49.304662,
-                "minlon": 7.0554989,
-                "maxlat": 49.3047494,
-                "maxlon": 7.0556357
-            },
-            "nodes": [
-                4994356772,
-                4994356773,
-                4994356774,
-                4994356775,
-                4994356772
-            ],
-            "geometry": [
-                {
-                    "lat": 49.3047494,
-                    "lon": 7.0556277
-                },
-                {
-                    "lat": 49.3047389,
-                    "lon": 7.0554989
-                },
-                {
-                    "lat": 49.304662,
-                    "lon": 7.0555231
-                },
-                {
-                    "lat": 49.304676,
-                    "lon": 7.0556357
-                },
-                {
-                    "lat": 49.3047494,
-                    "lon": 7.0556277
-                }
-            ],
-            "tags": {
-                "building": "bunker",
-                "landuse": "military",
-                "military": "bunker"
             }
         }
     ]

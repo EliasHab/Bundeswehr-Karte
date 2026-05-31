@@ -1415,7 +1415,7 @@
                 "landuse": "military",
                 "loc_name": "Marinearsenal",
                 "long_name": "Wehrtechnische Dienststelle für Schiffe und Marinewaffen, Maritime Technologie und Forschung",
-                "military": "naval_base",
+                "military": "technical_test_center",
                 "name": "Wehrtechnische Dienststelle 71 - Liegenschaft Kiel",
                 "short_name": "WTD 71 Liegenschaft Kiel",
                 "wikipedia": "de:Wehrtechnische Dienststelle 71"
@@ -2060,7 +2060,8 @@
                 "landuse": "military",
                 "name": "NEPS-FBG-Tanklager Hohn",
                 "operator": "Fernleitung-Betriebsgesellschaft mbH Betriebsservice Idar-Oberstein",
-                "wikipedia": "de:Central Europe Pipeline System"
+                "wikipedia": "de:Central Europe Pipeline System",
+                "military": "fuel_depot"
             }
         },
         {
@@ -2683,7 +2684,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Marine-Munitionsdepot Laboe"
+                "name": "Marine-Munitionsdepot Laboe",
+                "military": "depot"
             }
         },
         {
@@ -3728,7 +3730,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "WTD71"
+                "name": "WTD71",
+                "military": "technical_test_center"
             }
         },
         {
@@ -4184,7 +4187,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "Schirnauwerft",
-                "ref": "WTD 71"
+                "ref": "WTD 71",
+                "military": "technical_test_center"
             }
         },
         {
@@ -4635,7 +4639,7 @@
                 "addr:postcode": "24306",
                 "addr:street": "Ruhleben",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "school",
                 "name": "Marine Unteroffizier Schule",
                 "short_name": "MUS",
                 "source:addr": "http://www.marine.de/portal/poc/marine?uri=ci:bw.mar.ueberuns.markdo.schulen.mus.kontakt",
@@ -6046,7 +6050,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "ammunition",
+                "military": "depot",
                 "name": "Munitionslager Boostedt"
             }
         },
@@ -8932,7 +8936,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Bundeswehrdienstleistungszentrum Husum"
+                "name": "Bundeswehrdienstleistungszentrum Husum",
+                "military": "office"
             }
         },
         {
@@ -9061,7 +9066,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Bundeswehr-Dienstleistungszentrum Plön"
+                "name": "Bundeswehr-Dienstleistungszentrum Plön",
+                "military": "office"
             }
         },
         {
@@ -9124,7 +9130,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "ammunition",
+                "military": "depot",
                 "name": "Munitionsdepot (auÃŸer Betrieb)"
             }
         },
@@ -11015,49 +11021,6 @@
         },
         {
             "type": "way",
-            "id": 243898101,
-            "bounds": {
-                "minlat": 54.3853414,
-                "minlon": 11.1250758,
-                "maxlat": 54.3856021,
-                "maxlon": 11.1255545
-            },
-            "nodes": [
-                2512567266,
-                2512567268,
-                8911849708,
-                2512567264,
-                2512567266
-            ],
-            "geometry": [
-                {
-                    "lat": 54.3855264,
-                    "lon": 11.1255545
-                },
-                {
-                    "lat": 54.3853414,
-                    "lon": 11.1254383
-                },
-                {
-                    "lat": 54.3854164,
-                    "lon": 11.1250758
-                },
-                {
-                    "lat": 54.3856021,
-                    "lon": 11.1251923
-                },
-                {
-                    "lat": 54.3855264,
-                    "lon": 11.1255545
-                }
-            ],
-            "tags": {
-                "landuse": "military",
-                "name": "Bunker"
-            }
-        },
-        {
-            "type": "way",
             "id": 247809048,
             "bounds": {
                 "minlat": 54.1723626,
@@ -12580,7 +12543,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "fuel_depot",
                 "name": "Tanklager GroÃŸ Rheide"
             }
         },
@@ -13941,7 +13904,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "Materiallager Ladelund",
-                "source": "https://www.bundeswehr.de/de/organisation/streitkraeftebasis/aktuelles/zwei-zusaetzliche-materiallager-fuer-die-bundeswehr-5607780"
+                "source": "https://www.bundeswehr.de/de/organisation/streitkraeftebasis/aktuelles/zwei-zusaetzliche-materiallager-fuer-die-bundeswehr-5607780",
+                "military": "depot"
             }
         },
         {
@@ -16629,7 +16593,8 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "Altes Tanklager Hohn",
-                "operator": "Fernleitungs-Betriebsgesellschaft mbH"
+                "operator": "Fernleitungs-Betriebsgesellschaft mbH",
+                "military": "fuel_depot"
             }
         },
         {
@@ -18572,7 +18537,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "naval_base",
+                "military": "technical_test_center",
                 "name": "Wehrtechnische Dienststelle für Schiffe und Marinewaffen, Maritime Technologie und Forschung (WTD 71)",
                 "ref": "WTD 71",
                 "type": "multipolygon",
@@ -18860,7 +18825,7 @@
             "tags": {
                 "int_name": "Naval Academy",
                 "landuse": "military",
-                "military": "barracks",
+                "military": "school",
                 "name": "Marineschule Mürwik",
                 "short_name": "MSM",
                 "type": "multipolygon",

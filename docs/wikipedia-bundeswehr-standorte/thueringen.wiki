@@ -1,0 +1,219 @@
+Die '''Liste der Bundeswehrstandorte in Thüringen''' zeigt alle aktuellen [[Militärbasis|Standorte]], in denen Einheiten oder Posten der [[Bundeswehr]] im [[Land (Deutschland)|Land]] [[Thüringen]] stationiert sind. Geplante Verlegungen der Einheiten zu anderen Standorten, Umbenennungen und Auflösungen sowie Schließungen von Liegenschaften bzw. Standorten, sind ggf. in Klammern beschrieben. Die Abkürzungen, welche in Klammern hinter der jeweiligen Dienststelle bzw. Teilen von einer solchen aufgeführt sind, kennzeichnen die Zugehörigkeit zur jeweiligen Teilstreitkraft bzw. zum jeweiligen Organisationsbereich und stehen für:
+* Teilstreitkräfte: [[Heer (Bundeswehr)|Heer]] (H), [[Luftwaffe (Bundeswehr)|Luftwaffe]] (L) und [[Deutsche Marine|Marine]] (M).
+* Militärische Organisationsbereiche: [[Streitkräftebasis]] (SKB), [[Cyber- und Informationsraum]] (CIR) und [[Zentraler Sanitätsdienst der Bundeswehr|Zentraler Sanitätsdienst]] (ZSan).
+* Zivile Organisationsbereiche: [[Organisationsbereich Ausrüstung, Informationstechnik und Nutzung|Ausrüstung, Informationstechnik und Nutzung]] (AIN), [[Organisationsbereich Personal|Personal]] (P) sowie [[Organisationsbereich Infrastruktur, Umweltschutz und Dienstleistungen|Infrastruktur, Umweltschutz und Dienstleistungen]] (IUD).
+
+Die Abkürzung ''ZMZ'' steht für die [[Zivil-Militärische Zusammenarbeit]]. Verbindungs-Dienststellen der ZMZ sind teilaktiv. Sie werden durch einen Stabsoffizier geführt, welcher als Vertreter der Bundeswehr im Kreis bzw. im Regierungsbezirk fungiert. Er ist mit dem Truppenausweis als Dienstausweis ausgerüstet.
+
+Die Liste enthält außerdem Standorte, die von der Bundeswehr wegen ihrer geringen [[Dienstposten]]anzahl offiziell nicht (mehr) als „Bundeswehrstandort“ angesehen werden. Sie sind auf der Karte grau markiert und in der Auflistung mit dem Zusatz „weniger als 15 Dienstposten“ versehen.
+
+== Standorte ==
+{{Positionskarte+
+ | Deutschland Thüringen
+ | width=700
+ | float=right
+ | caption=Bundeswehrstandorte in Thüringen
+ | places=
+{{Positionskarte~
+  | Deutschland Thüringen
+  | label=[[Bad&nbsp;Frankenhausen]]
+  | name=Bad Frankenhausen
+  | label_size=70
+  | marksize=6
+  | position=6
+  | long=11/6/45
+  | lat=51/20/15
+  | region=DE-TH
+ }}
+{{Positionskarte~
+  | Deutschland Thüringen
+  | label=[[Bad&nbsp;Salzungen]]
+  | name=Bad Salzungen
+  | label_size=70
+  | marksize=6
+  | position=6
+  | long=10/15/30
+  | lat=50/48/15
+  | region=DE-TH
+ }}
+{{Positionskarte~
+  | Deutschland Thüringen
+  | label=[[Erfurt]]
+  | name=Henne-Kaserne
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=11/5
+  | lat=50/58/15
+  | region=DE-TH
+ }}
+{{Positionskarte~ 
+  | Deutschland Thüringen
+  | name=Löberfeld-Kaserne
+  | label_size=70
+  | marksize=6
+  | position=none
+  | long=11/3
+  | lat=50/57/20
+  | region=DE-TH
+ }}
+{{Positionskarte~
+  | Deutschland Thüringen
+  | label=[[Gera]]
+  | name=Gera
+  | label_size=70
+  | marksize=6
+  | position=6
+  | long=12/5/15
+  | lat=50/55/30
+  | region=DE-TH
+ }}
+{{Positionskarte~
+  | Deutschland Thüringen
+  | label=[[Gleina (Nobitz)|Gleina]]
+  | name=Gleina
+  | label_size=70
+  | marksize=6
+  | position=6
+  | long=12/23/45
+  | lat=50/56
+  | region=DE-TH
+ }}
+{{Positionskarte~
+  | Deutschland Thüringen
+  | label=[[Gotha]]
+  | name=Gotha
+  | label_size=70
+  | marksize=6
+  | position=6
+  | long=10/43/30
+  | lat=50/55/30
+  | region=DE-TH
+ }}
+{{Positionskarte~
+  | Deutschland Thüringen
+  | label=[[Mühlhausen/Thüringen|Mühlhausen]]
+  | name=Mühlhausen 
+  | label_size=70
+  | mark=Black pog.svg
+  | marksize=6
+  | position=6
+  | long=10/28/16
+  | lat=51/12/22
+  | region=DE-TH
+ }}
+{{Positionskarte~
+  | Deutschland Thüringen
+  | label=[[Oberschönau (Steinbach-Hallenberg)|Oberschönau]]
+  | name=Oberschönau
+  | label_size=70
+  | marksize=6
+  | position=6
+  | long=10/41/15
+  | lat=50/42/15
+  | region=DE-TH
+ }}
+{{Positionskarte~
+  | Deutschland Thüringen
+  | label=[[Sondershausen]]
+  | name=Sondershausen
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=10/52/45
+  | lat=51/22
+  | region=DE-TH
+ }}
+{{Positionskarte~
+  | Deutschland Thüringen
+  | label=[[Suhl]]
+  | name=Suhl
+  | label_size=70
+  | mark=Black pog.svg
+  | marksize=6
+  | position=6
+  | long=10/41/12
+  | lat=50/36/33
+  | region=DE-TH
+ }}
+}}
+
+* [[Bad Frankenhausen]]
+** [[Kyffhäuser-Kaserne]]
+*** [[Panzerbataillon 393]] (H)
+*** 1./4./6./[[Versorgungsbataillon 131]] (H)
+*** [[Unteroffizierschule des Heeres]] – Teile Lehrgruppe C (H)
+*** [[Sanitätsversorgungszentrum]] Bad Frankenhausen (ZSan)
+*** weitere Dienststellen
+
+* [[Bad Salzungen]]
+** [[Werratal-Kaserne]]
+*** [[Panzergrenadierbataillon 391]] (H)
+*** 3./[[Panzergrenadierbataillon 909]] (nicht aktiv) (H)
+*** 2./[[Versorgungsbataillon 131]] (H)
+*** [[Sanitätsversorgungszentrum]] Bad Salzungen (ZSan)
+*** weitere Dienststellen
+
+* [[Erfurt]]
+** [[Henne-Kaserne]]
+*** [[Landeskommando Thüringen]]
+*** [[Informationstechnikbataillon 383]] (CIR)
+*** 4./[[Feldjägerregiment 3]] (SKB)
+*** [[Heimatschutzkompanie]] Thüringen
+*** Familienbetreuungszentrum Erfurt ([[TerrFüKdoBw]])
+*** [[Sanitätsunterstützungszentrum]] Erfurt (ZSan)
+*** [[Sanitätsversorgungszentrum]] Erfurt (ZSan)
+*** weitere Dienststellen
+** [[Löberfeld-Kaserne]]
+*** [[Logistikkommando der Bundeswehr]] (SKB)
+*** [[Karrierecenter der Bundeswehr]] Erfurt (P)
+*** [[Luftwaffenmusikkorps Erfurt]] (SKB)
+** [[Bundeswehr-Dienstleistungszentrum]] Erfurt (IUD)
+** [[Truppendienstgericht Süd]] – 5./6. Kammer
+** weitere Dienststellen
+
+* [[Gera]]
+** [[Pionier-Kaserne (Gera)|Pionier-Kaserne]]
+*** [[Panzerpionierbataillon 701]] (ZMZ) (H)
+*** 4./[[Pionierbataillon 905]] (nicht aktiv) (H)
+*** [[Sanitätsversorgungszentrum]] Gera (ZSan)
+*** weitere Dienststellen
+
+* [[Gleina (Nobitz)|Gleina]]
+** Abgesetzter Technischer [[Zug (Militär)|Zug]] 355 – [[RRP 117]] (L)
+
+* [[Gotha]]
+** [[Friedenstein-Kaserne]]
+*** [[Aufklärungsbataillon 13]] (H)
+*** 3./[[Versorgungsbataillon 131]] (H)
+*** [[Sanitätsversorgungszentrum]] Gotha (ZSan)
+*** weitere Dienststellen
+
+* [[Mühlhausen/Thüringen|Mühlhausen]] (weniger als 15 Dienstposten)
+** [[Karriereberater|Karriere- und Beratungsbüro]] Mühlhausen (P)
+
+* [[Oberschönau (Steinbach-Hallenberg)|Oberschönau]]
+** [[Kaserne am Rennsteig]]
+*** [[Sportfördergruppe der Bundeswehr]] Oberhof (TerrFüKdoBw)
+
+* [[Sondershausen]]
+** [[Karl Günther (Schwarzburg-Sondershausen)|Karl-Günther-Kaserne]]
+*** [[Unteroffizierschule des Heeres]] – Lehrgruppe C (H)
+*** [[Logistikzentrum der Bundeswehr]] – Logistische Steuerstelle Sondershausen (SKB)
+*** [[Sanitätsversorgungszentrum]] Sondershausen (ZSan)
+*** weitere Dienststellen
+
+* [[Suhl]] (weniger als 15 Dienstposten)
+** [[Karriereberater|Karriere- und Beratungsbüro]] Suhl (P)
+
+== Weblinks ==
+* [https://www.bundeswehr.de/de/organisation/standorte-bundeswehr Bundeswehrstandorte] auf der Website der [[Bundeswehr]]
+** [https://www.bundeswehr.de/de/aktuelles/meldungen/stationierungsentscheidung-bundeswehr-61180 Stationierungsentscheidung nach Ländern und Schließungszeitpunke von Liegenschaften]
+* [https://www.deutsche-militaerstandorte-nach1945.de/index.cfm Standortdatenbank] des [[Zentrum für Militärgeschichte und Sozialwissenschaften der Bundeswehr|Zentrums für Militärgeschichte und Sozialwissenschaften der Bundeswehr]]
+<!--
+== Einzelnachweise ==
+<references />
+-->
+{{Navigationsleiste Bundeswehrstandorte in Deutschland}}
+
+[[Kategorie:Liste (militärische Einrichtungen)|Bundeswehrstandorte #Thuringen]]

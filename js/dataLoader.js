@@ -70,6 +70,11 @@ function extractSubtype(tags, category) {
 
 function normalizeMilitarySubtype(value, tags) {
   const subtype = String(value).trim().toLowerCase();
+  if (subtype.indexOf("außenlandeplatz") !== -1 || subtype.indexOf("aussenlandeplatz") !== -1 || subtype.indexOf("landeplatz") !== -1) return "airfield";
+  const text = militaryTagText(tags);
+  if (/(fliegerhorst|flugplatz|airfield|außenlandeplatz|aussenlandeplatz|landeplatz)/.test(text)) return "airfield";
+  const inferred = inferSpecificMilitarySubtype(tags);
+  if (inferred) return inferred;
   if (subtype === "yes") return inferMilitarySubtype(tags) || "military_area";
   if (subtype === "shooting_range") return "range";
   if (subtype === "ammunition" || subtype === "amunition" || subtype === "ammunition;bunker") return "depot";
@@ -77,12 +82,41 @@ function normalizeMilitarySubtype(value, tags) {
   if (subtype === "radar") return "radar_facility";
   if (subtype === "communications" || subtype === "airfield radio") return "communications_facility";
   if (subtype === "storage") return "depot";
-  if (subtype.indexOf("au\u00dfenlandeplatz") !== -1 || subtype.indexOf("aussenlandeplatz") !== -1 || subtype.indexOf("landeplatz") !== -1) return "airfield";
   return subtype;
 }
 
+function inferSpecificMilitarySubtype(tags) {
+  const text = militaryTagText(tags);
+  if (/(wehrtechnische dienststelle|\bwtd\s*\d+\b)/.test(text)) return "technical_test_center";
+  if (/(bundeswehr[- ]dienstleistungszentrum|\bbwdlz\b|dienstleistungszentrum)/.test(text)) return "office";
+  if (/(krankenhaus|hospital|sanit[aä]tszentrum|sanitaetszentrum)/.test(text)) return "hospital";
+  if (/(treibstoff|tanklager|fuel|betriebsstoffdepot|betriebststoffdepot|depot.{0,80}betriebsstoff|betriebsstoff.{0,80}depot)/.test(text)) return "fuel_depot";
+  if (/(bundeswehrschule|fachschule|marineschule|unteroffiziersschule|sportschule|panzertruppenschule|artillerieschule|schule|akademie|universit[aä]t|universitaet|ausbildungszentrum|ausbildungseinrichtung)/.test(text)) return "school";
+  if (/(munitionsdepot|munitionslager|materialdepot|materiallager|bundeswehrdepot|muna|depot)/.test(text)) return "depot";
+  return null;
+}
+
 function inferMilitarySubtype(tags) {
-  const text = [
+  const text = militaryTagText(tags);
+
+  if (!text && tags.landuse === "military") return "military_area";
+  if (/(fliegerhorst|flugplatz|airfield|außenlandeplatz|aussenlandeplatz|landeplatz)/.test(text)) return "airfield";
+  const specific = inferSpecificMilitarySubtype(tags);
+  if (specific) return specific;
+  if (/(radar|funk|fernmeld|sendestelle|technischer zug)/.test(text)) return "communications_facility";
+  if (/(wehrwissenschaft|wiweb|institut|pruefstelle|prüfstelle|baainbw)/.test(text)) return "research_facility";
+  if (/(schieß|schiess|shooting|range)/.test(text)) return "range";
+  if (/(übungsplatz|uebungsplatz|truppenübungsplatz|standortübungsplatz|training)/.test(text)) return "training_area";
+  if (/(kaserne|barracks)/.test(text)) return "barracks";
+  if (/(fliegerhorst|flugplatz|airfield|außenlandeplatz|aussenlandeplatz)/.test(text)) return "airfield";
+  if (/(marinestützpunkt|marine|naval)/.test(text)) return "naval_base";
+  if (/bunker/.test(text)) return "bunker";
+  if (tags.landuse === "military") return "military_area";
+  return null;
+}
+
+function militaryTagText(tags) {
+  return [
     tags.name,
     tags["name:de"],
     tags.official_name,
@@ -91,22 +125,10 @@ function inferMilitarySubtype(tags) {
     tags["description:de"],
     tags.designation,
     tags.note,
-    tags.operator
+    tags.operator,
+    tags.amenity,
+    tags.healthcare
   ].filter(Boolean).join(" ").toLowerCase();
-
-  if (!text && tags.landuse === "military") return "military_area";
-  if (/(treibstoff|betriebsstoff|tanklager|fuel)/.test(text)) return "fuel_depot";
-  if (/(munitionsdepot|munitionslager|muna|materiallager|depot|lager)/.test(text)) return "depot";
-  if (/(radar|funk|fernmeld|sendestelle|technischer zug)/.test(text)) return "communications_facility";
-  if (/(wehrwissenschaft|wiweb|institut|pruefstelle|prüfstelle|baainbw)/.test(text)) return "research_facility";
-  if (/(schie\u00df|schiess|shooting|range)/.test(text)) return "range";
-  if (/(\u00fcbungsplatz|uebungsplatz|truppen\u00fcbungsplatz|standort\u00fcbungsplatz|training)/.test(text)) return "training_area";
-  if (/(kaserne|barracks)/.test(text)) return "barracks";
-  if (/(fliegerhorst|flugplatz|airfield|au\u00dfenlandeplatz|aussenlandeplatz)/.test(text)) return "airfield";
-  if (/(marinest\u00fctzpunkt|marine|naval)/.test(text)) return "naval_base";
-  if (/bunker/.test(text)) return "bunker";
-  if (tags.landuse === "military") return "military_area";
-  return null;
 }
 
 // ---------------------------------------------------------------------------

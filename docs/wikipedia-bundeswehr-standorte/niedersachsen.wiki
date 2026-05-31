@@ -1,0 +1,2053 @@
+Die '''Liste der Bundeswehrstandorte in Niedersachsen''' zeigt alle derzeit aktuellen Standorte, in denen Einheiten oder Posten der Bundeswehr im Bundesland [[Niedersachsen]] stationiert sind. Verlegungen der Einheiten zu anderen Standorten, Umbenennung und Auflösungen sowie Schließungen von Liegenschaften bzw. Standorten,<ref name="SchließungenKonzept2011">{{Internetquelle |url=http://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ |titel=Stationierungsplanung nach Bundesländern |titelerg=Letzte Änderung der Tabellen: 17. April 2013 |werk=Stationierungskonzept 2011 |hrsg=Bundesministerium der Verteidigung |datum=2013-04-29 |kommentar=Schließungen |abruf=2013-10-26}}</ref> sind in Klammern beschrieben. Die Abkürzungen, welche in Klammern hinter der jeweiligen Dienststelle bzw. Teilen von einer solchen aufgeführt sind, kennzeichnen die Zugehörigkeit zur jeweiligen Teilstreitkraft bzw. zum jeweiligen Organisationsbereich und stehen für:
+
+1. Teilstreitkräfte und Zentrale Organisationsbereiche:
+[[Heer (Bundeswehr)|Heer]] (H),
+[[Luftwaffe (Bundeswehr)|Luftwaffe]] (L),
+[[Deutsche Marine|Marine]] (M),
+[[Streitkräftebasis]] (SKB),
+[[Cyber- und Informationsraum]] (CIR),
+[[Zentraler Sanitätsdienst der Bundeswehr|Zentraler Sanitätsdienst]] (ZSan).
+
+2. [[Organisationsbereich Ausrüstung, Informationstechnik und Nutzung]] (AIN).
+
+3. [[Organisationsbereich Personal]] (P).
+
+4. [[Organisationsbereich Infrastruktur, Umweltschutz und Dienstleistungen]] (IUD).
+
+Die Abkürzung ''ZMZ'' steht für die [[Zivil-Militärische Zusammenarbeit]]. Verbindungs-Dienststellen der ZMZ sind teilaktiv. Sie werden durch einen Stabsoffizier geführt, welcher als Vertreter der Bundeswehr im Kreis bzw. im Regierungsbezirk fungiert. Er ist mit dem Truppenausweis als Dienstausweis ausgerüstet.
+
+Die Liste enthält außerdem Standorte, die von der Bundeswehr wegen ihrer geringen Dienstpostenanzahl offiziell nicht mehr als „Bundeswehrstandort“ bezeichnet werden. Jedoch sind dort weiterhin Bundeswehrangehörige stationiert. Die Standorte verbleiben lediglich zu Informationszwecken in der Liste. Sie sind in der Auflistung mit dem Zusatz „weniger als 15 Dienstposten“ versehen.
+
+== Standorte ==
+{{Positionskarte+
+ | Deutschland Niedersachsen
+ | width=700
+ | float=right
+ | caption=Bundeswehrstandorte in Niedersachsen
+ | places=
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Göttingen]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=9/56
+  | lat=51/32
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Aurich]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=7/29
+  | lat=53/28
+  | region=DE-NI
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Borkum]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=6/40
+  | lat=53/35
+  | region=DE-NI
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Braunschweig]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=10/31
+  | lat=52/16
+  | region=DE-NI
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Bremervörde]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=9/8
+  | lat=53/29
+  | region=DE-NI
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Bückeburg]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=9/3/27
+  | lat=52/15/37
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=15
+  | position=5
+  | long=9/5/9
+  | lat=52/17/3
+  | region=DE-NI
+  |mark=Legenda lotnisko.svg
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Heeresflugplatz Celle|Celle]]
+  | label_size=70
+  | marksize=15
+  | position=bottom
+  | long=10/1/20
+  | lat=52/35/28
+  | region=DE-NI
+  |mark=Legenda lotnisko.svg
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Delmenhorst]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/38/
+  | lat=53/3/
+  | region=DE-NI
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fliegerhorst Diepholz|Diepholz]]
+  | label_size=70
+  | marksize=15
+  | position=3
+  | long=8/20/44
+  | lat=52/35/13
+  | region=DE-NI
+  |mark=Legenda lotnisko.svg
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Emden]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=7/12
+  | lat=53/22
+  | region=DE-NI
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fliegerhorst Faßberg|Faßberg]]
+  | label_size=70
+  | marksize=15
+  | position=3
+  | long=10/11/2
+  | lat=52/55/10
+  | region=DE-NI
+  |mark=Legenda lotnisko.svg
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Giesen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/54
+  | lat=52/12
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label= {{0}}
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=9/44/11/
+  | lat=52/25/24
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/46/15
+  | lat=52/22/10
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=9.787263
+  | lat=52.418900
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label= {{0}}
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=9.737841
+  | lat=52.415519
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Hannover]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=9.781180
+  | lat=52.418950
+| region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Holzminden]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/27
+  | lat=51/50
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Langen (Geestland)|Langen]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=8/35/41
+  | lat=53/36/15
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Leer (Ostfriesland)|Leer]]
+  | label_size=70
+  | marksize=6
+  | position=2
+  | long=7/27
+  | lat=53/14
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Truppenübungsplatz Bergen|Lohheide]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/49
+  | lat=52/48
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Lorup]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/39
+  | lat=52/56
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Lüneburg]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/25
+  | lat=53/16
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fliegerhorst Meppen|Meppen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/19/35
+  | lat=52/43/23
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Munster]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=10.075926
+  | lat=52.985979
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/6/38.3
+  | lat=52/59/0.6
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/3/48.4
+  | lat=52/58/52.8
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/4/27.7
+  | lat=52/59/8.8
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10.077022
+  | lat=52.985669
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/7/7
+  | lat=53/2/8
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10.140037
+  | lat=53.002002
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Neuharlingersiel]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/42
+  | lat=53/42
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Neustadt am Rübenberge]]
+  | label_size=70
+  | marksize=6
+  | position=2
+  | long=9/27
+  | lat=52/30
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Nienburg/Weser|Nienburg]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/13
+  | lat=52/38
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Luft-/Bodenschießplatz Nordhorn|Nordhorn]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/12/29
+  | lat=52/26/9
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fliegerhorst Nordholz|Wurster Nordseeküste]]
+  | label_size=70
+  | marksize=15
+  | position=3
+  | long=8/39/32
+  | lat=53/46/2
+  | region=DE-NI
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Oldenburg (Oldb)|Oldenburg]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/13
+  | lat=53/9
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Osterheide]]
+  | label_size=70
+  | marksize=6
+  | position=8
+  | long=9/44
+  | lat=52/51
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Osterholz-Scharmbeck]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=8/48
+  | lat=53/14
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Quakenbrück]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/57
+  | lat=52/41
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Rotenburg (Wümme)|Rotenburg]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=9/24
+  | lat=53/6
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Saterland]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/42
+  | lat=53/5
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fliegerhorst Jever|Schortens]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/53/19
+  | lat=53/32/1
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Seedorf (bei Zeven)|Seedorf]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=9/14
+  | lat=53/21
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Stade]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/28
+  | lat=53/36
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Unterlüß]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/17/29
+  | lat=52/51/1
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Varel]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/8
+  | lat=53/24
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Visselhövede]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=9/35
+  | lat=52/59
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Walsrode]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=9/35
+  | lat=52/52
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Weener]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/21
+  | lat=53/10
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Westerstede]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/55
+  | lat=53/15
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/9/18
+  | lat=53/32/3
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/2/54
+  | lat=53/35/40
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/4/47
+  | lat=53/31/32
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/6/18
+  | lat=53/30/20
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/7/9
+  | lat=53/30/47
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label= [[Wilhelmshaven]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=8.130730
+  | lat=53.521149
+  | region=DE-NI
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fliegerhorst Wittmundhafen|Wittmund]]
+  | label_size=70
+  | marksize=15
+  | position=9
+  | long=7/40/2
+  | lat=53/32/52
+  | region=DE-NI
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fliegerhorst Wunstorf|Wunstorf]]
+  | label_size=70
+  | marksize=15
+  | position=bottom
+  | long=9/25/38
+  | lat=52/27/26
+  | region=DE-NI
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Zetel]]
+  | label_size=70
+  | marksize=6
+  | position=8
+  | long=7/58
+  | lat=53/25
+  | region=DE-NI
+ }}
+ }}
+
+* [[Aurich]]
+** Abgesetzter Technischer Zug 244 (L)
+** Munitionslager Aurich (SKB)
+
+* [[Borkum]] (weniger als 15 Dienstposten)
+** Teile Technische Staffel Marinefliegergeschwader 5 (M)
+
+* [[Braunschweig]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Bremervörde]]
+** Elbe-Weser-Kaserne
+*** [[Materialwirtschaftszentrum Einsatz der Bundeswehr]] (SKB)
+*** weitere Dienststellen
+
+* [[Bückeburg]]
+** [[Jägerkaserne (Bückeburg)|Jägerkaserne]]
+*** [[Kommando Hubschrauber]] (H)
+*** Sanitätsversorgungszentrum Bückeburg (ZSan)
+*** weitere Dienststellen
+** [[Emil Schäfer|Schäfer]]-Kaserne ([[Heeresflugplatz Bückeburg]])
+*** [[Internationales Hubschrauberausbildungszentrum]] (H)
+*** [[Bundeswehrfeuerwehr]] Bückeburg (IUD)
+*** weitere Dienststellen
+
+* [[Celle]]
+** [[Heeresflugplatz Celle]] ([[Max Immelmann|Immelmann]]-Kaserne)
+*** Ausbildungs- und Übungszentrum Luftbeweglichkeit (AMTEC) (H)
+*** Unteroffizierschule des Heeres Lehrgruppe D (H)
+*** Sanitätsversorgungszentrum Celle-Wietzenbruch (ZSan)
+*** Bundeswehrfeuerwehr Flugplatz (IUD)
+*** weitere Dienststellen
+
+* [[Delmenhorst]]
+** [[Barbara-Kaserne (Delmenhorst)|Delmetal-Kaserne]]
+*** Logistikbataillon 161 (SKB)
+*** Logistikbataillon 163 (RSOM) (SKB) (ab 2022)
+*** Kraftfahrausbildungszentrum Delmenhorst (SKB)
+*** Logistikzentrum der Bundeswehr [[Logistikzentrum der Bundeswehr|(LogZBw)]] Logistische Steuerstelle 1 (SKB)
+*** Familienbetreuungszentrum Delmenhorst ([[TerrFüKdoBw]])
+*** Sanitätsversorgungszentrum Delmenhorst (ZSan)
+*** weitere Dienststellen
+
+* [[Diepholz]]
+** [[Fliegerhorst Diepholz]]
+*** [[Waffensystemunterstützungszentrum 2]] (L)
+*** Stab II./[[Objektschutzregiment der Luftwaffe]] (L)
+*** 6./Objektschutzregiment der Luftwaffe (L)
+*** Abgesetzte Instandhaltungsstaffel [[Hubschraubergeschwader 64]] (L)
+*** Luftwaffenunterstützungsstaffel Diepholz (L)
+*** Materiallager (SKB)
+*** Sanitätsversorgungszentrum Diepholz (ZSan)
+*** Bundeswehrfeuerwehr Flugplatz (IUD)
+*** weitere Dienststellen
+
+* [[Emden]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Emden (AIN)
+
+* [[Faßberg]]
+** Fliegerhorst / [[Heeresflugplatz Faßberg]]
+*** [[Transporthubschrauberregiment 10]] (H)
+*** [[Technisches Ausbildungszentrum der Luftwaffe]] (L)
+*** [[Fachschule der Luftwaffe]] (L)
+*** Deutsch-Französische Ausbildungseinrichtung TIGER (H)
+*** Sanitätsversorgungszentrum Faßberg (ZSan)
+*** Bundeswehrfeuerwehr Flugplatz (IUD)
+*** weitere Dienststellen
+
+* [[Giesen]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Göttingen]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Hannover]]
+** [[Hauptfeldwebel-Lagenstein-Kaserne]]
+*** [[Schule für Feldjäger und Stabsdienst der Bundeswehr]] (SKB)
+*** Sanitätsversorgungszentrum Hannover (ZSan)
+** [[Kurt-Schumacher-Kaserne]]
+*** [[Landeskommando Niedersachsen]] (SKB)
+*** Familienbetreuungszentrum Hannover (TerrFüKdoBw)
+*** Kompetenzzentrum Baumanagement (IUD)
+** [[Scharnhorst-Kaserne (Hannover)|Scharnhorst-Kaserne]]
+*** [[Kommando Feldjäger der Bundeswehr]] (SKB)
+*** 3./[[Feldjägerregiment 2]] (SKB)
+*** [[Heeresmusikkorps Hannover]] (SKB)
+*** [[Militärischer Abschirmdienst|MAD]]-Stelle 2
+*** [[Bundeswehrfachschule]] Hannover (P)
+*** weitere Dienststellen
+** Liegenschaft Alter Flughafen 2
+*** Bundeswehr-Dienstleistungszentrum Hannover (IUD)
+** Liegenschaft Ada-Lessing-Straße 119
+*** Karrierecenter der Bundeswehr (P)
+*** [[Bundesamt für das Personalmanagement der Bundeswehr]] – Servicezentrum Nord (P)
+
+* [[Holzminden]]
+** [[Pionierkaserne am Solling]] – ehemals [[Gerhard Medem|Medem]]-Kaserne
+*** Panzerpionierbataillon 1 (ZMZ) (H)
+*** weitere Dienststellen
+* [[Langen (Geestland)]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Bremen (AIN)
+
+* [[Leer (Ostfriesland)]]
+** Evenburg-Kaserne
+*** [[Kommando Schnelle Einsatzkräfte Sanitätsdienst]] (ZMZ) (ZSan)
+*** Sanitätsversorgungszentrum Leer (ZSan)
+*** Bundeswehr-Dienstleistungszentrum Leer (IUD)
+*** weitere Dienststellen
+
+* [[Lohheide]]
+** Lager Hohne
+*** Panzerbataillon 414 (H)
+*** [[Truppenübungsplatz Bergen|Truppenübungsplatzkommandantur Bergen]] (SKB)
+*** Bundeswehrfeuerwehr Truppenübungsplatz (IUD)
+*** Bundeswehr-Dienstleistungszentrum Bergen (IUD)
+*** weitere Dienststellen
+** Lager Hörsten
+*** Truppenunterkunft ohne feste Belegung
+
+* [[Lorup]]
+** Munitionslager Lorup (SKB), reaktiviert: April 2021<ref>{{Internetquelle|autor=Bundeswehr/Streitkräftebasis|url=https://www.bundeswehr.de/de/organisation/streitkraeftebasis/aktuelles/munitionslager-lorup-festakt-zur-reaktivierung-5200968|titel=Munitionslager Lorup: Festakt zur Reaktivierung|datum=2021-07-14|abruf=2023-04-22}}</ref>
+
+* [[Lüneburg]]
+** [[Theodor-Körner-Kaserne (Lüneburg)|Theodor-Körner-Kaserne]]
+*** Aufklärungslehrbataillon 3 „Lüneburg“ (H)
+*** Kraftfahrausbildungszentrum Lüneburg (SKB)
+*** Familienbetreuungszentrum Lüneburg (TerrFüKdoBw)
+*** Sanitätsversorgungszentrum Lüneburg (ZSan)
+*** weitere Dienststellen
+
+* [[Meppen]]
+** [[Fliegerhorst Meppen]]
+*** [[Wehrtechnische Dienststelle 91|Wehrtechnische Dienststelle für Waffen und Munition]] (WTD 91) (AIN)
+*** Bundeswehrfeuerwehr Wehrtechnische Dienststelle (IUD)
+*** weitere Dienststellen
+
+* [[Munster]]
+** [[Örtzetal-Kaserne]]
+*** 2./Versorgungsbataillon 141 (H)
+*** Kraftfahrausbildungszentrum Simulator Munster (SKB)
+*** Sanitätsstaffel Einsatz Munster (ZSan)
+*** Sanitätsunterstützungszentrum Munster (ZSan)
+*** weitere Dienststellen
+** [[Freiherr-von-Boeselager-Kaserne]]
+*** Panzerlehrbataillon 93 (H)
+*** weitere Dienststellen
+** [[Unteroffizier-Friederike-Krüger-Kaserne]]
+*** [[Panzergrenadierlehrbataillon 92]] (H)
+*** Ausbildungs- und Unterstützungskompanie 92 (H)
+*** [[Artillerielehrbataillon 325]] (H)
+*** 2./[[Feldjägerregiment 2]] (SKB)
+*** weitere Dienststellen
+** Kaserne Panzertruppenschule
+*** [[Panzertruppenschule]] (H)
+*** Stab [[Panzerlehrbrigade 9]] (H)
+*** Stabs-/Fernmeldekompanie Panzerlehrbrigade 9 (H)
+**** [[Heeresaufklärungsschule]] (H)
+**** [[Schule gepanzerte Kampftruppen]] (H)
+**** Schießübungszentrum Panzertruppen (H)
+**** Gefechtsübungssimulationssystem SIRA Bataillon Munster (H)
+*** Sanitätsversorgungszentrum Munster (ZSan)
+** [[Peter-Bamm-Kaserne]]
+*** Fachsanitätszentrum Munster (ZSan)
+** Lager Trauen
+*** Truppenunterkunft ohne feste Belegung
+** Liegenschaft Emminger Weg 59–61
+*** [[Truppenübungsplatz Munster]] (SKB)
+*** Bundeswehr-Dienstleistungszentrum Munster (IUD)
+*** Bundeswehrfeuerwehr Truppenübungsplatz (IUD)
+** Liegenschaft Humboldtstraße
+*** [[Wehrwissenschaftliches Institut für Schutztechnologien – ABC-Schutz]] (AIN)
+*** [[Zentrales Institut des Sanitätsdienstes der Bundeswehr]] München, Außenstelle Munster (ZSan)
+
+* [[Neuharlingersiel]] (weniger als 15 Dienstposten)
+** Marinefunksendestelle (M)
+
+* [[Neustadt am Rübenberge]]
+** Wilhelmstein-Kaserne
+*** Panzergrenadierbataillon 33 (H)
+*** 1./Versorgungsbataillon 141 (H)
+*** 4./Versorgungsbataillon 141 (H)
+*** Sanitätsversorgungszentrum Neustadt (ZSan)
+*** weitere Dienststellen
+
+* [[Nienburg/Weser]]
+** [[Clausewitz-Kaserne (Nienburg/Weser)|Clausewitz-Kaserne]]
+*** Bataillon [[Elektronische Kampfführung 912]] (CIR)
+*** [[Kommando Zivil-Militärische Zusammenarbeit]] (UstgKdoBw)
+*** Sanitätsversorgungszentrum Nienburg (ZSan)
+*** weitere Dienststellen
+
+* [[Nordhorn]]
+** [[Luft-/Bodenschießplatz Nordhorn|Schießplatzkommando Nordhorn]] (SKB)
+
+* [[Oldenburg (Oldenburg)]]
+** [[Henning von Tresckow|Henning-von-Tresckow]]-Kaserne
+*** Stab [[1. Panzerdivision (Bundeswehr)|1. Panzerdivision]] (H)
+*** Stabs-/Fernmeldekompanie 1. Panzerdivision (H)
+*** Unterstützungsbataillon Einsatz 1 (na) (H)
+*** Kraftfahrausbildungszentrum Oldenburg (SKB)
+*** Sanitätsversorgungszentrum Oldenburg (ZSan)
+*** weitere Dienststellen
+** Liegenschaft Bremer Straße 69 – ehem. Dragoner-Kaserne
+*** Bundeswehr-Dienstleistungszentrum Oldenburg (IUD)
+*** [[Verpflegungsamt der Bundeswehr]] (IUD)
+
+* [[Osterheide]]
+** Lager Ostenholz
+*** Teile Bundeswehr-Dienstleistungszentrum Bergen (IUD)
+** Lager Oerbke
+*** Truppenunterkunft ohne feste Belegung
+
+* [[Osterholz-Scharmbeck]]
+** [[Lucius D. Clay|Lucius-D.-Clay]]-Kaserne
+*** [[Logistikschule der Bundeswehr]] (SKB)
+*** Sanitätsversorgungszentrum Osterholz-Scharmbeck (ZSan)
+*** weitere Dienststellen
+
+* [[Quakenbrück]]
+** Artland-Kaserne
+*** Versorgungs- und Instandsetzungszentrum Sanitätsmaterial (ZMZ) (ZSan)
+*** weitere Dienststellen
+
+* [[Rotenburg (Wümme)]]
+** [[Von-Düring-Kaserne]]
+*** Jägerbataillon 91 (H)
+*** Ausbildungs- und Unterstützungskompanie 91 (H)
+*** 3./Versorgungsbataillon 141 (H)
+*** Sanitätsversorgungszentrum Rotenburg (ZSan)
+*** Bundeswehr-Dienstleistungszentrum Rotenburg (Wümme) (IUD)
+*** weitere Dienststellen
+
+* [[Saterland]]
+** Marinefunksendestelle (M)
+** weitere Dienststellen
+
+* [[Schortens]]
+** [[Fliegerhorst Jever]]
+*** [[Objektschutzregiment der Luftwaffe|Objektschutz- und Einsatzunterstützungsregiment]] (L)
+*** Führungsunterstützungssektor 1 (L) (aus Fürstenfeldbruck, Zeitpunkt unklar)
+*** Sanitätsversorgungszentrum Schortens (ZSan)
+*** weitere Dienststellen
+
+* [[Seedorf (bei Zeven)]]
+** Fallschirmjäger-Kaserne
+*** [[Fallschirmjägerregiment 31]] (H)
+*** Ausbildungs- und Unterstützungskompanie 31  (H)
+*** Luftlandeaufklärungskompanie 310 (H)
+*** Luftlandepionierkompanie 270 (H)
+*** Sanitätsversorgungszentrum Seedorf (ZSan)
+*** weitere Dienststellen
+
+* [[Stade]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Unterlüß]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Unterlüss (AIN)
+
+* [[Varel]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Visselhövede]]
+** Abgesetzter Technischer Zug 243 (L)
+
+* [[Walsrode]]
+** Munitionslager Walsrode (SKB)
+
+* [[Weener]]
+** Materiallager (SKB)
+** weitere Dienststellen
+
+* [[Westerstede]]
+** [[Bundeswehrkrankenhaus Westerstede]] (ZSan)
+** weitere Dienststellen
+
+* [[Wilhelmshaven]]
+** [[Marinestützpunkt Heppenser Groden]]
+*** [[Marinestützpunktkommando Wilhelmshaven]] (M)
+*** [[Marineunterstützungskommando (2012)|Marineunterstützungskommando]] (M)
+*** [[Einsatzflottille 2]] (M)
+*** [[Zerstörerflottille#2. Fregattengeschwader|2. Fregattengeschwader]] (M)
+*** [[Zerstörerflottille#4. Fregattengeschwader|4. Fregattengeschwader]] (M)
+*** [[Zerstörerflottille#Versorgungs- und Trossgeschwader|Trossgeschwader]] (M)
+*** Einsatzgruppenversorger Frankfurt (M)
+*** [[Kommando Marineführungssysteme|Marineführungssysteme]] (M)
+*** 4./[[Feldjägerregiment 2]] (SKB)
+*** Materialdepot (SKB)
+*** Teile [[Logistikzentrum der Bundeswehr]] (SKB)
+*** [[Militärischer Abschirmdienst|MAD]]-Stelle 8
+*** Familienbetreuungszentrum Wilhelmshaven (TerrFüKdoBw)
+*** Bundeswehrapotheke (ZSan)
+*** Sanitätsunterstützungszentrum Wilhelmshaven (ZSan)
+*** Bundeswehrfeuerwehr Marinestützpunkt (IUD)
+*** Karrierecenter der Bundeswehr (P)
+** [[Marinearsenal (Deutschland)|Marinearsenal]]
+*** Arsenalbetrieb Wilhelmshaven (AIN)
+*** Teile [[Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr]] (AIN)
+*** weitere Dienststellen
+** Admiral-Armin-Zimmermann-Kaserne ([[Sengwarden]])
+*** Sanitätsstaffel Einsatz Wilhelmshaven (ZSan)
+*** weitere Dienststellen
+** [[Ebkeriege-Kaserne]] (Liegenschaft wird vrsl. 2031 aufgegeben)
+*** Marinemusikkorps Wilhelmshaven - Indienststellung 1. Oktober 2019
+**** weitere Dienststellen
+** [[Marineanlage Bordum]]
+*** [[Logistikzentrum der Bundeswehr]] (SKB)
+** Liegenschaft Rheinstraße 53
+*** Bundeswehr-Dienstleistungszentrum Wilhelmshaven (IUD)
+** [[Wiesbadenbrücke]]
+*** Teile Marinearsenal (AIN)
+
+* [[Wittmund]]
+** [[Fliegerhorst Wittmundhafen]]
+*** [[Taktisches Luftwaffengeschwader 71 „Richthofen“]] (L)
+*** Sanitätsversorgungszentrum Wittmund (ZSan)
+*** Bundeswehrfeuerwehr Flugplatz (IUD)
+*** weitere Dienststellen
+
+* [[Wunstorf]]
+** [[Fliegerhorst Wunstorf]]
+*** [[Lufttransportgeschwader 62]] (L)
+**** Fliegende Gruppe Lufttransportgeschwader 62 (L)
+**** Technische Gruppe Lufttransportgeschwader 62 (L)
+*** Systemzentrum 23 (L)
+*** Sanitätsversorgungszentrum Wunstorf (ZSan)
+*** Bundeswehrfeuerwehr Flugplatz (IUD)
+*** Bundeswehr-Dienstleistungszentrum Wunstorf (IUD)
+*** weitere Dienststellen
+
+* [[Wurster Nordseeküste]]
+** [[Fliegerhorst Nordholz]]
+*** [[Marinefliegerkommando]] (M)
+*** [[Marinefliegergeschwader 3 „Graf Zeppelin“]] (M)
+*** [[Marinefliegergeschwader 5]] (M)
+*** Sanitätsversorgungszentrum Nordholz (ZSan)
+*** Bundeswehrfeuerwehr Flugplatz (IUD)
+*** weitere Dienststellen
+
+* [[Zetel]]
+** Munitionsdepot (SKB)
+** Bundeswehrfeuerwehr Munitionsdepot (IUD)
+** weitere Dienststellen
+
+<!-- == geschlossene Standorte ==
+{{Positionskarte+
+ | Deutschland Niedersachsen
+ | width=700
+ | float=right
+ | caption=Bundeswehrstandorte in Niedersachsen
+ | places=
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Achim]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=9/4/0
+  | lat=53/0/28
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Aurich]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=7/29/30
+  | lat=53/28/47
+  | region=DE-BB
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Borkum]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=6/44/58
+  | lat=53/34/1
+  | region=DE-BB
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Braunschweig]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=10/34/24
+  | lat=52/14/55
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=10/32/48
+  | lat=52/18/32
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=10/32/27
+  | lat=52/14/7
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=10/34/0
+  | lat=52/14/48
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=10/33/42
+  | lat=52/18/49
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Brake]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=8/29/1
+  | lat=53/20/32
+  | region=DE-BB
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Bad Zwischenahn]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=7/59/57
+  | lat=53/12/0
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Barnstorf]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=8/31/47
+  | lat=52/42/57
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Bohmte]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=8/19/1
+  | lat=52/22 /9
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Bremervörde]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=9/8
+  | lat=53/29
+  | region=DE-BB
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Buxtehude]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=9/41/2
+  | lat=53/27/40
+  | region=DE-BB
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Celle]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/4/52
+  | lat=52/36/55
+  | region=DE-BB
+   }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/5/46
+  | lat=52/40/52
+  | region=DE-BB
+   }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Clausthal-Zellerfeld]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=10/21/27
+  | lat=51/48/22
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Cuxhaven]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/41/51
+  | lat=53/52/25
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/39/16
+  | lat=53/48/53/
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Dannenberg (Elbe)|Dannenberg]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=11/3/30
+  | lat=53/3/42
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Dedelstorf]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=10/30/50
+  | lat=52/42/55
+  | region=DE-BB
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Delmenhorst]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/35/43
+  | lat=53/2/20
+  | region=DE-BB
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Dörverden]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=9/12/50
+  | lat=52/49/23
+  | region=DE-BB
+  }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Ehra-Lessien]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=10/46
+  | lat=52/34
+  | region=DE-BB
+  }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Elsfleth]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=8/28/1
+  | lat=53/15/18
+  | region=DE-BB
+  }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Emden]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=7/12/37
+  | lat=53/22/59
+  | region=DE-BB
+ }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Esterwegen]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=7/38/22
+  | lat=53/0/29
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fürstenau]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=7/39/49
+  | lat=52/32/7
+  | region=DE-BB
+   }}
+ {{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Ahrbergen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/52/46
+  | lat=52/13/14
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fliegerhorst Goslar|Goslar]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/26/3
+  | lat=51/55/54
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Göttingen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/58/10
+  | lat=51/31/14
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Flugplatz Ahlhorn|Großenkneten]]
+  | label_size=70
+  | marksize=15
+  | position=bottom
+  | long=8/12/53
+  | lat=52/52/54
+  | region=DE-BB
+  |mark=Legenda lotnisko.svg
+ }}
+
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Hambühren]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=9/59/
+  | lat=52/38
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Hannover]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9.791198
+  | lat=52.414653
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=9/46/35
+  | lat=52/25/24
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Hann. Münden]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/38/23
+  | lat=51/24/21
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Hildesheim]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/56/21
+  | lat=52/10/4
+| region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/56/17
+  | lat=52/10/4
+| region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/56/21
+  | lat=52/9/17| region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/58/4
+  | lat=52/9/20
+| region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Hodenhagen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/35
+  | lat=52/46
+| region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Hohenkirchen (Wangerland)|Hohenkirchen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/54/55
+  | lat=53/39/45
+| region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Jever]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7.885973
+  | lat=53.548952
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Lingen (Ems)|Lingen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7.301183
+  | lat=52.518083
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Lohne]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/14
+  | lat=52/40
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Lorup]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/39
+  | lat=52/56
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Lüneburg]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/24/6.7
+  | lat=53/13/48.5
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/26/7
+  | lat=53/15/9.3
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Meppen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/19/35
+  | lat=52/43/23
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Munster]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=10.075926
+  | lat=52.985979
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/6/38.3
+  | lat=52/59/0.6
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/3/48.4
+  | lat=52/58/52.8
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/4/27.7
+  | lat=52/59/8.8
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10.077022
+  | lat=52.985669
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/7/7
+  | lat=53/2/8
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10.140037
+  | lat=53.002002
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Neuharlingersiel]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/42
+  | lat=53/42
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Neustadt am Rübenberge]]
+  | label_size=70
+  | marksize=6
+  | position=2
+  | long=9/27
+  | lat=52/30
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Nienburg/Weser|Nienburg]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/13
+  | lat=52/38
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Luft-/Bodenschießplatz Nordhorn|Nordhorn]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/12/29
+  | lat=52/26/9
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fliegerhorst Nordholz|Nordholz]]
+  | label_size=70
+  | marksize=15
+  | position=bottom
+  | long=8/39/32
+  | lat=53/46/2
+  | region=DE-BB
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Oldenburg (Oldb)|Oldenburg]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/13
+  | lat=53/9
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Osterheide]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/44
+  | lat=52/51
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Osterholz-Scharmbeck]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/48
+  | lat=53/14
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Quakenbrück]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/57
+  | lat=52/41
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Rotenburg (Wümme)|Rotenburg]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/24
+  | lat=53/6
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Saterland]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/42
+  | lat=53/5
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fliegerhorst Jever|Schortens]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/53/19
+  | lat=53/32/1
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Seedorf (bei Zeven)|Seedorf]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/14
+  | lat=53/21
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Stade]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/28
+  | lat=53/36
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Unterlüß]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/17/29
+  | lat=52/51/1
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Varel]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/8
+  | lat=53/24
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Visselhövede]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/35
+  | lat=52/59
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Walsrode]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/35
+  | lat=52/52
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Weener]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/21
+  | lat=53/10
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Westerstede]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/55
+  | lat=53/15
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Wilhelmshaven]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/9/18
+  | lat=53/32/3
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/2/54
+  | lat=53/35/40
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/4/47
+  | lat=53/31/32
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/6/18
+  | lat=53/30/20
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/7/9
+  | lat=53/30/47
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8.130730
+  | lat=53.521149
+  | region=DE-BB
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fliegerhorst Wittmundhafen|Wittmund]]
+  | label_size=70
+  | marksize=15
+  | position=bottom
+  | long=7/40/2
+  | lat=53/32/52
+  | region=DE-BB
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Fliegerhorst Wunstorf|Wunstorf]]
+  | label_size=70
+  | marksize=15
+  | position=bottom
+  | long=9/25/38
+  | lat=52/27/26
+  | region=DE-BB
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Niedersachsen
+  | label=[[Zetel]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/58
+  | lat=53/25
+  | region=DE-BB
+ }}
+ }}
+
+* [[Achim (Landkreis Verden)|Achim]] – (A)
+** Steuben-Kaserne (aufgegeben 2004) {{Coordinate|text=/|NS=53/00/28/N|EW=9/4/00/E|type=landmark|region=DE|name=NS}}
+*** Panzerflugabwehrkanonenregiment 11 (H)
+*** Panzerflugabwehrkanonenbataillon 111 (H)
+*** Panzerflugabwehrkanonenbataillon 112 (na) (H)
+
+* [[Aurich]]
+** Blücher-Kaserne (aufgegeben 2014) {{Coordinate|text=/|NS=53/28/47/N|EW=7/29/30/E|type=landmark|region=DE|name=SH}}
+*** Kommando 4. Luftwaffendivision (L)
+*** Sektor für Informationstechnik 4 (L)
+*** Teile Bundeswehr-Dienstleistungszentrum Leer (IUD)
+*** weitere Dienststellen
+
+* [[Bad Zwischenahn]] – (A)
+** [[Bundeswehrkrankenhaus Bad Zwischenahn]] (ZSan) (aufgegeben 2008) {{Coordinate|text=/|NS=53/12/0/N|EW=7/59/57/E|type=landmark|region=DE|name=NS}}
+
+* [[Barnstorf]] – (A)
+** Hülsmeyer-Kaserne (aufgegeben 2005) – {{Coordinate|text=/|NS=52/42/57/N|EW=8/31/47/E|type=landmark|region=DE|name=NS}}
+*** Flugabwehrraketengruppe 25 (L)
+
+* [[Bohmte]] – (A)
+** Tiling-Kaserne (aufgegeben 1993) – {{Coordinate|text=/|NS=52/22/9/N|EW=8/19/1/E|type=landmark|region=DE|name=HE}}
+*** Sanitätsausbildungszentrum 800 (H)
+
+* [[Borkum]] – (A)
+** Marinestützpunkt Borkum Reede (aufgegeben 2012) – {{Coordinate|text=/|NS=53/34/1/N|EW=6/44/58/E|type=landmark|region=DE|name=NS}}
+*** Marinestützpunkt Borkum (M)
+*** Seemannschaftslehrgruppe (M)
+*** Marinefliegergeschwader 5 Technische Staffel – Teileinheit Borkum (M)
+*** Schiffsstammkompanie 4 Grundausbildung (GerEinh) (M)
+
+* [[Brake (Unterweser)|Brake]] – (A)
+** Admiral-Brommy-Kaserne (aufgegeben 1997) – {{Coordinate|text=/|NS=53/20/32/N|EW=8/29/1/E|type=landmark|region=DE|name=NS}}
+*** Technische Marineschule Lehrgruppe Grundausbildung (M)
+*** Marinesanitätsstaffel Brake (M)
+*** Standortverwaltung Brake (WV)
+
+* [[Braunschweig]] – (A)
+** Liegenschaft Grünewaldstraße 12 (aufgegeben 2014)
+*** Kreiswehrersatzamt Braunschweig (WV)
+** Heinrich-der-Löwe-Kaserne (aufgegeben 2004) {{Coordinate|text=/|NS=52/14/55/N|EW=10/34/24/E|type=landmark|region=DE|name=NS}}
+*** [[Panzerbrigade 2]] (H)
+*** Panzerbataillon 21 (H)
+*** Panzergrenadierbataillon 22 (H)
+*** Panzerbataillon 24 (H)
+** Husaren-Kaserne (aufgegeben 1994) – {{Coordinate|text=/|NS=52/18/32/N|EW=10/32/48/E|type=landmark|region=DE|name=NS}}
+*** Panzeraufklärungsbataillon 1 (H)
+*** Nachschubkompanie 20 (H)
+*** Instandsetzungskompanie 20 (H)
+** Leutnant-Müller-Kaserne (aufgegeben 1992) – {{Coordinate|text=/|NS=52/14/7/N|EW=10/32/27/E|type=landmark|region=DE|name=NS}}
+*** Panzerartilleriebataillon 25 (H)
+*** Panzerpionierkompanie 20 (H)
+** Roselies-Kaserne (aufgegeben 2004) {{Coordinate|text=/|NS=52/14/48/N|EW=10/34/0/E|type=landmark|region=DE|name=NS}}
+*** Panzerbataillon 24 (H)
+*** Panzerjägerkompanie 20 (H)
+*** Fernspähkompanie 100 (H)
+** Tannenberg-Kaserne (aufgegeben 1994) – {{Coordinate|text=/|NS=52/18/49/N|EW=10/33/42/E|type=landmark|region=DE|name=NS}}
+*** Panzerbataillon 23 (H)
+*** Nachschubkompanie 20 (H)
+*** Sanitätszentrum 201 (H)
+
+* [[Bremervörde]]
+** Vörde-Kaserne (aufgegeben 2003)
+*** Flugabwehrraketenregiment 4 (L)
+*** Flugabwehrraketengruppe 36 (L)
+
+* [[Buxtehude]] – (A)
+** Estetal-Kaserne (aufgegeben 1994) – {{Coordinate|text=/|NS=53/27/40/N|EW=9/41/2/E|type=landmark|region=DE|name=NS}}
+*** [[3. Panzerdivision (Bundeswehr)|Stab 3. Panzerdivision]] (H)
+*** Fernmeldebataillon 3 (H)
+
+* [[Celle]]
+** „[[Cambridge-Dragoner-Kaserne]]“ – {{Coordinate|text=/|NS=52/36/55/N|EW=10/4/52/E|type=landmark|region=DE|name=NS}}
+*** Stab Panzerbrigade 33 (H)
+*** Stab Panzerbataillon 331 (gemischt/gekadert)
+** Freiherr-von-Fritsch-Kaserne (aufgegeben 2006) {{Coordinate|text=/|NS=52/40/52/N|EW=10/5/46/E|type=landmark|region=DE|name=NS}}
+*** [[Panzerlehrbataillon 334]] „Celle“ (H)
+*** Panzerbataillon 333 (H)
+*** Nachschubkompanie 330 (H)
+*** Instandsetzungskompanie 330 (H)
+*** 3./Instandsetzungsbataillon 3 (H)
+
+* [[Clausthal-Zellerfeld]] – (A)
+** Oberharz-Kaserne (aufgegeben 1992) – {{Coordinate|text=/|NS=51/48/22/N|EW=10/21/27/E|type=landmark|region=DE|name=NS}}
+*** Ausbildungskompanie 13/I (H) bis 1971
+*** PSV-Bataillon 800 (H)
+*** Fernmeldekompanie 7 (H)
+
+* [[Cuxhaven]] – (A)
+** Grimmershörn-Kaserne – {{Coordinate|text=/|NS=53/52/25/N|EW=8/41/51/E|type=landmark|region=DE|name=NS}}
+*** Versorgungsflottille (M)
+** Hinrich-Wilhelm-Kopf-Kaserne (aufgegeben 2014) {{Coordinate|text=/|NS=53/48/53/N|EW=8/39/16/E|type=landmark|region=DE|name=NS}}
+*** Panzergrenadierbataillon 73 (H)
+*** Panzerbataillon 74 (H)
+*** Panzerjägerkompanie 70 (H)
+*** Flugabwehrraketenbataillon 37 (L)
+*** Bundeswehr-Dienstleistungszentrum Cuxhaven (IUD)
+** Liegenschaft Küstriner Straße 34 (aufgegeben 2005)
+*** Marinemunitionsdepot 6 (M)
+
+* [[Dannenberg (Elbe)]] – (A)
+** „[[Neu Tramm|Kaserne Neu Tramm]]“ – {{Coordinate|text=/|NS=53/3/42/N|EW=11/3/30/E|type=landmark|region=DE|name=NS}}
+*** Fernmeldesektor B/Fernmelderegiment 71 (L)
+*** Fernmeldekompanie 945 (H)
+*** 12./Unteroffizierschule der Luftwaffe (L)
+
+* [[Dedelstorf]] – (A)
+** Richthofen-Kaserne (aufgegeben 1994) – {{Coordinate|text=/|NS=52/42/55/N|EW=10/30/50/E|type=landmark|region=DE|name=NS}}
+*** Panzerartilleriebataillon 335 (H)
+*** Panzerjägerkompanie 330 (H)
+*** Panzerpionierkompanie 330 (H)
+
+* [[Delmenhorst]]
+** [[Caspari-Kaserne]] (aufgegeben 2002) – {{Coordinate|text=/|NS=53/2/20/N|EW=8/35/43/E|type=landmark|region=DE|name=NW}}
+*** Flugabwehrraketenbataillon 24 (L)
+*** Flugabwehrraketenbataillon 35 (L)
+*** Standortverwaltung Delmenhorst (WV)
+
+* [[Dörverden]] – (A)
+** Niedersachsen-Kaserne (aufgegeben 2004) {{Coordinate|text=/|NS=52/49/23/N|EW=9/12/50/E|type=landmark|region=DE|name=NS}}
+*** Panzergrenadierbataillon 71 (H)
+*** Raketenartilleriebataillon 32 (H)
+*** Pionierbataillon 120 (H)
+*** Pionierbataillon 11 (H)
+*** Transportbataillon 11 (H)
+*** Panzerpionierkompanie 320 (H)
+*** Begleitbatterie 3 (H)
+*** 1./Flugabwehrraketenbataillon 35 (L)
+*** 2./Flugabwehrraketenbataillon 35 (L)
+
+* [[Ehra-Lessien]] – (A)
+** Truppenübungsplatzkommandantur Ehra-Lessien (SKB) (aufgegeben 2013)
+** weitere Dienststellen
+
+* [[Elsfleth]] – (A)
+** Wesermarsch-Kaserne (aufgegeben 1993) – {{Coordinate|text=/|NS=53/15/18/N|EW=8/28/1/E|type=landmark|region=DE|name=NS}}
+*** Flugabwehrraketenbataillon 24 (L)
+
+* [[Emden]] – (A)
+** Karl-von-Müller-Kaserne (aufgegeben 1997)  – {{Coordinate|text=/|NS=53/22/59/N|EW=7/12/37/E|type=landmark|region=DE|name=Karl-von-Müller-Kaserne}}
+*** ABC-Abwehrbataillon 110 (H)
+*** ABC-Abwehrkompanie 1 (H)
+*** ABC-Abwehrkompanie 7 (H)
+*** ABC-Abwehrkompanie 11 (H)
+** Marinestützpunkt Emden „Königspolder“ (aufgegeben 1997)
+*** Marinestützpunktkommando Emden (M)
+*** Marineschifffahrtleitstelle Emden (M)
+
+* [[Esterwegen]] – (A)
+** „Gerätedepot Esterwegen“ (SKB) – {{Coordinate|text=/|NS=50/0/29/N|EW=7/38/22/E|type=landmark|region=DE|name=NW}}
+
+* [[Fürstenau]] – (A)
+** Pommern-Kaserne (aufgegeben 2007) {{Coordinate|text=/|NS=52/32/7/N|EW=7/39/49/E|type=landmark|region=DE|name=BW}}
+*** Sanitätsregiment 12 (ZSan)
+*** Kraftfahrausbildungskompanie Fahrsimulator Kette Fürstenau (SKB)
+*** Sanitätsstaffel Fürstenau (ZSan)
+*** Jägerbataillon 522 (H)
+*** Panzerjägerkompanie 330 (H)
+*** weitere Dienststellen
+
+* [[Giesen]], OT [[Ahrbergen]] – (A)
+** Ohnacker-Kaserne (aufgegeben 2005)
+*** Instandsetzungsbataillon 1 (H)
+*** 3./Nachschubbataillon 1 (H)
+*** Gerätelager WBV II Giesen (SKB)
+*** Munitionslager Giesen (SKB)
+
+* [[Goslar]] – (A)
+** [[Fliegerhorst Goslar]] (aufgegeben 2007) {{Coordinate|text=/|NS=51/55/54/N|EW=10/26/3/E|type=landmark|region=DE|name=Y}}
+*** [[Luftwaffenausbildungsregiment]] 1 (L)
+*** II. /Luftwaffenausbildungsregiment 1 (L)
+*** Sanitätszentrum Goslar (ZSan)
+*** Teile Standortverwaltung Holzminden (WV)
+*** weitere Dienststellen
+[[Datei:Zieten-Wache.jpg|miniatur|Zieten-Kaserne]]
+* [[Göttingen]] – (A)
+** Liegenschaft Breslauer Straße 2 (aufgegeben 2014)
+*** Kreiswehrersatzamt Hannover – Musterungszentrum Göttingen (WV)
+** „[[Zieten-Kaserne]]“ – {{Coordinate|text=/|NS=51/31/14/N|EW=9/58/10/E|type=landmark|region=DE|name=Y}}
+*** Stab [[Panzergrenadierbrigade 4]] (H)
+*** Panzergrenadierbataillon 41 (H)
+*** Panzergrenadierbataillon 42 (H)
+*** Panzergrenadierbataillon 43 (H)
+*** Panzerbataillon 44 (H)
+*** [[Panzerartilleriebataillon 45]] (H)
+*** Instandsetzungskompanie 40 (H)
+
+* [[Großenkneten]] – (A)
+** [[Flugplatz Ahlhorn|Fliegerhorst Ahlhorn]] (aufgegeben 2005) – {{Coordinate|text=/|NS=52/52/54/N|EW=8/12/53/E|type=landmark|region=DE|name=NI}}
+*** [[Hubschraubertransportgeschwader 64]] (L)
+*** 2./Lufttransportgeschwader 62 (L)
+*** Flugabwehrraketengruppe 25 (L)
+** Liegenschaft Fasanenweg 7 (aufgegeben 2005)
+*** Standortverwaltung Ahlhorn (WV)
+** Munitionslager [[Bissel (Großenkneten)|Bissel]] (SKB) (aufgegeben 2010)-->
+
+== Einzelnachweise ==
+<references />
+{{Navigationsleiste Bundeswehrstandorte in Deutschland}}
+
+[[Kategorie:Liste (militärische Einrichtungen)|Bundeswehrstandorte #Niedersachsen]]

@@ -1237,7 +1237,7 @@
                 "country": "US",
                 "fence_type": "bars",
                 "landuse": "military",
-                "military": "base",
+                "military": "barracks",
                 "name": "Robinson Barracks",
                 "operator": "United States Army Garrison Stuttgart",
                 "operator:type": "military",
@@ -4089,7 +4089,7 @@
                 "country": "US",
                 "landuse": "military",
                 "loc_name": "Kelley Barracks",
-                "military": "base",
+                "military": "barracks",
                 "name": "Kelley Barracks",
                 "name:1938-05-07--1951-11-01": "Hellenen Kaserne",
                 "name:1951-11-01--": "Kelley Barracks",
@@ -4607,7 +4607,7 @@
                 "country": "US",
                 "landuse": "military",
                 "loc_name": "Patch Barracks",
-                "military": "base",
+                "military": "barracks",
                 "name": "Patch Barracks",
                 "old_name": "Kurmärker Kaserne",
                 "operator": "United States Army Garrison Stuttgart",
@@ -5214,7 +5214,8 @@
                 "landuse": "military",
                 "name": "Materiallager Karlsruhe Lagerlogistik 2",
                 "operator": "Bundeswehr",
-                "short_name": "MatLgr Karlsruhe"
+                "short_name": "MatLgr Karlsruhe",
+                "military": "depot"
             }
         },
         {
@@ -5378,7 +5379,7 @@
             "tags": {
                 "fenced": "yes",
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "fuel_depot",
                 "name": "FBG-Tanklager Heilbronn"
             }
         },
@@ -5952,7 +5953,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Luftwaffenmunitionsdepot 31"
+                "name": "Luftwaffenmunitionsdepot 31",
+                "military": "depot"
             }
         },
         {
@@ -6625,6 +6627,7 @@
                 "addr:street": "MotorstraÃŸe",
                 "building": "yes",
                 "landuse": "military",
+                "military":"depot",
                 "name": "US Army - 6th ASG CFMO Warehouse",
                 "roof:shape": "flat",
                 "source": "yahoo"
@@ -6842,7 +6845,8 @@
                 "barrier": "fence",
                 "fixme": "Zaunverlauf in nicht von Wegen aus einsehbaren Bereichen ungenau.",
                 "landuse": "military",
-                "name": "FBG-Tanklager Tübingen"
+                "name": "FBG-Tanklager Tübingen",
+                "military": "fuel_depot"
             }
         },
         {
@@ -6885,6 +6889,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military":"depot",
                 "name": "Lüfterhaus"
             }
         },
@@ -7766,7 +7771,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Bundesnachrichtendienst AuÃŸenstelle Rheinhausen",
+                "military":"communications_facility",
+                "name": "Bundesnachrichtendienst Außenstelle Rheinhausen",
                 "old_name": "Ionosphäreninstitut",
                 "operator": "Bundesnachrichtendienst"
             }
@@ -8774,7 +8780,8 @@
             "tags": {
                 "fixme": "Abgrenzung nach Luftbild Bing ~geraten",
                 "landuse": "military",
-                "name": "Munitionsdepot Altheim"
+                "name": "Munitionsdepot Altheim",
+                "military": "depot"
             }
         },
         {
@@ -10038,7 +10045,8 @@
                 "landuse": "military",
                 "name": "Zentraler Materiallagerpunkt Heer 1",
                 "old_name": "Gerszewski Barracks",
-                "short_name": "ZMPH 1"
+                "short_name": "ZMPH 1",
+                "military": "depot"
             }
         },
         {
@@ -10205,7 +10213,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "ammunition",
+                "military": "fuel_depot",
                 "name": "FBG Tanklager Untergruppenbach"
             }
         },
@@ -10810,7 +10818,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "Materiallager Huchenfeld",
-                "note": "Die Umrisse sind nur annährend richtig. Die Zäune sind teilweise im Wald und Zugewachsen. Und die Militärs mögens wohl kaum wenn man sich dort durchs Unterholz schlägt."
+                "note": "Die Umrisse sind nur annährend richtig. Die Zäune sind teilweise im Wald und Zugewachsen. Und die Militärs mögens wohl kaum wenn man sich dort durchs Unterholz schlägt.",
+                "military": "depot"
             }
         },
         {
@@ -11023,7 +11032,8 @@
                 "website": "http://www.bund.de/DE/Behoerden/B/BAkWVT/Bundesakademie-fuer-Wehrverwaltung-und-Wehrtechnik.html",
                 "wheelchair": "yes",
                 "wikidata": "Q15107647",
-                "wikipedia": "de:Bildungszentrum der Bundeswehr"
+                "wikipedia": "de:Bildungszentrum der Bundeswehr",
+                "military": "school"
             }
         },
         {
@@ -11777,6 +11787,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military":"training_area",
                 "name": "Sportgelände der Bundeswehr"
             }
         },
@@ -13842,6 +13853,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military":"depot",
                 "name": "Eingang E1 Untertageanlage",
                 "ref": "BW UTA"
             }
@@ -16988,7 +17000,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Bundeswehrmateriallager Hardheim"
+                "name": "Bundeswehrmateriallager Hardheim",
+                "military": "depot"
             }
         },
         {
@@ -17928,55 +17941,6 @@
         },
         {
             "type": "way",
-            "id": 307786588,
-            "bounds": {
-                "minlat": 48.3633655,
-                "minlon": 9.9632651,
-                "maxlat": 48.3642212,
-                "maxlon": 9.9645031
-            },
-            "nodes": [
-                1295208580,
-                3130046241,
-                3130035173,
-                3130040629,
-                3130035174,
-                1295208580
-            ],
-            "geometry": [
-                {
-                    "lat": 48.3642212,
-                    "lon": 9.964119
-                },
-                {
-                    "lat": 48.3641952,
-                    "lon": 9.9641344
-                },
-                {
-                    "lat": 48.3635976,
-                    "lon": 9.9645031
-                },
-                {
-                    "lat": 48.3633655,
-                    "lon": 9.9636491
-                },
-                {
-                    "lat": 48.3639891,
-                    "lon": 9.9632651
-                },
-                {
-                    "lat": 48.3642212,
-                    "lon": 9.964119
-                }
-            ],
-            "tags": {
-                "FIXME": "Alternative to landuse military needed",
-                "landuse": "military",
-                "name": "Katastrophenschutz ÃœbungsgelÃ¤nde"
-            }
-        },
-        {
-            "type": "way",
             "id": 308140397,
             "bounds": {
                 "minlat": 48.1344757,
@@ -18909,6 +18873,7 @@
                 "addr:street": "Villinger StraÃŸe",
                 "description": "Standort der Deutsch-Französischen Brigade",
                 "landuse": "military",
+                "military": "depot",
                 "name": "Technisches Arsenal"
             }
         },
@@ -19090,256 +19055,6 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area"
-            }
-        },
-        {
-            "type": "way",
-            "id": 550947288,
-            "bounds": {
-                "minlat": 47.7012268,
-                "minlon": 9.1441019,
-                "maxlat": 47.7113004,
-                "maxlon": 9.1613448
-            },
-            "nodes": [
-                5320882185,
-                7320174668,
-                5320882186,
-                5320882187,
-                5320882188,
-                5325901727,
-                5325901728,
-                5325901729,
-                6052721186,
-                5325901730,
-                5325901731,
-                5325901732,
-                251427687,
-                250171041,
-                250171039,
-                257735560,
-                257735555,
-                257735553,
-                257735552,
-                257735551,
-                257735548,
-                257735547,
-                257735545,
-                257735544,
-                257735543,
-                257735541,
-                1547785461,
-                1547785459,
-                257735540,
-                1547785374,
-                257735539,
-                1474932945,
-                1474932944,
-                257735538,
-                257735536,
-                6052895223,
-                9888624226,
-                6052895225,
-                1197158347,
-                1197158451,
-                6052895224,
-                5325901738,
-                5325901737,
-                5325901736,
-                5320882189,
-                5320882185
-            ],
-            "geometry": [
-                {
-                    "lat": 47.7024053,
-                    "lon": 9.1568114
-                },
-                {
-                    "lat": 47.7022915,
-                    "lon": 9.157412
-                },
-                {
-                    "lat": 47.7023475,
-                    "lon": 9.1581847
-                },
-                {
-                    "lat": 47.7032645,
-                    "lon": 9.1585924
-                },
-                {
-                    "lat": 47.7040515,
-                    "lon": 9.1593005
-                },
-                {
-                    "lat": 47.7049853,
-                    "lon": 9.1612925
-                },
-                {
-                    "lat": 47.7060914,
-                    "lon": 9.1613448
-                },
-                {
-                    "lat": 47.7064412,
-                    "lon": 9.1604075
-                },
-                {
-                    "lat": 47.707082,
-                    "lon": 9.159844
-                },
-                {
-                    "lat": 47.708339,
-                    "lon": 9.1567601
-                },
-                {
-                    "lat": 47.7099885,
-                    "lon": 9.1546945
-                },
-                {
-                    "lat": 47.7113004,
-                    "lon": 9.1536162
-                },
-                {
-                    "lat": 47.7102965,
-                    "lon": 9.1470489
-                },
-                {
-                    "lat": 47.709519,
-                    "lon": 9.1454918
-                },
-                {
-                    "lat": 47.7093134,
-                    "lon": 9.1449945
-                },
-                {
-                    "lat": 47.709286,
-                    "lon": 9.1450946
-                },
-                {
-                    "lat": 47.7092965,
-                    "lon": 9.145315
-                },
-                {
-                    "lat": 47.7092335,
-                    "lon": 9.1454987
-                },
-                {
-                    "lat": 47.7090866,
-                    "lon": 9.1458189
-                },
-                {
-                    "lat": 47.7089029,
-                    "lon": 9.1460131
-                },
-                {
-                    "lat": 47.7084663,
-                    "lon": 9.1458408
-                },
-                {
-                    "lat": 47.7077603,
-                    "lon": 9.1455204
-                },
-                {
-                    "lat": 47.7075517,
-                    "lon": 9.1455265
-                },
-                {
-                    "lat": 47.7066662,
-                    "lon": 9.1456855
-                },
-                {
-                    "lat": 47.7058501,
-                    "lon": 9.1459053
-                },
-                {
-                    "lat": 47.7053627,
-                    "lon": 9.1460081
-                },
-                {
-                    "lat": 47.7049524,
-                    "lon": 9.1458652
-                },
-                {
-                    "lat": 47.7047444,
-                    "lon": 9.1456863
-                },
-                {
-                    "lat": 47.7045401,
-                    "lon": 9.1454845
-                },
-                {
-                    "lat": 47.7042207,
-                    "lon": 9.1450209
-                },
-                {
-                    "lat": 47.703872,
-                    "lon": 9.1447083
-                },
-                {
-                    "lat": 47.703678,
-                    "lon": 9.1446147
-                },
-                {
-                    "lat": 47.703389,
-                    "lon": 9.1445684
-                },
-                {
-                    "lat": 47.7031684,
-                    "lon": 9.1444824
-                },
-                {
-                    "lat": 47.7029862,
-                    "lon": 9.1442595
-                },
-                {
-                    "lat": 47.7028902,
-                    "lon": 9.1441019
-                },
-                {
-                    "lat": 47.7028789,
-                    "lon": 9.1441858
-                },
-                {
-                    "lat": 47.7027834,
-                    "lon": 9.1448935
-                },
-                {
-                    "lat": 47.7031966,
-                    "lon": 9.1451097
-                },
-                {
-                    "lat": 47.7028016,
-                    "lon": 9.1467843
-                },
-                {
-                    "lat": 47.7023702,
-                    "lon": 9.1465672
-                },
-                {
-                    "lat": 47.7012268,
-                    "lon": 9.1495204
-                },
-                {
-                    "lat": 47.7034301,
-                    "lon": 9.1515757
-                },
-                {
-                    "lat": 47.7026511,
-                    "lon": 9.1540538
-                },
-                {
-                    "lat": 47.7031316,
-                    "lon": 9.1557423
-                },
-                {
-                    "lat": 47.7024053,
-                    "lon": 9.1568114
-                }
-            ],
-            "tags": {
-                "description": "Das gesamte Gelände ist von Munition und sonstigen Kampfmitteln belastet",
-                "fixme": "Only area visible from the street was mapped. Please complete the area.",
-                "landuse": "military",
-                "military": "danger_area"
             }
         },
         {
@@ -19698,7 +19413,8 @@
                 "landuse": "military",
                 "name": "FBG-Tanklager Aalen",
                 "operator": "Fernleitungs-Betriebsgesellschaft mbH Bereichsverwaltung Süd Idar-Oberstein",
-                "ref": "CEPS"
+                "ref": "CEPS",
+                "military": "fuel_depot"
             }
         },
         {
@@ -19803,7 +19519,8 @@
                 "fenced": "yes",
                 "landuse": "military",
                 "name": "FBG-Tanklager Kehl",
-                "operator": "Fernleitungs-Betriebsgesellschaft m.b.H. Bereichsverwaltung Süd Idar-Oberstein"
+                "operator": "Fernleitungs-Betriebsgesellschaft m.b.H. Bereichsverwaltung Süd Idar-Oberstein",
+                "military": "fuel_depot"
             }
         },
         {
@@ -20304,7 +20021,8 @@
                 "phone": "+49 731 17100",
                 "short_name:de": "BWK Ulm",
                 "wikidata": "Q1009277",
-                "wikipedia": "de:Bundeswehrkrankenhaus Ulm"
+                "wikipedia": "de:Bundeswehrkrankenhaus Ulm",
+                "military": "hospital"
             }
         },
         {
@@ -21651,89 +21369,7 @@
                 "military": "training_area"
             }
         },
-        {
-            "type": "way",
-            "id": 1321434857,
-            "bounds": {
-                "minlat": 48.6875796,
-                "minlon": 9.034494,
-                "maxlat": 48.6882832,
-                "maxlon": 9.03569
-            },
-            "nodes": [
-                12227983403,
-                12227983402,
-                12227983401,
-                12227973900,
-                12227973899,
-                12227973898,
-                12227973897,
-                12227973896,
-                12227973895,
-                973542404,
-                12227973894,
-                12227983403
-            ],
-            "geometry": [
-                {
-                    "lat": 48.6882832,
-                    "lon": 9.0348427
-                },
-                {
-                    "lat": 48.6882589,
-                    "lon": 9.0354846
-                },
-                {
-                    "lat": 48.6882013,
-                    "lon": 9.03569
-                },
-                {
-                    "lat": 48.6875796,
-                    "lon": 9.0353703
-                },
-                {
-                    "lat": 48.6876359,
-                    "lon": 9.0350079
-                },
-                {
-                    "lat": 48.687693,
-                    "lon": 9.0347873
-                },
-                {
-                    "lat": 48.687764,
-                    "lon": 9.034494
-                },
-                {
-                    "lat": 48.6881028,
-                    "lon": 9.0346339
-                },
-                {
-                    "lat": 48.6880949,
-                    "lon": 9.0347222
-                },
-                {
-                    "lat": 48.6882272,
-                    "lon": 9.0347798
-                },
-                {
-                    "lat": 48.6882832,
-                    "lon": 9.0347928
-                },
-                {
-                    "lat": 48.6882832,
-                    "lon": 9.0348427
-                }
-            ],
-            "tags": {
-                "addr:city": "Böblingen",
-                "addr:housenumber": "104",
-                "addr:street": "WaldburgstraÃŸe",
-                "barrier": "fence",
-                "fence_type": "metal",
-                "landuse": "military",
-                "name": "Alte Feuerwache"
-            }
-        },
+
         {
             "type": "way",
             "id": 1328313469,
@@ -22409,7 +22045,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area",
+                "military": "school",
                 "name": "Ausbildungszentrum Spezielle Operationen Pfullendorf",
                 "operator": "Bundeswehr",
                 "short_name": "StO ÃœbPl Pfullendorf"
@@ -23427,6 +23063,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military":"communications_facility",
                 "name": "BND Aussenstelle Rheinhausen",
                 "operator": "Bundesnachrichtendienst",
                 "source:name": "public press",
@@ -23559,6 +23196,7 @@
                 "alt_name": "Kleiderkammer für Bundeswehr",
                 "amenity": "military",
                 "landuse": "military",
+                "military":"depot",
                 "name": "Bw Bekleidungsmanagement GmbH",
                 "note:de": "Versorgungsstation",
                 "operator": "BwBM",
@@ -25360,6 +24998,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military":"communications_facility",
                 "name": "SAR-Empfangsanlage Reisenbach",
                 "operator": "Bundeswehr",
                 "type": "multipolygon"

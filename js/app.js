@@ -26,8 +26,7 @@ let vectorLayerBuilding = false; // true: Build laeuft gerade (async)
 let vectorBuildAbort    = false; // true: laufenden Build abbrechen (bei Filter-Reset)
 
 // Steuert, ob kleine Infrastruktur-Anlagen (Flaeche <= Schwellwert) eingeblendet sind.
-let showSmallInfrastructure = false;
-let activeTargetGroup = "all";
+let activeMilitarySubtypeFilter = "all";
 
 document.addEventListener("DOMContentLoaded", init);
 
@@ -99,11 +98,11 @@ async function init() {
   await computeAreasAsync(allFeatures);
 
   applyDisplayFilter();
-  addFilterControl();
   buildMarkerLayer(displayedFeatures);
   buildHeatmap(displayedFeatures);
   updateLayerVisibility();
   map.on("zoomend", handleZoom);
+  addFilterControl();
   addLegend();
   setStatus("");
 
@@ -165,14 +164,12 @@ function buildMarkerLayer(features) {
 
   for (const f of features) {
     const style = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
-    const isMilitary = f.category === "military" || f.category === "defense_industry";
-    const radius = isMilitary ? 7 : 5;
-    const marker = L.circleMarker([f.center[0], f.center[1]], {
-      radius:      radius,
+    const marker = L.circle([f.center[0], f.center[1]], {
+      radius:      f.riskRadiusMeters || 1000,
       color:       style.zoneColor,
-      weight:      isMilitary ? 2 : 1,
+      weight:      1.5,
       fillColor:   style.zoneFill,
-      fillOpacity: isMilitary ? 0.85 : 0.65
+      fillOpacity: 0.25
     });
     marker.bindPopup(buildPopup(f), { maxWidth: 320 });
     marker.addTo(markerLayer);
@@ -234,24 +231,7 @@ function addFeatureToVectorLayer(f) {
   const style = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
   const parts = [];
 
-  // Puffer (gecacht am Feature-Objekt); bei 0 m keinen Puffer zeichnen
-  if (!f._buffer && f.riskRadiusMeters > 0) {
-    f._buffer = bufferGeometry(f.geometry, f.riskRadiusMeters / 1000);
-  }
-  if (f._buffer) {
-    parts.push(
-      L.geoJSON(f._buffer, {
-        style: {
-          color:       style.zoneColor,
-          weight:      1,
-          fillColor:   style.zoneFill,
-          fillOpacity: style.zoneFillOpacity
-        }
-      })
-    );
-  }
-
-  // Anlagengrenze (nur Kontur fuer Flaechen)
+  // Anlagengrenze (nur Kontur fuer Flaechen, kein Puffer in der Detailansicht)
   if (f.geometry.type !== "Point") {
     parts.push(
       L.geoJSON(f.geometry, {
@@ -261,6 +241,16 @@ function addFeatureToVectorLayer(f) {
           fill:      false,
           dashArray: "4 3"
         }
+      })
+    );
+  } else {
+    parts.push(
+      L.circle([f.center[0], f.center[1]], {
+        radius:      f.riskRadiusMeters || 1000,
+        color:       style.outlineColor,
+        weight:      1.5,
+        fillColor:   style.zoneFill,
+        fillOpacity: 0.2
       })
     );
   }
@@ -296,29 +286,17 @@ async function computeAreasAsync(features) {
 // ---------------------------------------------------------------------------
 
 function applyDisplayFilter() {
-  const threshold = CONFIG.smallInfrastructureThresholdSqm;
   displayedFeatures = allFeatures.filter((f) => {
-    if (!matchesActiveTargetGroup(f)) return false;
-    if (f.category !== "infrastructure") return true; // Militaer o. a. immer zeigen
-    if ((f._area || 0) > threshold)       return true; // grosse Anlage immer zeigen
-    return showSmallInfrastructure;                    // kleine nur wenn Option aktiv
+    return matchesActiveMilitarySubtypeFilter(f);
   });
 }
 
-function matchesActiveTargetGroup(f) {
-  const groups = CONFIG.targetGroups || {};
-  const group = groups[activeTargetGroup] || groups.all;
-  if (!group || !Array.isArray(group.categories)) return true;
-  return group.categories.indexOf(f.category) !== -1;
-}
-
-// Gibt true zurueck, wenn eine Infrastruktur-Anlage als "klein" gilt.
-function isSmallInfrastructure(f) {
-  return (
-    f &&
-    f.category === "infrastructure" &&
-    (f._area || 0) <= CONFIG.smallInfrastructureThresholdSqm
-  );
+function matchesActiveMilitarySubtypeFilter(f) {
+  if (!f || f.category !== "military") return false;
+  const filters = CONFIG.militarySubtypeFilters || [];
+  const active = filters.find((item) => item.id === activeMilitarySubtypeFilter);
+  if (!active || !Array.isArray(active.subtypes)) return true;
+  return active.subtypes.indexOf(f.subtype || "military_area") !== -1;
 }
 
 async function rebuildDisplayLayers() {
@@ -372,12 +350,12 @@ function updateZoomHint(showDetail) {
   const hint = document.getElementById("zoom-hint");
   if (!hint) return;
   if (showDetail) {
-    hint.textContent = "Detailansicht: Anlagengrenzen – reinzoomen für genaue Konturen";
+    hint.textContent = "Detailansicht: genaue Anlagengrenzen";
   } else if (map.getZoom() >= CONFIG.vectorZoomThreshold && vectorLayerBuilding) {
     hint.textContent = "Anlagengrenzen werden berechnet …";
   } else {
     hint.textContent =
-      "Überblick: rote Punkte = Militäranlagen – auf ~15 km reinzoomen für Umrisse";
+      "Überblick: rote Kreise = 1 km Gefahrenzone – auf ~10 km reinzoomen für genaue Umrisse";
   }
 }
 
@@ -445,6 +423,8 @@ function unnamedFeatureTitle(cat, subtype, tags) {
 
   if (/munitionsdepot|munitionslager/i.test(text)) return "Munitionsdepot";
   if (/treibstoff|betriebsstoff|tanklager|fuel/i.test(text)) return "Treibstofflager";
+  if (/krankenhaus|hospital/i.test(text)) return "Bundeswehrkrankenhaus";
+  if (/schule|akademie|ausbildungszentrum/i.test(text)) return "Bundeswehrschule / Ausbildungszentrum";
   if (/radar|funk|fernmeld|technischer zug/i.test(text)) return "Radar- / Funkanlage";
   if (/schieß|schiess/i.test(text)) return "Schießanlage";
   if (/übungsplatz|uebungsplatz/i.test(text)) return "Übungsplatz";
@@ -483,30 +463,17 @@ function addFilterControl() {
   filterControl.onAdd = function () {
     const div = L.DomUtil.create("div", "filter-control");
     div.innerHTML =
-      '<div class="filter-title">Anzeigen</div>' +
-      buildTargetGroupControl() +
-      '<label class="filter-control-label">' +
-      '<input id="small-infrastructure-toggle" type="checkbox" />' +
-      "<span>Kleine Infrastruktur-Anlagen anzeigen<br>" +
-      '<span class="filter-note">(&lt; ' +
-      CONFIG.smallInfrastructureThresholdSqm +
-      " m² Grundfläche)</span></span>" +
-      "</label>";
+      '<div class="filter-title">Anlagentyp</div>' +
+      '<div class="filter-note">Militärische Anlagen filtern</div>' +
+      buildMilitarySubtypeFilterControl();
 
     L.DomEvent.disableClickPropagation(div);
     L.DomEvent.disableScrollPropagation(div);
 
-    const input = div.querySelector("#small-infrastructure-toggle");
-    input.checked = showSmallInfrastructure;
-    input.addEventListener("change", function () {
-      showSmallInfrastructure = input.checked;
-      rebuildDisplayLayers();
-    });
-
-    const groupInputs = div.querySelectorAll('input[name="target-group"]');
-    groupInputs.forEach((groupInput) => {
-      groupInput.addEventListener("change", function () {
-        activeTargetGroup = groupInput.value;
+    const subtypeInputs = div.querySelectorAll('input[name="military-subtype-filter"]');
+    subtypeInputs.forEach((input) => {
+      input.addEventListener("change", function () {
+        activeMilitarySubtypeFilter = input.value;
         rebuildDisplayLayers();
       });
     });
@@ -516,29 +483,39 @@ function addFilterControl() {
   filterControl.addTo(map);
 }
 
-function buildTargetGroupControl() {
-  const groups = CONFIG.targetGroups || {};
-  const order = ["all", "military", "power", "transport"];
-  let html = '<div class="filter-segments" role="radiogroup" aria-label="Zieltyp">';
+function buildMilitarySubtypeFilterControl() {
+  const filters = CONFIG.militarySubtypeFilters || [];
+  let html = '<div class="filter-options" role="radiogroup" aria-label="Militärischer Anlagentyp">';
 
-  for (const key of order) {
-    const group = groups[key];
-    if (!group) continue;
+  for (const filter of filters) {
+    const count = countFeaturesForMilitarySubtypeFilter(filter);
+    if (filter.id !== "all" && count === 0) continue;
     html +=
-      '<label class="filter-segment">' +
-      '<input type="radio" name="target-group" value="' +
-      escapeAttr(key) +
+      '<label class="filter-option">' +
+      '<input type="radio" name="military-subtype-filter" value="' +
+      escapeAttr(filter.id) +
       '"' +
-      (key === activeTargetGroup ? " checked" : "") +
+      (filter.id === activeMilitarySubtypeFilter ? " checked" : "") +
       " />" +
       "<span>" +
-      escapeHtml(group.label) +
+      escapeHtml(filter.label) +
+      ' <b>' + count + "</b>" +
       "</span>" +
       "</label>";
   }
 
   html += "</div>";
   return html;
+}
+
+function countFeaturesForMilitarySubtypeFilter(filter) {
+  if (!filter || !Array.isArray(filter.subtypes)) {
+    return allFeatures.filter((f) => f.category === "military").length;
+  }
+  return allFeatures.filter((f) => {
+    return f.category === "military" &&
+      filter.subtypes.indexOf(f.subtype || "military_area") !== -1;
+  }).length;
 }
 
 // ---------------------------------------------------------------------------
@@ -562,20 +539,14 @@ function updateLegend() {
 
 function updateLegendHtml(div) {
   const usedCats   = Array.from(new Set(displayedFeatures.map((f) => f.category)));
-  const hiddenCount = showSmallInfrastructure
-    ? 0
-    : allFeatures.filter((f) => isSmallInfrastructure(f) && matchesActiveTargetGroup(f)).length;
-  const groupLabel =
-    CONFIG.targetGroups &&
-    CONFIG.targetGroups[activeTargetGroup] &&
-    CONFIG.targetGroups[activeTargetGroup].label;
+  const activeFilter = getActiveMilitarySubtypeFilter();
 
   let html = "<h4>Legende</h4>";
 
-  if (groupLabel && activeTargetGroup !== "all") {
+  if (activeFilter && activeFilter.id !== "all") {
     html +=
       '<div class="legend-row legend-count">Filter: ' +
-      escapeHtml(groupLabel) +
+      escapeHtml(activeFilter.label) +
       "</div>";
   }
 
@@ -589,20 +560,18 @@ function updateLegendHtml(div) {
   }
 
   html +=
-    '<div class="legend-row legend-note">Gefüllte Fläche = Gefahrenzone (Puffer je Kategorie)</div>' +
-    '<div class="legend-row legend-note">Gestrichelte Linie = Anlagengrenze</div>' +
+    '<div class="legend-row legend-note">Kreis = 1 km Gefahrenzone (Überblick)</div>' +
+    '<div class="legend-row legend-note">Gestrichelte Linie = Anlagengrenze (Detailansicht)</div>' +
     '<div class="legend-row legend-note">Heatmap = Risiko-Überblick (weit herausgezoomt)</div>' +
     '<div class="legend-row legend-count">' + displayedFeatures.length +
     " Objekt(e) angezeigt</div>";
 
-  if (hiddenCount > 0) {
-    html +=
-      '<div class="legend-row legend-count">' + hiddenCount +
-      " kleine Infrastruktur-Anlage(n) ausgeblendet<br>" +
-      '<span style="font-size:0.68rem">(Checkbox oben rechts zum Einblenden)</span></div>';
-  }
-
   div.innerHTML = html;
+}
+
+function getActiveMilitarySubtypeFilter() {
+  const filters = CONFIG.militarySubtypeFilters || [];
+  return filters.find((item) => item.id === activeMilitarySubtypeFilter) || filters[0] || null;
 }
 
 // ---------------------------------------------------------------------------
