@@ -10,8 +10,8 @@ der Karte fehlt.
 ## Ergebnis
 
 - Aus der Standortkarte extrahierte Orte: 284.
-- Orte mit konservativem Texttreffer in lokalen militaerischen OSM-Daten: 156.
-- Orte ohne konservativen Texttreffer in lokalen militaerischen OSM-Daten: 128.
+- Orte mit konservativem Texttreffer in lokalen militaerischen OSM-Daten: 157.
+- Orte ohne konservativen Texttreffer in lokalen militaerischen OSM-Daten: 127.
 - Vollstaendige maschinenlesbare Liste: `docs/military-location-audit.json`.
 
 ## Beispiele fuer bestaetigte Treffer
@@ -21,6 +21,7 @@ der Karte fehlt.
 - `WILHEMSHAVEN`: Treffer `Materialdepot Wilhelmshaven` (PDF-Text schreibt den Ort ohne zweites `L`).
 - `FRANFURT AM MAIN`: Treffer `Kaserne Frankfurt-Hausen` (PDF-Text schreibt den Ort ohne `K`).
 - `MUNSTER`: Treffer u. a. `Panzertruppenschule`, ohne Fehlmatch auf `Muenchsmuenster`.
+- `MANCHING`: Treffer `Flugplatz Ingolstadt-Manching`.
 
 ## Offene Prueforte
 
@@ -38,6 +39,14 @@ zivile Bundeswehrstandorte ohne relevante Flaeche sein.
     `military=range`.
   - `schleswig-holstein way/128989477`: `Nördlicher Gefahrenbereich`,
     `military=range`.
+
+## Manuell geklaerter Ort ohne Texttreffer
+
+- `Erding`: In den lokalen OSM-Militaerdaten ist das
+  `Wehrwissenschaftliches Institut fuer Werk- und Betriebsstoffe (WIWeB)` als
+  grobe Flaeche enthalten (`bayern way/211144741`, Betreiber `BAAINBw`). Die
+  grosse Flugplatz-/Fliegerhorst-Flaeche Erding ist in OSM oeffentlich als
+  ehemalig/disused markiert und bleibt daher ausgeschlossen.
 
 Auszug der offenen Prueforte:
 
@@ -64,7 +73,6 @@ Auszug der offenen Prueforte:
 - Ellwangen (Jagst)
 - Poecking
 - Taufkirchen
-- Manching
 - Freising
 - Feldkirchen
 - Neckarzimmern

@@ -3,8 +3,8 @@
   "source": "Bundeswehr Karriere Standortkarte; local data/*/military.json",
   "note": "Die Standortkarte listet Ortsnamen, nicht einzelne Flaechen. Treffer werden mit normalisierten Wortgrenzen gesucht; kein Treffer bedeutet Pruefhinweis, nicht automatisch eine fehlende Anlage.",
   "locationCount": 284,
-  "matchedCount": 156,
-  "unmatchedCount": 128,
+  "matchedCount": 157,
+  "unmatchedCount": 127,
   "locations": [
     {
       "location": "FLENSBURG",
@@ -1002,8 +1002,16 @@
       "variants": [
         "MANCHING"
       ],
-      "matchCount": 0,
-      "matches": []
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/33647608",
+          "name": "Flugplatz Ingolstadt-Manching",
+          "military": null,
+          "matchedBy": "MANCHING"
+        }
+      ]
     },
     {
       "location": "FREISING",
@@ -4859,6 +4867,29 @@
           "osm": "way/128989477",
           "name": "N?rdlicher Gefahrenbereich",
           "military": "range"
+        }
+      ]
+    }
+  ],
+  "manualReviews": [
+    {
+      "location": "ERDING",
+      "status": "public_osm_area_without_location_name",
+      "note": "Die lokale OSM-Militaerflaeche enthaelt keinen Ortsnamen Erding. ?ffentlich enthalten ist das WIWeB-Gel?nde mit Betreiber BAAINBw; der gro?e Flugplatz/Fliegerhorst Erding ist in OSM ausdr?cklich als ehemalig/disused markiert und wurde nicht ?bernommen.",
+      "coveredObjects": [
+        {
+          "state": "bayern",
+          "osm": "way/211144741",
+          "name": "Wehrwissenschaftliches Institut f?r Werk- und Betriebsstoffe (WIWeB)",
+          "publicType": "Milit?rische Forschungs- / Pr?fstelle"
+        }
+      ],
+      "excludedObjects": [
+        {
+          "state": "bayern",
+          "osm": "relation/6725416",
+          "name": "Sonderlandeplatz Flugplatz Erding",
+          "reason": "OSM-Tags disused:* / Former Air Base / Ehem. Fliegerhorst Erding"
         }
       ]
     }

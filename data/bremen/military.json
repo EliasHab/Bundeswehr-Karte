@@ -1,4 +1,4 @@
-{
+﻿{
     "version":  0.6,
     "generator":  "Overpass API 0.7.62.11 87bfad18",
     "osm3s":  {
@@ -1068,7 +1068,8 @@
                                           }
                                       ],
                          "tags":  {
-                                      "landuse":  "military"
+                                      "landuse":  "military",
+                                      "military":  "training_area"
                                   }
                      },
                      {
@@ -1667,7 +1668,7 @@
                          "tags":  {
                                       "landuse":  "military",
                                       "military":  "training_area",
-                                      "name":  "Standortübungsplatz Schwanewede"
+                                      "name":  "StandortÃ¼bungsplatz Schwanewede"
                                   }
                      },
                      {

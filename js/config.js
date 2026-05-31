@@ -187,6 +187,7 @@ const CONFIG = {
     military_area: "Militärische Fläche",
     checkpoint: "Kontrollpunkt",
     office: "Militärische Dienststelle",
+    research_facility: "Militärische Forschungs- / Prüfstelle",
     support: "Unterstützungseinrichtung",
     shelter: "Schutzbau",
     prison: "Militärgefängnis",

@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-05-31",
   "source": "local OSM Overpass JSON files in data/*/military.json",
-  "count": 363,
+  "count": 361,
   "entries": [
     {
       "state": "baden-wuerttemberg",
@@ -1839,19 +1839,6 @@
         "description": "Bundeswehr-Wohnheim",
         "operator": "Bundeswehr",
         "military": "apartments",
-        "landuse": "military"
-      }
-    },
-    {
-      "state": "mecklenburg-vorpommern",
-      "osm": "way/868097086",
-      "inferredSubtype": "military_area",
-      "center": [
-        53.52524475,
-        13.2874023
-      ],
-      "containingNamedArea": null,
-      "publicOsmHints": {
         "landuse": "military"
       }
     },
@@ -5267,20 +5254,6 @@
       "containingNamedArea": null,
       "publicOsmHints": {
         "military": "training_area",
-        "landuse": "military"
-      }
-    },
-    {
-      "state": "schleswig-holstein",
-      "osm": "way/762649569",
-      "inferredSubtype": "bunker",
-      "center": [
-        53.498496700000004,
-        10.617381
-      ],
-      "containingNamedArea": null,
-      "publicOsmHints": {
-        "military": "bunker",
         "landuse": "military"
       }
     },

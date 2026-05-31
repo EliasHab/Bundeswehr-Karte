@@ -34,6 +34,13 @@ Namen, ehemalige Teilnutzungen oder unklare Restnutzung hinweisen.
   er vorerst enthalten.
 - `schleswig-holstein way/111828498`: ehemalige HAWK-Stellung, laut OSM weiter als
   Uebungsplatz fuer Lufttransporte genutzt. Bewertung: behalten.
+- `niedersachsen way/31744867`: Aussenlandeplatz des Internationalen
+  Hubschrauberausbildungszentrums Bueckeburg; der OSM-Hinweis nennt eine fruehere
+  Raketenstation, die aktuelle Bezeichnung und `operator=bundeswehr` sprechen aber
+  fuer eine aktuelle Nutzung als Aussenlandeplatz. Bewertung: behalten.
+- `sachsen way/81977999`: `General-Olbricht-Kaserne`; die Notiz nennt eine
+  ehemalige Kavallerie-Kaserne, die aktuelle OSM-Bezeichnung und die enthaltenen
+  Dienststellen weisen aber auf einen aktiven Standort. Bewertung: behalten.
 
 ## Ergebnis der aktuellen Suche
 

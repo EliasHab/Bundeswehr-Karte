@@ -1,4 +1,4 @@
-{
+﻿{
     "version":  0.6,
     "generator":  "Overpass API 0.7.62.11 87bfad18",
     "osm3s":  {
@@ -907,7 +907,7 @@
                          "tags":  {
                                       "fixme":  "Umriss korrigieren",
                                       "landuse":  "military",
-                                      "name":  "Standortübungsplatz Höll"
+                                      "name":  "StandortÃ¼bungsplatz HÃ¶ll"
                                   }
                      },
                      {
@@ -1334,7 +1334,7 @@
                                       "addr:country":  "DE",
                                       "addr:housenumber":  "31",
                                       "addr:postcode":  "66740",
-                                      "addr:street":  "Wallerfanger Straße",
+                                      "addr:street":  "Wallerfanger StraÃŸe",
                                       "landuse":  "military",
                                       "military":  "barracks",
                                       "name":  "Graf-Werder-Kaserne",
@@ -1433,7 +1433,7 @@
                                       ],
                          "tags":  {
                                       "landuse":  "military",
-                                      "name":  "WTD 41 - Außenerprobungsgelände Fraulautern"
+                                      "name":  "WTD 41 - AuÃŸenerprobungsgelÃ¤nde Fraulautern"
                                   }
                      },
                      {
@@ -1766,7 +1766,7 @@
                                       ],
                          "tags":  {
                                       "landuse":  "military",
-                                      "name":  "Standortübungsplatz"
+                                      "name":  "StandortÃ¼bungsplatz"
                                   }
                      },
                      {

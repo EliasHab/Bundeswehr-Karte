@@ -8,15 +8,15 @@ vollstaendige maschinenlesbare Liste liegt in `docs/military-unknowns.json`.
 
 ## Ergebnis
 
-- Unbenannte Eintraege: 363.
-- Eintraege mit abgeleitetem grobem Typ: 363.
+- Unbenannte Eintraege: 361.
+- Eintraege mit abgeleitetem grobem Typ: 361.
 - Eintraege ohne abgeleiteten Typ: 0.
 - Geometrisch einer benannten militaerischen Flaeche zugeordnet: 112.
 
 ## Typen der unbenannten Eintraege
 
-- Militaerische Flaeche: 194
-- Bunker: 87
+- Militaerische Flaeche: 193
+- Bunker: 86
 - Hindernisparcours: 17
 - Gefahrengebiet: 16
 - Truppenuebungsplatz: 14
