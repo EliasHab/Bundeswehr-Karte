@@ -57,9 +57,9 @@ const CONFIG = {
   // werden. Kleinere Werte = reaktionsfaehigerer Browser, aber langsamerer Gesamtbau.
   vectorBuildChunkSize: 100,
 
-  // Unterhalb dieser Zoomstufe: Heatmap-Ueberblick.
-  // Ab dieser Stufe: einzelne Pufferflaechen + Anlagenkonturen.
-  vectorZoomThreshold: 10,
+  // Unterhalb dieser Zoomstufe: Heatmap + Kreis-Marker (Ueberblick).
+  // Ab dieser Stufe: Anlagenkonturen (Detailansicht, ca. 15-km-Massstab).
+  vectorZoomThreshold: 13,
 
   // ----- Kategorien (Zieltypen) -----
   // Pro Kategorie: Anzeigename + Farben. Spaeter einfach erweiterbar

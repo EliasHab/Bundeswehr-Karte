@@ -220,7 +220,7 @@
                 "addr:housenumber": "4-6",
                 "addr:postcode": "60487",
                 "addr:street": "Insterburger StraÃŸe",
-                "alt_name": "Amt fÃ¼r Flugsicherung der Bundeswehr",
+                "alt_name": "Amt für Flugsicherung der Bundeswehr",
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "barracks",
@@ -375,7 +375,7 @@
                 "landuse": "military",
                 "military": "danger_area",
                 "name": "Egelsbach Transmitter Facility",
-                "note": "AuffÃ¤llig interessierte Personen werden ggf. auch angesprochen.",
+                "note": "Auffällig interessierte Personen werden ggf. auch angesprochen.",
                 "old_name": "Nummernsender E5",
                 "old_name:en": "Numberstation E05 \"Cynthia\"",
                 "wikidata": "Q1297089",
@@ -2374,7 +2374,7 @@
                 "country": "US",
                 "landuse": "military",
                 "name": "Dagger Complex",
-                "note": "MilitÃ¤risches Sperrgebiet, Betreten strengstens Verboten! Es kann scharf geschossen werden!",
+                "note": "Militärisches Sperrgebiet, Betreten strengstens Verboten! Es kann scharf geschossen werden!",
                 "operator": "NSA/CSS",
                 "short_name": "ECC",
                 "source": "https://www.ndia.org/Divisions/Divisions/C4ISR/Documents/Walter.pdf#page=9",
@@ -3260,7 +3260,7 @@
                 "access": "military",
                 "landuse": "military",
                 "military": "danger_area",
-                "name": "StandortÃ¼bungsplatz Kirtorf",
+                "name": "Standortübungsplatz Kirtorf",
                 "natural": "grassland"
             }
         },
@@ -4248,10 +4248,10 @@
                 }
             ],
             "tags": {
-                "alt_name": "StandortÃ¼bungsplatz Fritzlar-Hellenwarte",
+                "alt_name": "Standortübungsplatz Fritzlar-Hellenwarte",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Hellenwarte",
+                "name": "Standortübungsplatz Hellenwarte",
                 "short_name": "StOÃœbPl Hellenwarte"
             }
         },
@@ -5114,7 +5114,7 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Kirtorf"
+                "name": "Standortübungsplatz Kirtorf"
             }
         },
         {
@@ -7432,14 +7432,14 @@
                 }
             ],
             "tags": {
-                "alt_name": "Munitionsdepot KÃ¶ppern",
+                "alt_name": "Munitionsdepot Köppern",
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "ammunition",
-                "name": "Munitionslager KÃ¶ppern",
-                "short_name": "MunLgr KÃ¶ppern",
+                "name": "Munitionslager Köppern",
+                "short_name": "MunLgr Köppern",
                 "source": "yahoo/ALKIS",
-                "wikipedia": "de:Munitionsdepot KÃ¶ppern"
+                "wikipedia": "de:Munitionsdepot Köppern"
             }
         },
         {
@@ -7963,7 +7963,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Frankenberg"
+                "name": "Standortübungsplatz Frankenberg"
             }
         },
         {
@@ -12630,7 +12630,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Schwarzenborn",
+                "name": "Standortübungsplatz Schwarzenborn",
                 "type": "multipolygon"
             }
         },

@@ -341,7 +341,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Hannover",
+                "name": "Standortübungsplatz Hannover",
                 "note": "mitityra=danger area wird (noch) nicht gerendert"
             }
         },
@@ -654,7 +654,7 @@
                 }
             ],
             "tags": {
-                "addr:city": "BÃ¼ckeburg",
+                "addr:city": "Bückeburg",
                 "addr:country": "DE",
                 "addr:housenumber": "1",
                 "addr:postcode": "31675",
@@ -663,7 +663,7 @@
                 "alt_name": "Flugplatz Achum",
                 "landuse": "military",
                 "military": "airfield",
-                "name": "Heeresflugplatz BÃ¼ckeburg (SchÃ¤fer-Kaserne)"
+                "name": "Heeresflugplatz Bückeburg (Schäfer-Kaserne)"
             }
         },
         {
@@ -1077,9 +1077,9 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "FallschirmjÃ¤ger-Kaserne",
+                "name": "Fallschirmjäger-Kaserne",
                 "wikidata": "Q125113360",
-                "wikipedia": "de:FallschirmjÃ¤ger-Kaserne"
+                "wikipedia": "de:Fallschirmjäger-Kaserne"
             }
         },
         {
@@ -4765,7 +4765,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "18",
                 "addr:postcode": "30173",
-                "addr:street": "Hans-BÃ¶ckler-Allee",
+                "addr:street": "Hans-Böckler-Allee",
                 "heritage": "4",
                 "heritage:operator": "nld",
                 "landuse": "military",
@@ -5205,7 +5205,7 @@
                 }
             ],
             "tags": {
-                "addr:city": "BÃ¼ckeburg",
+                "addr:city": "Bückeburg",
                 "addr:country": "DE",
                 "addr:housenumber": "13",
                 "addr:postcode": "31675",
@@ -5213,7 +5213,7 @@
                 "addr:street": "Ulmenallee",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "JÃ¤ger-Kaserne",
+                "name": "Jäger-Kaserne",
                 "wikidata": "Q1714874"
             }
         },
@@ -5273,7 +5273,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "radar_facility",
-                "name": "NDB BÃ¼ckeburg BYC 368KHz"
+                "name": "NDB Bückeburg BYC 368KHz"
             }
         },
         {
@@ -6924,7 +6924,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "LÃ¼chtringer Heide"
+                "name": "Lüchtringer Heide"
             }
         },
         {
@@ -7798,7 +7798,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "danger_area",
-                "name": "StandortÃ¼bungsplatz",
+                "name": "Standortübungsplatz",
                 "source": "Pi mal Daumen"
             }
         },
@@ -8151,13 +8151,13 @@
                 }
             ],
             "tags": {
-                "alt_name": "DÃ¼ring-Kaserne",
+                "alt_name": "Düring-Kaserne",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Von-DÃ¼ring-Kaserne",
+                "name": "Von-Düring-Kaserne",
                 "old_name": "Lent-Kaserne",
                 "wikidata": "Q1818278",
-                "wikipedia": "de:Von-DÃ¼ring-Kaserne"
+                "wikipedia": "de:Von-Düring-Kaserne"
             }
         },
         {
@@ -8431,7 +8431,7 @@
                 "landuse": "military",
                 "name": "Wehrwissenschaftliches Institut fÃ¼r Schutztechnologien â€“ ABC-Schutz",
                 "office": "research",
-                "operator": "Bundesamt fÃ¼r AusrÃ¼stung, Informationstechnik und Nutzung der Bundeswehr",
+                "operator": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
                 "short_name": "WIS",
                 "wikidata": "Q1480317",
                 "wikipedia": "de:Wehrwissenschaftliches Institut fÃ¼r Schutztechnologien â€“ ABC-Schutz"
@@ -8761,14 +8761,14 @@
                 }
             ],
             "tags": {
-                "addr:city": "LÃ¼neburg",
+                "addr:city": "Lüneburg",
                 "addr:country": "DE",
                 "addr:housenumber": "59",
                 "addr:postcode": "21337",
                 "addr:street": "Bleckeder LandstraÃŸe",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Theodor-KÃ¶rner-Kaserne",
+                "name": "Theodor-Körner-Kaserne",
                 "wikidata": "Q1281300"
             }
         },
@@ -9432,7 +9432,7 @@
             ],
             "tags": {
                 "access": "permit",
-                "addr:city": "Wurster NordseekÃ¼ste",
+                "addr:city": "Wurster Nordseeküste",
                 "addr:country": "DE",
                 "addr:housenumber": "1",
                 "addr:postcode": "27639",
@@ -11934,7 +11934,7 @@
                 "access": "no",
                 "landuse": "military",
                 "military": "danger_area",
-                "name": "TestgelÃ¤nde"
+                "name": "Testgelände"
             }
         },
         {
@@ -12811,9 +12811,9 @@
                 "fence_type": "chain_link",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Unteroffizier-Friederike-KrÃ¼ger-Kaserne",
+                "name": "Unteroffizier-Friederike-Krüger-Kaserne",
                 "old_name": "Hauptlager;Hindenburg-Kaserne",
-                "wikipedia": "de:Unteroffizier-Friederike-KrÃ¼ger-Kaserne"
+                "wikipedia": "de:Unteroffizier-Friederike-Krüger-Kaserne"
             }
         },
         {
@@ -14194,7 +14194,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "danger_area",
-                "name": "StandortÃ¼bungsplatz Nienburg"
+                "name": "Standortübungsplatz Nienburg"
             }
         },
         {
@@ -15354,7 +15354,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "danger_area",
-                "name": "Von-DÃ¼ring-Kaserne",
+                "name": "Von-Düring-Kaserne",
                 "old_name": "Lent-Kaserne"
             }
         },
@@ -15541,7 +15541,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Flugfunkstelle DÃ¶tlingen"
+                "name": "Flugfunkstelle Dötlingen"
             }
         },
         {
@@ -18745,7 +18745,7 @@
             "tags": {
                 "access": "permissive",
                 "landuse": "military",
-                "name": "Wehrtechnische Dienststelle fÃ¼r Waffen und Munition",
+                "name": "Wehrtechnische Dienststelle für Waffen und Munition",
                 "operator": "Bundeswehr",
                 "operator:type": "military",
                 "operator:wikidata": "Q56010",
@@ -18753,7 +18753,7 @@
                 "short_name": "WTD 91",
                 "website": "https://www.bundeswehr.de/de/organisation/ausruestung-baainbw/organisation/wtd-91",
                 "wikidata": "Q1661817",
-                "wikipedia": "de:Wehrtechnische Dienststelle fÃ¼r Waffen und Munition"
+                "wikipedia": "de:Wehrtechnische Dienststelle für Waffen und Munition"
             }
         },
         {
@@ -19194,7 +19194,7 @@
                 }
             ],
             "tags": {
-                "description": "AusbildungsflÃ¤che fÃ¼r Einsatzfahrten",
+                "description": "Ausbildungsfläche für Einsatzfahrten",
                 "landuse": "military",
                 "surface": "asphalt",
                 "military": "training_area"
@@ -20536,7 +20536,7 @@
                 "fence_type": "chain_link",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Lager HÃ¶rsten"
+                "name": "Lager Hörsten"
             }
         },
         {
@@ -22321,7 +22321,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Garlstedt"
+                "name": "Standortübungsplatz Garlstedt"
             }
         },
         {
@@ -22807,7 +22807,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Helstorf"
+                "name": "Standortübungsplatz Helstorf"
             }
         },
         {
@@ -23128,7 +23128,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "SchÃ¤ferhof"
+                "name": "Schäferhof"
             }
         },
         {
@@ -23662,7 +23662,7 @@
             ],
             "tags": {
                 "barrier": "fence",
-                "description": "Kerosin-Tanklager der NATO/Bundeswehr. Einsenbahn-UmfÃ¼llstation.",
+                "description": "Kerosin-Tanklager der NATO/Bundeswehr. Einsenbahn-Umfüllstation.",
                 "landuse": "military",
                 "name": "Umschlagstation FBG-Tanklager Bramsche",
                 "operator": "Fernleitungs-Betriebsgesellschaft mbH"
@@ -24152,7 +24152,7 @@
                 "name": "StandortÃ¼bungsplatz GroÃŸe HÃ¶he",
                 "note": "Punkte mit \"knowledge\" sind der Biotopkarte entnommen",
                 "note:Biotopkarte:url": "http://www.umwelt.niedersachsen.de/service/umweltkarten/natur_landschaft/weitere_den_naturschutz_wertvolle_bereiche/biotopkartierung/kartierte-biotope-in-niedersachsen-8871.html",
-                "note_1": "Der Flugplatz gehÃ¶rt der BW, ist aber verpachtet.",
+                "note_1": "Der Flugplatz gehört der BW, ist aber verpachtet.",
                 "source": "survey, knowledge, interpolation"
             }
         },
@@ -28635,7 +28635,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "ammunition",
-                "name": "Munitionsdepot HÃ¶rsten"
+                "name": "Munitionsdepot Hörsten"
             }
         },
         {
@@ -28759,7 +28759,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "ammunition",
-                "name": "NiederlÃ¤ndisches Munitionsdepot"
+                "name": "Niederländisches Munitionsdepot"
             }
         },
         {
@@ -28957,7 +28957,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Marinefliegergeschwader 5 BedarfsstÃ¼tzpunkt"
+                "name": "Marinefliegergeschwader 5 Bedarfsstützpunkt"
             }
         },
         {
@@ -29520,7 +29520,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Wunstorf"
+                "name": "Standortübungsplatz Wunstorf"
             }
         },
         {
@@ -32468,7 +32468,7 @@
                 "access": "permissive",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz BÃ¼mmerstede"
+                "name": "Standortübungsplatz Bümmerstede"
             }
         },
         {
@@ -34499,7 +34499,7 @@
                 "access": "no",
                 "landuse": "military",
                 "military": "naval_base",
-                "name": "MarinestÃ¼tzpunkt Heppenser Groden",
+                "name": "Marinestützpunkt Heppenser Groden",
                 "type": "multipolygon",
                 "wikidata": "Q1898496"
             }
@@ -36849,7 +36849,7 @@
             "tags": {
                 "access": "no",
                 "boundary": "protected_area",
-                "description": "The Tinner Dose-Sprakeler Heide is a nature reserve in the Lower Saxon communities of Stavern in the Samtgemeinde SÃ¶gel, Lathen in the Samtgemeinde Lathen, the city of Haren (Ems) and the city of Meppen in the district of Emsland.",
+                "description": "The Tinner Dose-Sprakeler Heide is a nature reserve in the Lower Saxon communities of Stavern in the Samtgemeinde Sögel, Lathen in the Samtgemeinde Lathen, the city of Haren (Ems) and the city of Meppen in the district of Emsland.",
                 "landuse": "military",
                 "leisure": "nature_reserve",
                 "military": "danger_area",
@@ -37530,7 +37530,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Celle-Scheuen",
+                "name": "Standortübungsplatz Celle-Scheuen",
                 "type": "multipolygon"
             }
         },
@@ -37736,6 +37736,2227 @@
                 "landuse": "military",
                 "type": "multipolygon",
                 "military": "training_area"
+            }
+        },
+        {
+            "type": "way",
+            "id": 4649684,
+            "bounds": {
+                "minlat": 52.7107284,
+                "minlon": 9.6704086,
+                "maxlat": 52.93777,
+                "maxlon": 9.9358794
+            },
+            "nodes": [],
+            "geometry": [
+                {
+                    "lat": 52.8251703,
+                    "lon": 9.6848604
+                },
+                {
+                    "lat": 52.8183807,
+                    "lon": 9.6831106
+                },
+                {
+                    "lat": 52.8115465,
+                    "lon": 9.6811335
+                },
+                {
+                    "lat": 52.8113606,
+                    "lon": 9.6816177
+                },
+                {
+                    "lat": 52.8110738,
+                    "lon": 9.6815569
+                },
+                {
+                    "lat": 52.8105967,
+                    "lon": 9.6834194
+                },
+                {
+                    "lat": 52.809622,
+                    "lon": 9.6861022
+                },
+                {
+                    "lat": 52.8086349,
+                    "lon": 9.68943
+                },
+                {
+                    "lat": 52.808481,
+                    "lon": 9.6911811
+                },
+                {
+                    "lat": 52.8063951,
+                    "lon": 9.6909602
+                },
+                {
+                    "lat": 52.8044414,
+                    "lon": 9.690768
+                },
+                {
+                    "lat": 52.8034583,
+                    "lon": 9.6914748
+                },
+                {
+                    "lat": 52.8021279,
+                    "lon": 9.6912615
+                },
+                {
+                    "lat": 52.7998896,
+                    "lon": 9.690343
+                },
+                {
+                    "lat": 52.7977101,
+                    "lon": 9.6893228
+                },
+                {
+                    "lat": 52.7976073,
+                    "lon": 9.68905
+                },
+                {
+                    "lat": 52.7964045,
+                    "lon": 9.6891592
+                },
+                {
+                    "lat": 52.7963668,
+                    "lon": 9.6894252
+                },
+                {
+                    "lat": 52.7948146,
+                    "lon": 9.6894454
+                },
+                {
+                    "lat": 52.7930507,
+                    "lon": 9.689108
+                },
+                {
+                    "lat": 52.7915794,
+                    "lon": 9.688599
+                },
+                {
+                    "lat": 52.7911937,
+                    "lon": 9.6883379
+                },
+                {
+                    "lat": 52.7895407,
+                    "lon": 9.687754
+                },
+                {
+                    "lat": 52.7896445,
+                    "lon": 9.6866195
+                },
+                {
+                    "lat": 52.789283,
+                    "lon": 9.6865523
+                },
+                {
+                    "lat": 52.7895551,
+                    "lon": 9.6827302
+                },
+                {
+                    "lat": 52.789811,
+                    "lon": 9.6828377
+                },
+                {
+                    "lat": 52.7899567,
+                    "lon": 9.6797894
+                },
+                {
+                    "lat": 52.7908964,
+                    "lon": 9.6796151
+                },
+                {
+                    "lat": 52.7909318,
+                    "lon": 9.679193
+                },
+                {
+                    "lat": 52.790023,
+                    "lon": 9.6762467
+                },
+                {
+                    "lat": 52.7888252,
+                    "lon": 9.6777725
+                },
+                {
+                    "lat": 52.7881699,
+                    "lon": 9.6766512
+                },
+                {
+                    "lat": 52.787333,
+                    "lon": 9.6771818
+                },
+                {
+                    "lat": 52.7851191,
+                    "lon": 9.6724292
+                },
+                {
+                    "lat": 52.784086,
+                    "lon": 9.6727526
+                },
+                {
+                    "lat": 52.7833653,
+                    "lon": 9.6726383
+                },
+                {
+                    "lat": 52.780274,
+                    "lon": 9.6716549
+                },
+                {
+                    "lat": 52.7784034,
+                    "lon": 9.6712398
+                },
+                {
+                    "lat": 52.775274,
+                    "lon": 9.6704086
+                },
+                {
+                    "lat": 52.7729992,
+                    "lon": 9.6855648
+                },
+                {
+                    "lat": 52.7741664,
+                    "lon": 9.6862882
+                },
+                {
+                    "lat": 52.7761979,
+                    "lon": 9.6866919
+                },
+                {
+                    "lat": 52.7794446,
+                    "lon": 9.6872904
+                },
+                {
+                    "lat": 52.7797803,
+                    "lon": 9.6873508
+                },
+                {
+                    "lat": 52.7822716,
+                    "lon": 9.6877986
+                },
+                {
+                    "lat": 52.7843256,
+                    "lon": 9.6839466
+                },
+                {
+                    "lat": 52.7848772,
+                    "lon": 9.6845688
+                },
+                {
+                    "lat": 52.7860577,
+                    "lon": 9.6862297
+                },
+                {
+                    "lat": 52.7875865,
+                    "lon": 9.688407
+                },
+                {
+                    "lat": 52.7861297,
+                    "lon": 9.6930947
+                },
+                {
+                    "lat": 52.7865751,
+                    "lon": 9.69656
+                },
+                {
+                    "lat": 52.7845261,
+                    "lon": 9.6991359
+                },
+                {
+                    "lat": 52.7817142,
+                    "lon": 9.6983574
+                },
+                {
+                    "lat": 52.7814959,
+                    "lon": 9.7001908
+                },
+                {
+                    "lat": 52.781162,
+                    "lon": 9.7001191
+                },
+                {
+                    "lat": 52.7808058,
+                    "lon": 9.7031447
+                },
+                {
+                    "lat": 52.7776856,
+                    "lon": 9.7022138
+                },
+                {
+                    "lat": 52.7778389,
+                    "lon": 9.7045774
+                },
+                {
+                    "lat": 52.7758799,
+                    "lon": 9.707999
+                },
+                {
+                    "lat": 52.7722294,
+                    "lon": 9.7092864
+                },
+                {
+                    "lat": 52.7720773,
+                    "lon": 9.7098414
+                },
+                {
+                    "lat": 52.7714361,
+                    "lon": 9.7096398
+                },
+                {
+                    "lat": 52.769259,
+                    "lon": 9.7116869
+                },
+                {
+                    "lat": 52.7690075,
+                    "lon": 9.7124009
+                },
+                {
+                    "lat": 52.7683134,
+                    "lon": 9.7123274
+                },
+                {
+                    "lat": 52.7668634,
+                    "lon": 9.7122145
+                },
+                {
+                    "lat": 52.7668196,
+                    "lon": 9.7119301
+                },
+                {
+                    "lat": 52.7665288,
+                    "lon": 9.7119972
+                },
+                {
+                    "lat": 52.7643487,
+                    "lon": 9.7135738
+                },
+                {
+                    "lat": 52.7620873,
+                    "lon": 9.7153974
+                },
+                {
+                    "lat": 52.7609755,
+                    "lon": 9.7117787
+                },
+                {
+                    "lat": 52.7596609,
+                    "lon": 9.7076644
+                },
+                {
+                    "lat": 52.7594062,
+                    "lon": 9.7071067
+                },
+                {
+                    "lat": 52.759088,
+                    "lon": 9.7066513
+                },
+                {
+                    "lat": 52.7563043,
+                    "lon": 9.704032
+                },
+                {
+                    "lat": 52.7448765,
+                    "lon": 9.6933067
+                },
+                {
+                    "lat": 52.7445678,
+                    "lon": 9.6931279
+                },
+                {
+                    "lat": 52.7440497,
+                    "lon": 9.693012
+                },
+                {
+                    "lat": 52.7409808,
+                    "lon": 9.6934428
+                },
+                {
+                    "lat": 52.7372117,
+                    "lon": 9.6939449
+                },
+                {
+                    "lat": 52.7335175,
+                    "lon": 9.6944875
+                },
+                {
+                    "lat": 52.7351147,
+                    "lon": 9.7007302
+                },
+                {
+                    "lat": 52.736782,
+                    "lon": 9.7073795
+                },
+                {
+                    "lat": 52.7360735,
+                    "lon": 9.710612
+                },
+                {
+                    "lat": 52.734853,
+                    "lon": 9.710234
+                },
+                {
+                    "lat": 52.7304858,
+                    "lon": 9.7088418
+                },
+                {
+                    "lat": 52.7300603,
+                    "lon": 9.7087069
+                },
+                {
+                    "lat": 52.7269615,
+                    "lon": 9.7222987
+                },
+                {
+                    "lat": 52.724781,
+                    "lon": 9.7316153
+                },
+                {
+                    "lat": 52.7126749,
+                    "lon": 9.7374295
+                },
+                {
+                    "lat": 52.7124523,
+                    "lon": 9.739458
+                },
+                {
+                    "lat": 52.7116956,
+                    "lon": 9.7393936
+                },
+                {
+                    "lat": 52.7116059,
+                    "lon": 9.7405138
+                },
+                {
+                    "lat": 52.711368,
+                    "lon": 9.7404301
+                },
+                {
+                    "lat": 52.7107284,
+                    "lon": 9.7443184
+                },
+                {
+                    "lat": 52.7116254,
+                    "lon": 9.7444794
+                },
+                {
+                    "lat": 52.7123975,
+                    "lon": 9.748977
+                },
+                {
+                    "lat": 52.7122609,
+                    "lon": 9.7508645
+                },
+                {
+                    "lat": 52.7125321,
+                    "lon": 9.7514978
+                },
+                {
+                    "lat": 52.7127497,
+                    "lon": 9.7521973
+                },
+                {
+                    "lat": 52.7128932,
+                    "lon": 9.7528783
+                },
+                {
+                    "lat": 52.7127994,
+                    "lon": 9.7534452
+                },
+                {
+                    "lat": 52.7126546,
+                    "lon": 9.7539688
+                },
+                {
+                    "lat": 52.712681,
+                    "lon": 9.7544914
+                },
+                {
+                    "lat": 52.7128487,
+                    "lon": 9.7549984
+                },
+                {
+                    "lat": 52.7129945,
+                    "lon": 9.7553861
+                },
+                {
+                    "lat": 52.7129162,
+                    "lon": 9.7562996
+                },
+                {
+                    "lat": 52.7130215,
+                    "lon": 9.7568968
+                },
+                {
+                    "lat": 52.714227,
+                    "lon": 9.7595794
+                },
+                {
+                    "lat": 52.7130458,
+                    "lon": 9.7589601
+                },
+                {
+                    "lat": 52.7129864,
+                    "lon": 9.759936
+                },
+                {
+                    "lat": 52.7134832,
+                    "lon": 9.760395
+                },
+                {
+                    "lat": 52.7133711,
+                    "lon": 9.7626253
+                },
+                {
+                    "lat": 52.7131191,
+                    "lon": 9.7632262
+                },
+                {
+                    "lat": 52.7128487,
+                    "lon": 9.7642012
+                },
+                {
+                    "lat": 52.712838,
+                    "lon": 9.765202
+                },
+                {
+                    "lat": 52.7130358,
+                    "lon": 9.7666054
+                },
+                {
+                    "lat": 52.7133873,
+                    "lon": 9.7689047
+                },
+                {
+                    "lat": 52.7135981,
+                    "lon": 9.7687196
+                },
+                {
+                    "lat": 52.7138722,
+                    "lon": 9.7699193
+                },
+                {
+                    "lat": 52.7139462,
+                    "lon": 9.7704546
+                },
+                {
+                    "lat": 52.7130698,
+                    "lon": 9.771222
+                },
+                {
+                    "lat": 52.7135521,
+                    "lon": 9.7719071
+                },
+                {
+                    "lat": 52.7141661,
+                    "lon": 9.7731674
+                },
+                {
+                    "lat": 52.7147389,
+                    "lon": 9.7744885
+                },
+                {
+                    "lat": 52.7152957,
+                    "lon": 9.7758201
+                },
+                {
+                    "lat": 52.7163156,
+                    "lon": 9.7785724
+                },
+                {
+                    "lat": 52.716447,
+                    "lon": 9.7791453
+                },
+                {
+                    "lat": 52.7167613,
+                    "lon": 9.7813351
+                },
+                {
+                    "lat": 52.7169664,
+                    "lon": 9.7822612
+                },
+                {
+                    "lat": 52.7171958,
+                    "lon": 9.7831834
+                },
+                {
+                    "lat": 52.717226,
+                    "lon": 9.783487
+                },
+                {
+                    "lat": 52.7172604,
+                    "lon": 9.7842654
+                },
+                {
+                    "lat": 52.7172818,
+                    "lon": 9.7852413
+                },
+                {
+                    "lat": 52.7172623,
+                    "lon": 9.7860552
+                },
+                {
+                    "lat": 52.7172184,
+                    "lon": 9.7868745
+                },
+                {
+                    "lat": 52.7172451,
+                    "lon": 9.7871424
+                },
+                {
+                    "lat": 52.7173283,
+                    "lon": 9.7875252
+                },
+                {
+                    "lat": 52.7174826,
+                    "lon": 9.7880248
+                },
+                {
+                    "lat": 52.7179467,
+                    "lon": 9.7894489
+                },
+                {
+                    "lat": 52.7182205,
+                    "lon": 9.7898748
+                },
+                {
+                    "lat": 52.7186559,
+                    "lon": 9.7902789
+                },
+                {
+                    "lat": 52.7191596,
+                    "lon": 9.7911443
+                },
+                {
+                    "lat": 52.7196299,
+                    "lon": 9.7919863
+                },
+                {
+                    "lat": 52.720078,
+                    "lon": 9.7927573
+                },
+                {
+                    "lat": 52.7201979,
+                    "lon": 9.7936209
+                },
+                {
+                    "lat": 52.7203938,
+                    "lon": 9.7944953
+                },
+                {
+                    "lat": 52.7216247,
+                    "lon": 9.7923384
+                },
+                {
+                    "lat": 52.723703,
+                    "lon": 9.7908232
+                },
+                {
+                    "lat": 52.7245936,
+                    "lon": 9.7935193
+                },
+                {
+                    "lat": 52.7250981,
+                    "lon": 9.7932367
+                },
+                {
+                    "lat": 52.7279318,
+                    "lon": 9.7914612
+                },
+                {
+                    "lat": 52.72913,
+                    "lon": 9.7923027
+                },
+                {
+                    "lat": 52.7286716,
+                    "lon": 9.7970755
+                },
+                {
+                    "lat": 52.7312435,
+                    "lon": 9.7978866
+                },
+                {
+                    "lat": 52.7324794,
+                    "lon": 9.7982208
+                },
+                {
+                    "lat": 52.7339673,
+                    "lon": 9.8020167
+                },
+                {
+                    "lat": 52.7354883,
+                    "lon": 9.8057837
+                },
+                {
+                    "lat": 52.7377838,
+                    "lon": 9.8058187
+                },
+                {
+                    "lat": 52.7383904,
+                    "lon": 9.8070825
+                },
+                {
+                    "lat": 52.7398862,
+                    "lon": 9.8071548
+                },
+                {
+                    "lat": 52.7399015,
+                    "lon": 9.8079867
+                },
+                {
+                    "lat": 52.7413094,
+                    "lon": 9.8075613
+                },
+                {
+                    "lat": 52.7416828,
+                    "lon": 9.8086124
+                },
+                {
+                    "lat": 52.7441803,
+                    "lon": 9.8092181
+                },
+                {
+                    "lat": 52.7442204,
+                    "lon": 9.8137114
+                },
+                {
+                    "lat": 52.7442687,
+                    "lon": 9.8182689
+                },
+                {
+                    "lat": 52.7439527,
+                    "lon": 9.8199986
+                },
+                {
+                    "lat": 52.7437744,
+                    "lon": 9.8205926
+                },
+                {
+                    "lat": 52.7434358,
+                    "lon": 9.8217411
+                },
+                {
+                    "lat": 52.7432192,
+                    "lon": 9.8224643
+                },
+                {
+                    "lat": 52.7430928,
+                    "lon": 9.8227693
+                },
+                {
+                    "lat": 52.7427003,
+                    "lon": 9.8235357
+                },
+                {
+                    "lat": 52.7423427,
+                    "lon": 9.8244149
+                },
+                {
+                    "lat": 52.7415586,
+                    "lon": 9.8260188
+                },
+                {
+                    "lat": 52.7410469,
+                    "lon": 9.8273953
+                },
+                {
+                    "lat": 52.74095,
+                    "lon": 9.8280088
+                },
+                {
+                    "lat": 52.7409634,
+                    "lon": 9.8286925
+                },
+                {
+                    "lat": 52.7414146,
+                    "lon": 9.8283223
+                },
+                {
+                    "lat": 52.7417372,
+                    "lon": 9.8281858
+                },
+                {
+                    "lat": 52.7418843,
+                    "lon": 9.8282161
+                },
+                {
+                    "lat": 52.7420546,
+                    "lon": 9.8282435
+                },
+                {
+                    "lat": 52.742137,
+                    "lon": 9.8282918
+                },
+                {
+                    "lat": 52.7422571,
+                    "lon": 9.8285179
+                },
+                {
+                    "lat": 52.7427377,
+                    "lon": 9.8316661
+                },
+                {
+                    "lat": 52.7454432,
+                    "lon": 9.8372655
+                },
+                {
+                    "lat": 52.7443061,
+                    "lon": 9.8402982
+                },
+                {
+                    "lat": 52.743616,
+                    "lon": 9.8409428
+                },
+                {
+                    "lat": 52.7431257,
+                    "lon": 9.8412043
+                },
+                {
+                    "lat": 52.7432917,
+                    "lon": 9.8419354
+                },
+                {
+                    "lat": 52.7426011,
+                    "lon": 9.8424049
+                },
+                {
+                    "lat": 52.7427513,
+                    "lon": 9.8432917
+                },
+                {
+                    "lat": 52.7417896,
+                    "lon": 9.8436165
+                },
+                {
+                    "lat": 52.7419806,
+                    "lon": 9.8443074
+                },
+                {
+                    "lat": 52.7419807,
+                    "lon": 9.8451585
+                },
+                {
+                    "lat": 52.7415366,
+                    "lon": 9.8462713
+                },
+                {
+                    "lat": 52.7415818,
+                    "lon": 9.8470749
+                },
+                {
+                    "lat": 52.740806,
+                    "lon": 9.8496127
+                },
+                {
+                    "lat": 52.7407794,
+                    "lon": 9.8502514
+                },
+                {
+                    "lat": 52.7409538,
+                    "lon": 9.8512558
+                },
+                {
+                    "lat": 52.7410941,
+                    "lon": 9.8517917
+                },
+                {
+                    "lat": 52.7412798,
+                    "lon": 9.8522952
+                },
+                {
+                    "lat": 52.7419697,
+                    "lon": 9.8549125
+                },
+                {
+                    "lat": 52.7422155,
+                    "lon": 9.855835
+                },
+                {
+                    "lat": 52.7415236,
+                    "lon": 9.8563671
+                },
+                {
+                    "lat": 52.7415207,
+                    "lon": 9.8565415
+                },
+                {
+                    "lat": 52.7406234,
+                    "lon": 9.8561812
+                },
+                {
+                    "lat": 52.7405659,
+                    "lon": 9.8572925
+                },
+                {
+                    "lat": 52.7402281,
+                    "lon": 9.8583247
+                },
+                {
+                    "lat": 52.7399358,
+                    "lon": 9.8579898
+                },
+                {
+                    "lat": 52.7396955,
+                    "lon": 9.8579711
+                },
+                {
+                    "lat": 52.7395415,
+                    "lon": 9.8583437
+                },
+                {
+                    "lat": 52.7401123,
+                    "lon": 9.858494
+                },
+                {
+                    "lat": 52.7400971,
+                    "lon": 9.8602597
+                },
+                {
+                    "lat": 52.7394678,
+                    "lon": 9.8605603
+                },
+                {
+                    "lat": 52.739483,
+                    "lon": 9.8612615
+                },
+                {
+                    "lat": 52.7401502,
+                    "lon": 9.8636283
+                },
+                {
+                    "lat": 52.7388535,
+                    "lon": 9.8654827
+                },
+                {
+                    "lat": 52.7484792,
+                    "lon": 9.8946139
+                },
+                {
+                    "lat": 52.7520442,
+                    "lon": 9.8956366
+                },
+                {
+                    "lat": 52.7529765,
+                    "lon": 9.8957368
+                },
+                {
+                    "lat": 52.7532721,
+                    "lon": 9.8959497
+                },
+                {
+                    "lat": 52.7534085,
+                    "lon": 9.8966259
+                },
+                {
+                    "lat": 52.7530826,
+                    "lon": 9.8971644
+                },
+                {
+                    "lat": 52.7528249,
+                    "lon": 9.8974775
+                },
+                {
+                    "lat": 52.7525369,
+                    "lon": 9.8978156
+                },
+                {
+                    "lat": 52.7525066,
+                    "lon": 9.8986171
+                },
+                {
+                    "lat": 52.7528098,
+                    "lon": 9.9003577
+                },
+                {
+                    "lat": 52.7528704,
+                    "lon": 9.9019857
+                },
+                {
+                    "lat": 52.7530068,
+                    "lon": 9.9032129
+                },
+                {
+                    "lat": 52.753075,
+                    "lon": 9.9043776
+                },
+                {
+                    "lat": 52.7528704,
+                    "lon": 9.9049286
+                },
+                {
+                    "lat": 52.7527112,
+                    "lon": 9.9056298
+                },
+                {
+                    "lat": 52.7528931,
+                    "lon": 9.9068821
+                },
+                {
+                    "lat": 52.7524703,
+                    "lon": 9.9081219
+                },
+                {
+                    "lat": 52.7558593,
+                    "lon": 9.9110451
+                },
+                {
+                    "lat": 52.7561673,
+                    "lon": 9.9035886
+                },
+                {
+                    "lat": 52.7589108,
+                    "lon": 9.9023614
+                },
+                {
+                    "lat": 52.7619742,
+                    "lon": 9.9034499
+                },
+                {
+                    "lat": 52.7645092,
+                    "lon": 9.9103303
+                },
+                {
+                    "lat": 52.7654205,
+                    "lon": 9.912665
+                },
+                {
+                    "lat": 52.765463,
+                    "lon": 9.9129241
+                },
+                {
+                    "lat": 52.7650909,
+                    "lon": 9.9144071
+                },
+                {
+                    "lat": 52.7650546,
+                    "lon": 9.9146156
+                },
+                {
+                    "lat": 52.7656686,
+                    "lon": 9.9163235
+                },
+                {
+                    "lat": 52.7653519,
+                    "lon": 9.9190037
+                },
+                {
+                    "lat": 52.767129,
+                    "lon": 9.920482
+                },
+                {
+                    "lat": 52.7725923,
+                    "lon": 9.9251547
+                },
+                {
+                    "lat": 52.7741475,
+                    "lon": 9.9264476
+                },
+                {
+                    "lat": 52.7742806,
+                    "lon": 9.9265279
+                },
+                {
+                    "lat": 52.7743094,
+                    "lon": 9.9265452
+                },
+                {
+                    "lat": 52.7743414,
+                    "lon": 9.9266852
+                },
+                {
+                    "lat": 52.7748841,
+                    "lon": 9.9271963
+                },
+                {
+                    "lat": 52.7751267,
+                    "lon": 9.927434
+                },
+                {
+                    "lat": 52.7757428,
+                    "lon": 9.9279705
+                },
+                {
+                    "lat": 52.7768702,
+                    "lon": 9.9288809
+                },
+                {
+                    "lat": 52.7769378,
+                    "lon": 9.9288207
+                },
+                {
+                    "lat": 52.7769723,
+                    "lon": 9.9288559
+                },
+                {
+                    "lat": 52.7769979,
+                    "lon": 9.928882
+                },
+                {
+                    "lat": 52.7770163,
+                    "lon": 9.929015
+                },
+                {
+                    "lat": 52.7774531,
+                    "lon": 9.9293683
+                },
+                {
+                    "lat": 52.7775551,
+                    "lon": 9.9293377
+                },
+                {
+                    "lat": 52.7776337,
+                    "lon": 9.9294122
+                },
+                {
+                    "lat": 52.7776713,
+                    "lon": 9.9295716
+                },
+                {
+                    "lat": 52.7784339,
+                    "lon": 9.9302636
+                },
+                {
+                    "lat": 52.7785894,
+                    "lon": 9.9302464
+                },
+                {
+                    "lat": 52.7786532,
+                    "lon": 9.9303008
+                },
+                {
+                    "lat": 52.7787285,
+                    "lon": 9.9303641
+                },
+                {
+                    "lat": 52.7787981,
+                    "lon": 9.9305743
+                },
+                {
+                    "lat": 52.77926,
+                    "lon": 9.9309652
+                },
+                {
+                    "lat": 52.7799728,
+                    "lon": 9.9315829
+                },
+                {
+                    "lat": 52.7806969,
+                    "lon": 9.9320297
+                },
+                {
+                    "lat": 52.7810561,
+                    "lon": 9.9322144
+                },
+                {
+                    "lat": 52.7818679,
+                    "lon": 9.9325683
+                },
+                {
+                    "lat": 52.7819206,
+                    "lon": 9.9325098
+                },
+                {
+                    "lat": 52.78193,
+                    "lon": 9.9324511
+                },
+                {
+                    "lat": 52.7820385,
+                    "lon": 9.9324996
+                },
+                {
+                    "lat": 52.7820788,
+                    "lon": 9.9322675
+                },
+                {
+                    "lat": 52.782147,
+                    "lon": 9.9322997
+                },
+                {
+                    "lat": 52.7822306,
+                    "lon": 9.9323404
+                },
+                {
+                    "lat": 52.7821922,
+                    "lon": 9.9325671
+                },
+                {
+                    "lat": 52.78222,
+                    "lon": 9.9325797
+                },
+                {
+                    "lat": 52.7822147,
+                    "lon": 9.9326192
+                },
+                {
+                    "lat": 52.7822492,
+                    "lon": 9.9326338
+                },
+                {
+                    "lat": 52.782287,
+                    "lon": 9.9326984
+                },
+                {
+                    "lat": 52.7829067,
+                    "lon": 9.9329664
+                },
+                {
+                    "lat": 52.7841652,
+                    "lon": 9.9335135
+                },
+                {
+                    "lat": 52.7842435,
+                    "lon": 9.93348
+                },
+                {
+                    "lat": 52.7843003,
+                    "lon": 9.9333946
+                },
+                {
+                    "lat": 52.7843282,
+                    "lon": 9.9334078
+                },
+                {
+                    "lat": 52.7843557,
+                    "lon": 9.9334215
+                },
+                {
+                    "lat": 52.7843516,
+                    "lon": 9.9334829
+                },
+                {
+                    "lat": 52.7843858,
+                    "lon": 9.933588
+                },
+                {
+                    "lat": 52.7844486,
+                    "lon": 9.9336851
+                },
+                {
+                    "lat": 52.7849422,
+                    "lon": 9.9339188
+                },
+                {
+                    "lat": 52.7849543,
+                    "lon": 9.933148
+                },
+                {
+                    "lat": 52.7856972,
+                    "lon": 9.9334632
+                },
+                {
+                    "lat": 52.7865641,
+                    "lon": 9.9332211
+                },
+                {
+                    "lat": 52.7873709,
+                    "lon": 9.9335749
+                },
+                {
+                    "lat": 52.7873598,
+                    "lon": 9.933898
+                },
+                {
+                    "lat": 52.7874674,
+                    "lon": 9.9338932
+                },
+                {
+                    "lat": 52.7874967,
+                    "lon": 9.9353087
+                },
+                {
+                    "lat": 52.7875499,
+                    "lon": 9.9353045
+                },
+                {
+                    "lat": 52.7876496,
+                    "lon": 9.9352967
+                },
+                {
+                    "lat": 52.7876734,
+                    "lon": 9.9353795
+                },
+                {
+                    "lat": 52.7877082,
+                    "lon": 9.935433
+                },
+                {
+                    "lat": 52.7877517,
+                    "lon": 9.9354579
+                },
+                {
+                    "lat": 52.7880528,
+                    "lon": 9.935505
+                },
+                {
+                    "lat": 52.7887074,
+                    "lon": 9.9355236
+                },
+                {
+                    "lat": 52.7927761,
+                    "lon": 9.9351213
+                },
+                {
+                    "lat": 52.7942473,
+                    "lon": 9.9351782
+                },
+                {
+                    "lat": 52.7947488,
+                    "lon": 9.9350577
+                },
+                {
+                    "lat": 52.795247,
+                    "lon": 9.9348432
+                },
+                {
+                    "lat": 52.7961152,
+                    "lon": 9.9358794
+                },
+                {
+                    "lat": 52.7963079,
+                    "lon": 9.9350826
+                },
+                {
+                    "lat": 52.7966377,
+                    "lon": 9.9352481
+                },
+                {
+                    "lat": 52.7967378,
+                    "lon": 9.9351316
+                },
+                {
+                    "lat": 52.7982426,
+                    "lon": 9.9355239
+                },
+                {
+                    "lat": 52.7987614,
+                    "lon": 9.9353707
+                },
+                {
+                    "lat": 52.7991172,
+                    "lon": 9.9341999
+                },
+                {
+                    "lat": 52.7996212,
+                    "lon": 9.934206
+                },
+                {
+                    "lat": 52.8003958,
+                    "lon": 9.9346596
+                },
+                {
+                    "lat": 52.8006441,
+                    "lon": 9.9349906
+                },
+                {
+                    "lat": 52.8010295,
+                    "lon": 9.9337463
+                },
+                {
+                    "lat": 52.8017077,
+                    "lon": 9.9341999
+                },
+                {
+                    "lat": 52.8027601,
+                    "lon": 9.9312699
+                },
+                {
+                    "lat": 52.8030677,
+                    "lon": 9.9320422
+                },
+                {
+                    "lat": 52.8057993,
+                    "lon": 9.9298716
+                },
+                {
+                    "lat": 52.8059841,
+                    "lon": 9.9217259
+                },
+                {
+                    "lat": 52.8066659,
+                    "lon": 9.9209413
+                },
+                {
+                    "lat": 52.807318,
+                    "lon": 9.9205735
+                },
+                {
+                    "lat": 52.8079774,
+                    "lon": 9.9210168
+                },
+                {
+                    "lat": 52.8095437,
+                    "lon": 9.9223058
+                },
+                {
+                    "lat": 52.8120666,
+                    "lon": 9.9240478
+                },
+                {
+                    "lat": 52.812692,
+                    "lon": 9.9256182
+                },
+                {
+                    "lat": 52.8127283,
+                    "lon": 9.9268604
+                },
+                {
+                    "lat": 52.8129242,
+                    "lon": 9.9272505
+                },
+                {
+                    "lat": 52.8148174,
+                    "lon": 9.9281986
+                },
+                {
+                    "lat": 52.8161376,
+                    "lon": 9.9270944
+                },
+                {
+                    "lat": 52.817726,
+                    "lon": 9.9259783
+                },
+                {
+                    "lat": 52.8185638,
+                    "lon": 9.9263023
+                },
+                {
+                    "lat": 52.8193738,
+                    "lon": 9.9267152
+                },
+                {
+                    "lat": 52.8201485,
+                    "lon": 9.9266984
+                },
+                {
+                    "lat": 52.8204967,
+                    "lon": 9.9271845
+                },
+                {
+                    "lat": 52.8211168,
+                    "lon": 9.9276405
+                },
+                {
+                    "lat": 52.8228139,
+                    "lon": 9.9287747
+                },
+                {
+                    "lat": 52.8228755,
+                    "lon": 9.9281026
+                },
+                {
+                    "lat": 52.8224186,
+                    "lon": 9.9255042
+                },
+                {
+                    "lat": 52.82355,
+                    "lon": 9.9258523
+                },
+                {
+                    "lat": 52.8232853,
+                    "lon": 9.923752
+                },
+                {
+                    "lat": 52.8267786,
+                    "lon": 9.9220933
+                },
+                {
+                    "lat": 52.8297602,
+                    "lon": 9.9206763
+                },
+                {
+                    "lat": 52.8324833,
+                    "lon": 9.9177462
+                },
+                {
+                    "lat": 52.8353079,
+                    "lon": 9.9183513
+                },
+                {
+                    "lat": 52.8360293,
+                    "lon": 9.9153569
+                },
+                {
+                    "lat": 52.83666,
+                    "lon": 9.9147088
+                },
+                {
+                    "lat": 52.8367652,
+                    "lon": 9.9131126
+                },
+                {
+                    "lat": 52.8372437,
+                    "lon": 9.9129685
+                },
+                {
+                    "lat": 52.8390815,
+                    "lon": 9.9131546
+                },
+                {
+                    "lat": 52.8407891,
+                    "lon": 9.9129506
+                },
+                {
+                    "lat": 52.8433078,
+                    "lon": 9.9116664
+                },
+                {
+                    "lat": 52.8432969,
+                    "lon": 9.908672
+                },
+                {
+                    "lat": 52.8439362,
+                    "lon": 9.9085451
+                },
+                {
+                    "lat": 52.8439395,
+                    "lon": 9.9082659
+                },
+                {
+                    "lat": 52.8461088,
+                    "lon": 9.9079791
+                },
+                {
+                    "lat": 52.8461766,
+                    "lon": 9.9057276
+                },
+                {
+                    "lat": 52.8470271,
+                    "lon": 9.90552
+                },
+                {
+                    "lat": 52.8485624,
+                    "lon": 9.9055781
+                },
+                {
+                    "lat": 52.8488509,
+                    "lon": 9.9032145
+                },
+                {
+                    "lat": 52.8501278,
+                    "lon": 9.9035344
+                },
+                {
+                    "lat": 52.850193,
+                    "lon": 9.90304
+                },
+                {
+                    "lat": 52.8509354,
+                    "lon": 9.903242
+                },
+                {
+                    "lat": 52.8525952,
+                    "lon": 9.9037875
+                },
+                {
+                    "lat": 52.8543345,
+                    "lon": 9.9042322
+                },
+                {
+                    "lat": 52.8543463,
+                    "lon": 9.9038667
+                },
+                {
+                    "lat": 52.8559047,
+                    "lon": 9.9033391
+                },
+                {
+                    "lat": 52.8558997,
+                    "lon": 9.9024543
+                },
+                {
+                    "lat": 52.8559197,
+                    "lon": 9.9006972
+                },
+                {
+                    "lat": 52.8564229,
+                    "lon": 9.9009921
+                },
+                {
+                    "lat": 52.8571151,
+                    "lon": 9.9010752
+                },
+                {
+                    "lat": 52.8576303,
+                    "lon": 9.9008093
+                },
+                {
+                    "lat": 52.8594852,
+                    "lon": 9.8989843
+                },
+                {
+                    "lat": 52.8595831,
+                    "lon": 9.8994219
+                },
+                {
+                    "lat": 52.8608572,
+                    "lon": 9.8984997
+                },
+                {
+                    "lat": 52.8608973,
+                    "lon": 9.9000699
+                },
+                {
+                    "lat": 52.862688,
+                    "lon": 9.8986742
+                },
+                {
+                    "lat": 52.8639452,
+                    "lon": 9.8979786
+                },
+                {
+                    "lat": 52.8675628,
+                    "lon": 9.896253
+                },
+                {
+                    "lat": 52.868798,
+                    "lon": 9.895677
+                },
+                {
+                    "lat": 52.8698107,
+                    "lon": 9.8954609
+                },
+                {
+                    "lat": 52.8704791,
+                    "lon": 9.8956959
+                },
+                {
+                    "lat": 52.8711099,
+                    "lon": 9.8964157
+                },
+                {
+                    "lat": 52.872406,
+                    "lon": 9.896375
+                },
+                {
+                    "lat": 52.8724403,
+                    "lon": 9.8978594
+                },
+                {
+                    "lat": 52.8727793,
+                    "lon": 9.8999835
+                },
+                {
+                    "lat": 52.8735571,
+                    "lon": 9.8998476
+                },
+                {
+                    "lat": 52.8735638,
+                    "lon": 9.9086101
+                },
+                {
+                    "lat": 52.8757645,
+                    "lon": 9.9079774
+                },
+                {
+                    "lat": 52.8768822,
+                    "lon": 9.9101399
+                },
+                {
+                    "lat": 52.8775555,
+                    "lon": 9.9100593
+                },
+                {
+                    "lat": 52.8789369,
+                    "lon": 9.9093117
+                },
+                {
+                    "lat": 52.878923,
+                    "lon": 9.9088516
+                },
+                {
+                    "lat": 52.8809927,
+                    "lon": 9.906983
+                },
+                {
+                    "lat": 52.8830739,
+                    "lon": 9.9059071
+                },
+                {
+                    "lat": 52.8832127,
+                    "lon": 9.9119457
+                },
+                {
+                    "lat": 52.8837333,
+                    "lon": 9.9121067
+                },
+                {
+                    "lat": 52.8839914,
+                    "lon": 9.9157163
+                },
+                {
+                    "lat": 52.8884042,
+                    "lon": 9.9165811
+                },
+                {
+                    "lat": 52.8882793,
+                    "lon": 9.9156379
+                },
+                {
+                    "lat": 52.8885638,
+                    "lon": 9.91351
+                },
+                {
+                    "lat": 52.8892336,
+                    "lon": 9.9139618
+                },
+                {
+                    "lat": 52.8927558,
+                    "lon": 9.913419
+                },
+                {
+                    "lat": 52.8954429,
+                    "lon": 9.9127344
+                },
+                {
+                    "lat": 52.8955452,
+                    "lon": 9.914076
+                },
+                {
+                    "lat": 52.896703,
+                    "lon": 9.9121095
+                },
+                {
+                    "lat": 52.897063,
+                    "lon": 9.9127344
+                },
+                {
+                    "lat": 52.8972396,
+                    "lon": 9.9132918
+                },
+                {
+                    "lat": 52.8972927,
+                    "lon": 9.9140518
+                },
+                {
+                    "lat": 52.9001626,
+                    "lon": 9.9159374
+                },
+                {
+                    "lat": 52.9001706,
+                    "lon": 9.9141701
+                },
+                {
+                    "lat": 52.9005747,
+                    "lon": 9.9141194
+                },
+                {
+                    "lat": 52.9005917,
+                    "lon": 9.9161463
+                },
+                {
+                    "lat": 52.9020007,
+                    "lon": 9.9171011
+                },
+                {
+                    "lat": 52.9022523,
+                    "lon": 9.9188318
+                },
+                {
+                    "lat": 52.9040075,
+                    "lon": 9.9183828
+                },
+                {
+                    "lat": 52.9072255,
+                    "lon": 9.917141
+                },
+                {
+                    "lat": 52.9094512,
+                    "lon": 9.9164165
+                },
+                {
+                    "lat": 52.9114918,
+                    "lon": 9.915572
+                },
+                {
+                    "lat": 52.9153309,
+                    "lon": 9.9141406
+                },
+                {
+                    "lat": 52.9168079,
+                    "lon": 9.9134774
+                },
+                {
+                    "lat": 52.9189844,
+                    "lon": 9.9123094
+                },
+                {
+                    "lat": 52.9210961,
+                    "lon": 9.9109414
+                },
+                {
+                    "lat": 52.9228815,
+                    "lon": 9.909776
+                },
+                {
+                    "lat": 52.9263353,
+                    "lon": 9.907446
+                },
+                {
+                    "lat": 52.9274806,
+                    "lon": 9.9063641
+                },
+                {
+                    "lat": 52.9271819,
+                    "lon": 9.905407
+                },
+                {
+                    "lat": 52.9276198,
+                    "lon": 9.9048496
+                },
+                {
+                    "lat": 52.9266613,
+                    "lon": 9.9026511
+                },
+                {
+                    "lat": 52.9293044,
+                    "lon": 9.8983417
+                },
+                {
+                    "lat": 52.9319731,
+                    "lon": 9.891457
+                },
+                {
+                    "lat": 52.9331957,
+                    "lon": 9.8917159
+                },
+                {
+                    "lat": 52.9335894,
+                    "lon": 9.8899367
+                },
+                {
+                    "lat": 52.9340848,
+                    "lon": 9.8890021
+                },
+                {
+                    "lat": 52.9351232,
+                    "lon": 9.8884504
+                },
+                {
+                    "lat": 52.9364127,
+                    "lon": 9.8873919
+                },
+                {
+                    "lat": 52.93777,
+                    "lon": 9.8870091
+                },
+                {
+                    "lat": 52.9376885,
+                    "lon": 9.8865587
+                },
+                {
+                    "lat": 52.9349196,
+                    "lon": 9.8855452
+                },
+                {
+                    "lat": 52.9344038,
+                    "lon": 9.88532
+                },
+                {
+                    "lat": 52.9338676,
+                    "lon": 9.883417
+                },
+                {
+                    "lat": 52.9339694,
+                    "lon": 9.8816267
+                },
+                {
+                    "lat": 52.9347839,
+                    "lon": 9.8815478
+                },
+                {
+                    "lat": 52.9343156,
+                    "lon": 9.8789129
+                },
+                {
+                    "lat": 52.9329378,
+                    "lon": 9.8772577
+                },
+                {
+                    "lat": 52.9327749,
+                    "lon": 9.8751295
+                },
+                {
+                    "lat": 52.9317334,
+                    "lon": 9.8733301
+                },
+                {
+                    "lat": 52.9308191,
+                    "lon": 9.8716542
+                },
+                {
+                    "lat": 52.9290046,
+                    "lon": 9.8698169
+                },
+                {
+                    "lat": 52.9284736,
+                    "lon": 9.8680709
+                },
+                {
+                    "lat": 52.9277609,
+                    "lon": 9.862622
+                },
+                {
+                    "lat": 52.9269653,
+                    "lon": 9.8618273
+                },
+                {
+                    "lat": 52.9261994,
+                    "lon": 9.8596525
+                },
+                {
+                    "lat": 52.926923,
+                    "lon": 9.8534323
+                },
+                {
+                    "lat": 52.9279145,
+                    "lon": 9.8499247
+                },
+                {
+                    "lat": 52.9280607,
+                    "lon": 9.8474671
+                },
+                {
+                    "lat": 52.9274736,
+                    "lon": 9.8445118
+                },
+                {
+                    "lat": 52.9255791,
+                    "lon": 9.8446164
+                },
+                {
+                    "lat": 52.9260114,
+                    "lon": 9.8424027
+                },
+                {
+                    "lat": 52.9251374,
+                    "lon": 9.8429951
+                },
+                {
+                    "lat": 52.9249635,
+                    "lon": 9.8415843
+                },
+                {
+                    "lat": 52.9240801,
+                    "lon": 9.8408905
+                },
+                {
+                    "lat": 52.9225935,
+                    "lon": 9.8384794
+                },
+                {
+                    "lat": 52.9232201,
+                    "lon": 9.833314
+                },
+                {
+                    "lat": 52.9237464,
+                    "lon": 9.8310847
+                },
+                {
+                    "lat": 52.9234092,
+                    "lon": 9.82968
+                },
+                {
+                    "lat": 52.9231449,
+                    "lon": 9.8296427
+                },
+                {
+                    "lat": 52.9221768,
+                    "lon": 9.8283565
+                },
+                {
+                    "lat": 52.9223366,
+                    "lon": 9.8275303
+                },
+                {
+                    "lat": 52.9215941,
+                    "lon": 9.8259635
+                },
+                {
+                    "lat": 52.922393,
+                    "lon": 9.8227599
+                },
+                {
+                    "lat": 52.9239203,
+                    "lon": 9.8232977
+                },
+                {
+                    "lat": 52.9244983,
+                    "lon": 9.8226664
+                },
+                {
+                    "lat": 52.9246957,
+                    "lon": 9.8229704
+                },
+                {
+                    "lat": 52.9250752,
+                    "lon": 9.8227266
+                },
+                {
+                    "lat": 52.9218549,
+                    "lon": 9.8145173
+                },
+                {
+                    "lat": 52.9169909,
+                    "lon": 9.8051805
+                },
+                {
+                    "lat": 52.9119986,
+                    "lon": 9.7981851
+                },
+                {
+                    "lat": 52.9064932,
+                    "lon": 9.7919612
+                },
+                {
+                    "lat": 52.9049532,
+                    "lon": 9.7913609
+                },
+                {
+                    "lat": 52.9032994,
+                    "lon": 9.7894894
+                },
+                {
+                    "lat": 52.9033122,
+                    "lon": 9.7880278
+                },
+                {
+                    "lat": 52.9031415,
+                    "lon": 9.7878427
+                },
+                {
+                    "lat": 52.9009488,
+                    "lon": 9.7853136
+                },
+                {
+                    "lat": 52.8998421,
+                    "lon": 9.7839789
+                },
+                {
+                    "lat": 52.895778,
+                    "lon": 9.7777034
+                },
+                {
+                    "lat": 52.8909733,
+                    "lon": 9.7691531
+                },
+                {
+                    "lat": 52.8897315,
+                    "lon": 9.7703933
+                },
+                {
+                    "lat": 52.8885838,
+                    "lon": 9.7684153
+                },
+                {
+                    "lat": 52.8888385,
+                    "lon": 9.7661372
+                },
+                {
+                    "lat": 52.8881006,
+                    "lon": 9.7640084
+                },
+                {
+                    "lat": 52.8864439,
+                    "lon": 9.7615626
+                },
+                {
+                    "lat": 52.8816816,
+                    "lon": 9.7552232
+                },
+                {
+                    "lat": 52.8767555,
+                    "lon": 9.7493425
+                },
+                {
+                    "lat": 52.8742391,
+                    "lon": 9.7457549
+                },
+                {
+                    "lat": 52.8715931,
+                    "lon": 9.7425254
+                },
+                {
+                    "lat": 52.8689398,
+                    "lon": 9.7387792
+                },
+                {
+                    "lat": 52.868683,
+                    "lon": 9.7389513
+                },
+                {
+                    "lat": 52.8677713,
+                    "lon": 9.7374298
+                },
+                {
+                    "lat": 52.8677026,
+                    "lon": 9.7368168
+                },
+                {
+                    "lat": 52.8666789,
+                    "lon": 9.7351642
+                },
+                {
+                    "lat": 52.8647028,
+                    "lon": 9.7315081
+                },
+                {
+                    "lat": 52.8633241,
+                    "lon": 9.7284172
+                },
+                {
+                    "lat": 52.8623145,
+                    "lon": 9.7252664
+                },
+                {
+                    "lat": 52.8612653,
+                    "lon": 9.7219213
+                },
+                {
+                    "lat": 52.8598394,
+                    "lon": 9.7176788
+                },
+                {
+                    "lat": 52.8589399,
+                    "lon": 9.7146756
+                },
+                {
+                    "lat": 52.8574484,
+                    "lon": 9.7129576
+                },
+                {
+                    "lat": 52.8566881,
+                    "lon": 9.7126558
+                },
+                {
+                    "lat": 52.8546439,
+                    "lon": 9.7123617
+                },
+                {
+                    "lat": 52.8540192,
+                    "lon": 9.7122423
+                },
+                {
+                    "lat": 52.8541178,
+                    "lon": 9.7111609
+                },
+                {
+                    "lat": 52.8523688,
+                    "lon": 9.7108952
+                },
+                {
+                    "lat": 52.8522552,
+                    "lon": 9.7107862
+                },
+                {
+                    "lat": 52.8521329,
+                    "lon": 9.7073101
+                },
+                {
+                    "lat": 52.8506667,
+                    "lon": 9.7070569
+                },
+                {
+                    "lat": 52.8494281,
+                    "lon": 9.7039927
+                },
+                {
+                    "lat": 52.8484661,
+                    "lon": 9.6978809
+                },
+                {
+                    "lat": 52.8490886,
+                    "lon": 9.6976033
+                },
+                {
+                    "lat": 52.8485379,
+                    "lon": 9.6948874
+                },
+                {
+                    "lat": 52.848508,
+                    "lon": 9.6934799
+                },
+                {
+                    "lat": 52.8490013,
+                    "lon": 9.6933683
+                },
+                {
+                    "lat": 52.84514,
+                    "lon": 9.6902043
+                },
+                {
+                    "lat": 52.8432698,
+                    "lon": 9.6890492
+                },
+                {
+                    "lat": 52.8412602,
+                    "lon": 9.6880721
+                },
+                {
+                    "lat": 52.8388855,
+                    "lon": 9.6873647
+                },
+                {
+                    "lat": 52.8361458,
+                    "lon": 9.6867266
+                },
+                {
+                    "lat": 52.8307438,
+                    "lon": 9.6857761
+                },
+                {
+                    "lat": 52.8279669,
+                    "lon": 9.6852514
+                },
+                {
+                    "lat": 52.8251703,
+                    "lon": 9.6848604
+                }
+            ],
+            "tags": {
+                "landuse": "military",
+                "military": "range",
+                "name": "Truppenübungsplatz Bergen",
+                "wikidata": "Q881967",
+                "wikipedia": "de:Truppenübungsplatz Bergen"
+            }
+        },
+        {
+            "type": "way",
+            "id": 99900002,
+            "bounds": {
+                "minlat": 52.4007783,
+                "minlon": 7.1501105,
+                "maxlat": 52.4577107,
+                "maxlon": 7.2455488
+            },
+            "nodes": [],
+            "geometry": [
+                {
+                    "lat": 52.4007783,
+                    "lon": 7.1501105
+                },
+                {
+                    "lat": 52.4577107,
+                    "lon": 7.1501105
+                },
+                {
+                    "lat": 52.4577107,
+                    "lon": 7.2455488
+                },
+                {
+                    "lat": 52.4007783,
+                    "lon": 7.2455488
+                },
+                {
+                    "lat": 52.4007783,
+                    "lon": 7.1501105
+                }
+            ],
+            "tags": {
+                "landuse": "military",
+                "military": "danger_area",
+                "alt_name": "Nordhorn Range",
+                "name": "Luft-Boden-Schießplatz Nordhorn",
+                "wikidata": "Q1399540",
+                "wikipedia": "de:Nordhorn Range"
             }
         }
     ]

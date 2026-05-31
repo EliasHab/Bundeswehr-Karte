@@ -40,7 +40,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz FrÃ¶ttmaninger Heide"
+                "name": "Standortübungsplatz Fröttmaninger Heide"
             }
         },
         {
@@ -682,24 +682,24 @@
                 }
             ],
             "tags": {
-                "alt_name": "BundeswehruniversitÃ¤t MÃ¼nchen",
+                "alt_name": "Bundeswehruniversität München",
                 "amenity": "university",
                 "int_name": "Bundeswehr University Munich",
                 "landuse": "military",
-                "name": "UniversitÃ¤t der Bundeswehr MÃ¼nchen",
+                "name": "Universität der Bundeswehr München",
                 "name:ar": "Ø§Ù„Ø¬Ø§Ù…Ø¹Ø© Ø§Ù„Ø£Ù„Ù…Ø§Ù†ÙŠØ© Ø¨Ù…ÙŠÙˆÙ†ÙŠÙˆØ®",
                 "name:en": "Bundeswehr University Munich",
-                "name:es": "Universidad Bundeswehr de MÃºnich",
-                "name:fr": "UniversitÃ© de la Bundeswehr Ã  Munich",
+                "name:es": "Universidad Bundeswehr de Múnich",
+                "name:fr": "Université de la Bundeswehr à Munich",
                 "name:ja": "ãƒŸãƒ¥ãƒ³ãƒ˜ãƒ³é€£é‚¦è»å¤§å­¦",
                 "name:pl": "Uniwersytet Bundeswehry w Monachium",
                 "name:ru": "Ð£Ð½Ð¸Ð²ÐµÑ€ÑÐ¸Ñ‚ÐµÑ‚ Ð±ÑƒÐ½Ð´ÐµÑÐ²ÐµÑ€Ð° Ð² ÐœÑŽÐ½Ñ…ÐµÐ½Ðµ",
-                "old_name": "Hochschule der Bundeswehr MÃ¼nchen",
+                "old_name": "Hochschule der Bundeswehr München",
                 "short_name": "UniBwM",
                 "source": "Local knowledge and Yahoo sat picture",
                 "website": "https://www.unibw.de/",
                 "wikidata": "Q283099",
-                "wikipedia": "de:UniversitÃ¤t der Bundeswehr MÃ¼nchen"
+                "wikipedia": "de:Universität der Bundeswehr München"
             }
         },
         {
@@ -900,13 +900,13 @@
                 "addr:country": "DE",
                 "addr:housenumber": "12",
                 "addr:postcode": "87527",
-                "addr:street": "MÃ¼hlenweg",
+                "addr:street": "Mühlenweg",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "JÃ¤gerkaserne",
+                "name": "Jägerkaserne",
                 "source:addr": "http://www.deutschesheer.de/portal/poc/ha?uri=ci:bw.heer_ha.dienststell.abcschu.ueberuns.anfahrts",
                 "wikidata": "Q1714878",
-                "wikipedia": "de:JÃ¤gerkaserne (Sonthofen)"
+                "wikipedia": "de:Jägerkaserne (Sonthofen)"
             }
         },
         {
@@ -1510,9 +1510,9 @@
             "tags": {
                 "landuse": "military",
                 "military": "barracks",
-                "name": "GrÃ¼ntenkaserne",
+                "name": "Grüntenkaserne",
                 "wikidata": "Q113292221",
-                "wikipedia": "de:GrÃ¼nten-Kaserne"
+                "wikipedia": "de:Grünten-Kaserne"
             }
         },
         {
@@ -2113,7 +2113,7 @@
                 }
             ],
             "tags": {
-                "addr:city": "MÃ¼nchen",
+                "addr:city": "München",
                 "addr:country": "DE",
                 "addr:housenumber": "128",
                 "addr:postcode": "80637",
@@ -2538,9 +2538,9 @@
             ],
             "tags": {
                 "access": "no",
-                "description": "BlindgÃ¤nger und Gefahr fÃ¼r Leib und Leben; Unbefugtes Betreten verboten",
+                "description": "Blindgänger und Gefahr für Leib und Leben; Unbefugtes Betreten verboten",
                 "landuse": "military",
-                "note": "Sign: MilitÃ¤rischer Sicherheitsbereich; Gebiet ist nicht mehr abgesperrt.",
+                "note": "Sign: Militärischer Sicherheitsbereich; Gebiet ist nicht mehr abgesperrt.",
                 "military": "danger_area"
             }
         },
@@ -2704,8 +2704,8 @@
                 "icao": "ETIC",
                 "landuse": "military",
                 "military": "airfield",
-                "name": "GrafenwÃ¶hr Army Airfield",
-                "short_name": "GrafenwÃ¶hr AAF",
+                "name": "Grafenwöhr Army Airfield",
+                "short_name": "Grafenwöhr AAF",
                 "website": "http://www.usarmygermany.com/Units/Army%20Aviation/USAREUR_Graf.htm",
                 "wikidata": "Q1433605"
             }
@@ -4791,7 +4791,7 @@
                 "landuse": "military",
                 "military": "airfield",
                 "name": "Fliegerhorst Lechfeld",
-                "name:fr": "Base aÃ©rienne de Lechfeld",
+                "name:fr": "Base aérienne de Lechfeld",
                 "wikidata": "Q473055",
                 "wikipedia": "en:Lechfeld Airbase"
             }
@@ -5737,7 +5737,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Weiden-Frauenricht"
+                "name": "Standortübungsplatz Weiden-Frauenricht"
             }
         },
         {
@@ -7492,9 +7492,9 @@
             "tags": {
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Fliegerhorst FÃ¼rstenfeldbruck",
+                "name": "Fliegerhorst Fürstenfeldbruck",
                 "old_name": "Offizierschule der Luftwaffe",
-                "wikipedia:en": "FÃ¼rstenfeldbruck Air Base"
+                "wikipedia:en": "Fürstenfeldbruck Air Base"
             }
         },
         {
@@ -7718,9 +7718,9 @@
             "tags": {
                 "landuse": "military",
                 "military": "barracks",
-                "name": "AllgÃ¤u-Kaserne",
+                "name": "Allgäu-Kaserne",
                 "wikidata": "Q80937534",
-                "wikipedia": "de:AllgÃ¤u-Kaserne"
+                "wikipedia": "de:Allgäu-Kaserne"
             }
         },
         {
@@ -8009,7 +8009,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "office",
-                "name": "George C. Marshall EuropÃ¤isches Zentrum fÃ¼r Sicherheitsstudien",
+                "name": "George C. Marshall Europäisches Zentrum für Sicherheitsstudien",
                 "name:en": "George C. Marshall European Center for Security Studies",
                 "website": "https://www.marshallcenter.org/"
             }
@@ -8984,7 +8984,7 @@
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Oberfranken-Kaserne",
-                "old_name": "General HÃ¼ttner Kaserne",
+                "old_name": "General Hüttner Kaserne",
                 "wikidata": "Q112670277",
                 "wikipedia": "de:Oberfranken-Kaserne"
             }
@@ -9171,7 +9171,7 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "danger_area",
-                "note:de": "MilitÃ¤rischer Sicherheitsbereich"
+                "note:de": "Militärischer Sicherheitsbereich"
             }
         },
         {
@@ -9523,7 +9523,7 @@
             "tags": {
                 "fixme": "There is also a Natura 2000 site in the area, but with a different shape/size. Needs to be added. See wikidata: https://www.wikidata.org/wiki/Q60766089",
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Murnau-Spatzenhausen"
+                "name": "Standortübungsplatz Murnau-Spatzenhausen"
             }
         },
         {
@@ -10577,7 +10577,7 @@
                 "addr:source": "http://www.deutschesheer.de/portal/poc/ha?uri=ci:bw.heer_ha.dienststell.gefechtsuebz.ueberuns.anfahrts",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "RhÃ¶n-Kaserne"
+                "name": "Rhön-Kaserne"
             }
         },
         {
@@ -11030,7 +11030,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Bogen I"
+                "name": "Standortübungsplatz Bogen I"
             }
         },
         {
@@ -11158,7 +11158,7 @@
             ],
             "tags": {
                 "barrier": "fence",
-                "description:de": "Fachschule der Bundeswehr fÃ¼r Informationstechnik",
+                "description:de": "Fachschule der Bundeswehr für Informationstechnik",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Ulrich-Kaserne"
@@ -12247,7 +12247,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Murnau-Spatzenhausen"
+                "name": "Standortübungsplatz Murnau-Spatzenhausen"
             }
         },
         {
@@ -12345,11 +12345,11 @@
             ],
             "tags": {
                 "barrier": "fence",
-                "description": "AbhÃ¶ranlage des BND, Tarnname Pferdestall",
+                "description": "Abhöranlage des BND, Tarnname Pferdestall",
                 "landuse": "military",
                 "military": "danger_area",
                 "name": "Funkanlage",
-                "note:de": "MilitÃ¤rischer Sicherheitsbereich",
+                "note:de": "Militärischer Sicherheitsbereich",
                 "operator": "Bundesnachrichtendienst"
             }
         },
@@ -13040,7 +13040,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz"
+                "name": "Standortübungsplatz"
             }
         },
         {
@@ -13437,7 +13437,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Roding"
+                "name": "Standortübungsplatz Roding"
             }
         },
         {
@@ -13565,7 +13565,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Bogen II"
+                "name": "Standortübungsplatz Bogen II"
             }
         },
         {
@@ -13837,9 +13837,9 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "FÃ¼rst-Wrede-Kaserne",
+                "name": "Fürst-Wrede-Kaserne",
                 "wikidata": "Q1375044",
-                "wikipedia": "de:FÃ¼rst-Wrede-Kaserne"
+                "wikipedia": "de:Fürst-Wrede-Kaserne"
             }
         },
         {
@@ -14316,7 +14316,7 @@
                 "barrier": "fence",
                 "est_accuracy": "4m",
                 "landuse": "military",
-                "name": "Fernmeldestelle SÃ¼d der Bundeswehr",
+                "name": "Fernmeldestelle Süd der Bundeswehr",
                 "note": "might also be barrier=wall",
                 "operator": "Bundesnachrichtendienst",
                 "source": "orthophoto"
@@ -15006,7 +15006,7 @@
             ],
             "tags": {
                 "alt_name": "Muna",
-                "fixme": "Muna ist eigentlich keine MilitÃ¤r-Area mehr. Aber was dann?",
+                "fixme": "Muna ist eigentlich keine Militär-Area mehr. Aber was dann?",
                 "landuse": "military",
                 "military": "ammunition",
                 "name": "Heeresmunitionsanstalt Bamberg",
@@ -15454,7 +15454,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Wehrtechnische Dienststelle fÃ¼r Informationstechnologie und Elektronik",
+                "name": "Wehrtechnische Dienststelle für Informationstechnologie und Elektronik",
                 "short_name": "WTD 81",
                 "website": "https://www.bundeswehr.de/de/organisation/ausruestung-baainbw/organisation/wtd-81"
             }
@@ -15851,7 +15851,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Wackerstein"
+                "name": "Standortübungsplatz Wackerstein"
             }
         },
         {
@@ -16306,10 +16306,10 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "GÃ¤ubodenkaserne",
+                "name": "Gäubodenkaserne",
                 "operator": "Bundeswehr",
                 "wikidata": "Q1558874",
-                "wikipedia": "de:GÃ¤ubodenkaserne"
+                "wikipedia": "de:Gäubodenkaserne"
             }
         },
         {
@@ -16468,7 +16468,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Pionierkaserne MÃ¼nchsmÃ¼nster"
+                "name": "Pionierkaserne Münchsmünster"
             }
         },
         {
@@ -19234,9 +19234,9 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "TruppenÃ¼bungsplatz Hammelburg",
+                "name": "Truppenübungsplatz Hammelburg",
                 "wikidata": "Q2456569",
-                "wikipedia": "de:TruppenÃ¼bungsplatz Hammelburg"
+                "wikipedia": "de:Truppenübungsplatz Hammelburg"
             }
         },
         {
@@ -20240,12 +20240,12 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "long_name": "Wehrtechnische Dienststelle fÃ¼r Schutz- und Sondertechnik",
+                "long_name": "Wehrtechnische Dienststelle für Schutz- und Sondertechnik",
                 "name": "WTD 52",
                 "source": "Bing",
                 "website": "https://www.bundeswehr.de/de/organisation/ausruestung-baainbw/organisation/wtd-52",
                 "wikidata": "Q21680692",
-                "wikipedia": "de:Wehrtechnische Dienststelle fÃ¼r Schutz- und Sondertechnik"
+                "wikipedia": "de:Wehrtechnische Dienststelle für Schutz- und Sondertechnik"
             }
         },
         {
@@ -20633,10 +20633,10 @@
                 }
             ],
             "tags": {
-                "alt_name": "SanitÃ¤tsakademie der Bundeswehr (SanAkBw)",
+                "alt_name": "Sanitätsakademie der Bundeswehr (SanAkBw)",
                 "landuse": "military",
                 "name": "Ernst-von-Bergmann-Kaserne",
-                "note": "Kein MilitÃ¤rgebÃ¤ude sondern eine Kaserne",
+                "note": "Kein Militärgebäude sondern eine Kaserne",
                 "old_name:1936-1945": "SS-Kaserne Freimann",
                 "wikidata": "Q1357252",
                 "wikimedia_commons": "Category:Ernst-von-Bergmann-Kaserne",
@@ -21078,10 +21078,10 @@
             ],
             "tags": {
                 "access": "no",
-                "description": "MilitÃ¤risches Sperrgebiet",
+                "description": "Militärisches Sperrgebiet",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz"
+                "name": "Standortübungsplatz"
             }
         },
         {
@@ -21777,7 +21777,7 @@
                 "boundary": "civil",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Oberviechtach"
+                "name": "Standortübungsplatz Oberviechtach"
             }
         },
         {
@@ -22144,7 +22144,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz"
+                "name": "Standortübungsplatz"
             }
         },
         {
@@ -22835,7 +22835,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz \"Wasser\""
+                "name": "Standortübungsplatz \"Wasser\""
             }
         },
         {
@@ -23993,7 +23993,7 @@
                 "boundary": "civil",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz 2 Weiden"
+                "name": "Standortübungsplatz 2 Weiden"
             }
         },
         {
@@ -25363,9 +25363,9 @@
             ],
             "tags": {
                 "barrier": "fence",
-                "description": "WIKIPEDIA: Am DÃ¶braberg betrieb ab 1961 die US Air Force eine Radarstation. Seit den 1960er Jahren waren dort auch Soldaten der deutschen Luftwaffe stationiert, 1974 wurde die Einrichtung offiziell von der Bundeswehr Ã¼bernommen. Die aktuell auf dem BergrÃ¼",
+                "description": "WIKIPEDIA: Am Döbraberg betrieb ab 1961 die US Air Force eine Radarstation. Seit den 1960er Jahren waren dort auch Soldaten der deutschen Luftwaffe stationiert, 1974 wurde die Einrichtung offiziell von der Bundeswehr übernommen. Die aktuell auf dem Bergrü",
                 "landuse": "military",
-                "name": "LV-Stellung DÃ¶braberg, AbgTZg 357",
+                "name": "LV-Stellung Döbraberg, AbgTZg 357",
                 "operator": "Bundeswehr"
             }
         },
@@ -25851,9 +25851,9 @@
                 }
             ],
             "tags": {
-                "alt_name": "StandortÃ¼bungsplatz Freyung-Kreuzberg",
+                "alt_name": "Standortübungsplatz Freyung-Kreuzberg",
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Freyung-Linden",
+                "name": "Standortübungsplatz Freyung-Linden",
                 "source": "Bing"
             }
         },
@@ -26222,7 +26222,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Cham-Waffenbrunn"
+                "name": "Standortübungsplatz Cham-Waffenbrunn"
             }
         },
         {
@@ -26998,7 +26998,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "WTD 81 NebengelÃ¤nde"
+                "name": "WTD 81 Nebengelände"
             }
         },
         {
@@ -27777,7 +27777,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Wehrwissenschaftliches Institut fÃ¼r Werk- und Betriebsstoffe (WIWeB)",
+                "name": "Wehrwissenschaftliches Institut für Werk- und Betriebsstoffe (WIWeB)",
                 "operator": "BAAINBw",
                 "operator:type": "military",
                 "operator:wikidata": "Q56010"
@@ -28092,11 +28092,11 @@
                 }
             ],
             "tags": {
-                "FIXME": "Genau WegbeschrÃ¤nkungen ermitteln!",
-                "description": "militÃ¤risches Sperrgebiet - Zutritt verboten!",
+                "FIXME": "Genau Wegbeschränkungen ermitteln!",
+                "description": "militärisches Sperrgebiet - Zutritt verboten!",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz",
+                "name": "Standortübungsplatz",
                 "source": "bing"
             }
         },
@@ -28268,7 +28268,7 @@
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Karwendel-Kaserne",
-                "note": "lage anhand HiRes aerial imagery geschÃ¤tzt",
+                "note": "lage anhand HiRes aerial imagery geschätzt",
                 "source": "HiRes aerial imagery",
                 "wikidata": "Q109789374",
                 "wikipedia": "de:Karwendel-Kaserne"
@@ -34880,10 +34880,10 @@
                 "boundary": "civil",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "TruppenÃ¼bungsplatz Hohenfels",
+                "name": "Truppenübungsplatz Hohenfels",
                 "source": "DOP_LVA_BY_01",
                 "wikidata": "Q20859344",
-                "wikipedia": "de:TruppenÃ¼bungsplatz Hohenfels"
+                "wikipedia": "de:Truppenübungsplatz Hohenfels"
             }
         },
         {
@@ -37204,9 +37204,9 @@
                 }
             ],
             "tags": {
-                "fixme": "Grenze nur grob geschÃ¤tzt.",
+                "fixme": "Grenze nur grob geschätzt.",
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz"
+                "name": "Standortübungsplatz"
             }
         },
         {
@@ -37640,7 +37640,7 @@
                 "landuse": "military",
                 "military": "training_area",
                 "military_1": "danger_area",
-                "name": "StandortÃ¼bungsplatz Maxhof"
+                "name": "Standortübungsplatz Maxhof"
             }
         },
         {
@@ -37773,7 +37773,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "note:de": "MilitÃ¤rischer Bereich",
+                "note:de": "Militärischer Bereich",
                 "military": "training_area"
             }
         },
@@ -37986,9 +37986,9 @@
                 }
             ],
             "tags": {
-                "description": "MilitÃ¤rischer Sicherheitsbereich",
+                "description": "Militärischer Sicherheitsbereich",
                 "landuse": "military",
-                "note:de": "MilitÃ¤rischer Bereich",
+                "note:de": "Militärischer Bereich",
                 "military": "training_area"
             }
         },
@@ -38380,7 +38380,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Wehrtechnische Dienststelle fÃ¼r Schutz- und Sondertechnik (WTD 52)",
+                "name": "Wehrtechnische Dienststelle für Schutz- und Sondertechnik (WTD 52)",
                 "ref": "WTD 52",
                 "website": "https://www.baainbw.de/portal/a/baain/start/diensts/wtd52/"
             }
@@ -39618,7 +39618,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz"
+                "name": "Standortübungsplatz"
             }
         },
         {
@@ -41346,7 +41346,7 @@
                 "access": "military",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Bodelsberg"
+                "name": "Standortübungsplatz Bodelsberg"
             }
         },
         {
@@ -41391,7 +41391,7 @@
                 "landuse": "military",
                 "layer": "-1",
                 "military": "range",
-                "note": "Teilw. unteriridische MilitÃ¤ranlage. Lt. Bebaungsplan \"FlÃ¤che mit besonderer Zweckbestimmung: MilitÃ¤risch genutzte FlÃ¤che\"",
+                "note": "Teilw. unteriridische Militäranlage. Lt. Bebaungsplan \"Fläche mit besonderer Zweckbestimmung: Militärisch genutzte Fläche\"",
                 "start_date": "2008"
             }
         },
@@ -41941,7 +41941,7 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Metting"
+                "name": "Standortübungsplatz Metting"
             }
         },
         {
@@ -42376,7 +42376,7 @@
                 "boundary": "civil",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz FreihÃ¶lser Forst"
+                "name": "Standortübungsplatz Freihölser Forst"
             }
         },
         {
@@ -43326,7 +43326,7 @@
                 "access": "private",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz"
+                "name": "Standortübungsplatz"
             }
         },
         {
@@ -45051,7 +45051,7 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Traunstein-Kammer"
+                "name": "Standortübungsplatz Traunstein-Kammer"
             }
         },
         {
@@ -46375,7 +46375,7 @@
             "tags": {
                 "description": "Kernbereich ist militÃ¤rischer Sicherheitsbereich; dort nur FuÃŸgÃ¤nger auf markierten Wanderwegen (kÃ¶nnen zeitweise aber gesperrt werden). Im sÃ¼dlichen Rand militÃ¤rischer Bereich; dort keine wesentlichen EinschrÃ¤nkungen.",
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Mittenwald"
+                "name": "Standortübungsplatz Mittenwald"
             }
         },
         {
@@ -47414,7 +47414,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "danger_area",
-                "name": "BodenbrÃ¼ter - Betretungsverbot MÃ¤rz - Juni"
+                "name": "Bodenbrüter - Betretungsverbot März - Juni"
             }
         },
         {
@@ -48021,7 +48021,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "TruppenÃ¼bungsplatz Hammelburg"
+                "name": "Truppenübungsplatz Hammelburg"
             }
         },
         {
@@ -48064,7 +48064,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "TruppenÃ¼bungsplatz Hammelburg"
+                "name": "Truppenübungsplatz Hammelburg"
             }
         },
         {
@@ -48188,7 +48188,7 @@
             "tags": {
                 "fixme": "Grenzen im Nordosten nach Vorortbesuch, Rest nach (alter) Erinnerung ...",
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Silberg",
+                "name": "Standortübungsplatz Silberg",
                 "official_name": "StOÃœbPl SILBERG"
             }
         },
@@ -51007,7 +51007,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Kirchholz",
+                "name": "Standortübungsplatz Kirchholz",
                 "note": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kirchholz-und-reiter-alpe-werden-militaerischer-sicherheitsbereich-_arid,535710.html"
             }
         },
@@ -51761,7 +51761,7 @@
                 }
             ],
             "tags": {
-                "fixme": "sehr unvollstÃ¤ndiger Teil einer Grenze eines militÃ¤rischen Sperrgebiets",
+                "fixme": "sehr unvollständiger Teil einer Grenze eines militärischen Sperrgebiets",
                 "hazard": "shooting_range",
                 "landuse": "military",
                 "source": "estimate; extrapolate; survey",
@@ -51888,7 +51888,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Traunstein-Kammer"
+                "name": "Standortübungsplatz Traunstein-Kammer"
             }
         },
         {
@@ -54038,7 +54038,7 @@
                 "name:de": "Bundesnachrichtendienst, AuÃŸenstelle Pullach im Isartal",
                 "name:en": "Federal Intelligence Service",
                 "name:es": "Servicio Federal de Inteligencia",
-                "name:fr": "Service fÃ©dÃ©ral de renseignement",
+                "name:fr": "Service fédéral de renseignement",
                 "name:it": "Servizio Informazioni Federale",
                 "name:ro": "Serviciile Federale de InformaÈ›ii",
                 "short_name": "BND",
@@ -60874,13 +60874,13 @@
                 "boundary": "civil",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "TruppenÃ¼bungsplatz GrafenwÃ¶hr",
-                "name:de": "TruppenÃ¼bungsplatz GrafenwÃ¶hr",
+                "name": "Truppenübungsplatz Grafenwöhr",
+                "name:de": "Truppenübungsplatz Grafenwöhr",
                 "name:en": "Grafenwoehr Training Area",
                 "operator": "United States Armed Forces",
                 "type": "multipolygon",
                 "wikidata": "Q2456565",
-                "wikipedia": "de:TruppenÃ¼bungsplatz GrafenwÃ¶hr"
+                "wikipedia": "de:Truppenübungsplatz Grafenwöhr"
             }
         },
         {
@@ -62579,7 +62579,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz",
+                "name": "Standortübungsplatz",
                 "type": "multipolygon"
             }
         },
@@ -62858,7 +62858,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Ingolstadt",
+                "name": "Standortübungsplatz Ingolstadt",
                 "type": "multipolygon"
             }
         },
@@ -63222,10 +63222,10 @@
             "tags": {
                 "landuse": "military",
                 "military": "barracks",
-                "name": "JÃ¤gerkaserne",
+                "name": "Jägerkaserne",
                 "type": "multipolygon",
                 "wikidata": "Q1714872",
-                "wikipedia": "de:JÃ¤gerkaserne (Bischofswiesen)"
+                "wikipedia": "de:Jägerkaserne (Bischofswiesen)"
             }
         },
         {
@@ -64538,6 +64538,47 @@
                 "wikidata": "Q835715",
                 "wikimedia_commons": "Category:Fliegerhorst Kaufbeuren",
                 "wikipedia": "de:Fliegerhorst Kaufbeuren"
+            }
+        },
+        {
+            "type": "way",
+            "id": 99900001,
+            "bounds": {
+                "minlat": 50.3319893,
+                "minlon": 9.7822339,
+                "maxlat": 50.4336263,
+                "maxlon": 9.9449246
+            },
+            "nodes": [],
+            "geometry": [
+                {
+                    "lat": 50.3319893,
+                    "lon": 9.7822339
+                },
+                {
+                    "lat": 50.4336263,
+                    "lon": 9.7822339
+                },
+                {
+                    "lat": 50.4336263,
+                    "lon": 9.9449246
+                },
+                {
+                    "lat": 50.3319893,
+                    "lon": 9.9449246
+                },
+                {
+                    "lat": 50.3319893,
+                    "lon": 9.7822339
+                }
+            ],
+            "tags": {
+                "landuse": "military",
+                "military": "range",
+                "name": "Truppenübungsplatz Wildflecken",
+                "note": "Betreten normalerweise verboten",
+                "wikidata": "Q2456598",
+                "wikipedia": "de:Truppenübungsplatz Wildflecken"
             }
         }
     ]

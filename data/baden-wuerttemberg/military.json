@@ -3574,10 +3574,10 @@
                 "access": "no",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "TruppenÃ¼bungsplatz Heuberg",
+                "name": "Truppenübungsplatz Heuberg",
                 "short_name": "TrÃœbPl Heuberg",
                 "wikidata": "Q2456571",
-                "wikipedia": "de:TruppenÃ¼bungsplatz Heuberg"
+                "wikipedia": "de:Truppenübungsplatz Heuberg"
             }
         },
         {
@@ -4085,7 +4085,7 @@
                 "addr:housenumber": "1",
                 "addr:postcode": "70567",
                 "addr:street": "SprucestraÃŸe",
-                "addr:suburb": "MÃ¶hringen",
+                "addr:suburb": "Möhringen",
                 "country": "US",
                 "landuse": "military",
                 "loc_name": "Kelley Barracks",
@@ -4246,7 +4246,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Radaranlage Oberbalbach-LÃ¶ffelstelzen",
+                "name": "Radaranlage Oberbalbach-Löffelstelzen",
                 "operator": "Bundeswehr"
             }
         },
@@ -4609,7 +4609,7 @@
                 "loc_name": "Patch Barracks",
                 "military": "base",
                 "name": "Patch Barracks",
-                "old_name": "KurmÃ¤rker Kaserne",
+                "old_name": "Kurmärker Kaserne",
                 "operator": "United States Army Garrison Stuttgart",
                 "operator:type": "military",
                 "url:nsa": "http://www.spiegel.de/netzwelt/netzpolitik/stuttgart-vaihingen-nsa-standorte-in-deutschland-a-974987.html",
@@ -5728,7 +5728,7 @@
             "tags": {
                 "aeroway": "aerodrome",
                 "barrier": "fence",
-                "description:de": "Nutzung teilweise zivil, teilweise militÃ¤risch",
+                "description:de": "Nutzung teilweise zivil, teilweise militärisch",
                 "icao": "ETHN",
                 "landuse": "military",
                 "military": "airfield",
@@ -6842,7 +6842,7 @@
                 "barrier": "fence",
                 "fixme": "Zaunverlauf in nicht von Wegen aus einsehbaren Bereichen ungenau.",
                 "landuse": "military",
-                "name": "FBG-Tanklager TÃ¼bingen"
+                "name": "FBG-Tanklager Tübingen"
             }
         },
         {
@@ -6885,7 +6885,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "LÃ¼fterhaus"
+                "name": "Lüfterhaus"
             }
         },
         {
@@ -7661,7 +7661,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Nibelungen-Kaserne WalldÃ¼rn",
+                "name": "Nibelungen-Kaserne Walldürn",
                 "wikidata": "Q104552521"
             }
         },
@@ -7767,7 +7767,7 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "Bundesnachrichtendienst AuÃŸenstelle Rheinhausen",
-                "old_name": "IonosphÃ¤reninstitut",
+                "old_name": "Ionosphäreninstitut",
                 "operator": "Bundesnachrichtendienst"
             }
         },
@@ -8121,8 +8121,8 @@
                 "access": "private",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Stetten a.k.M.",
-                "note": "MilitÃ¤rischer Sicherheitsbereich (seit November 2011), Betreten verboten!"
+                "name": "Standortübungsplatz Stetten a.k.M.",
+                "note": "Militärischer Sicherheitsbereich (seit November 2011), Betreten verboten!"
             }
         },
         {
@@ -10639,7 +10639,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "PanzerÃ¼bungsplatz BÃ¶blingen",
+                "name": "Panzerübungsplatz Böblingen",
                 "note": "fixme",
                 "source": "best guess"
             }
@@ -10810,7 +10810,7 @@
             "tags": {
                 "landuse": "military",
                 "name": "Materiallager Huchenfeld",
-                "note": "Die Umrisse sind nur annÃ¤hrend richtig. Die ZÃ¤une sind teilweise im Wald und Zugewachsen. Und die MilitÃ¤rs mÃ¶gens wohl kaum wenn man sich dort durchs Unterholz schlÃ¤gt."
+                "note": "Die Umrisse sind nur annährend richtig. Die Zäune sind teilweise im Wald und Zugewachsen. Und die Militärs mögens wohl kaum wenn man sich dort durchs Unterholz schlägt."
             }
         },
         {
@@ -11016,8 +11016,8 @@
                 "education": "college",
                 "landuse": "military",
                 "name": "Bildungszentrum der Bundeswehr",
-                "note": "Bis 31.12.2012 Bundesakademie fÃ¼r Wehrverwaltung und Wehrtechnik",
-                "old_name": "Bundesakademie fÃ¼r Wehrverwaltung und Wehrtechnik",
+                "note": "Bis 31.12.2012 Bundesakademie für Wehrverwaltung und Wehrtechnik",
+                "old_name": "Bundesakademie für Wehrverwaltung und Wehrtechnik",
                 "operator": "Bundeswehr",
                 "source": "http://www.bmvg.de/portal/a/bmvg/!ut/p/c4/NYuxDsIwDET_yE6EhAobVSVgYWCBdkvbKDJqnMo4ZeHjSQbupDfc0-GApew2Ck4psVvwif1Ex_EDY9wCvFKWskIkprd6oRzxUT-zhymx10r1rFQYxGkSWJPoUk0WKQZoxt7YrjXW_GO_ze1wOQ_Nftdd2zuuMZ5-ym-ETA!!/",
                 "website": "http://www.bund.de/DE/Behoerden/B/BAkWVT/Bundesakademie-fuer-Wehrverwaltung-und-Wehrtechnik.html",
@@ -11666,7 +11666,7 @@
                 "icao": "ETHL",
                 "landuse": "military",
                 "military": "airfield",
-                "name": "MilitÃ¤rflugplatz Laupheim",
+                "name": "Militärflugplatz Laupheim",
                 "name:en": "Laupheim Air Base",
                 "wikidata": "Q322130",
                 "wikipedia": "de:Flugplatz Laupheim"
@@ -11777,7 +11777,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "SportgelÃ¤nde der Bundeswehr"
+                "name": "Sportgelände der Bundeswehr"
             }
         },
         {
@@ -12416,7 +12416,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Lerchenfeld"
+                "name": "Standortübungsplatz Lerchenfeld"
             }
         },
         {
@@ -12982,7 +12982,7 @@
                 "military": "barracks",
                 "name": "Robert-Schuman-Kaserne",
                 "phone": "+49 7631 90 0",
-                "wikipedia": "de:Deutsch-FranzÃ¶sische Brigade"
+                "wikipedia": "de:Deutsch-Französische Brigade"
             }
         },
         {
@@ -15104,7 +15104,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "PanzerÃ¼bungsplatz BÃ¶blingen",
+                "name": "Panzerübungsplatz Böblingen",
                 "note": "fixme",
                 "source": "best guess"
             }
@@ -16695,7 +16695,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Wolferstetten",
+                "name": "Standortübungsplatz Wolferstetten",
                 "wikidata": "Q96475544"
             }
         },
@@ -17922,7 +17922,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz WalldÃ¼rn",
+                "name": "Standortübungsplatz Walldürn",
                 "wikidata": "Q111285715"
             }
         },
@@ -18472,7 +18472,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Donaueschingen"
+                "name": "Standortübungsplatz Donaueschingen"
             }
         },
         {
@@ -18599,9 +18599,9 @@
                 "addr:housenumber": "26",
                 "addr:postcode": "78166",
                 "addr:street": "FriedhofstraÃŸe",
-                "description": "Standort der Deutsch-FranzÃ¶sischen Brigade",
+                "description": "Standort der Deutsch-Französischen Brigade",
                 "landuse": "military",
-                "name": "FÃ¼rstenberg-Kaserne"
+                "name": "Fürstenberg-Kaserne"
             }
         },
         {
@@ -18748,7 +18748,7 @@
                 "addr:housenumber": "22",
                 "addr:postcode": "78166",
                 "addr:street": "Hindenburgring",
-                "description": "Standort der Deutsch-FranzÃ¶sischen Brigade",
+                "description": "Standort der Deutsch-Französischen Brigade",
                 "landuse": "military",
                 "name": "Foch-Kaserne"
             }
@@ -18907,7 +18907,7 @@
                 "addr:housenumber": "198",
                 "addr:postcode": "78166",
                 "addr:street": "Villinger StraÃŸe",
-                "description": "Standort der Deutsch-FranzÃ¶sischen Brigade",
+                "description": "Standort der Deutsch-Französischen Brigade",
                 "landuse": "military",
                 "name": "Technisches Arsenal"
             }
@@ -19024,7 +19024,7 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "CEPS Pumpstation Elsaweg",
-                "operator": "Fernleitungs-Betriebsgesellschaft mbH Bereichsverwaltung SÃ¼d Idar-Oberstein",
+                "operator": "Fernleitungs-Betriebsgesellschaft mbH Bereichsverwaltung Süd Idar-Oberstein",
                 "ref": "CEPS",
                 "wikipedia": "de:Central Europe Pipeline System"
             }
@@ -19336,7 +19336,7 @@
                 }
             ],
             "tags": {
-                "description": "Das gesamte GelÃ¤nde ist von Munition und sonstigen Kampfmitteln belastet",
+                "description": "Das gesamte Gelände ist von Munition und sonstigen Kampfmitteln belastet",
                 "fixme": "Only area visible from the street was mapped. Please complete the area.",
                 "landuse": "military",
                 "military": "danger_area"
@@ -19697,7 +19697,7 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "FBG-Tanklager Aalen",
-                "operator": "Fernleitungs-Betriebsgesellschaft mbH Bereichsverwaltung SÃ¼d Idar-Oberstein",
+                "operator": "Fernleitungs-Betriebsgesellschaft mbH Bereichsverwaltung Süd Idar-Oberstein",
                 "ref": "CEPS"
             }
         },
@@ -19803,7 +19803,7 @@
                 "fenced": "yes",
                 "landuse": "military",
                 "name": "FBG-Tanklager Kehl",
-                "operator": "Fernleitungs-Betriebsgesellschaft m.b.H. Bereichsverwaltung SÃ¼d Idar-Oberstein"
+                "operator": "Fernleitungs-Betriebsgesellschaft m.b.H. Bereichsverwaltung Süd Idar-Oberstein"
             }
         },
         {
@@ -20299,7 +20299,7 @@
                 "healthcare": "hospital",
                 "landuse": "military",
                 "name": "Bundeswehrkrankenhaus Ulm",
-                "operator": "Zentraler SanitÃ¤tsdienst der Bundeswehr",
+                "operator": "Zentraler Sanitätsdienst der Bundeswehr",
                 "operator:type": "military",
                 "phone": "+49 731 17100",
                 "short_name:de": "BWK Ulm",
@@ -21225,7 +21225,7 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "TruppenÃ¼bungsplatz Heuberg",
+                "name": "Truppenübungsplatz Heuberg",
                 "short_name": "TrÃœbPl Heuberg"
             }
         },
@@ -21540,7 +21540,7 @@
             ],
             "tags": {
                 "check_date": "2023-12-07",
-                "description": "StandortÃ¼bungsplatz",
+                "description": "Standortübungsplatz",
                 "landuse": "military",
                 "military": "training_area"
             }
@@ -21725,7 +21725,7 @@
                 }
             ],
             "tags": {
-                "addr:city": "BÃ¶blingen",
+                "addr:city": "Böblingen",
                 "addr:housenumber": "104",
                 "addr:street": "WaldburgstraÃŸe",
                 "barrier": "fence",
@@ -23556,7 +23556,7 @@
                 "addr:housenumber": "4",
                 "addr:postcode": "79115",
                 "addr:street": "Schopfheimer StraÃŸe",
-                "alt_name": "Kleiderkammer fÃ¼r Bundeswehr",
+                "alt_name": "Kleiderkammer für Bundeswehr",
                 "amenity": "military",
                 "landuse": "military",
                 "name": "Bw Bekleidungsmanagement GmbH",
@@ -24608,7 +24608,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Bruchsal",
+                "name": "Standortübungsplatz Bruchsal",
                 "note": "Der StandortÃ¤lteste der Bundeswehr in Bruchsal weist darauf hin, dass der StandortÃ¼bungsplatz auf dem Eichelberg als militÃ¤rischer Sicherheitsbereich ausgewiesen ist. Das Begehen der befestigten Wege auÃŸerhalb militÃ¤rischer Ãœbungszeiten ist mÃ¶glich.  Die",
                 "opening_hours": "Mo-Su,PH open; Mo-Th 07:00-18:30, Fr 7:00-13:00 closed",
                 "operator": "Bundeswehr",
@@ -24982,7 +24982,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Calw",
+                "name": "Standortübungsplatz Calw",
                 "type": "multipolygon"
             }
         },

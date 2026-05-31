@@ -13,6 +13,7 @@
 
 let map;
 let heatLayer       = null;
+let markerLayer     = null; // Kreis-Marker für Überblick (zoom < vectorZoomThreshold)
 let vectorLayer     = null;
 let legendControl   = null;
 let filterControl   = null;
@@ -57,9 +58,11 @@ async function init() {
   function onSourceProgress(feats, loaded, total) {
     allFeatures = feats;
     applyDisplayFilter();
+    buildMarkerLayer(displayedFeatures);
     buildHeatmap(displayedFeatures);
-    if (!map.hasLayer(heatLayer) && map.getZoom() < CONFIG.vectorZoomThreshold) {
-      if (heatLayer) heatLayer.addTo(map);
+    if (map.getZoom() < CONFIG.vectorZoomThreshold) {
+      if (markerLayer && !map.hasLayer(markerLayer)) markerLayer.addTo(map);
+      if (heatLayer   && !map.hasLayer(heatLayer))   heatLayer.addTo(map);
     }
     updateLegend();
     setStatus("Lade Daten … " + loaded + " / " + total + " Quellen");
@@ -97,6 +100,7 @@ async function init() {
 
   applyDisplayFilter();
   addFilterControl();
+  buildMarkerLayer(displayedFeatures);
   buildHeatmap(displayedFeatures);
   updateLayerVisibility();
   map.on("zoomend", handleZoom);
@@ -148,6 +152,30 @@ function buildHeatmap(features) {
     });
   } else {
     console.warn("Leaflet.heat nicht geladen – Heatmap deaktiviert.");
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Marker-Layer  (synchron, Kreis-Marker fuer Ueberblick-Zoom)
+// ---------------------------------------------------------------------------
+
+function buildMarkerLayer(features) {
+  if (markerLayer && map.hasLayer(markerLayer)) map.removeLayer(markerLayer);
+  markerLayer = L.layerGroup();
+
+  for (const f of features) {
+    const style = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
+    const isMilitary = f.category === "military" || f.category === "defense_industry";
+    const radius = isMilitary ? 7 : 5;
+    const marker = L.circleMarker([f.center[0], f.center[1]], {
+      radius:      radius,
+      color:       style.zoneColor,
+      weight:      isMilitary ? 2 : 1,
+      fillColor:   style.zoneFill,
+      fillOpacity: isMilitary ? 0.85 : 0.65
+    });
+    marker.bindPopup(buildPopup(f), { maxWidth: 320 });
+    marker.addTo(markerLayer);
   }
 }
 
@@ -305,6 +333,7 @@ async function rebuildDisplayLayers() {
   vectorLayerBuilding = false;
 
   applyDisplayFilter();
+  buildMarkerLayer(displayedFeatures);
   buildHeatmap(displayedFeatures);
   updateLayerVisibility();
   updateLegend();
@@ -323,14 +352,17 @@ function updateLayerVisibility() {
   const detailed = map.getZoom() >= CONFIG.vectorZoomThreshold;
 
   if (detailed) {
-    if (heatLayer && map.hasLayer(heatLayer)) map.removeLayer(heatLayer);
-    // Vektor-Layer nur einblenden wenn fertig gebaut
+    // Detailansicht: Polygone zeigen, Heatmap + Marker ausblenden
+    if (heatLayer   && map.hasLayer(heatLayer))   map.removeLayer(heatLayer);
+    if (markerLayer && map.hasLayer(markerLayer)) map.removeLayer(markerLayer);
     if (vectorLayerReady && vectorLayer && !map.hasLayer(vectorLayer)) {
       vectorLayer.addTo(map);
     }
   } else {
+    // Ueberblick: Heatmap + Kreis-Marker, kein Vektorlayer
     if (vectorLayer && map.hasLayer(vectorLayer)) map.removeLayer(vectorLayer);
-    if (heatLayer && !map.hasLayer(heatLayer)) heatLayer.addTo(map);
+    if (heatLayer   && !map.hasLayer(heatLayer))   heatLayer.addTo(map);
+    if (markerLayer && !map.hasLayer(markerLayer)) markerLayer.addTo(map);
   }
 
   updateZoomHint(detailed && vectorLayerReady);
@@ -340,12 +372,12 @@ function updateZoomHint(showDetail) {
   const hint = document.getElementById("zoom-hint");
   if (!hint) return;
   if (showDetail) {
-    hint.textContent = "Detailansicht: Anlagengrenzen (militärische Flächen ohne Puffer)";
+    hint.textContent = "Detailansicht: Anlagengrenzen – reinzoomen für genaue Konturen";
   } else if (map.getZoom() >= CONFIG.vectorZoomThreshold && vectorLayerBuilding) {
-    hint.textContent = "Gefahrenzonen werden berechnet …";
+    hint.textContent = "Anlagengrenzen werden berechnet …";
   } else {
     hint.textContent =
-      "Überblick: rote Flächen zeigen Risiko-Schwerpunkte – hineinzoomen für Details";
+      "Überblick: rote Punkte = Militäranlagen – auf ~15 km reinzoomen für Umrisse";
   }
 }
 

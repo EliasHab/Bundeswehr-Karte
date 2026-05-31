@@ -294,11 +294,11 @@
                 "addr:street": "Trierer StraÃŸe",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "LÃ¼tzow-Kaserne",
+                "name": "Lützow-Kaserne",
                 "source:addr": "http://www.deutschesheer.de/portal/poc/ha?uri=ci:bw.heer_ha.dienststell.fschutechnik.uberu.anfahr",
                 "wikidata": "Q1549125",
-                "wikimedia_commons": "Category:LÃ¼tzow-Kaserne",
-                "wikipedia": "de:LÃ¼tzow-Kaserne (Aachen)"
+                "wikimedia_commons": "Category:Lützow-Kaserne",
+                "wikipedia": "de:Lützow-Kaserne (Aachen)"
             }
         },
         {
@@ -698,11 +698,11 @@
                 "addr:street": "LintertstraÃŸe",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Theodor-KÃ¶rner-Kaserne",
+                "name": "Theodor-Körner-Kaserne",
                 "source:addr": "http://www.deutschesheer.de/portal/poc/ha?uri=ci:bw.heer_ha.dienststell.fschutechnik.uberu.anfahr",
                 "wikidata": "Q2417254",
                 "wikimedia_commons": "File:Aachen 11-11 Lintertstrasse Koerner-Kaserne.jpg",
-                "wikipedia": "de:Theodor-KÃ¶rner-Kaserne (Aachen)"
+                "wikipedia": "de:Theodor-Körner-Kaserne (Aachen)"
             }
         },
         {
@@ -1013,14 +1013,14 @@
                 "addr:country": "DE",
                 "addr:housenumber": "27",
                 "addr:postcode": "52066",
-                "addr:street": "KornelimÃ¼nsterweg",
+                "addr:street": "Kornelimünsterweg",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Dr. Leo LÃ¶wenstein-Kaserne",
+                "name": "Dr. Leo Löwenstein-Kaserne",
                 "old_name": "Gallwitz-Kaserne",
                 "source:addr": "http://www.deutschesheer.de/portal/poc/ha?uri=ci:bw.heer_ha.dienststell.fschutechnik.uberu.anfahr",
                 "wikidata": "Q1492641",
-                "wikipedia": "de:Dr.-Leo-LÃ¶wenstein-Kaserne"
+                "wikipedia": "de:Dr.-Leo-Löwenstein-Kaserne"
             }
         },
         {
@@ -1199,7 +1199,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "WasserÃ¼bungsplatz"
+                "name": "Wasserübungsplatz"
             }
         },
         {
@@ -1932,11 +1932,11 @@
             "tags": {
                 "description": "Auf dem Uedemer Paulsberg gelegenes Zentrum der Bundeswehr, Bundespolizei und Deutschen Flugsicherung zur Kontrolle des Luftraums",
                 "landuse": "military",
-                "name": "Nationales Lage- und FÃ¼hrungszentrum fÃ¼r Sicherheit im Luftraum",
+                "name": "Nationales Lage- und Führungszentrum für Sicherheit im Luftraum",
                 "short_name": "NLFZ SiLuRa",
                 "source": "landsat",
                 "wikidata": "Q1631289",
-                "wikipedia": "de:Nationales Lage- und FÃ¼hrungszentrum fÃ¼r Sicherheit im Luftraum"
+                "wikipedia": "de:Nationales Lage- und Führungszentrum für Sicherheit im Luftraum"
             }
         },
         {
@@ -2481,7 +2481,7 @@
                 "alt_name": "Goldgrund Training Area",
                 "landuse": "military",
                 "military": "danger_area",
-                "name": "StandortÃ¼bungsplatz Lieth",
+                "name": "Standortübungsplatz Lieth",
                 "operator": "Defense Estates"
             }
         },
@@ -3582,10 +3582,10 @@
                 "addr:street": "LuisenstraÃŸe",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "BrÃ¼ckberg-Kaserne",
+                "name": "Brückberg-Kaserne",
                 "source:addr": "http://www.luftwaffe.de/portal/poc/luftwaffe?uri=ci:bw.lw.org.gena.kont",
                 "wikidata": "Q995944",
-                "wikipedia": "de:BrÃ¼ckberg-Kaserne"
+                "wikipedia": "de:Brückberg-Kaserne"
             }
         },
         {
@@ -5708,7 +5708,7 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "MobilmachungsstÃ¼tzpunkt DÃ¼sseldorf"
+                "name": "Mobilmachungsstützpunkt Düsseldorf"
             }
         },
         {
@@ -5980,17 +5980,17 @@
                 }
             ],
             "tags": {
-                "addr:city": "KÃ¶ln",
+                "addr:city": "Köln",
                 "addr:country": "DE",
                 "addr:housenumber": "1000",
                 "addr:postcode": "50737",
                 "addr:street": "MilitÃ¤rringstraÃŸe",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "LÃ¼ttich-Kaserne",
+                "name": "Lüttich-Kaserne",
                 "phone": "+4922195715054",
                 "website": "https://www.personal.bundeswehr.de/portal/a/pers/start/dststellen/bapersbw/!ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zinSx8QnyMLI2MQsyMXAwcAxydPE3dXI0MQgz1g1NS9QuyHRUBXeclgQ!!/",
-                "wikipedia": "de:Bundesamt fÃ¼r das Personalmanagement der Bundeswehr"
+                "wikipedia": "de:Bundesamt für das Personalmanagement der Bundeswehr"
             }
         },
         {
@@ -6665,12 +6665,12 @@
                 }
             ],
             "tags": {
-                "addr:city": "KÃ¶ln",
+                "addr:city": "Köln",
                 "addr:country": "DE",
                 "addr:housenumber": "300",
                 "addr:postcode": "50968",
                 "addr:street": "BrÃ¼hler StraÃŸe",
-                "alt_name": "Heeresamt KÃ¶ln",
+                "alt_name": "Heeresamt Köln",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Konrad-Adenauer-Kaserne",
@@ -7142,14 +7142,14 @@
                 }
             ],
             "tags": {
-                "addr:city": "MÃ¼nster",
+                "addr:city": "Münster",
                 "addr:country": "DE",
                 "addr:housenumber": "1a",
                 "addr:postcode": "48157",
                 "addr:street": "LÃ¼tzowstraÃŸe",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "LÃ¼tzow-Kaserne",
+                "name": "Lützow-Kaserne",
                 "source": "extrapolation",
                 "source:addr": "http://www.deutschesheer.de/portal/poc/ha?uri=ci:bw.heer_ha.dienststell.uffzschu.uberu.anfahr",
                 "wikidata": "Q1632225"
@@ -7989,10 +7989,10 @@
             "tags": {
                 "landuse": "military",
                 "military": "barracks",
-                "name": "GlÃ¼ckauf-Kaserne",
+                "name": "Glückauf-Kaserne",
                 "source": "Bing",
                 "wikidata": "Q1532751",
-                "wikipedia": "de:GlÃ¼ckauf-Kaserne"
+                "wikipedia": "de:Glückauf-Kaserne"
             }
         },
         {
@@ -8313,7 +8313,7 @@
                 "barrier": "fence",
                 "contact:phone": "+49 2226 881900",
                 "contact:website": "https://www.bundeswehr.de/de/munitionslager-rheinbach-173062",
-                "description": "Bevorrat. Muniti. fÃ¼r Luftwaffe weg. rÃ¤umlich. NÃ¤he zu taktisch. Luftwaffengeschwa. NÃ¶rvenich+Cochem sowie zum milit. Teil Flugh. KÃ¶ln. GehÃ¶rt zu Munitionsversorgungszent. West (Wulfen/Dorsten). Als ortsfeste logist. Einricht. gehÃ¶rt zur StreitkrÃ¤ftebasis",
+                "description": "Bevorrat. Muniti. für Luftwaffe weg. räumlich. Nähe zu taktisch. Luftwaffengeschwa. Nörvenich+Cochem sowie zum milit. Teil Flugh. Köln. Gehört zu Munitionsversorgungszent. West (Wulfen/Dorsten). Als ortsfeste logist. Einricht. gehört zur Streitkräftebasis",
                 "landuse": "military",
                 "military": "ammunition",
                 "name": "Munitionsdepot Rheinbach",
@@ -8794,10 +8794,10 @@
                 "description:de": "erster Dienstsitz des Bundesministeriums der Verteidigung und anderer Dienststellen",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "HardthÃ¶he",
+                "name": "Hardthöhe",
                 "website": "https://www.bmvg.de/de/ministerium/geschichte-des-verteidigungsministeriums/die-hardthoehe",
                 "wikidata": "Q94283671",
-                "wikipedia": "de:HardthÃ¶he"
+                "wikipedia": "de:Hardthöhe"
             }
         },
         {
@@ -9782,7 +9782,7 @@
                 "horse": "no",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Handorf Ost",
+                "name": "Standortübungsplatz Handorf Ost",
                 "note": "Rechtlicher Grenzverlauf direkt an StraÃŸen wird freiwillig um 10 m zurÃ¼ck gezogen, um Puffer und Platz fÃ¼r Reitwege zu bieten. Laut Aussage des Standorts dÃ¼rfen wir an solchen Stellen die Grenze entsprechend zurÃ¼ck ziehen, um Konflikte zu vermeiden."
             }
         },
@@ -9930,7 +9930,7 @@
                 "addr:housenumber": "81",
                 "addr:postcode": "53757",
                 "addr:street": "Alte HeerstraÃŸe",
-                "alt_name": "Bundesamt fÃ¼r das Personalmanagement der Bundeswehr",
+                "alt_name": "Bundesamt für das Personalmanagement der Bundeswehr",
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "Niederberg-Kaserne"
@@ -11457,7 +11457,7 @@
                 }
             ],
             "tags": {
-                "addr:city": "ErndtebrÃ¼ck",
+                "addr:city": "Erndtebrück",
                 "addr:housenumber": "38",
                 "addr:postcode": "57339",
                 "addr:street": "GrimbachstraÃŸe",
@@ -11871,7 +11871,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "WasserÃ¼bungsplatz"
+                "name": "Wasserübungsplatz"
             }
         },
         {
@@ -12319,7 +12319,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Bundeswehr Depot TÃ¶ven"
+                "name": "Bundeswehr Depot Töven"
             }
         },
         {
@@ -13053,7 +13053,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz"
+                "name": "Standortübungsplatz"
             }
         },
         {
@@ -13792,7 +13792,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "CEPS Pumpstation LÃ¼xheim"
+                "name": "CEPS Pumpstation Lüxheim"
             }
         },
         {
@@ -17103,7 +17103,7 @@
                 "icao": "ETNK",
                 "landuse": "military",
                 "military": "airfield",
-                "name": "Flughafen KÃ¶ln/Bonn MilitÃ¤rischer Teil",
+                "name": "Flughafen Köln/Bonn Militärischer Teil",
                 "operator": "Bundeswehr"
             }
         },
@@ -17924,13 +17924,13 @@
                 }
             ],
             "tags": {
-                "addr:city": "KÃ¶ln",
+                "addr:city": "Köln",
                 "addr:housenumber": "1",
                 "addr:postcode": "50968",
                 "addr:street": "Kardorfer StraÃŸe",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Bundeswehrfachschule KÃ¶ln",
+                "name": "Bundeswehrfachschule Köln",
                 "source": "http://www.zmsbw.de/html/zms_standorte_einleitung_brd.php"
             }
         },
@@ -19063,7 +19063,7 @@
                 "horse": "no",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Schavener Heide",
+                "name": "Standortübungsplatz Schavener Heide",
                 "note": "Zugang auÃŸerhalb der Ãœbungszeiten (Mo-Fr 07:00 - 17:00) auf befestigten Wegen erlaubt. Ãœbungszeiten sind u.A. hier einzusehen: https://www.mechernich.de/rathaus-und-politik/dienstleistungen-der-verwaltung/uebungszeiten-schavener-heide",
                 "operator": "Bundeswehr - Mercator-Kaserne Euskirchen",
                 "vehicle": "no"
@@ -19165,7 +19165,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Lager StaumÃ¼hle"
+                "name": "Lager Staumühle"
             }
         },
         {
@@ -19941,7 +19941,7 @@
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Materiallager Mechernich",
-                "note": "geschÃ¤tzt",
+                "note": "geschätzt",
                 "operator": "Logistikzentrum der Bundeswehr",
                 "operator:wikidata": "Q1868075"
             }
@@ -19998,7 +19998,7 @@
                 "access": "no",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Handorf Ost",
+                "name": "Standortübungsplatz Handorf Ost",
                 "note": "Rechtlicher Grenzverlauf direkt an StraÃŸen wird freiwillig um 10 m zurÃ¼ck gezogen, um Puffer und Platz fÃ¼r Reitwege zu bieten. Laut Aussage des Standorts dÃ¼rfen wir an solchen Stellen die Grenze entsprechend zurÃ¼ck ziehen, um Konflikte zu vermeiden.",
                 "source": "DTK-25 (NRW-Atlas)"
             }
@@ -20066,7 +20066,7 @@
                 "horse": "no",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Handorf Ost",
+                "name": "Standortübungsplatz Handorf Ost",
                 "note": "Rechtlicher Grenzverlauf direkt an StraÃŸen wird freiwillig um 10 m zurÃ¼ck gezogen, um Puffer und Platz fÃ¼r Reitwege zu bieten. Laut Aussage des Standorts dÃ¼rfen wir an solchen Stellen die Grenze entsprechend zurÃ¼ck ziehen, um Konflikte zu vermeiden.",
                 "source": "NRW Atlas"
             }
@@ -20133,7 +20133,7 @@
                 "access": "no",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Handorf Ost",
+                "name": "Standortübungsplatz Handorf Ost",
                 "note": "Rechtlicher Grenzverlauf direkt an StraÃŸen wird freiwillig um 10 m zurÃ¼ck gezogen, um Puffer und Platz fÃ¼r Reitwege zu bieten. Laut Aussage des Standorts dÃ¼rfen wir an solchen Stellen die Grenze entsprechend zurÃ¼ck ziehen, um Konflikte zu vermeiden.",
                 "source": "DTK-25 (NRW-Atlas)"
             }
@@ -20541,7 +20541,7 @@
                 "addr:street": "Senne",
                 "aeroway": "aerodrome",
                 "area": "yes",
-                "description": "MilitÃ¤rflugplatz Bad Lippspringe",
+                "description": "Militärflugplatz Bad Lippspringe",
                 "icao": "EDQG",
                 "landuse": "military",
                 "military": "airfield",
@@ -21847,10 +21847,10 @@
             ],
             "tags": {
                 "access": "military",
-                "description": "MilitÃ¤rischer Sicherheitsbereich \"Unbefugtes Betreten verboten\"",
+                "description": "Militärischer Sicherheitsbereich \"Unbefugtes Betreten verboten\"",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Wahner Heide"
+                "name": "Standortübungsplatz Wahner Heide"
             }
         },
         {
@@ -22619,7 +22619,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "BW SanitÃ¤tsmateriallager Epe"
+                "name": "BW Sanitätsmateriallager Epe"
             }
         },
         {
@@ -24441,7 +24441,7 @@
                 }
             ],
             "tags": {
-                "addr:city": "MÃ¼nster",
+                "addr:city": "Münster",
                 "addr:country": "DE",
                 "addr:housenumber": "133-153",
                 "addr:postcode": "48159",
@@ -24453,7 +24453,7 @@
                 "name:nl": "Prins Clauskazerne",
                 "official_name": "Prins Clauskazerne",
                 "old_name": "Nelson Barracks;Boelcke-Kaserne",
-                "operator": "NiederlÃ¤ndische StreitkrÃ¤fte",
+                "operator": "Niederländische Streitkräfte",
                 "source": "survey;local knowledge",
                 "wikidata": "Q106908223"
             }
@@ -24996,15 +24996,15 @@
             ],
             "tags": {
                 "access": "private",
-                "addr:city": "KÃ¶ln",
+                "addr:city": "Köln",
                 "addr:country": "DE",
                 "addr:housenumber": "10-20",
                 "addr:postcode": "51067",
                 "addr:street": "Colonia-Allee",
                 "contact:website": "https://www.bundeswehr.de/de/organisation/heer/organisation/amt-fuer-heeresentwicklung",
                 "landuse": "military",
-                "name": "Dienstliegenschaft KÃ¶ln Colonia-Allee",
-                "operator": "Bundeswehr - Amt fÃ¼r Heeresentwicklung"
+                "name": "Dienstliegenschaft Köln Colonia-Allee",
+                "operator": "Bundeswehr - Amt für Heeresentwicklung"
             }
         },
         {
@@ -26209,7 +26209,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "PionierÃ¼bungsplatz (Land) Lerbeck",
+                "name": "Pionierübungsplatz (Land) Lerbeck",
                 "type": "multipolygon"
             }
         },
@@ -26423,7 +26423,7 @@
                 }
             ],
             "tags": {
-                "addr:city": "KÃ¶ln",
+                "addr:city": "Köln",
                 "addr:country": "DE",
                 "addr:housenumber": "262",
                 "addr:postcode": "51149",
@@ -27102,7 +27102,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Luftwaffenkaserne KÃ¶ln-Wahn",
+                "name": "Luftwaffenkaserne Köln-Wahn",
                 "source": "knowledge",
                 "type": "multipolygon",
                 "wikidata": "Q1875934",
@@ -27783,8 +27783,8 @@
                 "contact:website": "https://1gnc.org/",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "I. Deutsch-NiederlÃ¤ndisches Corps",
-                "name:de": "I. Deutsch-NiederlÃ¤ndisches Corps",
+                "name": "I. Deutsch-Niederländisches Corps",
+                "name:de": "I. Deutsch-Niederländisches Corps",
                 "name:en": "1 German-Netherlands Corps",
                 "name:nl": "Eerste Duits-Nederlandse Legerkorps",
                 "ref": "I. DEU/NLD Corps",
@@ -27796,7 +27796,7 @@
                 "start_date": "1995-08-30",
                 "type": "multipolygon",
                 "wikidata": "Q471533",
-                "wikipedia": "de:I. Deutsch-NiederlÃ¤ndisches Corps"
+                "wikipedia": "de:I. Deutsch-Niederländisches Corps"
             }
         },
         {
@@ -28573,17 +28573,17 @@
                 "icao": "ETNN",
                 "landuse": "military",
                 "military": "airfield",
-                "name": "Fliegerhorst NÃ¶rvenich",
-                "name:en": "NÃ¶rvenich Air Base",
-                "name:fr": "Base aÃ©rienne de NÃ¶rvenich",
+                "name": "Fliegerhorst Nörvenich",
+                "name:en": "Nörvenich Air Base",
+                "name:fr": "Base aérienne de Nörvenich",
                 "name:ja": "ãƒãƒ«ãƒ•ã‚§ãƒ‹ãƒƒãƒ’èˆªç©ºåŸºåœ°",
                 "name:ms": "Lapangan Terbang Norvenich AB",
                 "operator": "Luftwaffe",
                 "start_date": "1954",
                 "type": "multipolygon",
                 "wikidata": "Q320266",
-                "wikimedia_commons": "Category:NÃ¶rvenich Air Base",
-                "wikipedia": "de:Fliegerhorst NÃ¶rvenich"
+                "wikimedia_commons": "Category:Nörvenich Air Base",
+                "wikipedia": "de:Fliegerhorst Nörvenich"
             }
         },
         {
@@ -31070,10 +31070,10 @@
                 "comment": "extrem ungenau",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "TruppenÃ¼bungsplatz Senne",
+                "name": "Truppenübungsplatz Senne",
                 "type": "multipolygon",
                 "wikidata": "Q2456595",
-                "wikipedia": "de:TruppenÃ¼bungsplatz Senne"
+                "wikipedia": "de:Truppenübungsplatz Senne"
             }
         },
         {
@@ -32744,8 +32744,8 @@
                 }
             ],
             "tags": {
-                "description": "Zone militarisÃ©e interdite d'accÃ¨s.",
-                "fixme": "Neu gezeichnet nach Belgischer Karte (siehe www.ngi.be), ursprÃ¼ngliche Ausdehnung gelÃ¶scht!",
+                "description": "Zone militarisée interdite d'accès.",
+                "fixme": "Neu gezeichnet nach Belgischer Karte (siehe www.ngi.be), ursprüngliche Ausdehnung gelöscht!",
                 "landuse": "military",
                 "name": "Camp Elsenborn Lager",
                 "name:de": "Elsenborn Lager",
@@ -32754,7 +32754,7 @@
                 "type": "multipolygon",
                 "website": "https://www.mil.be/fr/unites/camp-elsenborn",
                 "wikidata": "Q15162415",
-                "wikipedia": "de:TruppenÃ¼bungsplatz Elsenborn"
+                "wikipedia": "de:Truppenübungsplatz Elsenborn"
             }
         },
         {
@@ -36669,7 +36669,7 @@
                 "access": "private",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Dorbaum",
+                "name": "Standortübungsplatz Dorbaum",
                 "type": "multipolygon"
             }
         },

@@ -16,7 +16,7 @@
                 "email": "KarrCBwKielBFDStoTEutin@bundeswehr.org",
                 "landuse": "military",
                 "military": "office",
-                "name": "Karrierecenter der Bundeswehr Kiel -BerufsfÃ¶rderungsdienst-",
+                "name": "Karrierecenter der Bundeswehr Kiel -Berufsförderungsdienst-",
                 "phone": "+49 4521 7748207",
                 "website": "https://www.berufsfoerderungsdienst.org/bfd-standortteams/standortteam-eutin/"
             }
@@ -456,13 +456,13 @@
                 }
             ],
             "tags": {
-                "fixme": "Umriss geschÃ¤tzt.",
+                "fixme": "Umriss geschätzt.",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "JÃ¼rgen-Schumann-Kaserne",
+                "name": "Jürgen-Schumann-Kaserne",
                 "old_name": "Marseille-Kaserne",
                 "wikidata": "Q1666794",
-                "wikipedia": "de:JÃ¼rgen-Schumann-Kaserne"
+                "wikipedia": "de:Jürgen-Schumann-Kaserne"
             }
         },
         {
@@ -1414,7 +1414,7 @@
                 "addr:street": "Klausdorfer Weg",
                 "landuse": "military",
                 "loc_name": "Marinearsenal",
-                "long_name": "Wehrtechnische Dienststelle fÃ¼r Schiffe und Marinewaffen, Maritime Technologie und Forschung",
+                "long_name": "Wehrtechnische Dienststelle für Schiffe und Marinewaffen, Maritime Technologie und Forschung",
                 "military": "naval_base",
                 "name": "Wehrtechnische Dienststelle 71 - Liegenschaft Kiel",
                 "short_name": "WTD 71 Liegenschaft Kiel",
@@ -3293,7 +3293,7 @@
             ],
             "tags": {
                 "access": "no",
-                "alt_name": "MarinestÃ¼tzpunkt EckernfÃ¶rde",
+                "alt_name": "Marinestützpunkt Eckernförde",
                 "landuse": "military",
                 "military": "naval_base",
                 "name": "Kaserne Nord",
@@ -3490,7 +3490,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Kaserne GlÃ¼cksburg-Meierwik",
+                "name": "Kaserne Glücksburg-Meierwik",
                 "wikidata": "Q1430266",
                 "wikipedia": "de:Flottenkommando"
             }
@@ -4629,7 +4629,7 @@
                 }
             ],
             "tags": {
-                "addr:city": "PlÃ¶n",
+                "addr:city": "Plön",
                 "addr:country": "DE",
                 "addr:housenumber": "30",
                 "addr:postcode": "24306",
@@ -5306,7 +5306,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Hohensasel",
+                "name": "Standortübungsplatz Hohensasel",
                 "note": "FIXME"
             }
         },
@@ -5657,7 +5657,7 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "MarinestÃ¼tzpunkt Neustadt",
+                "name": "Marinestützpunkt Neustadt",
                 "wikipedia": "de:Einsatzausbildungszentrum Schadensabwehr Marine"
             }
         },
@@ -6379,9 +6379,9 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "MarinekÃ¼stenstation Marienleuchte",
+                "name": "Marineküstenstation Marienleuchte",
                 "wikidata": "Q1666002",
-                "wikipedia": "de:MarinekÃ¼stenstation Marienleuchte"
+                "wikipedia": "de:Marineküstenstation Marienleuchte"
             }
         },
         {
@@ -6509,7 +6509,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz"
+                "name": "Standortübungsplatz"
             }
         },
         {
@@ -6713,10 +6713,10 @@
                 "addr:street": "Am Tannenberg",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "SÃ¼dtondern-Kaserne",
+                "name": "Südtondern-Kaserne",
                 "website": "https://www.bundeswehr.de/de/sanitaetsversorgungszentrum-stadum-142960",
                 "wikidata": "Q86363995",
-                "wikipedia": "de:SÃ¼dtondern-Kaserne"
+                "wikipedia": "de:Südtondern-Kaserne"
             }
         },
         {
@@ -7433,7 +7433,7 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz ChristianshÃ¶he"
+                "name": "Standortübungsplatz Christianshöhe"
             }
         },
         {
@@ -7502,7 +7502,7 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "Sperrgebiet EckernfÃ¶rde-SÃ¼d",
+                "name": "Sperrgebiet Eckernförde-Süd",
                 "note": "details: https://www.elwis.de/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze/SperrWarngebV.pdf",
                 "seamark:name": "Sperrgebiet 'TorpedoschieÃŸstand'",
                 "seamark:restricted_area:category": "military",
@@ -7674,12 +7674,12 @@
                 }
             ],
             "tags": {
-                "addr:city": "EckernfÃ¶rde",
+                "addr:city": "Eckernförde",
                 "addr:country": "DE",
                 "addr:housenumber": "65",
                 "addr:postcode": "24340",
                 "addr:street": "Flensburger StraÃŸe",
-                "addr:suburb": "CarlshÃ¶he",
+                "addr:suburb": "Carlshöhe",
                 "landuse": "military",
                 "name": "PreuÃŸer-Kaserne",
                 "wikidata": "Q61997610",
@@ -8336,9 +8336,9 @@
                 }
             ],
             "tags": {
-                "description": "Speziallager fÃ¼r Quartiermeistermaterial",
+                "description": "Speziallager für Quartiermeistermaterial",
                 "landuse": "military",
-                "name": "Speziallager fÃ¼r Quartiermeistermaterial Wester-Ohrstedt",
+                "name": "Speziallager für Quartiermeistermaterial Wester-Ohrstedt",
                 "short_name": "SpezLgr QmMat Wester-Ohrstedt",
                 "wikidata": "Q109997964",
                 "wikipedia": "de:Materialwirtschaftszentrum Einsatz der Bundeswehr#Speziallager Wester-Ohrstedt"
@@ -8735,7 +8735,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Schauendahl"
+                "name": "Standortübungsplatz Schauendahl"
             }
         },
         {
@@ -9061,7 +9061,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Bundeswehr-Dienstleistungszentrum PlÃ¶n"
+                "name": "Bundeswehr-Dienstleistungszentrum Plön"
             }
         },
         {
@@ -9483,8 +9483,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "Sperrgebiet SchÃ¶nhagen",
-                "seamark:name": "Sperrgebiet SchÃ¶nhagen",
+                "name": "Sperrgebiet Schönhagen",
+                "seamark:name": "Sperrgebiet Schönhagen",
                 "seamark:restricted_area:category": "military",
                 "seamark:restricted_area:restriction": "no_entry",
                 "seamark:type": "restricted_area"
@@ -9894,7 +9894,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz LÃ¼tjenholm"
+                "name": "Standortübungsplatz Lütjenholm"
             }
         },
         {
@@ -10554,7 +10554,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "MarinekÃ¼stenstation Staberhuk"
+                "name": "Marineküstenstation Staberhuk"
             }
         },
         {
@@ -11009,7 +11009,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Hohn",
+                "name": "Standortübungsplatz Hohn",
                 "surface": "grass"
             }
         },
@@ -11964,7 +11964,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Neuberend-Langsee"
+                "name": "Standortübungsplatz Neuberend-Langsee"
             }
         },
         {
@@ -12033,7 +12033,7 @@
                 "addr:street": "Norderwungweg",
                 "alt_name": "Kastagnette",
                 "barrier": "fence",
-                "description": "Bundesstelle fÃ¼r Fernmeldestatistik",
+                "description": "Bundesstelle für Fernmeldestatistik",
                 "landuse": "military",
                 "name": "Bundesnachrichtendienst"
             }
@@ -14542,8 +14542,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Boostedt",
-                "note": "Kaserne gerÃ¤umt, StandortÃ¼bungsplatz Boostedt bleibt militÃ¤risch genutzt"
+                "name": "Standortübungsplatz Boostedt",
+                "note": "Kaserne geräumt, Standortübungsplatz Boostedt bleibt militärisch genutzt"
             }
         },
         {
@@ -15688,7 +15688,7 @@
                 "landuse": "military",
                 "military": "danger_area",
                 "military:use": "temporary",
-                "name": "StandortsÃ¼bungsplatz WÃ¼stenei",
+                "name": "Standortsübungsplatz Wüstenei",
                 "source": "Gebietsabgrenzung nach entzerrtem Foto vom Aushang am Knoten ID 1316163935",
                 "temporary:landuse": "recreation_ground"
             }
@@ -17014,8 +17014,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "Sperrgebiet EckernfÃ¶rde-Nord",
-                "seamark:name": "Sperrgebiet EckernfÃ¶rde-Nord",
+                "name": "Sperrgebiet Eckernförde-Nord",
+                "seamark:name": "Sperrgebiet Eckernförde-Nord",
                 "seamark:restricted_area:category": "military",
                 "seamark:restricted_area:restriction": "no_entry",
                 "seamark:type": "restricted_area"
@@ -17112,7 +17112,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Appen"
+                "name": "Standortübungsplatz Appen"
             }
         },
         {
@@ -17366,7 +17366,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz Appen"
+                "name": "Standortübungsplatz Appen"
             }
         },
         {
@@ -17991,11 +17991,11 @@
                 "landuse": "military",
                 "military": "base",
                 "military_service": "navy",
-                "name": "MarinestÃ¼tzpunkt Kiel-Wik",
+                "name": "Marinestützpunkt Kiel-Wik",
                 "old_name": "Tirpitzhafen",
                 "type": "multipolygon",
                 "wikidata": "Q16854602",
-                "wikipedia": "de:MarinestÃ¼tzpunkt Kiel"
+                "wikipedia": "de:Marinestützpunkt Kiel"
             }
         },
         {
@@ -18349,7 +18349,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "StandortÃ¼bungsplatz Langwedel",
+                "name": "Standortübungsplatz Langwedel",
                 "type": "multipolygon"
             }
         },
@@ -18573,7 +18573,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "naval_base",
-                "name": "Wehrtechnische Dienststelle fÃ¼r Schiffe und Marinewaffen, Maritime Technologie und Forschung (WTD 71)",
+                "name": "Wehrtechnische Dienststelle für Schiffe und Marinewaffen, Maritime Technologie und Forschung (WTD 71)",
                 "ref": "WTD 71",
                 "type": "multipolygon",
                 "website": "https://www.baainbw.de/portal/a/baain/start/diensts/wtd71",
@@ -18861,12 +18861,12 @@
                 "int_name": "Naval Academy",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Marineschule MÃ¼rwik",
+                "name": "Marineschule Mürwik",
                 "short_name": "MSM",
                 "type": "multipolygon",
                 "website": "https://www.marine.de/portal/a/marine/!ut/p/c4/04_SB8K8xLLM9MSSzPy8xBz9CP3I5EyrpHK93MQivdLUpNSi0rxiECc7JV-vODmjNCc1Ty-3OFe_INtREQBH0SRt/",
                 "wikidata": "Q881870",
-                "wikipedia": "de:Marineschule MÃ¼rwik"
+                "wikipedia": "de:Marineschule Mürwik"
             }
         },
         {
@@ -19197,7 +19197,7 @@
                 "description": "Gefahrenbereich, befahren auÃŸerhalb der Ãœbungszeiten erlaubt.",
                 "landuse": "military",
                 "military": "range",
-                "name": "NÃ¶rdlicher Gefahrenbereich",
+                "name": "Nördlicher Gefahrenbereich",
                 "seamark:name": "Gefahrenbereich",
                 "seamark:restricted_area:category": "military",
                 "seamark:restricted_area:restriction": "restricted_entry",
