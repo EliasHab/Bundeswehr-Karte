@@ -1,0 +1,77 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API / gefiltert aus ?ffentlichen OSM-Daten",
+  "elements": [
+    {
+      "type": "way",
+      "id": 181138164,
+      "bounds": {
+        "minlat": 54.1247735,
+        "minlon": 12.0707515,
+        "maxlat": 54.1253534,
+        "maxlon": 12.0717995
+      },
+      "nodes": [
+        1915788282,
+        1915788279,
+        1915788286,
+        1915788284,
+        1915788292,
+        1915788293,
+        1915788291,
+        1915788294,
+        1915788282
+      ],
+      "geometry": [
+        {
+          "lat": 54.1248978,
+          "lon": 12.0707515
+        },
+        {
+          "lat": 54.1247735,
+          "lon": 12.0710788
+        },
+        {
+          "lat": 54.1250003,
+          "lon": 12.0713295
+        },
+        {
+          "lat": 54.1249502,
+          "lon": 12.0714614
+        },
+        {
+          "lat": 54.125256,
+          "lon": 12.0717995
+        },
+        {
+          "lat": 54.1253077,
+          "lon": 12.0716633
+        },
+        {
+          "lat": 54.1252308,
+          "lon": 12.0715782
+        },
+        {
+          "lat": 54.1253534,
+          "lon": 12.0712551
+        },
+        {
+          "lat": 54.1248978,
+          "lon": 12.0707515
+        }
+      ],
+      "tags": {
+        "addr:city": "Rostock",
+        "addr:housenumber": "9b",
+        "addr:postcode": "18106",
+        "addr:street": "Hundsburgallee",
+        "addr:suburb": "Schmarl",
+        "building": "industrial",
+        "check_date": "2026-03-29",
+        "name": "Quantum Systems",
+        "office": "company",
+        "roof:shape": "flat"
+      }
+    }
+  ]
+}

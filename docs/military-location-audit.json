@@ -1,0 +1,4866 @@
+{
+  "generatedAt": "2026-05-31",
+  "source": "Bundeswehr Karriere Standortkarte; local data/*/military.json",
+  "note": "Die Standortkarte listet Ortsnamen, nicht einzelne Flaechen. Treffer werden mit normalisierten Wortgrenzen gesucht; kein Treffer bedeutet Pruefhinweis, nicht automatisch eine fehlende Anlage.",
+  "locationCount": 284,
+  "matchedCount": 156,
+  "unmatchedCount": 128,
+  "locations": [
+    {
+      "location": "FLENSBURG",
+      "normalized": "FLENSBURG",
+      "variants": [
+        "FLENSBURG"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "ECKERNFÖRDE",
+      "normalized": "ECKERNFORDE",
+      "variants": [
+        "ECKERNFORDE"
+      ],
+      "matchCount": 4,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/30541336",
+          "name": "Kaserne Nord",
+          "military": "naval_base",
+          "matchedBy": "ECKERNFORDE"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/106165707",
+          "name": "Sperrgebiet Eckernförde-Süd",
+          "military": null,
+          "matchedBy": "ECKERNFORDE"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/106165750",
+          "name": "Preußer-Kaserne",
+          "military": null,
+          "matchedBy": "ECKERNFORDE"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/1205233943",
+          "name": "Sperrgebiet Eckernförde-Nord",
+          "military": null,
+          "matchedBy": "ECKERNFORDE"
+        }
+      ]
+    },
+    {
+      "location": "SCHWEDENECK",
+      "normalized": "SCHWEDENECK",
+      "variants": [
+        "SCHWEDENECK"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/31874728",
+          "name": "Marinefunkempfangsstelle Schwedeneck-Stohl",
+          "military": null,
+          "matchedBy": "SCHWEDENECK"
+        }
+      ]
+    },
+    {
+      "location": "LAAGE",
+      "normalized": "LAAGE",
+      "variants": [
+        "LAAGE"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "mecklenburg-vorpommern",
+          "osm": "relation/19644800",
+          "name": "Fliegerhorst Laage",
+          "military": null,
+          "matchedBy": "LAAGE"
+        }
+      ]
+    },
+    {
+      "location": "GNOIEN",
+      "normalized": "GNOIEN",
+      "variants": [
+        "GNOIEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "PANKER",
+      "normalized": "PANKER",
+      "variants": [
+        "PANKER"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "BAD SÜLZE",
+      "normalized": "BAD SULZE",
+      "variants": [
+        "BAD SULZE"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "UTZEDEL",
+      "normalized": "UTZEDEL",
+      "variants": [
+        "UTZEDEL"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "mecklenburg-vorpommern",
+          "osm": "way/95561624",
+          "name": "Bundeswehrdepot Ost Utzedel",
+          "military": "depot",
+          "matchedBy": "UTZEDEL"
+        }
+      ]
+    },
+    {
+      "location": "TORGELOW",
+      "normalized": "TORGELOW",
+      "variants": [
+        "TORGELOW"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "mecklenburg-vorpommern",
+          "osm": "way/127010129",
+          "name": "Greifen-Kaserne",
+          "military": "barracks",
+          "matchedBy": "TORGELOW"
+        }
+      ]
+    },
+    {
+      "location": "VIERECK",
+      "normalized": "VIERECK",
+      "variants": [
+        "VIERECK"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "WARNEMÜNDE",
+      "normalized": "WARNEMUNDE",
+      "variants": [
+        "WARNEMUNDE"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "PUTLOS",
+      "normalized": "PUTLOS",
+      "variants": [
+        "PUTLOS"
+      ],
+      "matchCount": 0,
+      "matches": [],
+      "reviewStatus": "confirmed_gap_added_under_todendorf_osm_names"
+    },
+    {
+      "location": "HAGENOW",
+      "normalized": "HAGENOW",
+      "variants": [
+        "HAGENOW"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "mecklenburg-vorpommern",
+          "osm": "way/1184669931",
+          "name": "Standortübungsplatz Hagenow-Helm",
+          "military": null,
+          "matchedBy": "HAGENOW"
+        }
+      ]
+    },
+    {
+      "location": "LÜNEBURG",
+      "normalized": "LUNEBURG",
+      "variants": [
+        "LUNEBURG"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/89431055",
+          "name": "Theodor-Körner-Kaserne",
+          "military": "barracks",
+          "matchedBy": "LUNEBURG"
+        }
+      ]
+    },
+    {
+      "location": "HAMBURG",
+      "normalized": "HAMBURG",
+      "variants": [
+        "HAMBURG"
+      ],
+      "matchCount": 8,
+      "matches": [
+        {
+          "state": "hamburg",
+          "osm": "way/23410112",
+          "name": "Marineanlage Reiherdamm",
+          "military": null,
+          "matchedBy": "HAMBURG"
+        },
+        {
+          "state": "hamburg",
+          "osm": "way/25221962",
+          "name": "Generalleutnant-Graf-von-Baudissin-Kaserne",
+          "military": "barracks",
+          "matchedBy": "HAMBURG"
+        },
+        {
+          "state": "hamburg",
+          "osm": "way/32947734",
+          "name": "Reichspräsident-Ebert-Kaserne",
+          "military": "barracks",
+          "matchedBy": "HAMBURG"
+        },
+        {
+          "state": "hamburg",
+          "osm": "way/47856136",
+          "name": "Offizierheimgesellschaft",
+          "military": "barracks",
+          "matchedBy": "HAMBURG"
+        },
+        {
+          "state": "hamburg",
+          "osm": "way/47901749",
+          "name": "Bundeswehr-Dienstleistungszentrum",
+          "military": null,
+          "matchedBy": "HAMBURG"
+        },
+        {
+          "state": "hamburg",
+          "osm": "way/146854139",
+          "name": "Clausewitz-Kaserne",
+          "military": "barracks",
+          "matchedBy": "HAMBURG"
+        },
+        {
+          "state": "hamburg",
+          "osm": "way/152399990",
+          "name": "Hanseaten-Kaserne",
+          "military": null,
+          "matchedBy": "HAMBURG"
+        },
+        {
+          "state": "hamburg",
+          "osm": "relation/389913",
+          "name": "Helmut-Schmidt-Universität – Universität der Bundeswehr Hamburg",
+          "military": "barracks",
+          "matchedBy": "HAMBURG"
+        }
+      ]
+    },
+    {
+      "location": "VISSELHÖVEDE",
+      "normalized": "VISSELHOVEDE",
+      "variants": [
+        "VISSELHOVEDE"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "ROTENBURG (WÜMME)",
+      "normalized": "ROTENBURG WUMME",
+      "variants": [
+        "ROTENBURG WUMME",
+        "ROTENBURG"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "MUNSTER",
+      "normalized": "MUNSTER",
+      "variants": [
+        "MUNSTER"
+      ],
+      "matchCount": 7,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/125141198",
+          "name": "Panzertruppenschule",
+          "military": "barracks",
+          "matchedBy": "MUNSTER"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/399532194",
+          "name": "Offizierlager Munster",
+          "military": "barracks",
+          "matchedBy": "MUNSTER"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/399713926",
+          "name": "Bundeswehr-Dienstleistungszentrum Munster",
+          "military": null,
+          "matchedBy": "MUNSTER"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/399713927",
+          "name": "Scheibenhof West Munster",
+          "military": null,
+          "matchedBy": "MUNSTER"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/23690611",
+          "name": "Luftwaffenkaserne",
+          "military": "barracks",
+          "matchedBy": "MUNSTER"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/27366690",
+          "name": "Lützow-Kaserne",
+          "military": "barracks",
+          "matchedBy": "MUNSTER"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/674307192",
+          "name": "Prins-Claus-Kaserne",
+          "military": "barracks",
+          "matchedBy": "MUNSTER"
+        }
+      ]
+    },
+    {
+      "location": "CELLE",
+      "normalized": "CELLE",
+      "variants": [
+        "CELLE"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/106529667",
+          "name": "Heeresflugplatz Celle",
+          "military": "airfield",
+          "matchedBy": "CELLE"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "relation/15959220",
+          "name": "Standortübungsplatz Celle-Scheuen",
+          "military": "training_area",
+          "matchedBy": "CELLE"
+        }
+      ]
+    },
+    {
+      "location": "NEUSTADT AM RÜBENBERGE",
+      "normalized": "NEUSTADT AM RUBENBERGE",
+      "variants": [
+        "NEUSTADT AM RUBENBERGE"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "HOLZMINDEN",
+      "normalized": "HOLZMINDEN",
+      "variants": [
+        "HOLZMINDEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "BÜCKEBURG",
+      "normalized": "BUCKEBURG",
+      "variants": [
+        "BUCKEBURG"
+      ],
+      "matchCount": 7,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/23089686",
+          "name": "Heeresflugplatz Bückeburg (Schäfer-Kaserne)",
+          "military": "airfield",
+          "matchedBy": "BUCKEBURG"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/29066533",
+          "name": "Jäger-Kaserne",
+          "military": "barracks",
+          "matchedBy": "BUCKEBURG"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/29170770",
+          "name": "NDB Bückeburg BYC 368KHz",
+          "military": "airfield radio",
+          "matchedBy": "BUCKEBURG"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/31744867",
+          "name": "Außenlandeplatz Internationales Hubschrauberausbildungszentrum Bückeburg (ETHB)",
+          "military": "training_area",
+          "matchedBy": "BUCKEBURG"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/106276199",
+          "name": "Außenlandeplatz Internationales Hubschrauberausbildungszentrum Bückeburg (ETHB)",
+          "military": "Außenlandeplatz Heeresflieger Waffenschule Bückeburg",
+          "matchedBy": "BUCKEBURG"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/132249789",
+          "name": "Außenlandeplatz Heeresfliegerwaffenschule Bückeburg",
+          "military": null,
+          "matchedBy": "BUCKEBURG"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/542441206",
+          "name": null,
+          "military": "airfield",
+          "matchedBy": "BUCKEBURG"
+        }
+      ]
+    },
+    {
+      "location": "FRITZLAR",
+      "normalized": "FRITZLAR",
+      "variants": [
+        "FRITZLAR"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "hessen",
+          "osm": "way/118083095",
+          "name": "Standortübungsplatz Hellenwarte",
+          "military": "training_area",
+          "matchedBy": "FRITZLAR"
+        },
+        {
+          "state": "hessen",
+          "osm": "way/118787937",
+          "name": "Heeresflugplatz Fritzlar",
+          "military": "airfield",
+          "matchedBy": "FRITZLAR"
+        }
+      ]
+    },
+    {
+      "location": "HOMBERG (EFZE)",
+      "normalized": "HOMBERG EFZE",
+      "variants": [
+        "HOMBERG EFZE",
+        "HOMBERG"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "SCHWARZENBORN",
+      "normalized": "SCHWARZENBORN",
+      "variants": [
+        "SCHWARZENBORN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "hessen",
+          "osm": "relation/5552558",
+          "name": "Standortübungsplatz Schwarzenborn",
+          "military": null,
+          "matchedBy": "SCHWARZENBORN"
+        }
+      ]
+    },
+    {
+      "location": "WILDFLECKEN",
+      "normalized": "WILDFLECKEN",
+      "variants": [
+        "WILDFLECKEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/37119991",
+          "name": "Rhön-Kaserne",
+          "military": "barracks",
+          "matchedBy": "WILDFLECKEN"
+        }
+      ]
+    },
+    {
+      "location": "FRIEDRICHSDORF",
+      "normalized": "FRIEDRICHSDORF",
+      "variants": [
+        "FRIEDRICHSDORF"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "OFFENBACH AM MAIN",
+      "normalized": "OFFENBACH AM MAIN",
+      "variants": [
+        "OFFENBACH AM MAIN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "PFUNGSTADT",
+      "normalized": "PFUNGSTADT",
+      "variants": [
+        "PFUNGSTADT"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "hessen",
+          "osm": "way/312405585",
+          "name": "FBG-Tanklager Pfungstadt",
+          "military": null,
+          "matchedBy": "PFUNGSTADT"
+        }
+      ]
+    },
+    {
+      "location": "LANGEN (HESSEN)",
+      "normalized": "LANGEN HESSEN",
+      "variants": [
+        "LANGEN HESSEN",
+        "LANGEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "WALLDÜRN",
+      "normalized": "WALLDURN",
+      "variants": [
+        "WALLDURN"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/107997064",
+          "name": "Nibelungen-Kaserne Walldürn",
+          "military": "barracks",
+          "matchedBy": "WALLDURN"
+        },
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/301698150",
+          "name": "Standortübungsplatz Walldürn",
+          "military": "training_area",
+          "matchedBy": "WALLDURN"
+        }
+      ]
+    },
+    {
+      "location": "KRIEGSFELD",
+      "normalized": "KRIEGSFELD",
+      "variants": [
+        "KRIEGSFELD"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "LAUDA-KÖNIGSHOFEN",
+      "normalized": "LAUDA KONIGSHOFEN",
+      "variants": [
+        "LAUDA KONIGSHOFEN",
+        "KONIGSHOFEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "HARDHEIM",
+      "normalized": "HARDHEIM",
+      "variants": [
+        "HARDHEIM"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/300918898",
+          "name": "Bundeswehrmateriallager Hardheim",
+          "military": null,
+          "matchedBy": "HARDHEIM"
+        }
+      ]
+    },
+    {
+      "location": "KÜLSHEIM",
+      "normalized": "KULSHEIM",
+      "variants": [
+        "KULSHEIM"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "MANNHEIM",
+      "normalized": "MANNHEIM",
+      "variants": [
+        "MANNHEIM"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/162149880",
+          "name": "Bildungszentrum der Bundeswehr",
+          "military": null,
+          "matchedBy": "MANNHEIM"
+        }
+      ]
+    },
+    {
+      "location": "WIESBADEN",
+      "normalized": "WIESBADEN",
+      "variants": [
+        "WIESBADEN"
+      ],
+      "matchCount": 4,
+      "matches": [
+        {
+          "state": "hessen",
+          "osm": "way/23370338",
+          "name": "Aukamm Housing Area",
+          "military": null,
+          "matchedBy": "WIESBADEN"
+        },
+        {
+          "state": "hessen",
+          "osm": "way/23751439",
+          "name": "Wiesbaden Army Airfield",
+          "military": "airfield",
+          "matchedBy": "WIESBADEN"
+        },
+        {
+          "state": "hessen",
+          "osm": "way/79928799",
+          "name": "Amelia Earhart Center",
+          "military": null,
+          "matchedBy": "WIESBADEN"
+        },
+        {
+          "state": "hessen",
+          "osm": "way/338869514",
+          "name": "Lucius D. Clay Kaserne",
+          "military": "barracks",
+          "matchedBy": "WIESBADEN"
+        }
+      ]
+    },
+    {
+      "location": "FRANFURT AM MAIN",
+      "normalized": "FRANFURT AM MAIN",
+      "variants": [
+        "FRANKFURT AM MAIN",
+        "FRANFURT AM MAIN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "hessen",
+          "osm": "way/4893236",
+          "name": "Kaserne Frankfurt-Hausen",
+          "military": "barracks",
+          "matchedBy": "FRANKFURT AM MAIN"
+        }
+      ]
+    },
+    {
+      "location": "BAUMHOLDER",
+      "normalized": "BAUMHOLDER",
+      "variants": [
+        "BAUMHOLDER"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/412707256",
+          "name": "Baumholder Hospital and Quartermaster Area",
+          "military": null,
+          "matchedBy": "BAUMHOLDER"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "relation/2777970",
+          "name": "Truppenübungsplatz Baumholder",
+          "military": "training_area",
+          "matchedBy": "BAUMHOLDER"
+        }
+      ]
+    },
+    {
+      "location": "LEBACH",
+      "normalized": "LEBACH",
+      "variants": [
+        "LEBACH"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "saarland",
+          "osm": "way/42438329",
+          "name": "Graf-Haeseler-Kaserne",
+          "military": "barracks",
+          "matchedBy": "LEBACH"
+        }
+      ]
+    },
+    {
+      "location": "ZWEIBRÜCKEN",
+      "normalized": "ZWEIBRUCKEN",
+      "variants": [
+        "ZWEIBRUCKEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/112714840",
+          "name": "FBG-Tanklager Zweibrücken",
+          "military": null,
+          "matchedBy": "ZWEIBRUCKEN"
+        }
+      ]
+    },
+    {
+      "location": "OBERARNBACH",
+      "normalized": "OBERARNBACH",
+      "variants": [
+        "OBERARNBACH"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "NIEDERSTETTEN",
+      "normalized": "NIEDERSTETTEN",
+      "variants": [
+        "NIEDERSTETTEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/29430748",
+          "name": "Heeresflugplatz Niederstetten",
+          "military": "airfield",
+          "matchedBy": "NIEDERSTETTEN"
+        }
+      ]
+    },
+    {
+      "location": "NÜRNBERG",
+      "normalized": "NURNBERG",
+      "variants": [
+        "NURNBERG"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "DILLINGEN AN DER DONAU",
+      "normalized": "DILLINGEN AN DER DONAU",
+      "variants": [
+        "DILLINGEN AN DER DONAU"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "SETZINGEN",
+      "normalized": "SETZINGEN",
+      "variants": [
+        "SETZINGEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "ELLWANGEN (JAGST)",
+      "normalized": "ELLWANGEN JAGST",
+      "variants": [
+        "ELLWANGEN JAGST",
+        "ELLWANGEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "INGOLSTADT",
+      "normalized": "INGOLSTADT",
+      "variants": [
+        "INGOLSTADT"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/30055014",
+          "name": "Pionierkaserne auf der Schanz",
+          "military": "barracks",
+          "matchedBy": "INGOLSTADT"
+        },
+        {
+          "state": "bayern",
+          "osm": "relation/17633907",
+          "name": "Standortübungsplatz Ingolstadt",
+          "military": null,
+          "matchedBy": "INGOLSTADT"
+        }
+      ]
+    },
+    {
+      "location": "MÜNCHSMÜNSTER",
+      "normalized": "MUNCHSMUNSTER",
+      "variants": [
+        "MUNCHSMUNSTER"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/89215084",
+          "name": "Pionierkaserne Münchsmünster",
+          "military": null,
+          "matchedBy": "MUNCHSMUNSTER"
+        }
+      ]
+    },
+    {
+      "location": "ALTENSTADT",
+      "normalized": "ALTENSTADT",
+      "variants": [
+        "ALTENSTADT"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/364779602",
+          "name": "Franz-Josef-Strauß-Kaserne",
+          "military": "barracks",
+          "matchedBy": "ALTENSTADT"
+        },
+        {
+          "state": "bayern",
+          "osm": "way/364797103",
+          "name": "Heeresflugplatz Altenstadt",
+          "military": "airfield",
+          "matchedBy": "ALTENSTADT"
+        }
+      ]
+    },
+    {
+      "location": "MITTENWALD",
+      "normalized": "MITTENWALD",
+      "variants": [
+        "MITTENWALD"
+      ],
+      "matchCount": 3,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/216620565",
+          "name": "Karwendel-Kaserne",
+          "military": "barracks",
+          "matchedBy": "MITTENWALD"
+        },
+        {
+          "state": "bayern",
+          "osm": "way/270261824",
+          "name": "Edelweiß-Kaserne",
+          "military": "barracks",
+          "matchedBy": "MITTENWALD"
+        },
+        {
+          "state": "bayern",
+          "osm": "way/780568338",
+          "name": "Standortübungsplatz Mittenwald",
+          "military": null,
+          "matchedBy": "MITTENWALD"
+        }
+      ]
+    },
+    {
+      "location": "MURNAU AM STAFFELSEE",
+      "normalized": "MURNAU AM STAFFELSEE",
+      "variants": [
+        "MURNAU AM STAFFELSEE"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/506009966",
+          "name": "Werdenfelser Kaserne",
+          "military": "barracks",
+          "matchedBy": "MURNAU AM STAFFELSEE"
+        }
+      ]
+    },
+    {
+      "location": "BISCHOFSWIESEN",
+      "normalized": "BISCHOFSWIESEN",
+      "variants": [
+        "BISCHOFSWIESEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "relation/19550136",
+          "name": "Jägerkaserne",
+          "military": "barracks",
+          "matchedBy": "BISCHOFSWIESEN"
+        }
+      ]
+    },
+    {
+      "location": "PÖCKING",
+      "normalized": "POCKING",
+      "variants": [
+        "POCKING"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "TAUFKIRCHEN",
+      "normalized": "TAUFKIRCHEN",
+      "variants": [
+        "TAUFKIRCHEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "FREYUNG",
+      "normalized": "FREYUNG",
+      "variants": [
+        "FREYUNG"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/165315665",
+          "name": "Standortübungsplatz Freyung-Linden",
+          "military": null,
+          "matchedBy": "FREYUNG"
+        }
+      ]
+    },
+    {
+      "location": "MANCHING",
+      "normalized": "MANCHING",
+      "variants": [
+        "MANCHING"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "FREISING",
+      "normalized": "FREISING",
+      "variants": [
+        "FREISING"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "FELDKIRCHEN",
+      "normalized": "FELDKIRCHEN",
+      "variants": [
+        "FELDKIRCHEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "NECKARZIMMERN",
+      "normalized": "NECKARZIMMERN",
+      "variants": [
+        "NECKARZIMMERN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "GERMERSHEIM",
+      "normalized": "GERMERSHEIM",
+      "variants": [
+        "GERMERSHEIM"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "rheinland-pfalz",
+          "osm": "relation/8681272",
+          "name": "Germersheim Army Depot",
+          "military": null,
+          "matchedBy": "GERMERSHEIM"
+        }
+      ]
+    },
+    {
+      "location": "STUTTGART",
+      "normalized": "STUTTGART",
+      "variants": [
+        "STUTTGART"
+      ],
+      "matchCount": 5,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/10507657",
+          "name": "Robinson Barracks",
+          "military": "base",
+          "matchedBy": "STUTTGART"
+        },
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/23381158",
+          "name": "Kelley Barracks",
+          "military": "base",
+          "matchedBy": "STUTTGART"
+        },
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/24317575",
+          "name": "Patch Barracks",
+          "military": "base",
+          "matchedBy": "STUTTGART"
+        },
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/117480518",
+          "name": "Stuttgart Army Airfield",
+          "military": "airfield",
+          "matchedBy": "STUTTGART"
+        },
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/1044502004",
+          "name": "Stuttgart Army Airfield",
+          "military": "airfield",
+          "matchedBy": "STUTTGART"
+        }
+      ]
+    },
+    {
+      "location": "MÜLLHEIM",
+      "normalized": "MULLHEIM",
+      "variants": [
+        "MULLHEIM"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "TODTNAU",
+      "normalized": "TODTNAU",
+      "variants": [
+        "TODTNAU"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "BRUCHSAL",
+      "normalized": "BRUCHSAL",
+      "variants": [
+        "BRUCHSAL"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "relation/5555674",
+          "name": "General-Dr.-Speidel-Kaserne",
+          "military": "barracks",
+          "matchedBy": "BRUCHSAL"
+        },
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "relation/5555675",
+          "name": "Standortübungsplatz Bruchsal",
+          "military": "training_area",
+          "matchedBy": "BRUCHSAL"
+        }
+      ]
+    },
+    {
+      "location": "KARLSRUHE",
+      "normalized": "KARLSRUHE",
+      "variants": [
+        "KARLSRUHE"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/25027142",
+          "name": "Materiallager Karlsruhe Lagerlogistik 2",
+          "military": null,
+          "matchedBy": "KARLSRUHE"
+        }
+      ]
+    },
+    {
+      "location": "PFORZHEIM",
+      "normalized": "PFORZHEIM",
+      "variants": [
+        "PFORZHEIM"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "RAMSTEIN-MIESENBACH",
+      "normalized": "RAMSTEIN MIESENBACH",
+      "variants": [
+        "RAMSTEIN MIESENBACH",
+        "RAMSTEIN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/60546523",
+          "name": "Ramstein Air Base",
+          "military": "airfield",
+          "matchedBy": "RAMSTEIN"
+        }
+      ]
+    },
+    {
+      "location": "SAARLOUIS",
+      "normalized": "SAARLOUIS",
+      "variants": [
+        "SAARLOUIS"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "saarland",
+          "osm": "way/100536240",
+          "name": "Graf-Werder-Kaserne",
+          "military": "barracks",
+          "matchedBy": "SAARLOUIS"
+        }
+      ]
+    },
+    {
+      "location": "HAMMELBURG",
+      "normalized": "HAMMELBURG",
+      "variants": [
+        "HAMMELBURG"
+      ],
+      "matchCount": 4,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/96835829",
+          "name": "Truppenübungsplatz Hammelburg",
+          "military": "training_area",
+          "matchedBy": "HAMMELBURG"
+        },
+        {
+          "state": "bayern",
+          "osm": "way/881391571",
+          "name": "Truppenübungsplatz Hammelburg",
+          "military": null,
+          "matchedBy": "HAMMELBURG"
+        },
+        {
+          "state": "bayern",
+          "osm": "way/881413110",
+          "name": "Truppenübungsplatz Hammelburg",
+          "military": null,
+          "matchedBy": "HAMMELBURG"
+        },
+        {
+          "state": "bayern",
+          "osm": "relation/2869359",
+          "name": "Saaleck-Kaserne",
+          "military": "barracks",
+          "matchedBy": "HAMMELBURG"
+        }
+      ]
+    },
+    {
+      "location": "WEIDEN IN DER OBERPFALZ",
+      "normalized": "WEIDEN IN DER OBERPFALZ",
+      "variants": [
+        "WEIDEN IN DER OBERPFALZ"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/149821210",
+          "name": "Major-Radloff-Kaserne",
+          "military": "barracks",
+          "matchedBy": "WEIDEN IN DER OBERPFALZ"
+        }
+      ]
+    },
+    {
+      "location": "GREDING",
+      "normalized": "GREDING",
+      "variants": [
+        "GREDING"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "ERDING",
+      "normalized": "ERDING",
+      "variants": [
+        "ERDING"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "NEUBIBERG",
+      "normalized": "NEUBIBERG",
+      "variants": [
+        "NEUBIBERG"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "BAD REICHENHALL",
+      "normalized": "BAD REICHENHALL",
+      "variants": [
+        "BAD REICHENHALL"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "OBERVIECHTACH",
+      "normalized": "OBERVIECHTACH",
+      "variants": [
+        "OBERVIECHTACH"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/30662320",
+          "name": "Grenzland-Kaserne",
+          "military": null,
+          "matchedBy": "OBERVIECHTACH"
+        },
+        {
+          "state": "bayern",
+          "osm": "way/122102366",
+          "name": "Standortübungsplatz Oberviechtach",
+          "military": "training_area",
+          "matchedBy": "OBERVIECHTACH"
+        }
+      ]
+    },
+    {
+      "location": "CHAM",
+      "normalized": "CHAM",
+      "variants": [
+        "CHAM"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/168565727",
+          "name": "Standortübungsplatz Cham-Waffenbrunn",
+          "military": null,
+          "matchedBy": "CHAM"
+        }
+      ]
+    },
+    {
+      "location": "BAYERISCH EISENSTEIN",
+      "normalized": "BAYERISCH EISENSTEIN",
+      "variants": [
+        "BAYERISCH EISENSTEIN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "VOLKACH",
+      "normalized": "VOLKACH",
+      "variants": [
+        "VOLKACH"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "WEISSENFELS",
+      "normalized": "WEISSENFELS",
+      "variants": [
+        "WEISSENFELS"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "sachsen-anhalt",
+          "osm": "way/179313168",
+          "name": "Standortübungsplatz Weissenfels",
+          "military": null,
+          "matchedBy": "WEISSENFELS"
+        }
+      ]
+    },
+    {
+      "location": "BAD FRANKENHAUSEN (KYFFHÄUSER)",
+      "normalized": "BAD FRANKENHAUSEN KYFFHAUSER",
+      "variants": [
+        "BAD FRANKENHAUSEN KYFFHAUSER",
+        "BAD FRANKENHAUSEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "thueringen",
+          "osm": "way/151042750",
+          "name": "Kyffhäuser-Kaserne",
+          "military": "barracks",
+          "matchedBy": "BAD FRANKENHAUSEN KYFFHAUSER"
+        }
+      ]
+    },
+    {
+      "location": "GERA",
+      "normalized": "GERA",
+      "variants": [
+        "GERA"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "sachsen-anhalt",
+          "osm": "way/1136950236",
+          "name": "Standortübungsplatz Gera-Zeitzer Forst",
+          "military": "training_area",
+          "matchedBy": "GERA"
+        },
+        {
+          "state": "thueringen",
+          "osm": "way/200491332",
+          "name": "Pionierkaserne",
+          "military": "barracks",
+          "matchedBy": "GERA"
+        }
+      ]
+    },
+    {
+      "location": "NOBITZ",
+      "normalized": "NOBITZ",
+      "variants": [
+        "NOBITZ"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "BERGEN",
+      "normalized": "BERGEN",
+      "variants": [
+        "BERGEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/120925730",
+          "name": "Unterwasserfahranlage Bergen",
+          "military": null,
+          "matchedBy": "BERGEN"
+        }
+      ]
+    },
+    {
+      "location": "FRANKENBERG",
+      "normalized": "FRANKENBERG",
+      "variants": [
+        "FRANKENBERG"
+      ],
+      "matchCount": 3,
+      "matches": [
+        {
+          "state": "hessen",
+          "osm": "way/1442366464",
+          "name": "Standortübungsplatz Frankenberg",
+          "military": "training_area",
+          "matchedBy": "FRANKENBERG"
+        },
+        {
+          "state": "sachsen",
+          "osm": "way/81715720",
+          "name": "Standortübungsplatz Dittersbach",
+          "military": "training_area",
+          "matchedBy": "FRANKENBERG"
+        },
+        {
+          "state": "sachsen",
+          "osm": "way/125328199",
+          "name": "Wettiner Kaserne",
+          "military": "barracks",
+          "matchedBy": "FRANKENBERG"
+        }
+      ]
+    },
+    {
+      "location": "DELITZSCH",
+      "normalized": "DELITZSCH",
+      "variants": [
+        "DELITZSCH"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "sachsen",
+          "osm": "way/31759346",
+          "name": "Feldwebel-Boldt-Kaserne",
+          "military": "barracks",
+          "matchedBy": "DELITZSCH"
+        },
+        {
+          "state": "sachsen",
+          "osm": "way/1147778549",
+          "name": "Standortübungsplatz Delitzsch",
+          "military": "training_area",
+          "matchedBy": "DELITZSCH"
+        }
+      ]
+    },
+    {
+      "location": "SCHÖNEWALDE",
+      "normalized": "SCHONEWALDE",
+      "variants": [
+        "SCHONEWALDE"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "brandenburg",
+          "osm": "way/96119657",
+          "name": "Fliegerhorst Schönewalde / Holzdorf",
+          "military": "airfield",
+          "matchedBy": "SCHONEWALDE"
+        },
+        {
+          "state": "brandenburg",
+          "osm": "way/96127131",
+          "name": "CRC Schönewalde",
+          "military": null,
+          "matchedBy": "SCHONEWALDE"
+        }
+      ]
+    },
+    {
+      "location": "ZEITHAIN",
+      "normalized": "ZEITHAIN",
+      "variants": [
+        "ZEITHAIN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "sachsen",
+          "osm": "way/130403101",
+          "name": "Gerätehauptdepot Zeithain",
+          "military": null,
+          "matchedBy": "ZEITHAIN"
+        }
+      ]
+    },
+    {
+      "location": "DOBERLUG-KIRCHHAIN",
+      "normalized": "DOBERLUG KIRCHHAIN",
+      "variants": [
+        "DOBERLUG KIRCHHAIN",
+        "DOBERLUG"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "brandenburg",
+          "osm": "way/113610476",
+          "name": "Heeresinstandsetzungslogistik Gesellschaft",
+          "military": null,
+          "matchedBy": "DOBERLUG KIRCHHAIN"
+        }
+      ]
+    },
+    {
+      "location": "KÖNIGSBRÜCK",
+      "normalized": "KONIGSBRUCK",
+      "variants": [
+        "KONIGSBRUCK"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "LEIPZIG",
+      "normalized": "LEIPZIG",
+      "variants": [
+        "LEIPZIG"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "sachsen",
+          "osm": "way/81977999",
+          "name": "General-Olbricht-Kaserne",
+          "military": "barracks",
+          "matchedBy": "LEIPZIG"
+        }
+      ]
+    },
+    {
+      "location": "DRESDEN",
+      "normalized": "DRESDEN",
+      "variants": [
+        "DRESDEN"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "sachsen",
+          "osm": "way/24902583",
+          "name": "Bundeswehr-Dienstleistungszentrum Dresden",
+          "military": "office",
+          "matchedBy": "DRESDEN"
+        },
+        {
+          "state": "sachsen",
+          "osm": "relation/2869320",
+          "name": "Graf-Stauffenberg-Kaserne",
+          "military": "barracks",
+          "matchedBy": "DRESDEN"
+        }
+      ]
+    },
+    {
+      "location": "BLANKENBURG (HARZ)",
+      "normalized": "BLANKENBURG HARZ",
+      "variants": [
+        "BLANKENBURG HARZ",
+        "BLANKENBURG"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "KLIETZ",
+      "normalized": "KLIETZ",
+      "variants": [
+        "KLIETZ"
+      ],
+      "matchCount": 8,
+      "matches": [
+        {
+          "state": "brandenburg",
+          "osm": "relation/9045119",
+          "name": "Truppenübungsplatz Klietz",
+          "military": "training_area",
+          "matchedBy": "KLIETZ"
+        },
+        {
+          "state": "sachsen-anhalt",
+          "osm": "way/115862264",
+          "name": "Servicecenter Klietz",
+          "military": null,
+          "matchedBy": "KLIETZ"
+        },
+        {
+          "state": "sachsen-anhalt",
+          "osm": "way/115951368",
+          "name": "Truppenlager Klietz",
+          "military": null,
+          "matchedBy": "KLIETZ"
+        },
+        {
+          "state": "sachsen-anhalt",
+          "osm": "way/117806942",
+          "name": "Kommandantur TrÜbPl Klietz",
+          "military": null,
+          "matchedBy": "KLIETZ"
+        },
+        {
+          "state": "sachsen-anhalt",
+          "osm": "way/668320973",
+          "name": "Truppenübungsplatz Klietz",
+          "military": "training_area",
+          "matchedBy": "KLIETZ"
+        },
+        {
+          "state": "sachsen-anhalt",
+          "osm": "way/668323523",
+          "name": "Truppenübungsplatz Klietz",
+          "military": "training_area",
+          "matchedBy": "KLIETZ"
+        },
+        {
+          "state": "sachsen-anhalt",
+          "osm": "way/668324393",
+          "name": "TÜP Klietz",
+          "military": "training_area",
+          "matchedBy": "KLIETZ"
+        },
+        {
+          "state": "sachsen-anhalt",
+          "osm": "way/668326969",
+          "name": "TÜP Klietz",
+          "military": "training_area",
+          "matchedBy": "KLIETZ"
+        }
+      ]
+    },
+    {
+      "location": "STRAUSBERG",
+      "normalized": "STRAUSBERG",
+      "variants": [
+        "STRAUSBERG"
+      ],
+      "matchCount": 3,
+      "matches": [
+        {
+          "state": "brandenburg",
+          "osm": "way/38880118",
+          "name": "von-Hardenberg-Kaserne",
+          "military": "barracks",
+          "matchedBy": "STRAUSBERG"
+        },
+        {
+          "state": "brandenburg",
+          "osm": "way/38902276",
+          "name": "Campus Strausberg",
+          "military": null,
+          "matchedBy": "STRAUSBERG"
+        },
+        {
+          "state": "brandenburg",
+          "osm": "way/112172952",
+          "name": "Barnim-Kaserne Strausberg",
+          "military": "barracks",
+          "matchedBy": "STRAUSBERG"
+        }
+      ]
+    },
+    {
+      "location": "STORKOW (MARK)",
+      "normalized": "STORKOW MARK",
+      "variants": [
+        "STORKOW MARK",
+        "STORKOW"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "brandenburg",
+          "osm": "way/24414577",
+          "name": "Kurmark-Kaserne (Informationstechnikbataillon 381)",
+          "military": null,
+          "matchedBy": "STORKOW MARK"
+        },
+        {
+          "state": "brandenburg",
+          "osm": "way/112793340",
+          "name": "Standortübungsplatz Storkow",
+          "military": null,
+          "matchedBy": "STORKOW"
+        }
+      ]
+    },
+    {
+      "location": "FRANKFURT (ODER)",
+      "normalized": "FRANKFURT ODER",
+      "variants": [
+        "FRANKFURT ODER",
+        "FRANKFURT"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "hessen",
+          "osm": "way/4893236",
+          "name": "Kaserne Frankfurt-Hausen",
+          "military": "barracks",
+          "matchedBy": "FRANKFURT"
+        }
+      ]
+    },
+    {
+      "location": "BEESKOW",
+      "normalized": "BEESKOW",
+      "variants": [
+        "BEESKOW"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "brandenburg",
+          "osm": "relation/1999191",
+          "name": "Munitionsversorgungszentrum Ost Munitionsdepot Schneeberg",
+          "military": null,
+          "matchedBy": "BEESKOW"
+        }
+      ]
+    },
+    {
+      "location": "MÄRKISCHE HEIDE",
+      "normalized": "MARKISCHE HEIDE",
+      "variants": [
+        "MARKISCHE HEIDE"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "BERLIN",
+      "normalized": "BERLIN",
+      "variants": [
+        "BERLIN"
+      ],
+      "matchCount": 10,
+      "matches": [
+        {
+          "state": "berlin",
+          "osm": "way/4674820",
+          "name": "Julius-Leber-Kaserne",
+          "military": "barracks",
+          "matchedBy": "BERLIN"
+        },
+        {
+          "state": "berlin",
+          "osm": "way/7744915",
+          "name": "General-Steinhoff-Kaserne",
+          "military": "barracks",
+          "matchedBy": "BERLIN"
+        },
+        {
+          "state": "berlin",
+          "osm": "way/24931203",
+          "name": "Bundeswehrkrankenhaus Berlin",
+          "military": null,
+          "matchedBy": "BERLIN"
+        },
+        {
+          "state": "berlin",
+          "osm": "way/26589372",
+          "name": "Blücher-Kaserne",
+          "military": "barracks",
+          "matchedBy": "BERLIN"
+        },
+        {
+          "state": "berlin",
+          "osm": "way/53532276",
+          "name": null,
+          "military": null,
+          "matchedBy": "BERLIN"
+        },
+        {
+          "state": "berlin",
+          "osm": "way/112602532",
+          "name": null,
+          "military": "radar_facility",
+          "matchedBy": "BERLIN"
+        },
+        {
+          "state": "berlin",
+          "osm": "way/151237811",
+          "name": "Dahme-Spree-Kaserne",
+          "military": "barracks",
+          "matchedBy": "BERLIN"
+        },
+        {
+          "state": "berlin",
+          "osm": "way/225122062",
+          "name": null,
+          "military": "barracks",
+          "matchedBy": "BERLIN"
+        },
+        {
+          "state": "berlin",
+          "osm": "way/425740647",
+          "name": null,
+          "military": null,
+          "matchedBy": "BERLIN"
+        },
+        {
+          "state": "berlin",
+          "osm": "way/425740648",
+          "name": null,
+          "military": null,
+          "matchedBy": "BERLIN"
+        }
+      ]
+    },
+    {
+      "location": "TELTOW",
+      "normalized": "TELTOW",
+      "variants": [
+        "TELTOW"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "MÖCKERN",
+      "normalized": "MOCKERN",
+      "variants": [
+        "MOCKERN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "SCHÖNEFELD",
+      "normalized": "SCHONEFELD",
+      "variants": [
+        "SCHONEFELD"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "BEELITZ",
+      "normalized": "BEELITZ",
+      "variants": [
+        "BEELITZ"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "brandenburg",
+          "osm": "way/1093558867",
+          "name": "Standortübungsplatz Beelitz",
+          "military": null,
+          "matchedBy": "BEELITZ"
+        }
+      ]
+    },
+    {
+      "location": "ERFURT",
+      "normalized": "ERFURT",
+      "variants": [
+        "ERFURT"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "thueringen",
+          "osm": "way/247075783",
+          "name": "Henne-Kaserne",
+          "military": "barracks",
+          "matchedBy": "ERFURT"
+        }
+      ]
+    },
+    {
+      "location": "OHRDRUF",
+      "normalized": "OHRDRUF",
+      "variants": [
+        "OHRDRUF"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "thueringen",
+          "osm": "way/144959632",
+          "name": "Standortübungsplatz Ohrdruf",
+          "military": "training_area",
+          "matchedBy": "OHRDRUF"
+        }
+      ]
+    },
+    {
+      "location": "STEINBACH-HALLENBERG",
+      "normalized": "STEINBACH HALLENBERG",
+      "variants": [
+        "STEINBACH HALLENBERG",
+        "HALLENBERG",
+        "STEINBACH"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "thueringen",
+          "osm": "way/112775867",
+          "name": "Kaserne am Rennsteig",
+          "military": null,
+          "matchedBy": "STEINBACH HALLENBERG"
+        }
+      ]
+    },
+    {
+      "location": "UNNA",
+      "normalized": "UNNA",
+      "variants": [
+        "UNNA"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "KÖLN",
+      "normalized": "KOLN",
+      "variants": [
+        "KOLN"
+      ],
+      "matchCount": 8,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/25732324",
+          "name": "Lüttich-Kaserne",
+          "military": "barracks",
+          "matchedBy": "KOLN"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/27332569",
+          "name": "Konrad-Adenauer-Kaserne",
+          "military": "barracks",
+          "matchedBy": "KOLN"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/30325543",
+          "name": "Munitionsdepot Rheinbach",
+          "military": "ammunition",
+          "matchedBy": "KOLN"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/226760524",
+          "name": "Flughafen Köln/Bonn Militärischer Teil",
+          "military": "airfield",
+          "matchedBy": "KOLN"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/230940477",
+          "name": "Bundeswehrfachschule Köln",
+          "military": "barracks",
+          "matchedBy": "KOLN"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/1149108088",
+          "name": "Dienstliegenschaft Köln Colonia-Allee",
+          "military": null,
+          "matchedBy": "KOLN"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "relation/2152503",
+          "name": "Gereon-Kaserne",
+          "military": "barracks",
+          "matchedBy": "KOLN"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "relation/2192543",
+          "name": "Luftwaffenkaserne Köln-Wahn",
+          "military": "barracks",
+          "matchedBy": "KOLN"
+        }
+      ]
+    },
+    {
+      "location": "FRANKENBERG (EDER)",
+      "normalized": "FRANKENBERG EDER",
+      "variants": [
+        "FRANKENBERG EDER",
+        "FRANKENBERG"
+      ],
+      "matchCount": 3,
+      "matches": [
+        {
+          "state": "hessen",
+          "osm": "way/1442366464",
+          "name": "Standortübungsplatz Frankenberg",
+          "military": "training_area",
+          "matchedBy": "FRANKENBERG"
+        },
+        {
+          "state": "sachsen",
+          "osm": "way/81715720",
+          "name": "Standortübungsplatz Dittersbach",
+          "military": "training_area",
+          "matchedBy": "FRANKENBERG"
+        },
+        {
+          "state": "sachsen",
+          "osm": "way/125328199",
+          "name": "Wettiner Kaserne",
+          "military": "barracks",
+          "matchedBy": "FRANKENBERG"
+        }
+      ]
+    },
+    {
+      "location": "SANKT AUGUSTIN",
+      "normalized": "SANKT AUGUSTIN",
+      "variants": [
+        "SANKT AUGUSTIN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/35926879",
+          "name": "Niederberg-Kaserne",
+          "military": null,
+          "matchedBy": "SANKT AUGUSTIN"
+        }
+      ]
+    },
+    {
+      "location": "KÖNIGSWINTER",
+      "normalized": "KONIGSWINTER",
+      "variants": [
+        "KONIGSWINTER"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "COCHEM",
+      "normalized": "COCHEM",
+      "variants": [
+        "COCHEM"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/30325543",
+          "name": "Munitionsdepot Rheinbach",
+          "military": "ammunition",
+          "matchedBy": "COCHEM"
+        }
+      ]
+    },
+    {
+      "location": "KOBLENZ",
+      "normalized": "KOBLENZ",
+      "variants": [
+        "KOBLENZ"
+      ],
+      "matchCount": 10,
+      "matches": [
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/32798809",
+          "name": "Falckenstein-Kaserne",
+          "military": "barracks",
+          "matchedBy": "KOBLENZ"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/35029410",
+          "name": "Rhein-Kaserne",
+          "military": "barracks",
+          "matchedBy": "KOBLENZ"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/38027536",
+          "name": "Augusta-Kaserne",
+          "military": "barracks",
+          "matchedBy": "KOBLENZ"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/87279125",
+          "name": "Dienstliegenschaft Koblenz Ferdinand-Sauerbruch-Straße",
+          "military": "office",
+          "matchedBy": "KOBLENZ"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/432890482",
+          "name": "Langemarck-Kaserne",
+          "military": "barracks",
+          "matchedBy": "KOBLENZ"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/616652701",
+          "name": "WTD 41, Außenstelle Koblenz, Außenplatz 1",
+          "military": "barracks",
+          "matchedBy": "KOBLENZ"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/616652702",
+          "name": "WTD 41, Außenstelle Koblenz, Außenplatz 2",
+          "military": "barracks",
+          "matchedBy": "KOBLENZ"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/933331960",
+          "name": "Standortübungsplatz Koblenz-Schmidtenhöhe",
+          "military": "training_area",
+          "matchedBy": "KOBLENZ"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "relation/3127710",
+          "name": "Wehrtechnische Dienststelle 41 Außenstelle Koblenz",
+          "military": "base",
+          "matchedBy": "KOBLENZ"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "relation/10674140",
+          "name": "Bundeswehrzentralkrankenhaus Koblenz",
+          "military": "hospital",
+          "matchedBy": "KOBLENZ"
+        }
+      ]
+    },
+    {
+      "location": "ANDERNACH",
+      "normalized": "ANDERNACH",
+      "variants": [
+        "ANDERNACH"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "RENNEROD",
+      "normalized": "RENNEROD",
+      "variants": [
+        "RENNEROD"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/51521193",
+          "name": "Alsberg-Kaserne",
+          "military": "barracks",
+          "matchedBy": "RENNEROD"
+        }
+      ]
+    },
+    {
+      "location": "GRAFSCHAFT",
+      "normalized": "GRAFSCHAFT",
+      "variants": [
+        "GRAFSCHAFT"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "SIEGBURG",
+      "normalized": "SIEGBURG",
+      "variants": [
+        "SIEGBURG"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/24482339",
+          "name": "Brückberg-Kaserne",
+          "military": "barracks",
+          "matchedBy": "SIEGBURG"
+        }
+      ]
+    },
+    {
+      "location": "KASTELLAUN",
+      "normalized": "KASTELLAUN",
+      "variants": [
+        "KASTELLAUN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "LAHNSTEIN",
+      "normalized": "LAHNSTEIN",
+      "variants": [
+        "LAHNSTEIN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "DIEZ",
+      "normalized": "DIEZ",
+      "variants": [
+        "DIEZ"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "DORSTEN",
+      "normalized": "DORSTEN",
+      "variants": [
+        "DORSTEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/30325543",
+          "name": "Munitionsdepot Rheinbach",
+          "military": "ammunition",
+          "matchedBy": "DORSTEN"
+        }
+      ]
+    },
+    {
+      "location": "DÜSSELDORF",
+      "normalized": "DUSSELDORF",
+      "variants": [
+        "DUSSELDORF"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/25558494",
+          "name": "Mobilmachungsstützpunkt Düsseldorf",
+          "military": "barracks",
+          "matchedBy": "DUSSELDORF"
+        }
+      ]
+    },
+    {
+      "location": "JÜLICH",
+      "normalized": "JULICH",
+      "variants": [
+        "JULICH"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "LINNICH",
+      "normalized": "LINNICH",
+      "variants": [
+        "LINNICH"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "HILDEN",
+      "normalized": "HILDEN",
+      "variants": [
+        "HILDEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/48048975",
+          "name": "Waldkaserne",
+          "military": "barracks",
+          "matchedBy": "HILDEN"
+        }
+      ]
+    },
+    {
+      "location": "RHEINBACH",
+      "normalized": "RHEINBACH",
+      "variants": [
+        "RHEINBACH"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/25543819",
+          "name": "Umladeanlage Oberdrees des Munitionsdepot Rheinbach",
+          "military": null,
+          "matchedBy": "RHEINBACH"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/30325543",
+          "name": "Munitionsdepot Rheinbach",
+          "military": "ammunition",
+          "matchedBy": "RHEINBACH"
+        }
+      ]
+    },
+    {
+      "location": "BONN",
+      "normalized": "BONN",
+      "variants": [
+        "BONN"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/226760524",
+          "name": "Flughafen Köln/Bonn Militärischer Teil",
+          "military": "airfield",
+          "matchedBy": "BONN"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/484182052",
+          "name": "Kommando Cyber- und Informationsraum",
+          "military": "office",
+          "matchedBy": "BONN"
+        }
+      ]
+    },
+    {
+      "location": "HÜRTH",
+      "normalized": "HURTH",
+      "variants": [
+        "HURTH"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "HANNOVER",
+      "normalized": "HANNOVER",
+      "variants": [
+        "HANNOVER"
+      ],
+      "matchCount": 4,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/9037445",
+          "name": "Standortübungsplatz Hannover",
+          "military": "training_area",
+          "matchedBy": "HANNOVER"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/25764402",
+          "name": "Hauptfeldwebel-Lagenstein-Kaserne",
+          "military": "barracks",
+          "matchedBy": "HANNOVER"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/26704797",
+          "name": "Kurt-Schumacher-Kaserne",
+          "military": "barracks",
+          "matchedBy": "HANNOVER"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/1153081606",
+          "name": "Bundeswehr-Dienstleistungszentrum Hannover",
+          "military": "office",
+          "matchedBy": "HANNOVER"
+        }
+      ]
+    },
+    {
+      "location": "WESEL",
+      "normalized": "WESEL",
+      "variants": [
+        "WESEL"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "relation/13538779",
+          "name": "Schill-Kaserne",
+          "military": "barracks",
+          "matchedBy": "WESEL"
+        }
+      ]
+    },
+    {
+      "location": "KALKAR",
+      "normalized": "KALKAR",
+      "variants": [
+        "KALKAR"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/26664887",
+          "name": "von-Seydlitz-Kaserne",
+          "military": "barracks",
+          "matchedBy": "KALKAR"
+        }
+      ]
+    },
+    {
+      "location": "AHLEN",
+      "normalized": "AHLEN",
+      "variants": [
+        "AHLEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "FAßBERG",
+      "normalized": "FASSBERG",
+      "variants": [
+        "FASSBERG"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/25060387",
+          "name": "Fliegerhorst Faßberg",
+          "military": "airfield",
+          "matchedBy": "FASSBERG"
+        }
+      ]
+    },
+    {
+      "location": "SEEDORF",
+      "normalized": "SEEDORF",
+      "variants": [
+        "SEEDORF"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/6169032",
+          "name": "Sonderlandeplatz Seedorf",
+          "military": "airfield",
+          "matchedBy": "SEEDORF"
+        }
+      ]
+    },
+    {
+      "location": "BREMEN",
+      "normalized": "BREMEN",
+      "variants": [
+        "BREMEN"
+      ],
+      "matchCount": 6,
+      "matches": [
+        {
+          "state": "bremen",
+          "osm": "way/67597107",
+          "name": "Sperrgebiet / Depot",
+          "military": null,
+          "matchedBy": "BREMEN"
+        },
+        {
+          "state": "bremen",
+          "osm": "way/191501853",
+          "name": null,
+          "military": null,
+          "matchedBy": "BREMEN"
+        },
+        {
+          "state": "bremen",
+          "osm": "way/201971961",
+          "name": "Standortübungsplatz Schwanewede",
+          "military": "training_area",
+          "matchedBy": "BREMEN"
+        },
+        {
+          "state": "bremen",
+          "osm": "way/242345895",
+          "name": "Scharnhorst-Kaserne",
+          "military": "barracks",
+          "matchedBy": "BREMEN"
+        },
+        {
+          "state": "bremen",
+          "osm": "way/451929337",
+          "name": "US Army 950th Transportation Company",
+          "military": null,
+          "matchedBy": "BREMEN"
+        },
+        {
+          "state": "bremen",
+          "osm": "relation/10354840",
+          "name": "Admiral-Brommy-Kaserne",
+          "military": "naval_base",
+          "matchedBy": "BREMEN"
+        }
+      ]
+    },
+    {
+      "location": "WALSRODE",
+      "normalized": "WALSRODE",
+      "variants": [
+        "WALSRODE"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/47857751",
+          "name": "Munitionshauptdepot Walsrode",
+          "military": "danger_area",
+          "matchedBy": "WALSRODE"
+        }
+      ]
+    },
+    {
+      "location": "OSTERHEIDE",
+      "normalized": "OSTERHEIDE",
+      "variants": [
+        "OSTERHEIDE"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "WURSTER",
+      "normalized": "WURSTER",
+      "variants": [
+        "WURSTER"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/89975144",
+          "name": "Fliegerhorst Nordholz",
+          "military": "airfield",
+          "matchedBy": "WURSTER"
+        }
+      ]
+    },
+    {
+      "location": "NORDSEEKÜSTE",
+      "normalized": "NORDSEEKUSTE",
+      "variants": [
+        "NORDSEEKUSTE"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/89975144",
+          "name": "Fliegerhorst Nordholz",
+          "military": "airfield",
+          "matchedBy": "NORDSEEKUSTE"
+        }
+      ]
+    },
+    {
+      "location": "QUAKENBRÜCK",
+      "normalized": "QUAKENBRUCK",
+      "variants": [
+        "QUAKENBRUCK"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "RHEINE",
+      "normalized": "RHEINE",
+      "variants": [
+        "RHEINE"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/34113632",
+          "name": "Theodor-Blank-Kaserne",
+          "military": null,
+          "matchedBy": "RHEINE"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/34872725",
+          "name": "Materiallager Rheine",
+          "military": null,
+          "matchedBy": "RHEINE"
+        }
+      ]
+    },
+    {
+      "location": "WARENDORF",
+      "normalized": "WARENDORF",
+      "variants": [
+        "WARENDORF"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "AUGUSTDORF",
+      "normalized": "AUGUSTDORF",
+      "variants": [
+        "AUGUSTDORF"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "SCHORTENS",
+      "normalized": "SCHORTENS",
+      "variants": [
+        "SCHORTENS"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/148936159",
+          "name": "Flugplatz Jever",
+          "military": "barracks",
+          "matchedBy": "SCHORTENS"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/283608326",
+          "name": "Marinefunksendestelle Schortens",
+          "military": null,
+          "matchedBy": "SCHORTENS"
+        }
+      ]
+    },
+    {
+      "location": "WESTERSTEDE",
+      "normalized": "WESTERSTEDE",
+      "variants": [
+        "WESTERSTEDE"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "APPEN",
+      "normalized": "APPEN",
+      "variants": [
+        "APPEN"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/1237570262",
+          "name": "Standortübungsplatz Appen",
+          "military": "training_area",
+          "matchedBy": "APPEN"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/1237570263",
+          "name": "Standortübungsplatz Appen",
+          "military": "training_area",
+          "matchedBy": "APPEN"
+        }
+      ]
+    },
+    {
+      "location": "BOOSTEDT",
+      "normalized": "BOOSTEDT",
+      "variants": [
+        "BOOSTEDT"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/57101521",
+          "name": "Munitionslager Boostedt",
+          "military": "ammunition",
+          "matchedBy": "BOOSTEDT"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/374625706",
+          "name": "Standortübungsplatz Boostedt",
+          "military": null,
+          "matchedBy": "BOOSTEDT"
+        }
+      ]
+    },
+    {
+      "location": "BREMERHAVEN",
+      "normalized": "BREMERHAVEN",
+      "variants": [
+        "BREMERHAVEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bremen",
+          "osm": "relation/10354840",
+          "name": "Admiral-Brommy-Kaserne",
+          "military": "naval_base",
+          "matchedBy": "BREMERHAVEN"
+        }
+      ]
+    },
+    {
+      "location": "BREMERVÖRDE",
+      "normalized": "BREMERVORDE",
+      "variants": [
+        "BREMERVORDE"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "OSTERHOLZ-SCHARMBECK",
+      "normalized": "OSTERHOLZ SCHARMBECK",
+      "variants": [
+        "OSTERHOLZ SCHARMBECK",
+        "OSTERHOLZ"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/24872276",
+          "name": "Lucius-D.-Clay-Kaserne",
+          "military": "barracks",
+          "matchedBy": "OSTERHOLZ SCHARMBECK"
+        }
+      ]
+    },
+    {
+      "location": "WILHEMSHAVEN",
+      "normalized": "WILHEMSHAVEN",
+      "variants": [
+        "WILHELMSHAVEN",
+        "WILHEMSHAVEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/26204054",
+          "name": "Materialdepot Wilhelmshaven",
+          "military": "barracks",
+          "matchedBy": "WILHELMSHAVEN"
+        }
+      ]
+    },
+    {
+      "location": "STADUM",
+      "normalized": "STADUM",
+      "variants": [
+        "STADUM"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/96302454",
+          "name": "Südtondern-Kaserne",
+          "military": "barracks",
+          "matchedBy": "STADUM"
+        }
+      ]
+    },
+    {
+      "location": "BARGUM",
+      "normalized": "BARGUM",
+      "variants": [
+        "BARGUM"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "LADELUND",
+      "normalized": "LADELUND",
+      "variants": [
+        "LADELUND"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/307081979",
+          "name": "Materiallager Ladelund",
+          "military": null,
+          "matchedBy": "LADELUND"
+        }
+      ]
+    },
+    {
+      "location": "HUSUM",
+      "normalized": "HUSUM",
+      "variants": [
+        "HUSUM"
+      ],
+      "matchCount": 4,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/23389214",
+          "name": "Julius-Leber-Kaserne",
+          "military": "barracks",
+          "matchedBy": "HUSUM"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/23389215",
+          "name": "Fliegerhorstkaserne",
+          "military": "barracks",
+          "matchedBy": "HUSUM"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/113940924",
+          "name": "Bundeswehrdienstleistungszentrum Husum",
+          "military": null,
+          "matchedBy": "HUSUM"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/259385810",
+          "name": "Bundesnachrichtendienst",
+          "military": null,
+          "matchedBy": "HUSUM"
+        }
+      ]
+    },
+    {
+      "location": "WITTMUND",
+      "normalized": "WITTMUND",
+      "variants": [
+        "WITTMUND"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/25604508",
+          "name": "Taktisches Luftwaffengeschwader 71 „Richthofen“",
+          "military": "barracks",
+          "matchedBy": "WITTMUND"
+        }
+      ]
+    },
+    {
+      "location": "AURICH",
+      "normalized": "AURICH",
+      "variants": [
+        "AURICH"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/171827562",
+          "name": "Munitionslager Aurich",
+          "military": null,
+          "matchedBy": "AURICH"
+        }
+      ]
+    },
+    {
+      "location": "LOHHEIDE",
+      "normalized": "LOHHEIDE",
+      "variants": [
+        "LOHHEIDE"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/194197714",
+          "name": "Niedersachsen-Kaserne",
+          "military": "barracks",
+          "matchedBy": "LOHHEIDE"
+        }
+      ]
+    },
+    {
+      "location": "NIENBURG (WESER)",
+      "normalized": "NIENBURG WESER",
+      "variants": [
+        "NIENBURG WESER",
+        "NIENBURG"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/25204517",
+          "name": "Clausewitz-Kaserne",
+          "military": "barracks",
+          "matchedBy": "NIENBURG WESER"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/126808658",
+          "name": "Standortübungsplatz Nienburg",
+          "military": "danger_area",
+          "matchedBy": "NIENBURG"
+        }
+      ]
+    },
+    {
+      "location": "WUNSTORF",
+      "normalized": "WUNSTORF",
+      "variants": [
+        "WUNSTORF"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/26253913",
+          "name": "Fliegerhorst Wunstorf",
+          "military": "airfield",
+          "matchedBy": "WUNSTORF"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/1149384606",
+          "name": "Standortübungsplatz Wunstorf",
+          "military": "training_area",
+          "matchedBy": "WUNSTORF"
+        }
+      ]
+    },
+    {
+      "location": "KASSEL",
+      "normalized": "KASSEL",
+      "variants": [
+        "KASSEL"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "GOTHA",
+      "normalized": "GOTHA",
+      "variants": [
+        "GOTHA"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "thueringen",
+          "osm": "way/187241008",
+          "name": "Friedensteinkaserne",
+          "military": "barracks",
+          "matchedBy": "GOTHA"
+        }
+      ]
+    },
+    {
+      "location": "SONDERSHAUSEN",
+      "normalized": "SONDERSHAUSEN",
+      "variants": [
+        "SONDERSHAUSEN"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "thueringen",
+          "osm": "way/71183364",
+          "name": "Standortübungsplatz Sondershausen",
+          "military": "training_area",
+          "matchedBy": "SONDERSHAUSEN"
+        },
+        {
+          "state": "thueringen",
+          "osm": "way/150364508",
+          "name": "Karl-Günther-Kaserne",
+          "military": "barracks",
+          "matchedBy": "SONDERSHAUSEN"
+        }
+      ]
+    },
+    {
+      "location": "BURG",
+      "normalized": "BURG",
+      "variants": [
+        "BURG"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "sachsen-anhalt",
+          "osm": "way/181657846",
+          "name": "Clausewitz-Kaserne",
+          "military": null,
+          "matchedBy": "BURG"
+        }
+      ]
+    },
+    {
+      "location": "SCHWIELOWSEE",
+      "normalized": "SCHWIELOWSEE",
+      "variants": [
+        "SCHWIELOWSEE"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "POTSDAM",
+      "normalized": "POTSDAM",
+      "variants": [
+        "POTSDAM"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "COTTBUS",
+      "normalized": "COTTBUS",
+      "variants": [
+        "COTTBUS"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "DÖBERN",
+      "normalized": "DOBERN",
+      "variants": [
+        "DOBERN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "GARDELEGEN",
+      "normalized": "GARDELEGEN",
+      "variants": [
+        "GARDELEGEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "HAVELBERG",
+      "normalized": "HAVELBERG",
+      "variants": [
+        "HAVELBERG"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "MAGDEBURG",
+      "normalized": "MAGDEBURG",
+      "variants": [
+        "MAGDEBURG"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "ALTENGRABOW",
+      "normalized": "ALTENGRABOW",
+      "variants": [
+        "ALTENGRABOW"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "BRÜCK",
+      "normalized": "BRUCK",
+      "variants": [
+        "BRUCK"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "brandenburg",
+          "osm": "way/448262918",
+          "name": "Fläming-Kaserne",
+          "military": "barracks",
+          "matchedBy": "BRUCK"
+        }
+      ]
+    },
+    {
+      "location": "MARIENBERG",
+      "normalized": "MARIENBERG",
+      "variants": [
+        "MARIENBERG"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "sachsen",
+          "osm": "way/33535059",
+          "name": "Standortübungsplatz Marienberg",
+          "military": "training_area",
+          "matchedBy": "MARIENBERG"
+        }
+      ]
+    },
+    {
+      "location": "NAUMBURG (SAALE)",
+      "normalized": "NAUMBURG SAALE",
+      "variants": [
+        "NAUMBURG SAALE",
+        "NAUMBURG"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "WEIßKEIßEL",
+      "normalized": "WEISSKEISSEL",
+      "variants": [
+        "WEISSKEISSEL"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "BERNSDORF",
+      "normalized": "BERNSDORF",
+      "variants": [
+        "BERNSDORF"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "BAD SALZUNGEN",
+      "normalized": "BAD SALZUNGEN",
+      "variants": [
+        "BAD SALZUNGEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "thueringen",
+          "osm": "way/100000313",
+          "name": "Standortübungsplatz Bad Salzungen",
+          "military": null,
+          "matchedBy": "BAD SALZUNGEN"
+        }
+      ]
+    },
+    {
+      "location": "VEITSHÖCHHEIM",
+      "normalized": "VEITSHOCHHEIM",
+      "variants": [
+        "VEITSHOCHHEIM"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "ROTH",
+      "normalized": "ROTH",
+      "variants": [
+        "ROTH"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/149846257",
+          "name": "Sonderlandeplatz Roth",
+          "military": null,
+          "matchedBy": "ROTH"
+        }
+      ]
+    },
+    {
+      "location": "DONAUWÖRTH",
+      "normalized": "DONAUWORTH",
+      "variants": [
+        "DONAUWORTH"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "DORNSTADT",
+      "normalized": "DORNSTADT",
+      "variants": [
+        "DORNSTADT"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/128551562",
+          "name": "Rommel-Kaserne",
+          "military": "barracks",
+          "matchedBy": "DORNSTADT"
+        }
+      ]
+    },
+    {
+      "location": "ULM",
+      "normalized": "ULM",
+      "variants": [],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "KLEINAITINGEN",
+      "normalized": "KLEINAITINGEN",
+      "variants": [
+        "KLEINAITINGEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "MÜNCHEN",
+      "normalized": "MUNCHEN",
+      "variants": [
+        "MUNCHEN"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/12119874",
+          "name": "Universität der Bundeswehr München",
+          "military": null,
+          "matchedBy": "MUNCHEN"
+        },
+        {
+          "state": "bayern",
+          "osm": "way/23388059",
+          "name": "Bundeswehrverwaltungszentrum",
+          "military": "office",
+          "matchedBy": "MUNCHEN"
+        }
+      ]
+    },
+    {
+      "location": "OBERAMMERGAU",
+      "normalized": "OBERAMMERGAU",
+      "variants": [
+        "OBERAMMERGAU"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/356741541",
+          "name": "NATO School Oberammergau (NSO)",
+          "military": null,
+          "matchedBy": "OBERAMMERGAU"
+        }
+      ]
+    },
+    {
+      "location": "UNTERMEITINGEN",
+      "normalized": "UNTERMEITINGEN",
+      "variants": [
+        "UNTERMEITINGEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "FÜSSEN",
+      "normalized": "FUSSEN",
+      "variants": [
+        "FUSSEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "Garmisch-Partenkirchen",
+      "normalized": "GARMISCH PARTENKIRCHEN",
+      "variants": [
+        "GARMISCH PARTENKIRCHEN",
+        "PARTENKIRCHEN",
+        "GARMISCH"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/35661915",
+          "name": "U.S. Army Garrison Bavaria - Garmisch-Partenkirchen",
+          "military": null,
+          "matchedBy": "GARMISCH PARTENKIRCHEN"
+        }
+      ]
+    },
+    {
+      "location": "SONTHOFEN",
+      "normalized": "SONTHOFEN",
+      "variants": [
+        "SONTHOFEN"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/18895933",
+          "name": "Jägerkaserne",
+          "military": "barracks",
+          "matchedBy": "SONTHOFEN"
+        },
+        {
+          "state": "bayern",
+          "osm": "way/22649789",
+          "name": "Generaloberst-Beck-Kaserne",
+          "military": "barracks",
+          "matchedBy": "SONTHOFEN"
+        }
+      ]
+    },
+    {
+      "location": "LANDSBERG AM LECH",
+      "normalized": "LANDSBERG AM LECH",
+      "variants": [
+        "LANDSBERG AM LECH"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "KAUFBEUREN",
+      "normalized": "KAUFBEUREN",
+      "variants": [
+        "KAUFBEUREN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "LAUPHEIM",
+      "normalized": "LAUPHEIM",
+      "variants": [
+        "LAUPHEIM"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/183362365",
+          "name": "Militärflugplatz Laupheim",
+          "military": "airfield",
+          "matchedBy": "LAUPHEIM"
+        }
+      ]
+    },
+    {
+      "location": "UMMENDORF",
+      "normalized": "UMMENDORF",
+      "variants": [
+        "UMMENDORF"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "STETTEN AM KALTEN MARKT",
+      "normalized": "STETTEN AM KALTEN MARKT",
+      "variants": [
+        "STETTEN AM KALTEN MARKT"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "MEßSTETTEN",
+      "normalized": "MESSSTETTEN",
+      "variants": [
+        "MESSSTETTEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "relation/10473560",
+          "name": "Radarstellung Meßstetten",
+          "military": null,
+          "matchedBy": "MESSSTETTEN"
+        }
+      ]
+    },
+    {
+      "location": "DONAUESCHINGEN",
+      "normalized": "DONAUESCHINGEN",
+      "variants": [
+        "DONAUESCHINGEN"
+      ],
+      "matchCount": 4,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/390855253",
+          "name": "Standortübungsplatz Donaueschingen",
+          "military": "training_area",
+          "matchedBy": "DONAUESCHINGEN"
+        },
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/422946879",
+          "name": "Fürstenberg-Kaserne",
+          "military": null,
+          "matchedBy": "DONAUESCHINGEN"
+        },
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/422946880",
+          "name": "Foch-Kaserne",
+          "military": null,
+          "matchedBy": "DONAUESCHINGEN"
+        },
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/422946883",
+          "name": "Technisches Arsenal",
+          "military": null,
+          "matchedBy": "DONAUESCHINGEN"
+        }
+      ]
+    },
+    {
+      "location": "PFULLENDORF",
+      "normalized": "PFULLENDORF",
+      "variants": [
+        "PFULLENDORF"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/1328313469",
+          "name": "Ausbildungszentrum Spezielle Operationen Pfullendorf",
+          "military": "training_area",
+          "matchedBy": "PFULLENDORF"
+        }
+      ]
+    },
+    {
+      "location": "GARCHING",
+      "normalized": "GARCHING",
+      "variants": [
+        "GARCHING"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "SCHNEIZLREUTH",
+      "normalized": "SCHNEIZLREUTH",
+      "variants": [
+        "SCHNEIZLREUTH"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "BOGEN",
+      "normalized": "BOGEN",
+      "variants": [
+        "BOGEN"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/37276974",
+          "name": "Standortübungsplatz Bogen I",
+          "military": null,
+          "matchedBy": "BOGEN"
+        },
+        {
+          "state": "bayern",
+          "osm": "way/44358658",
+          "name": "Standortübungsplatz Bogen II",
+          "military": null,
+          "matchedBy": "BOGEN"
+        }
+      ]
+    },
+    {
+      "location": "REGEN",
+      "normalized": "REGEN",
+      "variants": [
+        "REGEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "GRAFENWÖHR",
+      "normalized": "GRAFENWOHR",
+      "variants": [
+        "GRAFENWOHR"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/24953871",
+          "name": "Grafenwöhr Army Airfield",
+          "military": "airfield",
+          "matchedBy": "GRAFENWOHR"
+        },
+        {
+          "state": "bayern",
+          "osm": "relation/7651698",
+          "name": "Truppenübungsplatz Grafenwöhr",
+          "military": "training_area",
+          "matchedBy": "GRAFENWOHR"
+        }
+      ]
+    },
+    {
+      "location": "PFREIMD",
+      "normalized": "PFREIMD",
+      "variants": [
+        "PFREIMD"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "RODING",
+      "normalized": "RODING",
+      "variants": [
+        "RODING"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/42723814",
+          "name": "Standortübungsplatz Roding",
+          "military": null,
+          "matchedBy": "RODING"
+        }
+      ]
+    },
+    {
+      "location": "KÜMMERSBRUCK",
+      "normalized": "KUMMERSBRUCK",
+      "variants": [
+        "KUMMERSBRUCK"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "NEUBURG AN DER DONAU",
+      "normalized": "NEUBURG AN DER DONAU",
+      "variants": [
+        "NEUBURG AN DER DONAU"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "HOF",
+      "normalized": "HOF",
+      "variants": [],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "SCHWARZENBACH AM WALD",
+      "normalized": "SCHWARZENBACH AM WALD",
+      "variants": [
+        "SCHWARZENBACH AM WALD"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "LEER (OSTFRIESLAND)",
+      "normalized": "LEER OSTFRIESLAND",
+      "variants": [
+        "LEER OSTFRIESLAND",
+        "LEER"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "OLDENBURG",
+      "normalized": "OLDENBURG",
+      "variants": [
+        "OLDENBURG"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/24889661",
+          "name": "Bundeswehrverwaltungszentrum Oldenburg",
+          "military": null,
+          "matchedBy": "OLDENBURG"
+        }
+      ]
+    },
+    {
+      "location": "UEDEM",
+      "normalized": "UEDEM",
+      "variants": [
+        "UEDEM"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "MECHERNICH",
+      "normalized": "MECHERNICH",
+      "variants": [
+        "MECHERNICH"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/232126185",
+          "name": "Standortübungsplatz Schavener Heide",
+          "military": "training_area",
+          "matchedBy": "MECHERNICH"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/329573266",
+          "name": "Materiallager Mechernich",
+          "military": "barracks",
+          "matchedBy": "MECHERNICH"
+        }
+      ]
+    },
+    {
+      "location": "ERNDTEBRÜCK",
+      "normalized": "ERNDTEBRUCK",
+      "variants": [
+        "ERNDTEBRUCK"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/46844196",
+          "name": "Hachenberg-Kaserne",
+          "military": null,
+          "matchedBy": "ERNDTEBRUCK"
+        }
+      ]
+    },
+    {
+      "location": "STADTALLENDORF",
+      "normalized": "STADTALLENDORF",
+      "variants": [
+        "STADTALLENDORF"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "MAYEN",
+      "normalized": "MAYEN",
+      "variants": [
+        "MAYEN"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/142797683",
+          "name": "Bundeswehr-Dienstleistungszentrum Mayen - Außenstelle Ulmen",
+          "military": null,
+          "matchedBy": "MAYEN"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "relation/9166722",
+          "name": "Oberst-Hauschild-Kaserne",
+          "military": "barracks",
+          "matchedBy": "MAYEN"
+        }
+      ]
+    },
+    {
+      "location": "IDAR-OBERSTEIN",
+      "normalized": "IDAR OBERSTEIN",
+      "variants": [
+        "IDAR OBERSTEIN",
+        "OBERSTEIN"
+      ],
+      "matchCount": 6,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/431734829",
+          "name": "CEPS Pumpstation Elsaweg",
+          "military": null,
+          "matchedBy": "IDAR OBERSTEIN"
+        },
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/605040313",
+          "name": "FBG-Tanklager Aalen",
+          "military": null,
+          "matchedBy": "IDAR OBERSTEIN"
+        },
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "way/625926283",
+          "name": "FBG-Tanklager Kehl",
+          "military": null,
+          "matchedBy": "IDAR OBERSTEIN"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/47505301",
+          "name": "FBG-Tanklager Bellheim",
+          "military": null,
+          "matchedBy": "IDAR OBERSTEIN"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/375807524",
+          "name": "Bundeswehr-Dienstleistungszentrum Idar-Oberstein",
+          "military": null,
+          "matchedBy": "IDAR OBERSTEIN"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/27337130",
+          "name": "NEPS-FBG-Tanklager Hohn",
+          "military": null,
+          "matchedBy": "IDAR OBERSTEIN"
+        }
+      ]
+    },
+    {
+      "location": "ULMEN",
+      "normalized": "ULMEN",
+      "variants": [
+        "ULMEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/142797683",
+          "name": "Bundeswehr-Dienstleistungszentrum Mayen - Außenstelle Ulmen",
+          "military": null,
+          "matchedBy": "ULMEN"
+        }
+      ]
+    },
+    {
+      "location": "HÖCHSTBERG",
+      "normalized": "HOCHSTBERG",
+      "variants": [
+        "HOCHSTBERG"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "GEROLSTEIN",
+      "normalized": "GEROLSTEIN",
+      "variants": [
+        "GEROLSTEIN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "TRIER",
+      "normalized": "TRIER",
+      "variants": [
+        "TRIER"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "HILSCHEID",
+      "normalized": "HILSCHEID",
+      "variants": [
+        "HILSCHEID"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/111495778",
+          "name": "Flugfunkstelle Sandkopf",
+          "military": "radar",
+          "matchedBy": "HILSCHEID"
+        }
+      ]
+    },
+    {
+      "location": "SANKT WENDEL",
+      "normalized": "SANKT WENDEL",
+      "variants": [
+        "SANKT WENDEL"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "PERL",
+      "normalized": "PERL",
+      "variants": [
+        "PERL"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "CALW",
+      "normalized": "CALW",
+      "variants": [
+        "CALW"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "baden-wuerttemberg",
+          "osm": "relation/5823110",
+          "name": "Standortübungsplatz Calw",
+          "military": "training_area",
+          "matchedBy": "CALW"
+        }
+      ]
+    },
+    {
+      "location": "BAD BERGZABERN",
+      "normalized": "BAD BERGZABERN",
+      "variants": [
+        "BAD BERGZABERN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/136755369",
+          "name": "BW Satellitenbodenstation F20 Bad Bergzabern",
+          "military": null,
+          "matchedBy": "BAD BERGZABERN"
+        }
+      ]
+    },
+    {
+      "location": "DAUN",
+      "normalized": "DAUN",
+      "variants": [
+        "DAUN"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/130109368",
+          "name": "Heinrich-Hertz-Kaserne",
+          "military": "barracks",
+          "matchedBy": "DAUN"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/439775905",
+          "name": "Standortübungsplatz Daun",
+          "military": "training_area",
+          "matchedBy": "DAUN"
+        }
+      ]
+    },
+    {
+      "location": "MERZIG",
+      "normalized": "MERZIG",
+      "variants": [
+        "MERZIG"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "MAINZ",
+      "normalized": "MAINZ",
+      "variants": [
+        "MAINZ"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "hessen",
+          "osm": "way/260520214",
+          "name": "Mainz-Kastel Station",
+          "military": "base",
+          "matchedBy": "MAINZ"
+        }
+      ]
+    },
+    {
+      "location": "BÜCHEL",
+      "normalized": "BUCHEL",
+      "variants": [
+        "BUCHEL"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/330521880",
+          "name": "Sonderwaffenlager Büchel",
+          "military": null,
+          "matchedBy": "BUCHEL"
+        },
+        {
+          "state": "rheinland-pfalz",
+          "osm": "way/450709599",
+          "name": "Fliegerhorst Büchel",
+          "military": "airfield",
+          "matchedBy": "BUCHEL"
+        }
+      ]
+    },
+    {
+      "location": "EUSKIRCHEN",
+      "normalized": "EUSKIRCHEN",
+      "variants": [
+        "EUSKIRCHEN"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/25506329",
+          "name": "Mercator-Kaserne",
+          "military": "barracks",
+          "matchedBy": "EUSKIRCHEN"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/232126185",
+          "name": "Standortübungsplatz Schavener Heide",
+          "military": "training_area",
+          "matchedBy": "EUSKIRCHEN"
+        }
+      ]
+    },
+    {
+      "location": "MÜNSTER",
+      "normalized": "MUNSTER",
+      "variants": [
+        "MUNSTER"
+      ],
+      "matchCount": 7,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/125141198",
+          "name": "Panzertruppenschule",
+          "military": "barracks",
+          "matchedBy": "MUNSTER"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/399532194",
+          "name": "Offizierlager Munster",
+          "military": "barracks",
+          "matchedBy": "MUNSTER"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/399713926",
+          "name": "Bundeswehr-Dienstleistungszentrum Munster",
+          "military": null,
+          "matchedBy": "MUNSTER"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/399713927",
+          "name": "Scheibenhof West Munster",
+          "military": null,
+          "matchedBy": "MUNSTER"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/23690611",
+          "name": "Luftwaffenkaserne",
+          "military": "barracks",
+          "matchedBy": "MUNSTER"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/27366690",
+          "name": "Lützow-Kaserne",
+          "military": "barracks",
+          "matchedBy": "MUNSTER"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/674307192",
+          "name": "Prins-Claus-Kaserne",
+          "military": "barracks",
+          "matchedBy": "MUNSTER"
+        }
+      ]
+    },
+    {
+      "location": "GEILENKIRCHEN",
+      "normalized": "GEILENKIRCHEN",
+      "variants": [
+        "GEILENKIRCHEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/24908316",
+          "name": "NATO E-3A Airbase Geilenkirchen",
+          "military": "airfield",
+          "matchedBy": "GEILENKIRCHEN"
+        }
+      ]
+    },
+    {
+      "location": "DIEPHOLZ",
+      "normalized": "DIEPHOLZ",
+      "variants": [
+        "DIEPHOLZ"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/42738139",
+          "name": "Fliegerhorst Diepholz",
+          "military": "airfield",
+          "matchedBy": "DIEPHOLZ"
+        }
+      ]
+    },
+    {
+      "location": "OCHTRUP",
+      "normalized": "OCHTRUP",
+      "variants": [
+        "OCHTRUP"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/164229265",
+          "name": "BW Depot Ochtrup",
+          "military": null,
+          "matchedBy": "OCHTRUP"
+        }
+      ]
+    },
+    {
+      "location": "MÖNCHENGLADBACH",
+      "normalized": "MONCHENGLADBACH",
+      "variants": [
+        "MONCHENGLADBACH"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "STRAELEN",
+      "normalized": "STRAELEN",
+      "variants": [
+        "STRAELEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "DELMENHORST",
+      "normalized": "DELMENHORST",
+      "variants": [
+        "DELMENHORST"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "MEPPEN",
+      "normalized": "MEPPEN",
+      "variants": [
+        "MEPPEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "relation/12543042",
+          "name": "Tinner Dose-Sprakeler Heide",
+          "military": "danger_area",
+          "matchedBy": "MEPPEN"
+        }
+      ]
+    },
+    {
+      "location": "NORDHORN",
+      "normalized": "NORDHORN",
+      "variants": [
+        "NORDHORN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "GRONAU",
+      "normalized": "GRONAU",
+      "variants": [
+        "GRONAU"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "WEENER",
+      "normalized": "WEENER",
+      "variants": [
+        "WEENER"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "SATERLAND",
+      "normalized": "SATERLAND",
+      "variants": [
+        "SATERLAND"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/78241394",
+          "name": "Marinefunksendestelle Saterland-Ramsloh",
+          "military": "danger_area",
+          "matchedBy": "SATERLAND"
+        }
+      ]
+    },
+    {
+      "location": "LORUP",
+      "normalized": "LORUP",
+      "variants": [
+        "LORUP"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "niedersachsen",
+          "osm": "way/134756372",
+          "name": "Munitionslager Lorup",
+          "military": null,
+          "matchedBy": "LORUP"
+        }
+      ]
+    },
+    {
+      "location": "MINDEN",
+      "normalized": "MINDEN",
+      "variants": [
+        "MINDEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "HÖXTER",
+      "normalized": "HOXTER",
+      "variants": [
+        "HOXTER"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "BRAKEL",
+      "normalized": "BRAKEL",
+      "variants": [
+        "BRAKEL"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "ZETEL",
+      "normalized": "ZETEL",
+      "variants": [
+        "ZETEL"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "SCHWERIN",
+      "normalized": "SCHWERIN",
+      "variants": [
+        "SCHWERIN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "NEUBRANDENBURG",
+      "normalized": "NEUBRANDENBURG",
+      "variants": [
+        "NEUBRANDENBURG"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "mecklenburg-vorpommern",
+          "osm": "way/454934528",
+          "name": "Standortübungsplatz",
+          "military": "training_area",
+          "matchedBy": "NEUBRANDENBURG"
+        }
+      ]
+    },
+    {
+      "location": "WAREN (MÜRITZ)",
+      "normalized": "WAREN MURITZ",
+      "variants": [
+        "WAREN MURITZ",
+        "WAREN"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "mecklenburg-vorpommern",
+          "osm": "way/317085285",
+          "name": "Müritz-Kaserne",
+          "military": "depot",
+          "matchedBy": "WAREN MURITZ"
+        },
+        {
+          "state": "bayern",
+          "osm": "way/157473348",
+          "name": "LV-Stellung Döbraberg, AbgTZg 357",
+          "military": null,
+          "matchedBy": "WAREN"
+        }
+      ]
+    },
+    {
+      "location": "GOLCHEN",
+      "normalized": "GOLCHEN",
+      "variants": [
+        "GOLCHEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "mecklenburg-vorpommern",
+          "osm": "way/23343944",
+          "name": "Munitionslager Seltz",
+          "military": "ammunition",
+          "matchedBy": "GOLCHEN"
+        }
+      ]
+    },
+    {
+      "location": "CÖLPIN",
+      "normalized": "COLPIN",
+      "variants": [
+        "COLPIN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "EGGESIN",
+      "normalized": "EGGESIN",
+      "variants": [
+        "EGGESIN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "WESTER-OHRSTEDT",
+      "normalized": "WESTER OHRSTEDT",
+      "variants": [
+        "WESTER OHRSTEDT",
+        "OHRSTEDT",
+        "WESTER"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/108983263",
+          "name": "Speziallager für Quartiermeistermaterial Wester-Ohrstedt",
+          "military": null,
+          "matchedBy": "WESTER OHRSTEDT"
+        }
+      ]
+    },
+    {
+      "location": "JAGEL",
+      "normalized": "JAGEL",
+      "variants": [
+        "JAGEL"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/30062739",
+          "name": "Fliegerhorst Jagel",
+          "military": "airfield",
+          "matchedBy": "JAGEL"
+        }
+      ]
+    },
+    {
+      "location": "SCHWESING",
+      "normalized": "SCHWESING",
+      "variants": [
+        "SCHWESING"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "KROPP",
+      "normalized": "KROPP",
+      "variants": [
+        "KROPP"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/25726915",
+          "name": "Kai-Uwe-von-Hassel-Kaserne",
+          "military": "barracks",
+          "matchedBy": "KROPP"
+        }
+      ]
+    },
+    {
+      "location": "HEIDE",
+      "normalized": "HEIDE",
+      "variants": [
+        "HEIDE"
+      ],
+      "matchCount": 6,
+      "matches": [
+        {
+          "state": "brandenburg",
+          "osm": "relation/15470671",
+          "name": "Militärischer Sicherheitsbereich Annaburger Heide",
+          "military": "exclusion_zone",
+          "matchedBy": "HEIDE"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "way/50156264",
+          "name": "Lüchtringer Heide",
+          "military": null,
+          "matchedBy": "HEIDE"
+        },
+        {
+          "state": "niedersachsen",
+          "osm": "relation/12543042",
+          "name": "Tinner Dose-Sprakeler Heide",
+          "military": "danger_area",
+          "matchedBy": "HEIDE"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/232126185",
+          "name": "Standortübungsplatz Schavener Heide",
+          "military": "training_area",
+          "matchedBy": "HEIDE"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/485645576",
+          "name": "Standortübungsplatz Wahner Heide",
+          "military": "training_area",
+          "matchedBy": "HEIDE"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/962686068",
+          "name": "Krelauer Heide",
+          "military": "training_area",
+          "matchedBy": "HEIDE"
+        }
+      ]
+    },
+    {
+      "location": "NÖRVENICH",
+      "normalized": "NORVENICH",
+      "variants": [
+        "NORVENICH"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/30325543",
+          "name": "Munitionsdepot Rheinbach",
+          "military": "ammunition",
+          "matchedBy": "NORVENICH"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "relation/8696759",
+          "name": "Fliegerhorst Nörvenich",
+          "military": "airfield",
+          "matchedBy": "NORVENICH"
+        }
+      ]
+    },
+    {
+      "location": "ESCHWEILER",
+      "normalized": "ESCHWEILER",
+      "variants": [
+        "ESCHWEILER"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/24050072",
+          "name": "Donnerberg-Kaserne",
+          "military": "barracks",
+          "matchedBy": "ESCHWEILER"
+        }
+      ]
+    },
+    {
+      "location": "AACHEN",
+      "normalized": "AACHEN",
+      "variants": [
+        "AACHEN"
+      ],
+      "matchCount": 4,
+      "matches": [
+        {
+          "state": "bayern",
+          "osm": "way/1078745490",
+          "name": "Camp Aachen",
+          "military": "base",
+          "matchedBy": "AACHEN"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/17580621",
+          "name": "Lützow-Kaserne",
+          "military": "barracks",
+          "matchedBy": "AACHEN"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/17593215",
+          "name": "Theodor-Körner-Kaserne",
+          "military": "barracks",
+          "matchedBy": "AACHEN"
+        },
+        {
+          "state": "nordrhein-westfalen",
+          "osm": "way/17792734",
+          "name": "Dr. Leo Löwenstein-Kaserne",
+          "military": "barracks",
+          "matchedBy": "AACHEN"
+        }
+      ]
+    },
+    {
+      "location": "HOHN",
+      "normalized": "HOHN",
+      "variants": [
+        "HOHN"
+      ],
+      "matchCount": 4,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/26651023",
+          "name": "Fliegerhorst Hohn",
+          "military": "airfield",
+          "matchedBy": "HOHN"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/27337130",
+          "name": "NEPS-FBG-Tanklager Hohn",
+          "military": null,
+          "matchedBy": "HOHN"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/218666918",
+          "name": "Standortübungsplatz Hohn",
+          "military": null,
+          "matchedBy": "HOHN"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/914716471",
+          "name": "Altes Tanklager Hohn",
+          "military": null,
+          "matchedBy": "HOHN"
+        }
+      ]
+    },
+    {
+      "location": "BREKENDORF",
+      "normalized": "BREKENDORF",
+      "variants": [
+        "BREKENDORF"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "LABOE",
+      "normalized": "LABOE",
+      "variants": [
+        "LABOE"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/27375331",
+          "name": "Marine-Munitionsdepot Laboe",
+          "military": null,
+          "matchedBy": "LABOE"
+        }
+      ]
+    },
+    {
+      "location": "BÜNSDORF",
+      "normalized": "BUNSDORF",
+      "variants": [
+        "BUNSDORF"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "Alt Duvenstedt",
+      "normalized": "ALT DUVENSTEDT",
+      "variants": [
+        "ALT DUVENSTEDT"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "KRONSHAGEN",
+      "normalized": "KRONSHAGEN",
+      "variants": [
+        "KRONSHAGEN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "KIEL",
+      "normalized": "KIEL",
+      "variants": [
+        "KIEL"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/25904635",
+          "name": "Wehrtechnische Dienststelle 71 - Liegenschaft Kiel",
+          "military": "naval_base",
+          "matchedBy": "KIEL"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "relation/1368171",
+          "name": "Marinestützpunkt Kiel-Wik",
+          "military": "base",
+          "matchedBy": "KIEL"
+        }
+      ]
+    },
+    {
+      "location": "PLÖN",
+      "normalized": "PLON",
+      "variants": [
+        "PLON"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/34219158",
+          "name": "Marine Unteroffizier Schule",
+          "military": "barracks",
+          "matchedBy": "PLON"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/118051373",
+          "name": "Bundeswehr-Dienstleistungszentrum Plön",
+          "military": null,
+          "matchedBy": "PLON"
+        }
+      ]
+    },
+    {
+      "location": "OLDENBURG IN HOLSTEIN",
+      "normalized": "OLDENBURG IN HOLSTEIN",
+      "variants": [
+        "OLDENBURG IN HOLSTEIN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "FEHMARN",
+      "normalized": "FEHMARN",
+      "variants": [
+        "FEHMARN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "NEUSTADT IN HOLSTEIN",
+      "normalized": "NEUSTADT IN HOLSTEIN",
+      "variants": [
+        "NEUSTADT IN HOLSTEIN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "KALKHORST",
+      "normalized": "KALKHORST",
+      "variants": [
+        "KALKHORST"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "EUTIN",
+      "normalized": "EUTIN",
+      "variants": [
+        "EUTIN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "SANITZ",
+      "normalized": "SANITZ",
+      "variants": [
+        "SANITZ"
+      ],
+      "matchCount": 2,
+      "matches": [
+        {
+          "state": "mecklenburg-vorpommern",
+          "osm": "way/7744238",
+          "name": "Siebenbuche-Kaserne",
+          "military": "barracks",
+          "matchedBy": "SANITZ"
+        },
+        {
+          "state": "mecklenburg-vorpommern",
+          "osm": "way/1147750811",
+          "name": "Standortübungsplatz Sanitz-Karow",
+          "military": "training_area",
+          "matchedBy": "SANITZ"
+        }
+      ]
+    },
+    {
+      "location": "MARLOW",
+      "normalized": "MARLOW",
+      "variants": [
+        "MARLOW"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "mecklenburg-vorpommern",
+          "osm": "way/37409351",
+          "name": "Marinefunksendestelle Marlow",
+          "military": null,
+          "matchedBy": "MARLOW"
+        }
+      ]
+    },
+    {
+      "location": "ROSTOCK",
+      "normalized": "ROSTOCK",
+      "variants": [
+        "ROSTOCK"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "mecklenburg-vorpommern",
+          "osm": "way/1177208883",
+          "name": "Marinearsenal Warnowwerft",
+          "military": "base",
+          "matchedBy": "ROSTOCK"
+        }
+      ]
+    },
+    {
+      "location": "CAMMIN",
+      "normalized": "CAMMIN",
+      "variants": [
+        "CAMMIN"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "KRAMERHOF",
+      "normalized": "KRAMERHOF",
+      "variants": [
+        "KRAMERHOF"
+      ],
+      "matchCount": 0,
+      "matches": []
+    },
+    {
+      "location": "PUTGARTEN",
+      "normalized": "PUTGARTEN",
+      "variants": [
+        "PUTGARTEN"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "mecklenburg-vorpommern",
+          "osm": "way/1005889547",
+          "name": "Radarstellung Putgarten",
+          "military": null,
+          "matchedBy": "PUTGARTEN"
+        }
+      ]
+    },
+    {
+      "location": "PRENZLAU",
+      "normalized": "PRENZLAU",
+      "variants": [
+        "PRENZLAU"
+      ],
+      "matchCount": 1,
+      "matches": [
+        {
+          "state": "brandenburg",
+          "osm": "way/33278664",
+          "name": "Uckermark-Kaserne",
+          "military": "barracks",
+          "matchedBy": "PRENZLAU"
+        }
+      ]
+    },
+    {
+      "location": "AMBERG",
+      "normalized": "AMBERG",
+      "variants": [
+        "AMBERG"
+      ],
+      "matchCount": 0,
+      "matches": []
+    }
+  ],
+  "confirmedGapsAdded": [
+    {
+      "location": "PUTLOS",
+      "sourceEvidence": "Bundeswehr-Datenblaetter zum Truppenuebungsplatz Putlos; OSM-Abfrage Putlos/Todendorf 2026-05-31",
+      "note": "Der Standortkarten-Ort Putlos ist in OSM teilweise ueber Todendorf benannte Schiess-/Gefahrenbereiche abgebildet.",
+      "addedObjects": [
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/34037104",
+          "name": "Schie?gebiet Todendorf",
+          "military": "range"
+        },
+        {
+          "state": "schleswig-holstein",
+          "osm": "way/128989477",
+          "name": "N?rdlicher Gefahrenbereich",
+          "military": "range"
+        }
+      ]
+    }
+  ]
+}

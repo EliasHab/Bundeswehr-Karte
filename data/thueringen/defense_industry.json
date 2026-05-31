@@ -1,0 +1,55 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API / gefiltert aus ?ffentlichen OSM-Daten",
+  "elements": [
+    {
+      "type": "way",
+      "id": 139270086,
+      "bounds": {
+        "minlat": 50.8849486,
+        "minlon": 11.5956201,
+        "maxlat": 50.8906169,
+        "maxlon": 11.599448
+      },
+      "nodes": [
+        1526760905,
+        1526760906,
+        1526760798,
+        1526760517,
+        1526760502,
+        1526760905
+      ],
+      "geometry": [
+        {
+          "lat": 50.8906169,
+          "lon": 11.5956201
+        },
+        {
+          "lat": 50.8905756,
+          "lon": 11.5960759
+        },
+        {
+          "lat": 50.8888921,
+          "lon": 11.5987815
+        },
+        {
+          "lat": 50.8851597,
+          "lon": 11.599448
+        },
+        {
+          "lat": 50.8849486,
+          "lon": 11.596462
+        },
+        {
+          "lat": 50.8906169,
+          "lon": 11.5956201
+        }
+      ],
+      "tags": {
+        "landuse": "industrial",
+        "man_made": "works",
+        "name": "Jenoptik AG"
+      }
+    }
+  ]
+}

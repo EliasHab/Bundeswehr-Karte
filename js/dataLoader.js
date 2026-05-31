@@ -57,8 +57,54 @@ function extractSubtype(tags, category) {
     (CONFIG.subtypeTagKeys && CONFIG.subtypeTagKeys._default) ||
     [];
   for (const k of keys) {
-    if (tags[k]) return tags[k];
+    if (tags[k]) {
+      if (category === "military") return normalizeMilitarySubtype(tags[k], tags);
+      return tags[k];
+    }
   }
+  if (category === "military") {
+    return inferMilitarySubtype(tags);
+  }
+  return null;
+}
+
+function normalizeMilitarySubtype(value, tags) {
+  const subtype = String(value).trim().toLowerCase();
+  if (subtype === "yes") return inferMilitarySubtype(tags) || "military_area";
+  if (subtype === "shooting_range") return "range";
+  if (subtype === "ammunition" || subtype === "amunition" || subtype === "ammunition;bunker") return "depot";
+  if (subtype === "traning_area") return "training_area";
+  if (subtype === "radar") return "radar_facility";
+  if (subtype === "communications" || subtype === "airfield radio") return "communications_facility";
+  if (subtype === "storage") return "depot";
+  if (subtype.indexOf("au\u00dfenlandeplatz") !== -1 || subtype.indexOf("aussenlandeplatz") !== -1) return "airfield";
+  return subtype;
+}
+
+function inferMilitarySubtype(tags) {
+  const text = [
+    tags.name,
+    tags["name:de"],
+    tags.official_name,
+    tags.alt_name,
+    tags.description,
+    tags["description:de"],
+    tags.designation,
+    tags.note,
+    tags.operator
+  ].filter(Boolean).join(" ").toLowerCase();
+
+  if (!text && tags.landuse === "military") return "military_area";
+  if (/(treibstoff|betriebsstoff|tanklager|fuel)/.test(text)) return "fuel_depot";
+  if (/(munitionsdepot|munitionslager|muna|materiallager|depot|lager)/.test(text)) return "depot";
+  if (/(radar|funk|fernmeld|sendestelle|technischer zug)/.test(text)) return "communications_facility";
+  if (/(schie\u00df|schiess|shooting|range)/.test(text)) return "range";
+  if (/(\u00fcbungsplatz|uebungsplatz|truppen\u00fcbungsplatz|standort\u00fcbungsplatz|training)/.test(text)) return "training_area";
+  if (/(kaserne|barracks)/.test(text)) return "barracks";
+  if (/(fliegerhorst|flugplatz|airfield|au\u00dfenlandeplatz|aussenlandeplatz)/.test(text)) return "airfield";
+  if (/(marinest\u00fctzpunkt|marine|naval)/.test(text)) return "naval_base";
+  if (/bunker/.test(text)) return "bunker";
+  if (tags.landuse === "military") return "military_area";
   return null;
 }
 

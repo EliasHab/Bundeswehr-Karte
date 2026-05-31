@@ -356,7 +356,7 @@ function updateZoomHint(showDetail) {
 function buildPopup(f) {
   const cat     = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
   const subtype = f.subtype ? CONFIG.subtypeLabels[f.subtype] || f.subtype : null;
-  const name    = f.name || "Unbenannte " + cat.label.toLowerCase();
+  const name    = f.name || unnamedFeatureTitle(cat, subtype, f.tags);
   const t       = f.tags || {};
 
   const rows = [];
@@ -370,6 +370,9 @@ function buildPopup(f) {
   const city   = [t["addr:postcode"], t["addr:city"]].filter(Boolean).join(" ");
   const addr   = [street, city].filter(Boolean).join(", ");
   if (addr) rows.push('<div class="popup-row">📍 ' + escapeHtml(addr) + "</div>");
+
+  const detail = publicTagDetail(t);
+  if (detail) rows.push('<div class="popup-row">' + escapeHtml(detail) + "</div>");
 
   rows.push(
     '<div class="popup-row">⚠️ Gefahrenzone: ' +
@@ -392,6 +395,38 @@ function buildPopup(f) {
   rows.push('<div class="popup-source">Quelle: ' + escapeHtml(f.sourceLabel) + "</div>");
 
   return rows.join("");
+}
+
+function unnamedFeatureTitle(cat, subtype, tags) {
+  const label = subtype || cat.label;
+  const t = tags || {};
+  const text = [
+    t.description,
+    t["description:de"],
+    t.designation,
+    t.note,
+    t.operator
+  ].filter(Boolean).join(" ");
+
+  if (/munitionsdepot|munitionslager/i.test(text)) return "Munitionsdepot";
+  if (/treibstoff|betriebsstoff|tanklager|fuel/i.test(text)) return "Treibstofflager";
+  if (/radar|funk|fernmeld|technischer zug/i.test(text)) return "Radar- / Funkanlage";
+  if (/schieß|schiess/i.test(text)) return "Schießanlage";
+  if (/übungsplatz|uebungsplatz/i.test(text)) return "Übungsplatz";
+
+  return "Unbenannte " + label.toLowerCase();
+}
+
+function publicTagDetail(tags) {
+  const t = tags || {};
+  const value =
+    t.description ||
+    t["description:de"] ||
+    t.designation ||
+    t.operator ||
+    t.note;
+  if (!value) return null;
+  return "OSM-Hinweis: " + value;
 }
 
 function wikipediaUrl(value) {

@@ -530,6 +530,134 @@
       "format": "overpass",
       "category": "port",
       "riskRadiusMeters": 1000
+    },
+    {
+      "id": "baden-wuerttemberg-defense-industry",
+      "label": "Baden-Württemberg – Rüstungsindustrie",
+      "file": "baden-wuerttemberg/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "bayern-defense-industry",
+      "label": "Bayern – Rüstungsindustrie",
+      "file": "bayern/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "berlin-defense-industry",
+      "label": "Berlin – Rüstungsindustrie",
+      "file": "berlin/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "brandenburg-defense-industry",
+      "label": "Brandenburg – Rüstungsindustrie",
+      "file": "brandenburg/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "bremen-defense-industry",
+      "label": "Bremen – Rüstungsindustrie",
+      "file": "bremen/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hamburg-defense-industry",
+      "label": "Hamburg – Rüstungsindustrie",
+      "file": "hamburg/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hessen-defense-industry",
+      "label": "Hessen – Rüstungsindustrie",
+      "file": "hessen/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "mecklenburg-vorpommern-defense-industry",
+      "label": "Mecklenburg-Vorpommern – Rüstungsindustrie",
+      "file": "mecklenburg-vorpommern/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "niedersachsen-defense-industry",
+      "label": "Niedersachsen – Rüstungsindustrie",
+      "file": "niedersachsen/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "nordrhein-westfalen-defense-industry",
+      "label": "Nordrhein-Westfalen – Rüstungsindustrie",
+      "file": "nordrhein-westfalen/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "rheinland-pfalz-defense-industry",
+      "label": "Rheinland-Pfalz – Rüstungsindustrie",
+      "file": "rheinland-pfalz/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "saarland-defense-industry",
+      "label": "Saarland – Rüstungsindustrie",
+      "file": "saarland/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-defense-industry",
+      "label": "Sachsen – Rüstungsindustrie",
+      "file": "sachsen/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-anhalt-defense-industry",
+      "label": "Sachsen-Anhalt – Rüstungsindustrie",
+      "file": "sachsen-anhalt/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "schleswig-holstein-defense-industry",
+      "label": "Schleswig-Holstein – Rüstungsindustrie",
+      "file": "schleswig-holstein/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "thueringen-defense-industry",
+      "label": "Thüringen – Rüstungsindustrie",
+      "file": "thueringen/defense_industry.json",
+      "format": "overpass",
+      "category": "defense_industry",
+      "riskRadiusMeters": 1000
     }
   ]
 }

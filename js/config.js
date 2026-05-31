@@ -36,7 +36,7 @@ const CONFIG = {
     },
     military: {
       label: "Militär",
-      categories: ["military"]
+      categories: ["military", "defense_industry"]
     },
     power: {
       label: "Strom",
@@ -71,6 +71,13 @@ const CONFIG = {
       zoneFill: "#e23b3b", // Fuellung der Gefahrenzone
       zoneFillOpacity: 0.25,
       outlineColor: "#7a0d0d" // Kontur der eigentlichen Anlage
+    },
+    defense_industry: {
+      label: "Rüstungsindustrie",
+      zoneColor: "#7f1d1d",
+      zoneFill: "#f97316",
+      zoneFillOpacity: 0.24,
+      outlineColor: "#431407"
     },
     infrastructure: {
       label: "Strominfrastruktur",
@@ -146,6 +153,7 @@ const CONFIG = {
       "telecom",
       "industrial"
     ],
+    defense_industry: ["industrial", "landuse", "office", "man_made"],
     rail: ["railway", "area:railway", "amenity", "industrial", "landuse"],
     port: [
       "industrial",
@@ -164,17 +172,27 @@ const CONFIG = {
   // ----- Deutsche Labels fuer OSM-Subtypen (military=* und Infrastruktur) -----
   subtypeLabels: {
     // military=*
+    base: "Militärstützpunkt",
     barracks: "Kaserne",
     range: "Schießplatz / Übungsanlage",
     training_area: "Truppenübungsplatz",
     airfield: "Militärflugplatz",
     naval_base: "Marinestützpunkt",
     radar_facility: "Radaranlage",
+    communications_facility: "Radar- / Funkanlage",
     bunker: "Bunker",
     depot: "Depot / Lager",
     obstacle_course: "Hindernisparcours",
     danger_area: "Gefahrengebiet",
+    military_area: "Militärische Fläche",
     checkpoint: "Kontrollpunkt",
+    office: "Militärische Dienststelle",
+    support: "Unterstützungseinrichtung",
+    shelter: "Schutzbau",
+    prison: "Militärgefängnis",
+    exclusion_zone: "Sperrgebiet",
+    missile_base: "Raketenstellung",
+    apartments: "Militärische Wohnanlage",
     nuclear_explosion_site: "Nukleares Testgelände",
     // Kritische Infrastruktur (power=*, man_made=*, amenity=* u. a.)
     plant: "Kraftwerk",
@@ -194,6 +212,14 @@ const CONFIG = {
     works: "Industrieanlage",
     hospital: "Krankenhaus",
     fuel_depot: "Treibstofflager",
+    // Rüstungsindustrie
+    "weapons industry": "Rüstungsindustrie",
+    shipyard: "Werft",
+    factory: "Fabrik",
+    warehouse: "Lager / Logistik",
+    industrial: "Industriefläche",
+    commercial: "Gewerbefläche",
+    company: "Unternehmensstandort",
     // Schieneninfrastruktur
     yard: "Rangier- / Güterbahnhof",
     station: "Bahnhof / Schienenknoten",
