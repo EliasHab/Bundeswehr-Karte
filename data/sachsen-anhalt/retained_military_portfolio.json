@@ -1,0 +1,124 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-sachsen-anhalt-161-burg-stadt",
+      "name": "BImA-Portfolio: 39288 Burg, Stadt",
+      "lat": 52.2668992,
+      "lon": 11.8603395,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Sachsen-Anhalt",
+        "plz": "39288",
+        "bundestagswahlkreis": "69",
+        "address_text": "Burg, Stadt",
+        "geocode_query": "39288 Burg, Stadt, Sachsen-Anhalt, Deutschland",
+        "geocode_display_name": "Denkmal zur kampflosen Übergabe der Stadt, Bürgermarkstraße, 39288, Burg, Sachsen-Anhalt",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-sachsen-anhalt-162-hansestadt-stendal-moeringer-weg-10-12",
+      "name": "BImA-Portfolio: 39576 Hansestadt Stendal Möringer Weg 10/12",
+      "lat": 52.6043336,
+      "lon": 11.8301348,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Sachsen-Anhalt",
+        "plz": "39576",
+        "bundestagswahlkreis": "66",
+        "address_text": "Hansestadt Stendal Möringer Weg 10/12",
+        "geocode_query": "39576 Hansestadt Stendal Möringer Weg 10/12, Sachsen-Anhalt, Deutschland",
+        "geocode_display_name": "Möringer Weg, 39576, Stendal, Sachsen-Anhalt",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-sachsen-anhalt-163-elbe-parey-schopsdorfer-industriestrasse-8",
+      "name": "BImA-Portfolio: 39317 Elbe-Parey Schopsdorfer Industriestraße 8",
+      "lat": 52.3587452,
+      "lon": 11.9558158,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Sachsen-Anhalt",
+        "plz": "39317",
+        "bundestagswahlkreis": "66",
+        "address_text": "Elbe-Parey Schopsdorfer Industriestraße 8",
+        "geocode_query": "39317 Elbe-Parey Schopsdorfer Industriestraße 8, Sachsen-Anhalt, Deutschland",
+        "geocode_display_name": "Pareyer Straße, 39317, Elbe-Parey, Sachsen-Anhalt",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-sachsen-anhalt-164-halberstadt-stadt-friedrich-list-strasse",
+      "name": "BImA-Portfolio: 38820 Halberstadt, Stadt Friedrich-List-Straße",
+      "lat": 51.8656796,
+      "lon": 11.0509415,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Sachsen-Anhalt",
+        "plz": "38820",
+        "bundestagswahlkreis": "68",
+        "address_text": "Halberstadt, Stadt Friedrich-List-Straße",
+        "geocode_query": "38820 Halberstadt, Stadt Friedrich-List-Straße, Sachsen-Anhalt, Deutschland",
+        "geocode_display_name": "Friedrich-List-Straße, 38820, Halberstadt, Sachsen-Anhalt",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-sachsen-anhalt-165-schoenebeck-elbe-magdeburger-strasse-86-90",
+      "name": "BImA-Portfolio: 39218 Schönebeck (Elbe) Magdeburger Straße 86-90",
+      "lat": 52.0079216,
+      "lon": 11.7159678,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Sachsen-Anhalt",
+        "plz": "39218",
+        "bundestagswahlkreis": "69",
+        "address_text": "Schönebeck (Elbe) Magdeburger Straße 86-90",
+        "geocode_query": "39218 Schönebeck (Elbe) Magdeburger Straße 86-90, Sachsen-Anhalt, Deutschland",
+        "geocode_display_name": "Magdeburger Straße, 39218, Schönebeck (Elbe), Sachsen-Anhalt",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-sachsen-anhalt-166-jaevenitz-zum-prinzendamm-24",
+      "name": "BImA-Portfolio: 39638 Jävenitz Zum Prinzendamm 24",
+      "lat": 52.5202644,
+      "lon": 11.4938979,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Sachsen-Anhalt",
+        "plz": "39638",
+        "bundestagswahlkreis": "66",
+        "address_text": "Jävenitz Zum Prinzendamm 24",
+        "geocode_query": "39638 Jävenitz Zum Prinzendamm 24, Sachsen-Anhalt, Deutschland",
+        "geocode_display_name": "Zum Prinzendamm, 39638, Gardelegen, Sachsen-Anhalt",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

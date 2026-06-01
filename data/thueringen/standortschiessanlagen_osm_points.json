@@ -1,0 +1,21 @@
+[
+  {
+    "id": "way-204516160",
+    "name": "Standortschießbahn Sondershausen",
+    "lat": 51.374846,
+    "lon": 10.906943,
+    "bundesland": "Thüringen",
+    "bundeslandSlug": "thueringen",
+    "category": "military",
+    "subtype": "range",
+    "radiusMeters": 1000,
+    "tags": {
+      "military": "range",
+      "source": "OpenStreetMap/Overpass",
+      "osm_id": "way/204516160",
+      "bundesland": "Thüringen",
+      "bundesland_slug": "thueringen",
+      "note": "Öffentlicher OSM-Treffer military=range; als Mittelpunkt der OSM-Geometrie übernommen."
+    }
+  }
+]

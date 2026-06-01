@@ -5311,7 +5311,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "Standortübungsplatz Hohensasel",
-                "note": "FIXME"
+                "note": "FIXME",
+                "military": "training_area"
             }
         },
         {
@@ -6513,7 +6514,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz"
+                "name": "Standortübungsplatz",
+                "military": "training_area"
             }
         },
         {
@@ -7437,7 +7439,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "Standortübungsplatz Christianshöhe"
+                "name": "Standortübungsplatz Christianshöhe",
+                "military": "training_area"
             }
         },
         {
@@ -7508,7 +7511,7 @@
                 "landuse": "military",
                 "name": "Sperrgebiet Eckernförde-Süd",
                 "note": "details: https://www.elwis.de/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze/SperrWarngebV.pdf",
-                "seamark:name": "Sperrgebiet 'TorpedoschieÃŸstand'",
+                "seamark:name": "Sperrgebiet 'Torpedoschießstand'",
                 "seamark:restricted_area:category": "military",
                 "seamark:restricted_area:restriction": "no_entry",
                 "seamark:type": "restricted_area"
@@ -7682,12 +7685,12 @@
                 "addr:country": "DE",
                 "addr:housenumber": "65",
                 "addr:postcode": "24340",
-                "addr:street": "Flensburger StraÃŸe",
+                "addr:street": "Flensburger Straße",
                 "addr:suburb": "Carlshöhe",
                 "landuse": "military",
-                "name": "PreuÃŸer-Kaserne",
+                "name": "Preußer-Kaserne",
                 "wikidata": "Q61997610",
-                "wikipedia": "de:PreuÃŸer-Kaserne"
+                "wikipedia": "de:Preußer-Kaserne"
             }
         },
         {
@@ -8833,7 +8836,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "note": "Ehemalige Hawk-Stellung der Bundeswehr, wird weiterhin als ÃœPl. fÃ¼r Lufttransporte (Helikopter) genutzt."
+                "note": "Ehemalige Hawk-Stellung der Bundeswehr, wird weiterhin als ÜPl. für Lufttransporte (Helikopter) genutzt."
             }
         },
         {
@@ -9131,7 +9134,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "depot",
-                "name": "Munitionsdepot (auÃŸer Betrieb)"
+                "name": "Munitionsdepot (außer Betrieb)"
             }
         },
         {
@@ -9702,8 +9705,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "Sperrgebiet magnetische MeÃŸstelle Friedrichsort",
-                "seamark:name": "Sperrgebiet magnetische MeÃŸstelle Friedrichsort",
+                "name": "Sperrgebiet magnetische Meßstelle Friedrichsort",
+                "seamark:name": "Sperrgebiet magnetische Meßstelle Friedrichsort",
                 "seamark:restricted_area:category": "military",
                 "seamark:restricted_area:restriction": "no_entry",
                 "seamark:type": "restricted_area"
@@ -11016,7 +11019,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "Standortübungsplatz Hohn",
-                "surface": "grass"
+                "surface": "grass",
+                "military": "training_area"
             }
         },
         {
@@ -11927,7 +11931,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz Neuberend-Langsee"
+                "name": "Standortübungsplatz Neuberend-Langsee",
+                "military": "training_area"
             }
         },
         {
@@ -12544,7 +12549,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "fuel_depot",
-                "name": "Tanklager GroÃŸ Rheide"
+                "name": "Tanklager Groß Rheide"
             }
         },
         {
@@ -14507,7 +14512,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "Standortübungsplatz Boostedt",
-                "note": "Kaserne geräumt, Standortübungsplatz Boostedt bleibt militärisch genutzt"
+                "note": "Kaserne geräumt, Standortübungsplatz Boostedt bleibt militärisch genutzt",
+                "military": "training_area"
             }
         },
         {
@@ -16391,7 +16397,7 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "Ãœbungsfeld Ludwigsburg",
+                "name": "Übungsfeld Ludwigsburg",
                 "note": "adjusted according to signs and Bing"
             }
         },
@@ -18315,7 +18321,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "Standortübungsplatz Langwedel",
-                "type": "multipolygon"
+                "type": "multipolygon",
+                "military": "training_area"
             }
         },
         {
@@ -19098,10 +19105,10 @@
                 }
             ],
             "tags": {
-                "description": "Warngebiet, befahren auÃŸerhalb der Ãœbungszeiten erlaubt.",
+                "description": "Warngebiet, befahren außerhalb der Übungszeiten erlaubt.",
                 "landuse": "military",
                 "military": "range",
-                "name": "SchieÃŸgebiet Todendorf",
+                "name": "Schießgebiet Todendorf",
                 "seamark:name": "Warngebiet Todendorf",
                 "seamark:restricted_area:category": "military",
                 "seamark:restricted_area:restriction": "restricted_entry",
@@ -19159,7 +19166,7 @@
                 }
             ],
             "tags": {
-                "description": "Gefahrenbereich, befahren auÃŸerhalb der Ãœbungszeiten erlaubt.",
+                "description": "Gefahrenbereich, befahren außerhalb der Übungszeiten erlaubt.",
                 "landuse": "military",
                 "military": "range",
                 "name": "Nördlicher Gefahrenbereich",

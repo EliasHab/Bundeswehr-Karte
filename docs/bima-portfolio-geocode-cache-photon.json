@@ -1,0 +1,1004 @@
+{
+  "77855 284 Achern, Stadt Kirchstraße 91 Baden-Württemberg": {
+    "lat": 48.6311098,
+    "lon": 8.073443,
+    "display_name": "Kirchstraße, 77855, Achern, Baden-Württemberg",
+    "query": "77855 Achern, Stadt Kirchstraße 91, Baden-Württemberg, Deutschland"
+  },
+  "76661 278 Philippsburg-Huttenheim Huttenheimer Straße Baden-Württemberg": {
+    "lat": 49.2299247,
+    "lon": 8.4157967,
+    "display_name": "Huttenheimer Straße, 76661, Philippsburg, Baden-Württemberg",
+    "query": "76661 Philippsburg-Huttenheim Huttenheimer Straße, Baden-Württemberg, Deutschland"
+  },
+  "76532 273 Baden-Baden, Stadt Rastatterstraße 5 Baden-Württemberg": {
+    "lat": 48.787437,
+    "lon": 8.1841569,
+    "display_name": "Bauhof Stadt Baden-Baden, Flugstraße, 76532, Baden-Baden, Baden-Württemberg",
+    "query": "76532 Baden-Baden, Stadt Rastatterstraße 5, Baden-Württemberg, Deutschland"
+  },
+  "76473 273 Iffezheim Außer Ort 37 Baden-Württemberg": {
+    "lat": 48.8305859,
+    "lon": 8.1116882,
+    "display_name": "Wasser- und Schifffahrtsamt Freiburg, Außenstelle Iffezheim, An der Staustufe, 76473, Iffezheim, Baden-Württemberg",
+    "query": "76473 Iffezheim Außer Ort 37, Baden-Württemberg, Deutschland"
+  },
+  "73479 270 Ellwangen (Jagst) K3319 Baden-Württemberg": {
+    "lat": 48.9615975,
+    "lon": 10.131975,
+    "display_name": "Ellwangen, 73479, Baden-Württemberg",
+    "query": "73479 Ellwangen (Jagst) K3319, Baden-Württemberg, Deutschland"
+  },
+  "77654 284 Offenburg, Stadt An der K5369 Baden-Württemberg": {
+    "lat": 48.4761467,
+    "lon": 7.9555411,
+    "display_name": "Ortenau Klinikum Offenburg-Kehl, Ebertplatz, 77654, Offenburg, Baden-Württemberg",
+    "query": "77654 Offenburg, Stadt An der K5369, Baden-Württemberg, Deutschland"
+  },
+  "79588 282 Efringen-Kirchen Engetalstraße 2-4 Baden-Württemberg": {
+    "lat": 47.6603636,
+    "lon": 7.5649592,
+    "display_name": "Engetalstraße, 79588, Efringen-Kirchen, Baden-Württemberg",
+    "query": "79588 Efringen-Kirchen Engetalstraße 2-4, Baden-Württemberg, Deutschland"
+  },
+  "79395 282 Neuenburg am Rhein, Stadt Befehlsausfahrt Baden-Württemberg": {
+    "lat": 47.8155916,
+    "lon": 7.5627871,
+    "display_name": "Neuenburg am Rhein, 79395, Baden-Württemberg",
+    "query": "79395 Neuenburg am Rhein, Stadt Befehlsausfahrt, Baden-Württemberg, Deutschland"
+  },
+  "77855 284 Achern, Stadt Am Achernsee 8 Baden-Württemberg": {
+    "lat": 48.6461755,
+    "lon": 8.0346761,
+    "display_name": "Camping am Achernsee, Am Achernsee, 77855, Achern, Baden-Württemberg",
+    "query": "77855 Achern, Stadt Am Achernsee 8, Baden-Württemberg, Deutschland"
+  },
+  "76287 272 Rheinstetten, Stadt Baden-Württemberg": {
+    "lat": 48.9673624,
+    "lon": 8.3092487,
+    "display_name": "Rheinstetten-Stadtmitte, Querspange, 76287, Rheinstetten, Baden-Württemberg",
+    "query": "76287 Rheinstetten, Stadt, Baden-Württemberg, Deutschland"
+  },
+  "75175 279 Pforzheim, Stadt Baden-Württemberg": {
+    "lat": 48.8902398,
+    "lon": 8.7031744,
+    "display_name": "Stadtbibliothek Pforzheim, Deimlingstraße, 75175, Pforzheim, Baden-Württemberg",
+    "query": "75175 Pforzheim, Stadt, Baden-Württemberg, Deutschland"
+  },
+  "72072 290 Tübingen Schindhau 2 Baden-Württemberg": {
+    "lat": 48.5030907,
+    "lon": 9.0751898,
+    "display_name": "Schindhau, 72072, Tübingen, Baden-Württemberg",
+    "query": "72072 Tübingen Schindhau 2, Baden-Württemberg, Deutschland"
+  },
+  "72072 290 Tübingen Wankheimer Täle 24 Baden-Württemberg": {
+    "lat": 48.5106983,
+    "lon": 9.0787684,
+    "display_name": "Tübingen Wankheimer Täle, Wankheimer Täle, 72072, Tübingen, Baden-Württemberg",
+    "query": "72072 Tübingen Wankheimer Täle 24, Baden-Württemberg, Deutschland"
+  },
+  "97996 276 Niederstetten, Stadt Wildentierbach 100 Baden-Württemberg": {
+    "lat": 49.3919374,
+    "lon": 9.9582461,
+    "display_name": "Heeresflugplatz Niederstetten, 97996, Niederstetten, Baden-Württemberg",
+    "query": "97996 Niederstetten, Stadt Wildentierbach 100, Baden-Württemberg, Deutschland"
+  },
+  "97877 276 Wertheim, Stadt Rotkreuz Straße Baden-Württemberg": {
+    "lat": 49.7595605,
+    "lon": 9.4977881,
+    "display_name": "Rotkreuzstraße, 97877, Wertheim, Baden-Württemberg",
+    "query": "97877 Wertheim, Stadt Rotkreuz Straße, Baden-Württemberg, Deutschland"
+  },
+  "74523 268 Schwäbisch Hall, Stadt Wittighäuser Straße 27 Baden-Württemberg": {
+    "lat": 49.1532263,
+    "lon": 9.6929217,
+    "display_name": "Wittighäuser Straße, 74523, Schwäbisch Hall, Baden-Württemberg",
+    "query": "74523 Schwäbisch Hall, Stadt Wittighäuser Straße 27, Baden-Württemberg, Deutschland"
+  },
+  "72829 289 Engstingen Martin-Niemöller Straße 35 Baden-Württemberg": {
+    "lat": 48.3607156,
+    "lon": 9.2791112,
+    "display_name": "Martin-Niemöller-Straße, 72829, Engstingen, Baden-Württemberg",
+    "query": "72829 Engstingen Martin-Niemöller Straße 35, Baden-Württemberg, Deutschland"
+  },
+  "72525 289 Gutsbezirk Münsingen Am Wanderweg R1 Baden-Württemberg": {
+    "lat": 48.4126007,
+    "lon": 9.5872305,
+    "display_name": "Wanderweg 9, 72525, Gutsbezirk Münsingen, Baden-Württemberg",
+    "query": "72525 Gutsbezirk Münsingen Am Wanderweg R1, Baden-Württemberg, Deutschland"
+  },
+  "72160 280 Horb am Neckar Gewann Kohlfeld Baden-Württemberg": {
+    "lat": 48.4648438,
+    "lon": 8.6816076,
+    "display_name": "Kohlfeld, Breitenbaum, 72160, Horb am Neckar, Baden-Württemberg",
+    "query": "72160 Horb am Neckar Gewann Kohlfeld, Baden-Württemberg, Deutschland"
+  },
+  "72488 295 Sigmaringen Gewanne \"Ziegeläcker\" u.a. Baden-Württemberg": {
+    "lat": 48.090473,
+    "lon": 9.2317448,
+    "display_name": "Am Ziegelacker, 72488, Sigmaringen, Baden-Württemberg",
+    "query": "72488 Sigmaringen Gewanne \"Ziegeläcker\" u.a., Baden-Württemberg, Deutschland"
+  },
+  "72488 295 Sigmaringen Binger Strasse 28 Baden-Württemberg": {
+    "lat": 48.0938348,
+    "lon": 9.2427672,
+    "display_name": "Binger Straße, 72488, Sigmaringen, Baden-Württemberg",
+    "query": "72488 Sigmaringen Binger Strasse 28, Baden-Württemberg, Deutschland"
+  },
+  "74936 267 Siegelsbach Wagenbacher Straße Baden-Württemberg": {
+    "lat": 49.2716361,
+    "lon": 9.0880247,
+    "display_name": "Wagenbacher Straße, 74936, Siegelsbach, Baden-Württemberg",
+    "query": "74936 Siegelsbach Wagenbacher Straße, Baden-Württemberg, Deutschland"
+  },
+  "68723 278 Schwetzingen, Stadt Friedrichsfelder Landstraße 29 Baden-Württemberg": {
+    "lat": 49.4130876,
+    "lon": 8.5637231,
+    "display_name": "Friedrichsfelder Landstraße, 68723, Schwetzingen, Baden-Württemberg",
+    "query": "68723 Schwetzingen, Stadt Friedrichsfelder Landstraße 29, Baden-Württemberg, Deutschland"
+  },
+  "69124 274 Heidelberg, Stadt Alamo-Circle 53 Baden-Württemberg": {
+    "lat": 49.374988,
+    "lon": 8.623281,
+    "display_name": "Alamo Circle, 69124, Heidelberg, Baden-Württemberg",
+    "query": "69124 Heidelberg, Stadt Alamo-Circle 53, Baden-Württemberg, Deutschland"
+  },
+  "73479 270 Ellwangen (Jagst) Georg-Elser- u. Reinhardstraße 2 Baden-Württemberg": {
+    "lat": 48.9506952,
+    "lon": 10.1292134,
+    "display_name": "Landeserstaufnahmeeinrichtung für Flüchtlinge Ellwangen (LEA), Georg-Elser-Straße, 73479, Ellwangen, Baden-Württemberg",
+    "query": "73479 Ellwangen (Jagst) Georg-Elser- u. Reinhardstraße 2, Baden-Württemberg, Deutschland"
+  },
+  "97080 250 Würzburg, Stadt Veitshöchheimer Straße 100 Bayern": {
+    "lat": 49.8067859,
+    "lon": 9.8867083,
+    "display_name": "Zentrale Aufnahmestelle / Gemeinschaftsunterkunft, Veitshöchheimer Straße, 97080, Würzburg, Bayern",
+    "query": "97080 Würzburg, Stadt Veitshöchheimer Straße 100, Bayern, Deutschland"
+  },
+  "97261 250 Güntersleben Zum Ochsengrund Bayern": {
+    "lat": 49.8905249,
+    "lon": 9.9285384,
+    "display_name": "Ochsengrundstraße, 97261, Güntersleben, Bayern",
+    "query": "97261 Güntersleben Zum Ochsengrund, Bayern, Deutschland"
+  },
+  "97772 247 Wildflecken, Markt Arnsbergstraße 26 Bayern": {
+    "lat": 50.3788364,
+    "lon": 9.9117156,
+    "display_name": "Freiwillige Feuerwehr Wildflecken, Reußendorfer Straße, 97772, Wildflecken, Bayern",
+    "query": "97772 Wildflecken, Markt Arnsbergstraße 26, Bayern, Deutschland"
+  },
+  "97772 247 Wildflecken, Markt Arnsbergstraße 35 Bayern": {
+    "lat": 50.36595674713623,
+    "lon": 9.855797551538156,
+    "display_name": "97772, Wildflecken, Bayern",
+    "query": "97772, Deutschland"
+  },
+  "97772 247 Wildflecken, Markt An der alten Wache Bayern": {
+    "lat": 48.6737485,
+    "lon": 12.6952136,
+    "display_name": "Zum Alten Markt, Spitalplatz, 94405, Landau an der Isar, Bayern",
+    "query": "Wildflecken, Markt An der alten Wache, Bayern, Deutschland"
+  },
+  "86697 210 Oberhausen B16 Bayern": {
+    "lat": 48.7197029,
+    "lon": 11.1117174,
+    "display_name": "Oberhausen, 86697, Bayern",
+    "query": "86697 Oberhausen B16, Bayern, Deutschland"
+  },
+  "86697 210 Oberhausen Donauwörther Str. 19 Bayern": {
+    "lat": 48.7270322,
+    "lon": 11.1484351,
+    "display_name": "Donauwörther Straße, 86697, Oberhausen, Bayern",
+    "query": "86697 Oberhausen Donauwörther Str. 19, Bayern, Deutschland"
+  },
+  "86972 225 Altenstadt Bayern": {
+    "lat": 47.823657,
+    "lon": 10.8734632,
+    "display_name": "Altenstadt, 86972, Bayern",
+    "query": "86972 Altenstadt, Bayern, Deutschland"
+  },
+  "84082 230 Laberweinting, Neuhofen Huchelwies Bayern": {
+    "lat": 48.755429,
+    "lon": 12.3629635,
+    "display_name": "Neuhofen, 84082, Laberweinting, Bayern",
+    "query": "84082 Laberweinting, Neuhofen Huchelwies, Bayern, Deutschland"
+  },
+  "97772 247 Wildflecken Reußendrofer Straße 75 Bayern": {
+    "lat": 50.3788364,
+    "lon": 9.9117156,
+    "display_name": "Freiwillige Feuerwehr Wildflecken, Reußendorfer Straße, 97772, Wildflecken, Bayern",
+    "query": "97772 Wildflecken Reußendrofer Straße 75, Bayern, Deutschland"
+  },
+  "84085 227 Langquaid Eichbühl 23 Bayern": {
+    "lat": 48.8227627,
+    "lon": 12.0945521,
+    "display_name": "Eichbühl, 84085, Langquaid, Bayern",
+    "query": "84085 Langquaid Eichbühl 23, Bayern, Deutschland"
+  },
+  "82256 214 Fürstenfeldbruck Maisacherstrasse 129 Bayern": {
+    "lat": 48.172122,
+    "lon": 11.2286868,
+    "display_name": "1.2.1 FFB Betreutes Wohnen mit TG Rothschwaiger Straße 75 Fürstenfeldbruck(BMA), Rothschwaiger Straße, 82256, Fürstenfeldbruck, Bayern",
+    "query": "82256 Fürstenfeldbruck Maisacherstrasse 129, Bayern, Deutschland"
+  },
+  "85290 213 Geisenfeld Im Feilenmoos Bayern": {
+    "lat": 48.6970724,
+    "lon": 11.5746672,
+    "display_name": "Feilenmoos, Asylbewerberunterkunft, 85290, Geisenfeld, Bayern",
+    "query": "85290 Geisenfeld Im Feilenmoos, Bayern, Deutschland"
+  },
+  "85290 213 Geisenfeld An der St2335 Bayern": {
+    "lat": 48.6822134,
+    "lon": 11.5996945,
+    "display_name": "Geisenfeldwinden, 85290, Geisenfeld, Bayern",
+    "query": "85290 Geisenfeld An der St2335, Bayern, Deutschland"
+  },
+  "91126 213 Schwabach Regelbacher Str Bayern": {
+    "lat": 49.3362572,
+    "lon": 11.0213609,
+    "display_name": "Schwabach Ansbacher Str., Nürnberger Straße, 91126, Schwabach, Bayern",
+    "query": "91126 Schwabach Regelbacher Str, Bayern, Deutschland"
+  },
+  "86836 223 Obermeitingen Schwabstadler Straße 4b Bayern": {
+    "lat": 48.1577508,
+    "lon": 10.8346469,
+    "display_name": "Schwabstadler Straße, 86836, Klosterlechfeld, Bayern",
+    "query": "86836 Obermeitingen Schwabstadler Straße 4b, Bayern, Deutschland"
+  },
+  "91738 240 Pfofeld Ziegelweg Bayern": {
+    "lat": 49.1193081,
+    "lon": 10.8623844,
+    "display_name": "Ziegelweg, 91738, Pfofeld, Bayern",
+    "query": "91738 Pfofeld Ziegelweg, Bayern, Deutschland"
+  },
+  "96050 235 Bamberg Geisfelder Straße 96 Bayern": {
+    "lat": 49.8892643,
+    "lon": 10.9269513,
+    "display_name": "Geisfelder Straße, 96050, Bamberg, Bayern",
+    "query": "96050 Bamberg Geisfelder Straße 96, Bayern, Deutschland"
+  },
+  "85748 211 Garching Ingolstädter Landstraße 100 Bayern": {
+    "lat": 48.2411266,
+    "lon": 11.6022592,
+    "display_name": "Ingolstädter Landstraße, 85748, Oberschleißheim, Bayern",
+    "query": "85748 Garching Ingolstädter Landstraße 100, Bayern, Deutschland"
+  },
+  "93053 232 Regensburg Dieselstraße 4 Bayern": {
+    "lat": 49.0054741,
+    "lon": 12.1316856,
+    "display_name": "Klöpfer Holzhandel (Standort Regensburg), Dieselstraße, 93053, Regensburg, Bayern",
+    "query": "93053 Regensburg Dieselstraße 4, Bayern, Deutschland"
+  },
+  "85077 213 Manching Immelmannstraße 7 Bayern": {
+    "lat": 48.7063472,
+    "lon": 11.4449307,
+    "display_name": "Immelmannstraße, 85077, Manching, Bayern",
+    "query": "85077 Manching Immelmannstraße 7, Bayern, Deutschland"
+  },
+  "86929 223 Penzing Kauferinger Str. Bayern": {
+    "lat": 48.0724561,
+    "lon": 10.9235416,
+    "display_name": "Penzing, Kauferinger Straße, Kauferinger Straße, 86929, Penzing, Bayern",
+    "query": "86929 Penzing Kauferinger Str., Bayern, Deutschland"
+  },
+  "82256 214 Fürstenfeldbruck Von-Gravenreuth-Str. 3 Bayern": {
+    "lat": 48.1913135,
+    "lon": 11.2650424,
+    "display_name": "Von-Gravenreuth-Straße, 82256, Fürstenfeldbruck, Bayern",
+    "query": "82256 Fürstenfeldbruck Von-Gravenreuth-Str. 3, Bayern, Deutschland"
+  },
+  "82481 225 Mittenwald Tiefkarstraße 20 Bayern": {
+    "lat": 47.445592,
+    "lon": 11.2690789,
+    "display_name": "Tiefkarstraße, 82481, Mittenwald, Bayern",
+    "query": "82481 Mittenwald Tiefkarstraße 20, Bayern, Deutschland"
+  },
+  "13585 77 Berlin Neuendorfer Straße 64-69 Berlin": {
+    "lat": 52.5516898,
+    "lon": 13.2050939,
+    "display_name": "Autohaus Gatz & Maerker GbR, Neuendorfer Straße, 13585, Berlin",
+    "query": "13585 Berlin Neuendorfer Straße 64-69, Berlin, Deutschland"
+  },
+  "12589 82 Berlin Fürstenwalder Allee 401 Berlin": {
+    "lat": 52.4326566,
+    "lon": 13.7254516,
+    "display_name": "Fürstenwalder Allee, 12589, Berlin",
+    "query": "12589 Berlin Fürstenwalder Allee 401, Berlin, Deutschland"
+  },
+  "15838 62 Am Mellensee Forst Kummersdorf 5 Brandenburg": {
+    "lat": 52.1445182,
+    "lon": 13.3266037,
+    "display_name": "Forst Kummersdorf, 15838, Am Mellensee, Brandenburg",
+    "query": "15838 Am Mellensee Forst Kummersdorf 5, Brandenburg, Deutschland"
+  },
+  "14532 61 Stahnsdorf Hildegardstraße Brandenburg": {
+    "lat": 52.3756861,
+    "lon": 13.2116192,
+    "display_name": "Hildegardstraße, 14532, Stahnsdorf, Brandenburg",
+    "query": "14532 Stahnsdorf Hildegardstraße, Brandenburg, Deutschland"
+  },
+  "14476 58 Groß Glienicke An der Landstraße nach Seeburg Brandenburg": {
+    "lat": 52.463429636611174,
+    "lon": 13.001125939249597,
+    "display_name": "14476, Potsdam, Brandenburg",
+    "query": "14476, Deutschland"
+  },
+  "15838 62 Am Mellensee An der Försterwiese 1 Brandenburg": {
+    "lat": 52.0970945,
+    "lon": 13.3677582,
+    "display_name": "An der Försterwiese, 15838, Am Mellensee, Brandenburg",
+    "query": "15838 Am Mellensee An der Försterwiese 1, Brandenburg, Deutschland"
+  },
+  "15838 62 Am Mellensee An der Str. nach Luckenwalde 2-4 Brandenburg": {
+    "lat": 52.0949495,
+    "lon": 13.363325,
+    "display_name": "Straße nach Luckenwalde, 15838, Am Mellensee, Brandenburg",
+    "query": "15838 Am Mellensee An der Str. nach Luckenwalde 2-4, Brandenburg, Deutschland"
+  },
+  "14947 62 Nuthe-Urstromtal ohne Brandenburg": {
+    "lat": 52.1311888,
+    "lon": 13.210377,
+    "display_name": "Nuthe-Urstromtal, 14947, Brandenburg",
+    "query": "14947 Nuthe-Urstromtal ohne, Brandenburg, Deutschland"
+  },
+  "15377 59 Waldsieversdorf Straße zum Roten Luch 1A Brandenburg": {
+    "lat": 52.5248433,
+    "lon": 14.0386319,
+    "display_name": "LKV Waldsieversdorf, Straße zum Roten Luch, 15377, Waldsieversdorf, Brandenburg",
+    "query": "15377 Waldsieversdorf Straße zum Roten Luch 1A, Brandenburg, Deutschland"
+  },
+  "15859 63 Storkow (Mark) Möllendorfer Straße 4 Brandenburg": {
+    "lat": 52.1601995,
+    "lon": 14.0156727,
+    "display_name": "Möllendorfer Straße, 15859, Limsdorf, Brandenburg",
+    "query": "15859 Storkow (Mark) Möllendorfer Straße 4, Brandenburg, Deutschland"
+  },
+  "03253 65 Hennersdorf Finsterwalder Straße Brandenburg": {
+    "lat": 51.6366182,
+    "lon": 13.6106731,
+    "display_name": "Finsterwalder Chaussee, 03253, Doberlug-Kirchhain, Brandenburg",
+    "query": "03253 Hennersdorf Finsterwalder Straße, Brandenburg, Deutschland"
+  },
+  "15713 62 Niederlehme Wernsdorfer Straße 1 Brandenburg": {
+    "lat": 52.3412759,
+    "lon": 13.6598109,
+    "display_name": "Wernsdorfer Straße, 15713, Königs Wusterhausen, Brandenburg",
+    "query": "15713 Niederlehme Wernsdorfer Straße 1, Brandenburg, Deutschland"
+  },
+  "15306 59 Falkenhagen Brandenburg": {
+    "lat": 52.4296181,
+    "lon": 14.3557996,
+    "display_name": "Falkenhagen Bunker, 15306, Falkenhagen (Mark), Brandenburg",
+    "query": "15306 Falkenhagen, Brandenburg, Deutschland"
+  },
+  "15344 59 Strausberg Prötzeler Chaussee 25 Brandenburg": {
+    "lat": 52.5915054,
+    "lon": 13.9187624,
+    "display_name": "von-Hardenberg-Kaserne, Prötzeler Chaussee, 15344, Strausberg, Brandenburg",
+    "query": "15344 Strausberg Prötzeler Chaussee 25, Brandenburg, Deutschland"
+  },
+  "15859 63 Storkow (Mark) Beeskower Chaussee 15A Brandenburg": {
+    "lat": 52.2386993,
+    "lon": 13.9433263,
+    "display_name": "Kurmark-Kaserne (Informationstechnikbataillon 381), Beeskower Chaussee, 15859, Storkow (Mark), Brandenburg",
+    "query": "15859 Storkow (Mark) Beeskower Chaussee 15A, Brandenburg, Deutschland"
+  },
+  "15344 59 Strausberg Mühlenweg 6 Brandenburg": {
+    "lat": 52.5785968,
+    "lon": 13.8910141,
+    "display_name": "Mühlenweg, 15344, Strausberg, Brandenburg",
+    "query": "15344 Strausberg Mühlenweg 6, Brandenburg, Deutschland"
+  },
+  "28777 55 Bremen Betonstraße Bremen": {
+    "lat": 53.2040573,
+    "lon": 8.5243155,
+    "display_name": "Betonstraße, 28777, Stadtgebiet Bremen, Freie Hansestadt Bremen",
+    "query": "28777 Bremen Betonstraße, Bremen, Deutschland"
+  },
+  "20539 18 Hamburg Müggenburgerstraße 23 Hamburg": {
+    "lat": 53.5206718,
+    "lon": 10.011993,
+    "display_name": "Veddel ESTW-A, Harburger Chaussee, 20539, Hamburg",
+    "query": "20539 Hamburg Müggenburgerstraße 23, Hamburg, Deutschland"
+  },
+  "64295 185 Darmstadt Eberstädter Weg 87 Hessen": {
+    "lat": 49.8393,
+    "lon": 8.5941599,
+    "display_name": "Eberstädter Weg, 64295, Darmstadt, Hessen",
+    "query": "64295 Darmstadt Eberstädter Weg 87, Hessen, Deutschland"
+  },
+  "61169 176 Friedberg (Hessen) Usinger Str. 502 Hessen": {
+    "lat": 50.3305319,
+    "lon": 8.7101225,
+    "display_name": "Usinger Straße, 61169, Ockstadt, Hessen",
+    "query": "61169 Friedberg (Hessen) Usinger Str. 502, Hessen, Deutschland"
+  },
+  "36355 173 Grebenhain Zum Hohenrain 12 Hessen": {
+    "lat": 50.4895794,
+    "lon": 9.3031522,
+    "display_name": "HR-Structures GmbH, Zum Hohenrain, 36355, Grebenhain, Hessen",
+    "query": "36355 Grebenhain Zum Hohenrain 12, Hessen, Deutschland"
+  },
+  "35578 171 Wetzlar Westendstraße Hessen": {
+    "lat": 50.5492738,
+    "lon": 8.4754256,
+    "display_name": "Westendstraße, 35578, Wetzlar, Hessen",
+    "query": "35578 Wetzlar Westendstraße, Hessen, Deutschland"
+  },
+  "35578 171 Wetzlar Hessen": {
+    "lat": 50.54443697913892,
+    "lon": 8.512561506284296,
+    "display_name": "35578, Wetzlar, Hessen",
+    "query": "35578 Wetzlar, Hessen, Deutschland"
+  },
+  "64295 185 Darmstadt Nehring Str. 38-40 Hessen": {
+    "lat": 49.8961175,
+    "lon": 8.6496934,
+    "display_name": "J38, Mainzer Straße, 64293, Darmstadt, Hessen",
+    "query": "64295 Darmstadt Nehring Str. 38-40, Hessen, Deutschland"
+  },
+  "64295 185 Darmstadt Flughafenstr. Hessen": {
+    "lat": 49.8590836,
+    "lon": 8.6371938,
+    "display_name": "Darmstadt-West, 64295, Darmstadt, Hessen",
+    "query": "64295 Darmstadt Flughafenstr., Hessen, Deutschland"
+  },
+  "63457 179 Hanau Depotstr. Hessen": {
+    "lat": 50.1013437,
+    "lon": 8.9621502,
+    "display_name": "Depotstraße, 63457, Hanau, Hessen",
+    "query": "63457 Hanau Depotstr., Hessen, Deutschland"
+  },
+  "35578 171 Wetzlar Magdalenenhäuser Weg 100 Hessen": {
+    "lat": 50.535321,
+    "lon": 8.4723547,
+    "display_name": "Hofgut Magdalenenhausen, Magdalenenhäuser Weg, 35578, Wetzlar, Hessen",
+    "query": "35578 Wetzlar Magdalenenhäuser Weg 100, Hessen, Deutschland"
+  },
+  "35117 170 Münchhausen Dexbacher Straße Hessen": {
+    "lat": 50.9581745,
+    "lon": 8.6455113,
+    "display_name": "Feuerwehr Münchhausen-Oberasphe, Dexbacher Straße, 35117, Oberasphe, Hessen",
+    "query": "35117 Münchhausen Dexbacher Straße, Hessen, Deutschland"
+  },
+  "35260 170 Stadtallendorf Niederrheinische Straße 28a Hessen": {
+    "lat": 50.8288139,
+    "lon": 9.0448491,
+    "display_name": "Niederrheinische Straße, 35260, Stadtallendorf, Hessen",
+    "query": "35260 Stadtallendorf Niederrheinische Straße 28a, Hessen, Deutschland"
+  },
+  "35260 170 Stadtallendorf General-Nehring-Straße 3 Hessen": {
+    "lat": 50.8286069,
+    "lon": 9.0110867,
+    "display_name": "Feuerwehr Stadtallendorf, Straße des 17. Juni, 35260, Stadtallendorf, Hessen",
+    "query": "35260 Stadtallendorf General-Nehring-Straße 3, Hessen, Deutschland"
+  },
+  "34233 167 Fuldatal Am Fliegerhorst 16 Hessen": {
+    "lat": 51.3885222,
+    "lon": 9.5432961,
+    "display_name": "Am Fliegerhorst, 34233, Rothwesten, Hessen",
+    "query": "34233 Fuldatal Am Fliegerhorst 16, Hessen, Deutschland"
+  },
+  "34599 169 Neuental Depot-Straße Hessen": {
+    "lat": 51.0103876,
+    "lon": 9.2027869,
+    "display_name": "Fahrzeug Technik Neuental, Alsfelder Straße, 34599, Bischhausen, Hessen",
+    "query": "34599 Neuental Depot-Straße, Hessen, Deutschland"
+  },
+  "18273 17 Güstrow/Devwinkel Teterower Chaussee 25 Mecklenburg-Vorpommern": {
+    "lat": 53.775586,
+    "lon": 12.2486041,
+    "display_name": "Teterower Chaussee, 18273, Güstrow, Mecklenburg-Vorpommern",
+    "query": "18273 Güstrow/Devwinkel Teterower Chaussee 25, Mecklenburg-Vorpommern, Deutschland"
+  },
+  "17039 16 Trollenhagen Flughafenstraße 10 Mecklenburg-Vorpommern": {
+    "lat": 53.6045054,
+    "lon": 13.2995513,
+    "display_name": "Flughafen Trollenhagen, Flughafenstraße, 17039, Trollenhagen, Mecklenburg-Vorpommern",
+    "query": "17039 Trollenhagen Flughafenstraße 10, Mecklenburg-Vorpommern, Deutschland"
+  },
+  "19061 12 Schwerin-Görries Zeppelinstraße 3 Mecklenburg-Vorpommern": {
+    "lat": 53.6101566,
+    "lon": 11.3722882,
+    "display_name": "Zeppelinstraße, 19061, Schwerin, Mecklenburg-Vorpommern",
+    "query": "19061 Schwerin-Görries Zeppelinstraße 3, Mecklenburg-Vorpommern, Deutschland"
+  },
+  "19249 12 Lübtheen Lübbendorfer Chaussee 1 Mecklenburg-Vorpommern": {
+    "lat": 53.3182881,
+    "lon": 11.1023703,
+    "display_name": "Lübbendorfer Chaussee, 19249, Lübtheen, Mecklenburg-Vorpommern",
+    "query": "19249 Lübtheen Lübbendorfer Chaussee 1, Mecklenburg-Vorpommern, Deutschland"
+  },
+  "17039 16 Trollenhagen Zum Fliegerhorst 3 Mecklenburg-Vorpommern": {
+    "lat": 53.5915161,
+    "lon": 13.2999983,
+    "display_name": "Zum Fliegerhorst, 17039, Trollenhagen, Mecklenburg-Vorpommern",
+    "query": "17039 Trollenhagen Zum Fliegerhorst 3, Mecklenburg-Vorpommern, Deutschland"
+  },
+  "27404 30 Seedorf-Godenstedt Am Drögenberg 69 Niedersachsen": {
+    "lat": 53.3279965,
+    "lon": 9.2278675,
+    "display_name": "Am Walde, 27404, Seedorf, Niedersachsen",
+    "query": "27404 Seedorf-Godenstedt Am Drögenberg 69, Niedersachsen, Deutschland"
+  },
+  "29223 44 Celle Hohe Wende 18 Niedersachsen": {
+    "lat": 52.6396203,
+    "lon": 10.0851582,
+    "display_name": "Gebäude M1 - Landesaufnahmebehörde Niedersachsen - Außenstelle Celle, Hohe Wende, 29223, Celle, Niedersachsen",
+    "query": "29223 Celle Hohe Wende 18, Niedersachsen, Deutschland"
+  },
+  "26603 24 Aurich Skagerrakstraße 8 Niedersachsen": {
+    "lat": 53.4802163,
+    "lon": 7.4912997,
+    "display_name": "Skagerrakstraße, 26603, Aurich, Niedersachsen",
+    "query": "26603 Aurich Skagerrakstraße 8, Niedersachsen, Deutschland"
+  },
+  "27478 29 Cuxhaven Hauptstraße 300 Niedersachsen": {
+    "lat": 53.8237465,
+    "lon": 8.667287,
+    "display_name": "Volksbank Stade-Cuxhaven eG, Hauptstraße, 27478, Cuxhaven, Niedersachsen",
+    "query": "27478 Cuxhaven Hauptstraße 300, Niedersachsen, Deutschland"
+  },
+  "38468 51 Ehra-Lessien Am Platz 10 Niedersachsen": {
+    "lat": 52.5818025,
+    "lon": 10.7531234,
+    "display_name": "Am Platz, 38468, Ehra-Lessien, Niedersachsen",
+    "query": "38468 Ehra-Lessien Am Platz 10, Niedersachsen, Deutschland"
+  },
+  "38173 49 Sickte An der Wabe Niedersachsen": {
+    "lat": 52.213433,
+    "lon": 10.6348952,
+    "display_name": "An der Wabe, 38173, Sickte, Niedersachsen",
+    "query": "38173 Sickte An der Wabe, Niedersachsen, Deutschland"
+  },
+  "32049 132 Herford Saarstr. 2 Nordrhein-Westfalen": {
+    "lat": 52.1318328,
+    "lon": 8.6881803,
+    "display_name": "Saarstraße, 32049, Herford, Nordrhein-Westfalen",
+    "query": "32049 Herford Saarstr. 2, Nordrhein-Westfalen, Deutschland"
+  },
+  "51149 92 Köln Kölner Straße 262 Nordrhein-Westfalen": {
+    "lat": 50.9066919,
+    "lon": 7.0213225,
+    "display_name": "Gereon-Kaserne, Kölner Straße, 51149, Köln, Nordrhein-Westfalen",
+    "query": "51149 Köln Kölner Straße 262, Nordrhein-Westfalen, Deutschland"
+  },
+  "33142 136 Büren Stöckerbusch 1 Nordrhein-Westfalen": {
+    "lat": 51.5485752,
+    "lon": 8.6453552,
+    "display_name": "Stöckerbusch, 33142, Bad Wünnenberg, Nordrhein-Westfalen",
+    "query": "33142 Büren Stöckerbusch 1, Nordrhein-Westfalen, Deutschland"
+  },
+  "48351 129 Everswinkel Mehringen Nordrhein-Westfalen": {
+    "lat": 51.9087877,
+    "lon": 7.9005401,
+    "display_name": "Mehringen, 48351, Everswinkel, Nordrhein-Westfalen",
+    "query": "48351 Everswinkel Mehringen, Nordrhein-Westfalen, Deutschland"
+  },
+  "59071 144 Hamm Alter Uentroper Weg 2 Nordrhein-Westfalen": {
+    "lat": 51.6902624,
+    "lon": 7.8587547,
+    "display_name": "Bundesverwaltungsamt, Alter Uentroper Weg, 59071, Hamm, Nordrhein-Westfalen",
+    "query": "59071 Hamm Alter Uentroper Weg 2, Nordrhein-Westfalen, Deutschland"
+  },
+  "59071 144 Hamm Schützenstr. 2 Nordrhein-Westfalen": {
+    "lat": 51.6925107,
+    "lon": 7.8556639,
+    "display_name": "Schützenstraße, 59071, Hamm, Nordrhein-Westfalen",
+    "query": "59071 Hamm Schützenstr. 2, Nordrhein-Westfalen, Deutschland"
+  },
+  "51147 92 Köln Flughafenstr. 1 Nordrhein-Westfalen": {
+    "lat": 50.856412,
+    "lon": 7.1120369,
+    "display_name": "Flughafenstraße, 51147, Köln, Nordrhein-Westfalen",
+    "query": "51147 Köln Flughafenstr. 1, Nordrhein-Westfalen, Deutschland"
+  },
+  "32425 132 Minden Kutenhauser Straße 72 Nordrhein-Westfalen": {
+    "lat": 52.3115004,
+    "lon": 8.9116215,
+    "display_name": "Kutenhauser Straße, 32425, Minden, Nordrhein-Westfalen",
+    "query": "32425 Minden Kutenhauser Straße 72, Nordrhein-Westfalen, Deutschland"
+  },
+  "59379 144 Selm Auf der Koppel 100 Nordrhein-Westfalen": {
+    "lat": 51.653285,
+    "lon": 7.4941488,
+    "display_name": "Auf der Koppel, 59379, Selm, Nordrhein-Westfalen",
+    "query": "59379 Selm Auf der Koppel 100, Nordrhein-Westfalen, Deutschland"
+  },
+  "41179 108 Mönchengladbach Am Rickelrather Weg 35 Nordrhein-Westfalen": {
+    "lat": 51.1619637,
+    "lon": 6.3205703,
+    "display_name": "Am Rickelrather Weg, 41179, Mönchengladbach, Nordrhein-Westfalen",
+    "query": "41179 Mönchengladbach Am Rickelrather Weg 35, Nordrhein-Westfalen, Deutschland"
+  },
+  "52355 89 Düren Im Eichenbruch 201 Nordrhein-Westfalen": {
+    "lat": 50.7778758,
+    "lon": 6.4159414,
+    "display_name": "Tennisgemeinschaft Gürzenich-Wald e.V., Im Eichenbruch, 52355, Düren, Nordrhein-Westfalen",
+    "query": "52355 Düren Im Eichenbruch 201, Nordrhein-Westfalen, Deutschland"
+  },
+  "45721 121 Haltern am See, Stadt Nordrhein-Westfalen": {
+    "lat": 51.7412932,
+    "lon": 7.182726,
+    "display_name": "Feuerwehr Haltern Stadt, Holtwicker Straße, 45721, Haltern am See, Nordrhein-Westfalen",
+    "query": "45721 Haltern am See, Stadt, Nordrhein-Westfalen, Deutschland"
+  },
+  "41372 110 Niederkrüchten Roermonder Straße 40 Nordrhein-Westfalen": {
+    "lat": 51.2099528,
+    "lon": 6.1336276,
+    "display_name": "Roermonder Straße, 41372, Niederkrüchten, Nordrhein-Westfalen",
+    "query": "41372 Niederkrüchten Roermonder Straße 40, Nordrhein-Westfalen, Deutschland"
+  },
+  "48432 123 Rheine Ohner Damm 46 Nordrhein-Westfalen": {
+    "lat": 52.280048,
+    "lon": 7.3909956,
+    "display_name": "Ohner Damm, 48432, Rheine, Nordrhein-Westfalen",
+    "query": "48432 Rheine Ohner Damm 46, Nordrhein-Westfalen, Deutschland"
+  },
+  "51580 98 Reichshof Mohrenbacher Straße K53 Nordrhein-Westfalen": {
+    "lat": 50.9234478,
+    "lon": 7.760012,
+    "display_name": "Mohrenbacher Straße, 51580, Reichshof, Nordrhein-Westfalen",
+    "query": "51580 Reichshof Mohrenbacher Straße K53, Nordrhein-Westfalen, Deutschland"
+  },
+  "59073 144 Hamm Frielicker Weg 211 Nordrhein-Westfalen": {
+    "lat": 51.7170069,
+    "lon": 7.8316476,
+    "display_name": "Frielicker Weg, 59073, Hamm, Nordrhein-Westfalen",
+    "query": "59073 Hamm Frielicker Weg 211, Nordrhein-Westfalen, Deutschland"
+  },
+  "53842 96 Troisdorf Alte Kölner Straße 1 Nordrhein-Westfalen": {
+    "lat": 50.8582298,
+    "lon": 7.1844655,
+    "display_name": "Alte Kölner Straße, 53842, Troisdorf, Nordrhein-Westfalen",
+    "query": "53842 Troisdorf Alte Kölner Straße 1, Nordrhein-Westfalen, Deutschland"
+  },
+  "33605 131 Bielefeld Detmolder Str. 440 Nordrhein-Westfalen": {
+    "lat": 51.9970897,
+    "lon": 8.5890431,
+    "display_name": "Detmolder Straße, 33605, Bielefeld, Nordrhein-Westfalen",
+    "query": "33605 Bielefeld Detmolder Str. 440, Nordrhein-Westfalen, Deutschland"
+  },
+  "33605 131 Bielefeld Jagdweg 3 Nordrhein-Westfalen": {
+    "lat": 51.99733,
+    "lon": 8.5834118,
+    "display_name": "Naafi, Jagdweg, 33605, Bielefeld, Nordrhein-Westfalen",
+    "query": "33605 Bielefeld Jagdweg 3, Nordrhein-Westfalen, Deutschland"
+  },
+  "33605 131 Bielefeld Lipper Hellweg 243 Nordrhein-Westfalen": {
+    "lat": 51.9926921,
+    "lon": 8.5859513,
+    "display_name": "Lipper Hellweg, 33605, Bielefeld, Nordrhein-Westfalen",
+    "query": "33605 Bielefeld Lipper Hellweg 243, Nordrhein-Westfalen, Deutschland"
+  },
+  "40213 105 Düsseldorf Grütersaaper Weg Nordrhein-Westfalen": {
+    "lat": 51.264793,
+    "lon": 6.8536761,
+    "display_name": "Segelfluggelände Düsseldorf-Wolfsaap, Grütersaaper Weg, 40472, Düsseldorf, Nordrhein-Westfalen",
+    "query": "40213 Düsseldorf Grütersaaper Weg, Nordrhein-Westfalen, Deutschland"
+  },
+  "52249 87 Eschweiler Phönixstraße 1 Nordrhein-Westfalen": {
+    "lat": 50.806508,
+    "lon": 6.2400837,
+    "display_name": "Eschweiler-Aue, Phönixstraße, 52249, Eschweiler, Nordrhein-Westfalen",
+    "query": "52249 Eschweiler Phönixstraße 1, Nordrhein-Westfalen, Deutschland"
+  },
+  "47804 109 Krefeld, Stadt Stockweg 10 Nordrhein-Westfalen": {
+    "lat": 51.2962091,
+    "lon": 6.4991649,
+    "display_name": "Stockweg, 47804, Krefeld, Nordrhein-Westfalen",
+    "query": "47804 Krefeld, Stadt Stockweg 10, Nordrhein-Westfalen, Deutschland"
+  },
+  "41065 108 Mönchengladbach Kaldenkirchener Straße 131 Nordrhein-Westfalen": {
+    "lat": 51.2254705,
+    "lon": 6.4311287,
+    "display_name": "Kaldenkirchener Straße, 41066, Mönchengladbach, Nordrhein-Westfalen",
+    "query": "41065 Mönchengladbach Kaldenkirchener Straße 131, Nordrhein-Westfalen, Deutschland"
+  },
+  "59494 145 Soest Hiddingser Weg 125 Nordrhein-Westfalen": {
+    "lat": 51.5507305,
+    "lon": 8.11226,
+    "display_name": "Hiddingser Weg, 59494, Soest, Nordrhein-Westfalen",
+    "query": "59494 Soest Hiddingser Weg 125, Nordrhein-Westfalen, Deutschland"
+  },
+  "57072 147 Siegen Herderstraße 2 Nordrhein-Westfalen": {
+    "lat": 50.8839,
+    "lon": 8.0182952,
+    "display_name": "Herderstraße, 57072, Siegen, Nordrhein-Westfalen",
+    "query": "57072 Siegen Herderstraße 2, Nordrhein-Westfalen, Deutschland"
+  },
+  "58640 149 Iserlohn Im Elsensiepen 15 Nordrhein-Westfalen": {
+    "lat": 51.4053148,
+    "lon": 7.7256657,
+    "display_name": "Im Elsensiepen, 58640, Iserlohn, Nordrhein-Westfalen",
+    "query": "58640 Iserlohn Im Elsensiepen 15, Nordrhein-Westfalen, Deutschland"
+  },
+  "40629 105 Düsseldorf Knittkuhler Str. 2 Nordrhein-Westfalen": {
+    "lat": 51.2595479,
+    "lon": 6.8792203,
+    "display_name": "Knittkuhler Straße, 40629, Düsseldorf, Nordrhein-Westfalen",
+    "query": "40629 Düsseldorf Knittkuhler Str. 2, Nordrhein-Westfalen, Deutschland"
+  },
+  "48149 128 Münster Hoher Heckenweg 284 Nordrhein-Westfalen": {
+    "lat": 51.9920793,
+    "lon": 7.6503325,
+    "display_name": "Hoher Heckenweg, 48157, Münster, Nordrhein-Westfalen",
+    "query": "48149 Münster Hoher Heckenweg 284, Nordrhein-Westfalen, Deutschland"
+  },
+  "41179 108 Mönchengladbach Queens Avenue u.a. 114 Nordrhein-Westfalen": {
+    "lat": 51.1755603,
+    "lon": 6.3155786,
+    "display_name": "Queens Avenue, 41179, Mönchengladbach, Nordrhein-Westfalen",
+    "query": "41179 Mönchengladbach Queens Avenue u.a. 114, Nordrhein-Westfalen, Deutschland"
+  },
+  "33334 131 Gütersloh Princess Royal Barracks 269 Nordrhein-Westfalen": {
+    "lat": 51.9256265,
+    "lon": 8.3050548,
+    "display_name": "ehem. Princess Royal Barracks, Gütersloh, Nordrhein-Westfalen",
+    "query": "33334 Gütersloh Princess Royal Barracks 269, Nordrhein-Westfalen, Deutschland"
+  },
+  "33604 131 Bielefeld Jagdweg 75 Nordrhein-Westfalen": {
+    "lat": 51.9924212,
+    "lon": 8.5802131,
+    "display_name": "Jagdweg, 33605, Bielefeld, Nordrhein-Westfalen",
+    "query": "33604 Bielefeld Jagdweg 75, Nordrhein-Westfalen, Deutschland"
+  },
+  "33332 131 Gütersloh Mansergh Barracks 1 Nordrhein-Westfalen": {
+    "lat": 51.8975446,
+    "lon": 8.4105867,
+    "display_name": "Ehem. Mansergh Barracks, Gütersloh, Nordrhein-Westfalen",
+    "query": "33332 Gütersloh Mansergh Barracks 1, Nordrhein-Westfalen, Deutschland"
+  },
+  "33098 136 Paderborn Husarenstraße 1 Nordrhein-Westfalen": {
+    "lat": 51.7565702,
+    "lon": 8.7186202,
+    "display_name": "Husarenstraße, 33104, Paderborn, Nordrhein-Westfalen",
+    "query": "33098 Paderborn Husarenstraße 1, Nordrhein-Westfalen, Deutschland"
+  },
+  "33604 131 Bielefeld Oldentruper Straße 65 Nordrhein-Westfalen": {
+    "lat": 52.0131675,
+    "lon": 8.5615408,
+    "display_name": "Oldentruper Straße, 33604, Bielefeld, Nordrhein-Westfalen",
+    "query": "33604 Bielefeld Oldentruper Straße 65, Nordrhein-Westfalen, Deutschland"
+  },
+  "54518 201 Bergweiler Zum Mesenberg 19 Rheinland-Pfalz": {
+    "lat": 49.9647082,
+    "lon": 6.819875,
+    "display_name": "Zum Werthelstein, 54518, Bergweiler, Rheinland-Pfalz",
+    "query": "54518 Bergweiler Zum Mesenberg 19, Rheinland-Pfalz, Deutschland"
+  },
+  "67292 208 Kirchheimbolanden Frankenstraße 21 Rheinland-Pfalz": {
+    "lat": 49.6647569,
+    "lon": 7.9795355,
+    "display_name": "Frankenstraße, 67292, Kirchheimbolanden, Rheinland-Pfalz",
+    "query": "67292 Kirchheimbolanden Frankenstraße 21, Rheinland-Pfalz, Deutschland"
+  },
+  "67678 208 Mehlingen An der Heide 7 Rheinland-Pfalz": {
+    "lat": 49.4923758,
+    "lon": 7.8482018,
+    "display_name": "An der Heide, 67678, Mehlingen, Rheinland-Pfalz",
+    "query": "67678 Mehlingen An der Heide 7, Rheinland-Pfalz, Deutschland"
+  },
+  "55494 199 Dichtelbach Im Wald 1 Rheinland-Pfalz": {
+    "lat": 50.0037079,
+    "lon": 7.6412007,
+    "display_name": "Im Schulwald, 55494, Rheinböllen, Rheinland-Pfalz",
+    "query": "55494 Dichtelbach Im Wald 1, Rheinland-Pfalz, Deutschland"
+  },
+  "67657 208 Kaiserslautern Mannheimer Straße 3413 Rheinland-Pfalz": {
+    "lat": 49.4434773,
+    "lon": 7.837722,
+    "display_name": "Mannheimer Straße, 67657, Kaiserslautern, Rheinland-Pfalz",
+    "query": "67657 Kaiserslautern Mannheimer Straße 3413, Rheinland-Pfalz, Deutschland"
+  },
+  "66869 208 Kusel Haischbachstraße 100 Rheinland-Pfalz": {
+    "lat": 49.5466749,
+    "lon": 7.4082578,
+    "display_name": "Haischbachstraße, 66869, Kusel, Rheinland-Pfalz",
+    "query": "66869 Kusel Haischbachstraße 100, Rheinland-Pfalz, Deutschland"
+  },
+  "67346 207 Speyer Spaldinger Straße 100 Rheinland-Pfalz": {
+    "lat": 49.3596786,
+    "lon": 8.4269649,
+    "display_name": "Aufnahmeeinrichtung für Asylbegehrende (AfA) Speyer, Spaldinger Straße, 67346, Speyer, Rheinland-Pfalz",
+    "query": "67346 Speyer Spaldinger Straße 100, Rheinland-Pfalz, Deutschland"
+  },
+  "76726 210 Germersheim Sondersheimerstraße 5 Rheinland-Pfalz": {
+    "lat": 49.2222749,
+    "lon": 8.36659,
+    "display_name": "Germersheim, 76726, Rheinland-Pfalz",
+    "query": "76726 Germersheim Sondersheimerstraße 5, Rheinland-Pfalz, Deutschland"
+  },
+  "57520 196 Emmerzhausen an der B54 Rheinland-Pfalz": {
+    "lat": 50.7213879,
+    "lon": 8.0238068,
+    "display_name": "Emmerzhausen Hauptstraße, Hauptstraße, 57520, Emmerzhausen, Rheinland-Pfalz",
+    "query": "57520 Emmerzhausen an der B54, Rheinland-Pfalz, Deutschland"
+  },
+  "55743 200 Idar-Oberstein Im Stäbel 50 Rheinland-Pfalz": {
+    "lat": 49.7204026,
+    "lon": 7.2853526,
+    "display_name": "Im Stäbel, 55743, Idar-Oberstein, Rheinland-Pfalz",
+    "query": "55743 Idar-Oberstein Im Stäbel 50, Rheinland-Pfalz, Deutschland"
+  },
+  "04880 150 Elsnig Butterstr. Sachsen": {
+    "lat": 51.5901194,
+    "lon": 12.9068958,
+    "display_name": "Butterstraße, 04880, Elsnig, Sachsen",
+    "query": "04880 Elsnig Butterstr., Sachsen, Deutschland"
+  },
+  "04880 150 Elsnig Sachsen": {
+    "lat": 51.6109362,
+    "lon": 12.9274616,
+    "display_name": "Kirche Elsnig, Bahnhofstraße, 04880, Elsnig, Sachsen",
+    "query": "04880 Elsnig, Sachsen, Deutschland"
+  },
+  "04849 150 Söllichau/Kossa Dahlenberger Straße 1 Sachsen": {
+    "lat": 51.620578,
+    "lon": 12.6675313,
+    "display_name": "Söllichauer Straße, 04849, Laußig, Sachsen",
+    "query": "04849 Söllichau/Kossa Dahlenberger Straße 1, Sachsen, Deutschland"
+  },
+  "04862 150 Mockrehna Brunnenstraße 35 Sachsen": {
+    "lat": 51.4858899,
+    "lon": 12.7790757,
+    "display_name": "Brunnenstraße, 04862, Mockrehna, Sachsen",
+    "query": "04862 Mockrehna Brunnenstraße 35, Sachsen, Deutschland"
+  },
+  "39288 69 Burg, Stadt Sachsen-Anhalt": {
+    "lat": 52.2668992,
+    "lon": 11.8603395,
+    "display_name": "Denkmal zur kampflosen Übergabe der Stadt, Bürgermarkstraße, 39288, Burg, Sachsen-Anhalt",
+    "query": "39288 Burg, Stadt, Sachsen-Anhalt, Deutschland"
+  },
+  "39576 66 Hansestadt Stendal Möringer Weg 10/12 Sachsen-Anhalt": {
+    "lat": 52.6043336,
+    "lon": 11.8301348,
+    "display_name": "Möringer Weg, 39576, Stendal, Sachsen-Anhalt",
+    "query": "39576 Hansestadt Stendal Möringer Weg 10/12, Sachsen-Anhalt, Deutschland"
+  },
+  "39317 66 Elbe-Parey Schopsdorfer Industriestraße 8 Sachsen-Anhalt": {
+    "lat": 52.3587452,
+    "lon": 11.9558158,
+    "display_name": "Pareyer Straße, 39317, Elbe-Parey, Sachsen-Anhalt",
+    "query": "39317 Elbe-Parey Schopsdorfer Industriestraße 8, Sachsen-Anhalt, Deutschland"
+  },
+  "38820 68 Halberstadt, Stadt Friedrich-List-Straße Sachsen-Anhalt": {
+    "lat": 51.8656796,
+    "lon": 11.0509415,
+    "display_name": "Friedrich-List-Straße, 38820, Halberstadt, Sachsen-Anhalt",
+    "query": "38820 Halberstadt, Stadt Friedrich-List-Straße, Sachsen-Anhalt, Deutschland"
+  },
+  "39218 69 Schönebeck (Elbe) Magdeburger Straße 86-90 Sachsen-Anhalt": {
+    "lat": 52.0079216,
+    "lon": 11.7159678,
+    "display_name": "Magdeburger Straße, 39218, Schönebeck (Elbe), Sachsen-Anhalt",
+    "query": "39218 Schönebeck (Elbe) Magdeburger Straße 86-90, Sachsen-Anhalt, Deutschland"
+  },
+  "39638 66 Jävenitz Zum Prinzendamm 24 Sachsen-Anhalt": {
+    "lat": 52.5202644,
+    "lon": 11.4938979,
+    "display_name": "Zum Prinzendamm, 39638, Gardelegen, Sachsen-Anhalt",
+    "query": "39638 Jävenitz Zum Prinzendamm 24, Sachsen-Anhalt, Deutschland"
+  },
+  "24106 5 Kiel Hertastraße 7 Schleswig-Holstein": {
+    "lat": 54.3557791,
+    "lon": 10.1320482,
+    "display_name": "Landesamt für Vermessung und Geoinformation Schleswig-Holstein, Mercatorstraße, 24106, Kiel, Schleswig-Holstein",
+    "query": "24106 Kiel Hertastraße 7, Schleswig-Holstein, Deutschland"
+  },
+  "24106 5 Kiel Arkonastr. 1 Schleswig-Holstein": {
+    "lat": 54.3598569,
+    "lon": 10.136284,
+    "display_name": "Maritimes Viertel e.V., Arkonastraße, 24106, Kiel, Schleswig-Holstein",
+    "query": "24106 Kiel Arkonastr. 1, Schleswig-Holstein, Deutschland"
+  },
+  "25999 2 Kampen (Sylt) Brönshooger Weg 5 Schleswig-Holstein": {
+    "lat": 54.9499095,
+    "lon": 8.3422946,
+    "display_name": "Brönshooger Weg, 25999, Kampen (Sylt), Schleswig-Holstein",
+    "query": "25999 Kampen (Sylt) Brönshooger Weg 5, Schleswig-Holstein, Deutschland"
+  },
+  "23556 11 Lübeck Wüstenei Schleswig-Holstein": {
+    "lat": 53.8911227,
+    "lon": 10.593507,
+    "display_name": "Wüstenei, 23556, Lübeck, Schleswig-Holstein",
+    "query": "23556 Lübeck Wüstenei, Schleswig-Holstein, Deutschland"
+  },
+  "25980 2 Sylt-Ost Flughafenstraße 1 Schleswig-Holstein": {
+    "lat": 54.9138972,
+    "lon": 8.3305107,
+    "display_name": "Terminal 1, Flughafenstraße, 25980, Sylt, Schleswig-Holstein",
+    "query": "25980 Sylt-Ost Flughafenstraße 1, Schleswig-Holstein, Deutschland"
+  },
+  "24159 5 Kiel Boelckestraße 100 Schleswig-Holstein": {
+    "lat": 54.3830366,
+    "lon": 10.1436269,
+    "display_name": "Bato's Spezialitäten-Restaurant, Boelckestraße, 24159, Kiel, Schleswig-Holstein",
+    "query": "24159 Kiel Boelckestraße 100, Schleswig-Holstein, Deutschland"
+  },
+  "25917 1 Leck Klixbüller Chaussee Schleswig-Holstein": {
+    "lat": 54.7769775,
+    "lon": 8.965959,
+    "display_name": "Klixbüller Chaussee, 25917, Leck, Schleswig-Holstein",
+    "query": "25917 Leck Klixbüller Chaussee, Schleswig-Holstein, Deutschland"
+  },
+  "24159 5 Kiel Schusterkrug 1 Schleswig-Holstein": {
+    "lat": 54.3841172,
+    "lon": 10.1539077,
+    "display_name": "Schusterkrug, 24159, Kiel, Schleswig-Holstein",
+    "query": "24159 Kiel Schusterkrug 1, Schleswig-Holstein, Deutschland"
+  },
+  "24534 6 Neumünster Färberstr. 92 Schleswig-Holstein": {
+    "lat": 54.0709439,
+    "lon": 9.9733585,
+    "display_name": "Piratenpartei Deutschland Landesverband Schleswig-Holstein, Wasbeker Straße, 24534, Neumünster, Schleswig-Holstein",
+    "query": "24534 Neumünster Färberstr. 92, Schleswig-Holstein, Deutschland"
+  },
+  "25917 1 Leck Ketelsburger Weg 1 Schleswig-Holstein": {
+    "lat": 54.7909003,
+    "lon": 8.9726431,
+    "display_name": "Ketelsburger Weg, 25917, Leck, Schleswig-Holstein",
+    "query": "25917 Leck Ketelsburger Weg 1, Schleswig-Holstein, Deutschland"
+  },
+  "24944 1 Flensburg, Stadt Am Sattelpl. 19-9 Schleswig-Holstein": {
+    "lat": 54.8186938,
+    "lon": 9.4651675,
+    "display_name": "Am Sattelplatz, 24944, Flensburg, Schleswig-Holstein",
+    "query": "24944 Flensburg, Stadt Am Sattelpl. 19-9, Schleswig-Holstein, Deutschland"
+  },
+  "25917 1 Leck Klixbüller Chaussee 12 Schleswig-Holstein": {
+    "lat": 54.7814178,
+    "lon": 8.9536124,
+    "display_name": "Klixbüller Chaussee, 25917, Leck, Schleswig-Holstein",
+    "query": "25917 Leck Klixbüller Chaussee 12, Schleswig-Holstein, Deutschland"
+  },
+  "24106 5 Kiel Mecklenburger Str. 48-52 Schleswig-Holstein": {
+    "lat": 54.3625754,
+    "lon": 10.1442123,
+    "display_name": "Mecklenburger Straße, 24106, Kiel, Schleswig-Holstein",
+    "query": "24106 Kiel Mecklenburger Str. 48-52, Schleswig-Holstein, Deutschland"
+  },
+  "24106 5 Kiel Mecklenburger Straße 48-52 Schleswig-Holstein": {
+    "lat": 54.3625754,
+    "lon": 10.1442123,
+    "display_name": "Mecklenburger Straße, 24106, Kiel, Schleswig-Holstein",
+    "query": "24106 Kiel Mecklenburger Straße 48-52, Schleswig-Holstein, Deutschland"
+  },
+  "24109 5 Kiel Georg-Feydt-Weg 35 Schleswig-Holstein": {
+    "lat": 54.3159497,
+    "lon": 10.0785395,
+    "display_name": "THW Ortsverband Kiel, Georg-Feydt-Weg, 24109, Kiel, Schleswig-Holstein",
+    "query": "24109 Kiel Georg-Feydt-Weg 35, Schleswig-Holstein, Deutschland"
+  },
+  "24161 5 Altenholz Am Schießstand Schleswig-Holstein": {
+    "lat": 54.3956762,
+    "lon": 10.1187695,
+    "display_name": "Altenholz, 24161, Schleswig-Holstein",
+    "query": "24161 Altenholz Am Schießstand, Schleswig-Holstein, Deutschland"
+  },
+  "24106 5 Kiel Uferstraße 21 Schleswig-Holstein": {
+    "lat": 54.3654047,
+    "lon": 10.1352036,
+    "display_name": "Uferstraße, 24106, Kiel, Schleswig-Holstein",
+    "query": "24106 Kiel Uferstraße 21, Schleswig-Holstein, Deutschland"
+  },
+  "25878 2 Seeth Hauptstraße 100 Schleswig-Holstein": {
+    "lat": 54.3655931,
+    "lon": 9.1612269,
+    "display_name": "Hauptstraße, 25878, Seeth, Schleswig-Holstein",
+    "query": "25878 Seeth Hauptstraße 100, Schleswig-Holstein, Deutschland"
+  },
+  "23826 8 Todesfelde Fredesdorfer Str. Schleswig-Holstein": {
+    "lat": 53.891567,
+    "lon": 10.1766227,
+    "display_name": "Todesfelde, Fredesdorfer Straße, Fredesdorfer Straße, 23826, Todesfelde, Schleswig-Holstein",
+    "query": "23826 Todesfelde Fredesdorfer Str., Schleswig-Holstein, Deutschland"
+  },
+  "25492 7 Heist Bültenkoppel 19 Schleswig-Holstein": {
+    "lat": 53.644297,
+    "lon": 9.7046073,
+    "display_name": "Tower-Restaurant Uetersen-Heist, Bültenkoppel, 25492, Heist, Schleswig-Holstein",
+    "query": "25492 Heist Bültenkoppel 19, Schleswig-Holstein, Deutschland"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-sachsen-157-elsnig-butterstr",
+      "name": "BImA-Portfolio: 04880 Elsnig Butterstr.",
+      "lat": 51.5901194,
+      "lon": 12.9068958,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Sachsen",
+        "plz": "04880",
+        "bundestagswahlkreis": "150",
+        "address_text": "Elsnig Butterstr.",
+        "geocode_query": "04880 Elsnig Butterstr., Sachsen, Deutschland",
+        "geocode_display_name": "Butterstraße, 04880, Elsnig, Sachsen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-sachsen-158-elsnig",
+      "name": "BImA-Portfolio: 04880 Elsnig",
+      "lat": 51.6109362,
+      "lon": 12.9274616,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Sachsen",
+        "plz": "04880",
+        "bundestagswahlkreis": "150",
+        "address_text": "Elsnig",
+        "geocode_query": "04880 Elsnig, Sachsen, Deutschland",
+        "geocode_display_name": "Kirche Elsnig, Bahnhofstraße, 04880, Elsnig, Sachsen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-sachsen-159-soellichau-kossa-dahlenberger-strasse-1",
+      "name": "BImA-Portfolio: 04849 Söllichau/Kossa Dahlenberger Straße 1",
+      "lat": 51.620578,
+      "lon": 12.6675313,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Sachsen",
+        "plz": "04849",
+        "bundestagswahlkreis": "150",
+        "address_text": "Söllichau/Kossa Dahlenberger Straße 1",
+        "geocode_query": "04849 Söllichau/Kossa Dahlenberger Straße 1, Sachsen, Deutschland",
+        "geocode_display_name": "Söllichauer Straße, 04849, Laußig, Sachsen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-sachsen-160-mockrehna-brunnenstrasse-35",
+      "name": "BImA-Portfolio: 04862 Mockrehna Brunnenstraße 35",
+      "lat": 51.4858899,
+      "lon": 12.7790757,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Sachsen",
+        "plz": "04862",
+        "bundestagswahlkreis": "150",
+        "address_text": "Mockrehna Brunnenstraße 35",
+        "geocode_query": "04862 Mockrehna Brunnenstraße 35, Sachsen, Deutschland",
+        "geocode_display_name": "Brunnenstraße, 04862, Mockrehna, Sachsen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

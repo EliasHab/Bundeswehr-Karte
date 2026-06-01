@@ -907,7 +907,8 @@
             "tags": {
                 "fixme": "Umriss korrigieren",
                 "landuse": "military",
-                "name": "Standortübungsplatz Höll"
+                "name": "Standortübungsplatz Höll",
+                "military": "training_area"
             }
         },
         {
@@ -1335,7 +1336,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "31",
                 "addr:postcode": "66740",
-                "addr:street": "Wallerfanger StraÃŸe",
+                "addr:street": "Wallerfanger Straße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Graf-Werder-Kaserne",
@@ -1768,7 +1769,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz"
+                "name": "Standortübungsplatz",
+                "military": "training_area"
             }
         },
         {

@@ -691,7 +691,7 @@
                 "name:en": "Bundeswehr University Munich",
                 "name:es": "Universidad Bundeswehr de Múnich",
                 "name:fr": "Université de la Bundeswehr à Munich",
-                "name:ja": "ãƒŸãƒ¥ãƒ³ãƒ˜ãƒ³é€£é‚¦è»å¤§å­¦",
+                "name:ja": "ミュンヘン連邦軍大学",
                 "name:pl": "Uniwersytet Bundeswehry w Monachium",
                 "name:ru": "Ð£Ð½Ð¸Ð²ÐµÑ€ÑÐ¸Ñ‚ÐµÑ‚ Ð±ÑƒÐ½Ð´ÐµÑÐ²ÐµÑ€Ð° Ð² ÐœÑŽÐ½Ñ…ÐµÐ½Ðµ",
                 "old_name": "Hochschule der Bundeswehr München",
@@ -2117,7 +2117,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "128",
                 "addr:postcode": "80637",
-                "addr:street": "Dachauer StraÃŸe",
+                "addr:street": "Dachauer Straße",
                 "landuse": "military",
                 "military": "office",
                 "name": "Bundeswehrverwaltungszentrum"
@@ -2540,7 +2540,7 @@
                 "access": "no",
                 "description": "Blindgänger und Gefahr für Leib und Leben; Unbefugtes Betreten verboten",
                 "landuse": "military",
-                "military":"training_area",
+                "military": "training_area",
                 "note": "Sign: Militärischer Sicherheitsbereich; Gebiet ist nicht mehr abgesperrt.",
                 "name": "Gefahrenbereich bei Garching-Hochbrück"
             }
@@ -3876,7 +3876,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "12",
                 "addr:postcode": "82131",
-                "addr:street": "WanneystraÃŸe",
+                "addr:street": "Wanneystraße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Bundesnachrichtendienst",
@@ -6444,7 +6444,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "1",
                 "addr:postcode": "85053",
-                "addr:street": "Manchinger StraÃŸe",
+                "addr:street": "Manchinger Straße",
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "barracks",
@@ -8929,7 +8929,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "58-60",
                 "addr:postcode": "95030",
-                "addr:street": "Kulmbacher StraÃŸe",
+                "addr:street": "Kulmbacher Straße",
                 "barrier": "wall",
                 "landuse": "military",
                 "military": "barracks",
@@ -9120,7 +9120,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "training_area",
                 "note:de": "Militärischer Sicherheitsbereich",
                 "name": "Gefahrenbereich bei Hof-Hohensaas"
             }
@@ -9474,7 +9474,8 @@
             "tags": {
                 "fixme": "There is also a Natura 2000 site in the area, but with a different shape/size. Needs to be added. See wikidata: https://www.wikidata.org/wiki/Q60766089",
                 "landuse": "military",
-                "name": "Standortübungsplatz Murnau-Spatzenhausen"
+                "name": "Standortübungsplatz Murnau-Spatzenhausen",
+                "military": "training_area"
             }
         },
         {
@@ -10981,7 +10982,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz Bogen I"
+                "name": "Standortübungsplatz Bogen I",
+                "military": "training_area"
             }
         },
         {
@@ -12198,7 +12200,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz Murnau-Spatzenhausen"
+                "name": "Standortübungsplatz Murnau-Spatzenhausen",
+                "military": "training_area"
             }
         },
         {
@@ -12521,7 +12524,7 @@
                 "addr:city": "Bad Aibling",
                 "addr:housenumber": "52",
                 "addr:postcode": "83043",
-                "addr:street": "GrassingerstraÃŸe",
+                "addr:street": "Grassingerstraße",
                 "barrier": "fence",
                 "description": "Tarnbezeichnung bis 2014: Fernmeldeweitverkehrsstelle der Bundeswehr - FmWVStBw",
                 "landuse": "military",
@@ -12991,7 +12994,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz"
+                "name": "Standortübungsplatz",
+                "military": "training_area"
             }
         },
         {
@@ -13093,7 +13097,7 @@
                 }
             ],
             "tags": {
-                "description": "SchieÃŸanlage",
+                "description": "Schießanlage",
                 "landuse": "military",
                 "military": "range"
             }
@@ -13389,7 +13393,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz Roding"
+                "name": "Standortübungsplatz Roding",
+                "military": "training_area"
             }
         },
         {
@@ -13517,7 +13522,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz Bogen II"
+                "name": "Standortübungsplatz Bogen II",
+                "military": "training_area"
             }
         },
         {
@@ -15546,7 +15552,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "communications_facility",
                 "source": "Yahoo / YWMS",
                 "name": "Gefahrenbereich bei Wippenhausen"
             }
@@ -15806,7 +15812,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz Wackerstein"
+                "name": "Standortübungsplatz Wackerstein",
+                "military": "training_area"
             }
         },
         {
@@ -16589,7 +16596,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "1",
                 "addr:postcode": "93053",
-                "addr:street": "BajuwarenstraÃŸe",
+                "addr:street": "Bajuwarenstraße",
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "Bajuwarenkaserne"
@@ -22104,7 +22111,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz"
+                "name": "Standortübungsplatz",
+                "military": "training_area"
             }
         },
         {
@@ -22795,7 +22803,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz \"Wasser\""
+                "name": "Standortübungsplatz \"Wasser\"",
+                "military": "training_area"
             }
         },
         {
@@ -23692,7 +23701,7 @@
             ],
             "tags": {
                 "building": "yes",
-                "description": "WIKIPEDIA: Die Luftwaffe lieÃŸ 1938 einen 35 Meter hohen Holzturm errichten, dessen Verwendungszweck als geheim galt. 1942 brannte er aus â€žunerklÃ¤rlichen GrÃ¼ndenâ€œ nieder. Am 14. November 1951 requirierten US-StreitkrÃ¤fte einen Teil des Gipfels und errichte",
+                "description": "WIKIPEDIA: Die Luftwaffe ließ 1938 einen 35 Meter hohen Holzturm errichten, dessen Verwendungszweck als geheim galt. 1942 brannte er aus „unerklärlichen Gründen“ nieder. Am 14. November 1951 requirierten US-Streitkräfte einen Teil des Gipfels und errichte",
                 "landuse": "military",
                 "military": "communications_facility",
                 "name": "Fernmeldeturm Fernmeldesektor E",
@@ -24392,7 +24401,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "142",
                 "addr:postcode": "92637",
-                "addr:street": "FrauenrichterstraÃŸe",
+                "addr:street": "Frauenrichterstraße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Major-Radloff-Kaserne",
@@ -25818,7 +25827,8 @@
                 "alt_name": "Standortübungsplatz Freyung-Kreuzberg",
                 "landuse": "military",
                 "name": "Standortübungsplatz Freyung-Linden",
-                "source": "Bing"
+                "source": "Bing",
+                "military": "training_area"
             }
         },
         {
@@ -26187,7 +26197,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz Cham-Waffenbrunn"
+                "name": "Standortübungsplatz Cham-Waffenbrunn",
+                "military": "training_area"
             }
         },
         {
@@ -34967,7 +34978,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "training_area",
                 "name": "Gefahrenbereich bei Fürstenfeldbruck-Lindach"
             }
         },
@@ -35193,8 +35204,8 @@
                 "addr:city": "Feldafing",
                 "addr:housenumber": "46",
                 "addr:postcode": "82340",
-                "addr:street": "Tutzinger StraÃŸe",
-                "description": "Kaserne heiÃŸt Fernmeldeschule",
+                "addr:street": "Tutzinger Straße",
+                "description": "Kaserne heißt Fernmeldeschule",
                 "landuse": "military",
                 "military": "school",
                 "name": "Schule Informationstechnik der Bundeswehr",
@@ -36282,14 +36293,14 @@
                 "addr:housenumber": "1-29",
                 "addr:postcode": "82481",
                 "addr:street": "In der Kofel",
-                "alt_name": "EdelweiÃŸkaserne",
+                "alt_name": "Edelweißkaserne",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "EdelweiÃŸ-Kaserne",
+                "name": "Edelweiß-Kaserne",
                 "source": "geoimage.at",
                 "source:addr": "http://www.deutschesheer.de/portal/poc/10div?uri=ci:bw.heer_10div.dienststellen.brig23.truppenteile.gebjg.anfahrt",
                 "wikidata": "Q104628136",
-                "wikipedia": "de:EdelweiÃŸ-Kaserne"
+                "wikipedia": "de:Edelweiß-Kaserne"
             }
         },
         {
@@ -37174,7 +37185,8 @@
             "tags": {
                 "fixme": "Grenze nur grob geschätzt.",
                 "landuse": "military",
-                "name": "Standortübungsplatz"
+                "name": "Standortübungsplatz",
+                "military": "training_area"
             }
         },
         {
@@ -38892,10 +38904,10 @@
                 "addr:country": "DE",
                 "addr:housenumber": "30",
                 "addr:postcode": "86972",
-                "addr:street": "BurglachbergstraÃŸe",
+                "addr:street": "Burglachbergstraße",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Franz-Josef-StrauÃŸ-Kaserne",
+                "name": "Franz-Josef-Strauß-Kaserne",
                 "source:addr": "http://www.deutschesheer.de/portal/poc/ha?uri=ci:bw.heer_ha.dienststell.llandtrpschu.uberu.anfahr"
             }
         },
@@ -39589,7 +39601,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz"
+                "name": "Standortübungsplatz",
+                "military": "training_area"
             }
         },
         {
@@ -41913,7 +41926,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "Standortübungsplatz Metting"
+                "name": "Standortübungsplatz Metting",
+                "military": "training_area"
             }
         },
         {
@@ -43465,7 +43479,7 @@
                 "contact:country": "DE",
                 "contact:housenumber": "60",
                 "contact:postcode": "82418",
-                "contact:street": "Weilheimer StraÃŸe",
+                "contact:street": "Weilheimer Straße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Werdenfelser Kaserne",
@@ -45023,7 +45037,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "Standortübungsplatz Traunstein-Kammer"
+                "name": "Standortübungsplatz Traunstein-Kammer",
+                "military": "training_area"
             }
         },
         {
@@ -46347,9 +46362,10 @@
                 }
             ],
             "tags": {
-                "description": "Kernbereich ist militärischer Sicherheitsbereich; dort nur Fußgänger auf markierten Wanderwegen (kÃ¶nnen zeitweise aber gesperrt werden). Im sÃ¼dlichen Rand militÃ¤rischer Bereich; dort keine wesentlichen EinschrÃ¤nkungen.",
+                "description": "Kernbereich ist militärischer Sicherheitsbereich; dort nur Fußgänger auf markierten Wanderwegen (können zeitweise aber gesperrt werden). Im südlichen Rand militärischer Bereich; dort keine wesentlichen Einschränkungen.",
                 "landuse": "military",
-                "name": "Standortübungsplatz Mittenwald"
+                "name": "Standortübungsplatz Mittenwald",
+                "military": "training_area"
             }
         },
         {
@@ -47124,7 +47140,8 @@
                 "fixme": "Grenzen im Nordosten nach Vorortbesuch, Rest nach (alter) Erinnerung ...",
                 "landuse": "military",
                 "name": "Standortübungsplatz Silberg",
-                "official_name": "StOÃœbPl SILBERG"
+                "official_name": "StOÜbPl SILBERG",
+                "military": "training_area"
             }
         },
         {
@@ -49520,7 +49537,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "Standortübungsplatz Kirchholz",
-                "note": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kirchholz-und-reiter-alpe-werden-militaerischer-sicherheitsbereich-_arid,535710.html"
+                "note": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-kirchholz-und-reiter-alpe-werden-militaerischer-sicherheitsbereich-_arid,535710.html",
+                "military": "training_area"
             }
         },
         {
@@ -50400,7 +50418,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz Traunstein-Kammer"
+                "name": "Standortübungsplatz Traunstein-Kammer",
+                "military": "training_area"
             }
         },
         {
@@ -52119,7 +52138,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "31",
                 "addr:postcode": "97762",
-                "addr:street": "RommelstraÃŸe",
+                "addr:street": "Rommelstraße",
                 "alt_name": "Saaleck Kaserne",
                 "fence_type": "wire",
                 "landuse": "military",
@@ -61373,7 +61392,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "Standortübungsplatz Ingolstadt",
-                "type": "multipolygon"
+                "type": "multipolygon",
+                "military": "training_area"
             }
         },
         {

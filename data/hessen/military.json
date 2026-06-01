@@ -219,7 +219,7 @@
                 "addr:city": "Frankfurt am Main",
                 "addr:housenumber": "4-6",
                 "addr:postcode": "60487",
-                "addr:street": "Insterburger StraÃŸe",
+                "addr:street": "Insterburger Straße",
                 "alt_name": "Amt für Flugsicherung der Bundeswehr",
                 "barrier": "fence",
                 "landuse": "military",
@@ -371,7 +371,7 @@
                 "access": "no",
                 "barrier": "fence",
                 "country": "US",
-                "fixme": "Ãœberwachungskameras erfassen",
+                "fixme": "Überwachungskameras erfassen",
                 "landuse": "military",
                 "military": "danger_area",
                 "name": "Egelsbach Transmitter Facility",
@@ -3262,7 +3262,7 @@
             "tags": {
                 "access": "military",
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "training_area",
                 "name": "Standortübungsplatz Kirtorf",
                 "natural": "grassland"
             }
@@ -4255,7 +4255,7 @@
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Standortübungsplatz Hellenwarte",
-                "short_name": "StOÃœbPl Hellenwarte"
+                "short_name": "StOÜbPl Hellenwarte"
             }
         },
         {
@@ -5117,7 +5117,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "name": "Standortübungsplatz Kirtorf"
+                "name": "Standortübungsplatz Kirtorf",
+                "military": "training_area"
             }
         },
         {
@@ -7040,7 +7041,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "note": "Ãœbungs-Checkpoint \"Lager KnÃ¼ll\"",
+                "note": "Übungs-Checkpoint \"Lager Knüll\"",
                 "military": "depot"
             }
         },
@@ -12588,7 +12589,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "Standortübungsplatz Schwarzenborn",
-                "type": "multipolygon"
+                "type": "multipolygon",
+                "military": "training_area"
             }
         },
         {

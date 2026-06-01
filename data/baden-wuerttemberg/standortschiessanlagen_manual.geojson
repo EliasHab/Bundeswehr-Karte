@@ -1,0 +1,164 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.259350299835207,
+              48.09493677866835
+            ],
+            [
+              9.257483482360842,
+              48.095223430974855
+            ],
+            [
+              9.25651788711548,
+              48.092428502817825
+            ],
+            [
+              9.257633686065676,
+              48.09228516907362
+            ],
+            [
+              9.258491992950441,
+              48.092170501790605
+            ],
+            [
+              9.259350299835207,
+              48.09493677866835
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "local:mpu8lifm-l8mhao",
+        "name": "Standortschießanlage Sigmaringen",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Baden-Württemberg",
+        "bundeslandSlug": "baden-wuerttemberg",
+        "riskRadiusMeters": 1000,
+        "note": "Standortschießanlage; manuell aus öffentlicher Kartenansicht ergänzt.",
+        "source": "Benutzerimport eigene-gebiete (1).geojson"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.481059074401857,
+              47.971881558288665
+            ],
+            [
+              8.482797145843508,
+              47.97205396108609
+            ],
+            [
+              8.481895923614504,
+              47.97583231118715
+            ],
+            [
+              8.480608463287355,
+              47.97576048201423
+            ],
+            [
+              8.481316566467287,
+              47.972872866513654
+            ],
+            [
+              8.481853008270265,
+              47.97248496556151
+            ],
+            [
+              8.480930328369142,
+              47.972355664596584
+            ],
+            [
+              8.480844497680666,
+              47.972384398172345
+            ],
+            [
+              8.481059074401857,
+              47.971881558288665
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "local:mpu8mq5g-fzecrt",
+        "name": "Standortschießanlage Donaueschingen",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Baden-Württemberg",
+        "bundeslandSlug": "baden-wuerttemberg",
+        "riskRadiusMeters": 1000,
+        "note": "Standortschießanlage; manuell aus öffentlicher Kartenansicht ergänzt.",
+        "source": "Benutzerimport eigene-gebiete (1).geojson"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.05354976654053,
+              48.73454774826743
+            ],
+            [
+              9.051972627639772,
+              48.7344557505975
+            ],
+            [
+              9.051972627639772,
+              48.73432129216167
+            ],
+            [
+              9.05101776123047,
+              48.73420098694061
+            ],
+            [
+              9.051210880279543,
+              48.73210621459325
+            ],
+            [
+              9.052380323410036,
+              48.73124280329353
+            ],
+            [
+              9.05377507209778,
+              48.731363115593204
+            ],
+            [
+              9.053936004638674,
+              48.73247422146027
+            ],
+            [
+              9.05354976654053,
+              48.73454774826743
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "local:mpu8sl1g-fcqhri",
+        "name": "Standortschießanlage im Bernet",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Baden-Württemberg",
+        "bundeslandSlug": "baden-wuerttemberg",
+        "riskRadiusMeters": 1000,
+        "note": "Standortschießanlage; manuell aus öffentlicher Kartenansicht ergänzt.",
+        "source": "Benutzerimport eigene-gebiete (1).geojson"
+      }
+    }
+  ]
+}

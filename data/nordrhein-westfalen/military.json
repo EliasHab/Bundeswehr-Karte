@@ -291,7 +291,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "445",
                 "addr:postcode": "52078",
-                "addr:street": "Trierer StraÃŸe",
+                "addr:street": "Trierer Straße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Lützow-Kaserne",
@@ -695,7 +695,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "71",
                 "addr:postcode": "52076",
-                "addr:street": "LintertstraÃŸe",
+                "addr:street": "Lintertstraße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Theodor-Körner-Kaserne",
@@ -2480,7 +2480,7 @@
             "tags": {
                 "alt_name": "Goldgrund Training Area",
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "training_area",
                 "name": "Standortübungsplatz Lieth",
                 "operator": "Defense Estates"
             }
@@ -2662,7 +2662,7 @@
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Luftwaffenkaserne",
-                "official_name": "Dienstliegenschaft MÃ¼nster Manfred-von-Richthofen-StraÃŸe"
+                "official_name": "Dienstliegenschaft Münster Manfred-von-Richthofen-Straße"
             }
         },
         {
@@ -3388,7 +3388,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "140",
                 "addr:postcode": "52249",
-                "addr:street": "BirkengangstraÃŸe",
+                "addr:street": "Birkengangstraße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Donnerberg-Kaserne",
@@ -3580,7 +3580,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "109",
                 "addr:postcode": "53721",
-                "addr:street": "LuisenstraÃŸe",
+                "addr:street": "Luisenstraße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Brückberg-Kaserne",
@@ -5839,7 +5839,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "1000",
                 "addr:postcode": "50737",
-                "addr:street": "MilitÃ¤rringstraÃŸe",
+                "addr:street": "Militärringstraße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Lüttich-Kaserne",
@@ -6234,7 +6234,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "122",
                 "addr:postcode": "47546",
-                "addr:street": "RÃ¶merstraÃŸe",
+                "addr:street": "Römerstraße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "von-Seydlitz-Kaserne",
@@ -6524,7 +6524,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "300",
                 "addr:postcode": "50968",
-                "addr:street": "BrÃ¼hler StraÃŸe",
+                "addr:street": "Brühler Straße",
                 "alt_name": "Heeresamt Köln",
                 "landuse": "military",
                 "military": "barracks",
@@ -7001,7 +7001,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "1a",
                 "addr:postcode": "48157",
-                "addr:street": "LÃ¼tzowstraÃŸe",
+                "addr:street": "Lützowstraße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Lützow-Kaserne",
@@ -9639,7 +9639,7 @@
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Standortübungsplatz Handorf Ost",
-                "note": "Rechtlicher Grenzverlauf direkt an StraÃŸen wird freiwillig um 10 m zurÃ¼ck gezogen, um Puffer und Platz fÃ¼r Reitwege zu bieten. Laut Aussage des Standorts dÃ¼rfen wir an solchen Stellen die Grenze entsprechend zurÃ¼ck ziehen, um Konflikte zu vermeiden."
+                "note": "Rechtlicher Grenzverlauf direkt an Straßen wird freiwillig um 10 m zurück gezogen, um Puffer und Platz für Reitwege zu bieten. Laut Aussage des Standorts dürfen wir an solchen Stellen die Grenze entsprechend zurück ziehen, um Konflikte zu vermeiden."
             }
         },
         {
@@ -9785,7 +9785,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "81",
                 "addr:postcode": "53757",
-                "addr:street": "Alte HeerstraÃŸe",
+                "addr:street": "Alte Heerstraße",
                 "alt_name": "Bundesamt für das Personalmanagement der Bundeswehr",
                 "barrier": "fence",
                 "landuse": "military",
@@ -11316,7 +11316,7 @@
                 "addr:city": "Erndtebrück",
                 "addr:housenumber": "38",
                 "addr:postcode": "57339",
-                "addr:street": "GrimbachstraÃŸe",
+                "addr:street": "Grimbachstraße",
                 "barrier": "fence",
                 "landuse": "military",
                 "name": "Hachenberg-Kaserne"
@@ -11595,7 +11595,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "200",
                 "addr:postcode": "40724",
-                "addr:street": "Elberfelder StraÃŸe",
+                "addr:street": "Elberfelder Straße",
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "barracks",
@@ -14003,7 +14003,7 @@
             "tags": {
                 "addr:housenumber": "52",
                 "addr:postcode": "50354",
-                "addr:street": "Horbeller StraÃŸe",
+                "addr:street": "Horbeller Straße",
                 "email": "info@bundessprachenamt.de",
                 "landuse": "military",
                 "military": "office",
@@ -15087,7 +15087,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Bundeswehr-Liegenschaft Wilhelm-Raabe-StraÃŸe"
+                "name": "Bundeswehr-Liegenschaft Wilhelm-Raabe-Straße"
             }
         },
         {
@@ -17383,7 +17383,7 @@
                 "addr:city": "Köln",
                 "addr:housenumber": "1",
                 "addr:postcode": "50968",
-                "addr:street": "Kardorfer StraÃŸe",
+                "addr:street": "Kardorfer Straße",
                 "landuse": "military",
                 "military": "school",
                 "name": "Bundeswehrfachschule Köln",
@@ -18520,7 +18520,7 @@
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Standortübungsplatz Schavener Heide",
-                "note": "Zugang auÃŸerhalb der Ãœbungszeiten (Mo-Fr 07:00 - 17:00) auf befestigten Wegen erlaubt. Ãœbungszeiten sind u.A. hier einzusehen: https://www.mechernich.de/rathaus-und-politik/dienstleistungen-der-verwaltung/uebungszeiten-schavener-heide",
+                "note": "Zugang außerhalb der Übungszeiten (Mo-Fr 07:00 - 17:00) auf befestigten Wegen erlaubt. Übungszeiten sind u.A. hier einzusehen: https://www.mechernich.de/rathaus-und-politik/dienstleistungen-der-verwaltung/uebungszeiten-schavener-heide",
                 "operator": "Bundeswehr - Mercator-Kaserne Euskirchen",
                 "vehicle": "no"
             }
@@ -19455,7 +19455,7 @@
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Standortübungsplatz Handorf Ost",
-                "note": "Rechtlicher Grenzverlauf direkt an StraÃŸen wird freiwillig um 10 m zurÃ¼ck gezogen, um Puffer und Platz fÃ¼r Reitwege zu bieten. Laut Aussage des Standorts dÃ¼rfen wir an solchen Stellen die Grenze entsprechend zurÃ¼ck ziehen, um Konflikte zu vermeiden.",
+                "note": "Rechtlicher Grenzverlauf direkt an Straßen wird freiwillig um 10 m zurück gezogen, um Puffer und Platz für Reitwege zu bieten. Laut Aussage des Standorts dürfen wir an solchen Stellen die Grenze entsprechend zurück ziehen, um Konflikte zu vermeiden.",
                 "source": "DTK-25 (NRW-Atlas)"
             }
         },
@@ -19523,7 +19523,7 @@
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Standortübungsplatz Handorf Ost",
-                "note": "Rechtlicher Grenzverlauf direkt an StraÃŸen wird freiwillig um 10 m zurÃ¼ck gezogen, um Puffer und Platz fÃ¼r Reitwege zu bieten. Laut Aussage des Standorts dÃ¼rfen wir an solchen Stellen die Grenze entsprechend zurÃ¼ck ziehen, um Konflikte zu vermeiden.",
+                "note": "Rechtlicher Grenzverlauf direkt an Straßen wird freiwillig um 10 m zurück gezogen, um Puffer und Platz für Reitwege zu bieten. Laut Aussage des Standorts dürfen wir an solchen Stellen die Grenze entsprechend zurück ziehen, um Konflikte zu vermeiden.",
                 "source": "NRW Atlas"
             }
         },
@@ -19590,7 +19590,7 @@
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Standortübungsplatz Handorf Ost",
-                "note": "Rechtlicher Grenzverlauf direkt an StraÃŸen wird freiwillig um 10 m zurÃ¼ck gezogen, um Puffer und Platz fÃ¼r Reitwege zu bieten. Laut Aussage des Standorts dÃ¼rfen wir an solchen Stellen die Grenze entsprechend zurÃ¼ck ziehen, um Konflikte zu vermeiden.",
+                "note": "Rechtlicher Grenzverlauf direkt an Straßen wird freiwillig um 10 m zurück gezogen, um Puffer und Platz für Reitwege zu bieten. Laut Aussage des Standorts dürfen wir an solchen Stellen die Grenze entsprechend zurück ziehen, um Konflikte zu vermeiden.",
                 "source": "DTK-25 (NRW-Atlas)"
             }
         },
@@ -20525,7 +20525,7 @@
                 "addr:city": "Bonn",
                 "addr:housenumber": "2-4",
                 "addr:postcode": "53175",
-                "addr:street": "Johanna-Kinkel-StraÃŸe",
+                "addr:street": "Johanna-Kinkel-Straße",
                 "contact:website": "http://cir.bundeswehr.de",
                 "landuse": "military",
                 "military": "office",
@@ -22282,7 +22282,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "133-153",
                 "addr:postcode": "48159",
-                "addr:street": "Grevener StraÃŸe",
+                "addr:street": "Grevener Straße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Prins-Claus-Kaserne",
@@ -24267,7 +24267,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "262",
                 "addr:postcode": "51149",
-                "addr:street": "KÃ¶lner StraÃŸe",
+                "addr:street": "Kölner Straße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Gereon-Kaserne",
@@ -25307,7 +25307,7 @@
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Bleiberg Kaserne",
-                "note": "AbmaÃŸungen geschÃ¤tzt",
+                "note": "Abmaßungen geschätzt",
                 "type": "multipolygon",
                 "wikidata": "Q109609259",
                 "wikipedia": "de:Liste der Bundeswehrstandorte in Deutschland"
@@ -26416,7 +26416,7 @@
                 "name": "Fliegerhorst Nörvenich",
                 "name:en": "Nörvenich Air Base",
                 "name:fr": "Base aérienne de Nörvenich",
-                "name:ja": "ãƒãƒ«ãƒ•ã‚§ãƒ‹ãƒƒãƒ’èˆªç©ºåŸºåœ°",
+                "name:ja": "ネルフェニッヒ航空基地",
                 "name:ms": "Lapangan Terbang Norvenich AB",
                 "operator": "Luftwaffe",
                 "start_date": "1954",

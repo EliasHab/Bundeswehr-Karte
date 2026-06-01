@@ -67,6 +67,13 @@ const CONFIG = {
       zoneFillOpacity: 0.25,
       outlineColor: "#7a0d0d" // Kontur der eigentlichen Anlage
     },
+    retained_military: {
+      label: "Weitergenutzte Bundeswehr-Liegenschaft",
+      zoneColor: "#1d4ed8",
+      zoneFill: "#3b82f6",
+      zoneFillOpacity: 0.35,
+      outlineColor: "#1e3a8a"
+    },
     defense_industry: {
       label: "Rüstungsindustrie",
       zoneColor: "#7f1d1d",
@@ -192,6 +199,8 @@ const CONFIG = {
     missile_base: "Raketenstellung",
     apartments: "Militärische Wohnanlage",
     nuclear_explosion_site: "Nukleares Testgelände",
+    retained: "Weitergenutzte Liegenschaft",
+    portfolio: "BImA-Portfolio-Liegenschaft",
     // Kritische Infrastruktur (power=*, man_made=*, amenity=* u. a.)
     plant: "Kraftwerk",
     generator: "Kraftwerk / Generator",

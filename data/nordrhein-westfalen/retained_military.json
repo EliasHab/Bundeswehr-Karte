@@ -1,0 +1,36 @@
+{
+  "points": [
+    {
+      "id": "retained-nw-luftwaffeninstandhaltungsgruppe-23",
+      "name": "Luftwaffeninstandhaltungsgruppe 23",
+      "lat": 50.5822352,
+      "lon": 6.6419884,
+      "category": "retained_military",
+      "subtype": "retained",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "address": "Bleibergstraße 1, 53894 Mechernich",
+        "note": "Rückgabe laut Anlage aufgehoben; blaue Markierung ohne Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "retained-nw-materialumschlagszentrum-willich",
+      "name": "Materialumschlagszentrum Willich",
+      "lat": 51.2708571,
+      "lon": 6.5542799,
+      "category": "retained_military",
+      "subtype": "retained",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "address": "Krefelder Straße 203, 41066 Willich",
+        "note": "Rückgabe laut Anlage aufgehoben; blaue Markierung ohne Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

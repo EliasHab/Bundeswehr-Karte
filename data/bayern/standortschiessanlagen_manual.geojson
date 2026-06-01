@@ -1,0 +1,254 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.652972459793093,
+              47.58149769881764
+            ],
+            [
+              10.655611753463745,
+              47.58495715700722
+            ],
+            [
+              10.653991699218752,
+              47.58541309365031
+            ],
+            [
+              10.651942491531372,
+              47.58272083882205
+            ],
+            [
+              10.65206050872803,
+              47.582185266242504
+            ],
+            [
+              10.652521848678589,
+              47.58182338977611
+            ],
+            [
+              10.652972459793093,
+              47.58149769881764
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "local:mpu8hcb6-qhocdq",
+        "name": "Standortschießanlage Niederried",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Bayern",
+        "bundeslandSlug": "bayern",
+        "riskRadiusMeters": 1000,
+        "note": "Standortschießanlage; manuell aus öffentlicher Kartenansicht ergänzt.",
+        "source": "Benutzerimport eigene-gebiete (1).geojson"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.116340160369873,
+              49.21139513412919
+            ],
+            [
+              11.113754510879518,
+              49.21077830563837
+            ],
+            [
+              11.115642786026001,
+              49.2076239487341
+            ],
+            [
+              11.117402315139772,
+              49.20816370852085
+            ],
+            [
+              11.1177134513855,
+              49.20852821829025
+            ],
+            [
+              11.116340160369873,
+              49.21139513412919
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "local:mpu8u5jo-v74v3g",
+        "name": "Standortschießanlage Roth",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Bayern",
+        "bundeslandSlug": "bayern",
+        "riskRadiusMeters": 1000,
+        "note": "Standortschießanlage; manuell aus öffentlicher Kartenansicht ergänzt.",
+        "source": "Benutzerimport eigene-gebiete (1).geojson"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.24302625656128,
+              47.99634118407969
+            ],
+            [
+              11.241438388824465,
+              47.99661402559096
+            ],
+            [
+              11.240408420562744,
+              47.99625502330272
+            ],
+            [
+              11.23826265335083,
+              47.996283743577685
+            ],
+            [
+              11.23826265335083,
+              47.995594452565754
+            ],
+            [
+              11.238842010498049,
+              47.99477590752893
+            ],
+            [
+              11.242876052856447,
+              47.994445613749384
+            ],
+            [
+              11.24302625656128,
+              47.99634118407969
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "local:mpu8zxi3-5cts3q",
+        "name": "Standortschießanlage Landstetten",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Bayern",
+        "bundeslandSlug": "bayern",
+        "riskRadiusMeters": 1000,
+        "note": "Standortschießanlage; manuell aus öffentlicher Kartenansicht ergänzt.",
+        "source": "Benutzerimport eigene-gebiete (1).geojson"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.109390497207643,
+              49.691238860074655
+            ],
+            [
+              12.104326486587524,
+              49.69391110669825
+            ],
+            [
+              12.103006839752199,
+              49.69288387083464
+            ],
+            [
+              12.108210325241089,
+              49.69013521405539
+            ],
+            [
+              12.108199596405031,
+              49.69013521405539
+            ],
+            [
+              12.109390497207643,
+              49.691238860074655
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "local:mpu917l8-lxq1nc",
+        "name": "Standortschießanlage Weiden",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Bayern",
+        "bundeslandSlug": "bayern",
+        "riskRadiusMeters": 1000,
+        "note": "Standortschießanlage; manuell aus öffentlicher Kartenansicht ergänzt.",
+        "source": "Benutzerimport eigene-gebiete (1).geojson"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.311280488967897,
+              47.75945009825272
+            ],
+            [
+              10.311055183410646,
+              47.76082775592278
+            ],
+            [
+              10.305165052413942,
+              47.76005598360686
+            ],
+            [
+              10.305304527282717,
+              47.75947895009624
+            ],
+            [
+              10.304167270660402,
+              47.75930583879504
+            ],
+            [
+              10.304381847381594,
+              47.75786322221831
+            ],
+            [
+              10.306752920150759,
+              47.75862060090863
+            ],
+            [
+              10.311269760131838,
+              47.75948616305463
+            ],
+            [
+              10.311280488967897,
+              47.75945009825272
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "local:mpu84bt7-nurj0d",
+        "name": "Standortschießanlage Kempten",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Bayern",
+        "bundeslandSlug": "bayern",
+        "riskRadiusMeters": 1000,
+        "note": "Standortschießanlage; manuell aus öffentlicher Kartenansicht ergänzt.",
+        "source": "Benutzerimport eigene-gebiete (1).geojson"
+      }
+    }
+  ]
+}

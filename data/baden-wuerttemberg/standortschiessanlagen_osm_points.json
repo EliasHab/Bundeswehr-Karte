@@ -1,0 +1,21 @@
+[
+  {
+    "id": "way-97419088",
+    "name": "Standortschießanlage Bruchsal",
+    "lat": 49.091234,
+    "lon": 8.590273,
+    "category": "military",
+    "subtype": "range",
+    "radiusMeters": 1000,
+    "tags": {
+      "military": "range",
+      "source": "OpenStreetMap/Overpass",
+      "osm_id": "way/97419088",
+      "bundesland": "Baden-Württemberg",
+      "bundesland_slug": "baden-wuerttemberg",
+      "note": "Öffentlicher OSM-Treffer military=range; als Mittelpunkt der OSM-Geometrie übernommen."
+    },
+    "bundesland": "Baden-Württemberg",
+    "bundeslandSlug": "baden-wuerttemberg"
+  }
+]

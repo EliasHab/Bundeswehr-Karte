@@ -3043,7 +3043,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "50",
                 "addr:postcode": "56070",
-                "addr:street": "Von-Kuhl-StraÃŸe",
+                "addr:street": "Von-Kuhl-Straße",
                 "fenced": "yes",
                 "landuse": "military",
                 "military": "barracks",
@@ -3712,7 +3712,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "100",
                 "addr:postcode": "56070",
-                "addr:street": "Andernacher StraÃŸe",
+                "addr:street": "Andernacher Straße",
                 "alt_name": "Rheinkaserne",
                 "landuse": "military",
                 "military": "barracks",
@@ -8333,18 +8333,18 @@
                 "name:fr": "Base aérienne de Ramstein",
                 "name:he": "×¨×ž×©×˜×™×™×Ÿ",
                 "name:hu": "Ramstein légi támaszpont",
-                "name:ja": "ãƒ©ãƒ ã‚·ãƒ¥ã‚¿ã‚¤ãƒ³ç©ºè»åŸºåœ°",
+                "name:ja": "ラムシュタイン空軍基地",
                 "name:ko": "ëžŒìŠˆíƒ€ì¸ ê³µêµ°ê¸°ì§€",
-                "name:lt": "RamÅ¡teino oro bazÄ—",
+                "name:lt": "Ramšteino oro bazė",
                 "name:mn": "Ð Ð°Ð¼ÑˆÑ‚Ð°Ð¹Ð½",
                 "name:ms": "Lapangan Terbang Ramstein AB",
                 "name:nl": "Vliegbasis Ramstein",
                 "name:pt": "Base aérea de Ramstein",
-                "name:ro": "Baza AerianÄƒ Ramstein",
+                "name:ro": "Baza Aeriană Ramstein",
                 "name:ru": "ÐÐ²Ð¸Ð°Ð±Ð°Ð·Ð° Ð Ð°Ð¼ÑˆÑ‚Ð°Ð¹Ð½",
                 "name:sq": "Baza Ajrore Ramstein",
                 "name:sr": "Ð Ð°Ð¼ÑˆÑ‚Ð°Ñ˜Ð½",
-                "name:tr": "Ramstein Hava ÃœssÃ¼",
+                "name:tr": "Ramstein Hava Üssü",
                 "name:uk": "ÐÐ²Ñ–Ð°Ð±Ð°Ð·Ð° Ð Ð°Ð¼ÑˆÑ‚Ð°Ð¹Ð½",
                 "name:zh": "æ‹‰å§†æ–½æ³°å› ç©ºå†›åŸºåœ°",
                 "operator": "United States Air Force",
@@ -9568,11 +9568,11 @@
                 "addr:city": "Koblenz",
                 "addr:housenumber": "1",
                 "addr:postcode": "56073",
-                "addr:street": "Ferdinand-Sauerbruch-StraÃŸe",
+                "addr:street": "Ferdinand-Sauerbruch-Straße",
                 "description:de": "Dienstort von Teilen des Bundesamts für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
                 "landuse": "military",
                 "military": "office",
-                "name": "Dienstliegenschaft Koblenz Ferdinand-Sauerbruch-StraÃŸe",
+                "name": "Dienstliegenschaft Koblenz Ferdinand-Sauerbruch-Straße",
                 "note": "Name der Einrichtung ist nicht \"BAAINBw\"",
                 "website": "https://www.bundeswehr.de/de/organisation/ausruestung-baainbw/organisation/baainbw",
                 "wikidata": "Q1005422",
@@ -11287,7 +11287,7 @@
                 "addr:city": "Speyer",
                 "addr:housenumber": "100",
                 "addr:postcode": "67346",
-                "addr:street": "Franz Kirrmeier StraÃŸe",
+                "addr:street": "Franz Kirrmeier Straße",
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Wasserplatz Reffenthal",
@@ -12823,7 +12823,7 @@
             "tags": {
                 "addr:city": "Hilscheid",
                 "addr:postcode": "54426",
-                "addr:street": "PfaffenstraÃŸe",
+                "addr:street": "Pfaffenstraße",
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "radar",
@@ -16462,10 +16462,10 @@
             "tags": {
                 "addr:city": "Bad Neuenahr-Ahrweiler",
                 "addr:postcode": "53474",
-                "addr:street": "HauptstraÃŸe",
+                "addr:street": "Hauptstraße",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Liegenschaft HauptstraÃŸe 129"
+                "name": "Liegenschaft Hauptstraße 129"
             }
         },
         {
@@ -16743,6 +16743,75 @@
                 "landuse": "military",
                 "military": "radar",
                 "name": "BW SatCom III F20 Transmitterturm"
+            }
+        },
+        {
+            "type": "way",
+            "id": 230853388,
+            "bounds": {
+                "minlat": 49.5684546,
+                "minlon": 7.4770284,
+                "maxlat": 49.5696166,
+                "maxlon": 7.4779081
+            },
+            "nodes": [
+                2392886014,
+                2392886019,
+                2392886020,
+                2392886012,
+                2392886016,
+                2392886015,
+                2392886013,
+                2392886011,
+                2392886017,
+                2392886014
+            ],
+            "geometry": [
+                {
+                    "lat": 49.5696166,
+                    "lon": 7.4775004
+                },
+                {
+                    "lat": 49.5695192,
+                    "lon": 7.4770284
+                },
+                {
+                    "lat": 49.5691991,
+                    "lon": 7.4771786
+                },
+                {
+                    "lat": 49.5688234,
+                    "lon": 7.4774039
+                },
+                {
+                    "lat": 49.5687468,
+                    "lon": 7.4775541
+                },
+                {
+                    "lat": 49.568719,
+                    "lon": 7.4777257
+                },
+                {
+                    "lat": 49.5684755,
+                    "lon": 7.4778116
+                },
+                {
+                    "lat": 49.5684546,
+                    "lon": 7.4779081
+                },
+                {
+                    "lat": 49.5687816,
+                    "lon": 7.4778545
+                },
+                {
+                    "lat": 49.5696166,
+                    "lon": 7.4775004
+                }
+            ],
+            "tags": {
+                "designation": "AsB-Bedesbach",
+                "landuse": "military",
+                "name": "Bunker Bedesbach"
             }
         },
         {
@@ -17278,7 +17347,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Hochdruckpumpstation Lichtenborn-Ãœttfeld"
+                "name": "Hochdruckpumpstation Lichtenborn-Üttfeld"
             }
         },
         {
@@ -18304,7 +18373,7 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "barracks",
-                "name:de": "Kaserne SchloÃŸ Oranienstein",
+                "name:de": "Kaserne Schloß Oranienstein",
                 "name:en": "Oranienstein Castle Barracks"
             }
         },
@@ -19828,6 +19897,7 @@
             "tags": {
                 "access": "private",
                 "landuse": "military",
+                "military": "office",
                 "name": "Zentrum Innere Führung"
             }
         },
@@ -21702,7 +21772,7 @@
                 }
             ],
             "tags": {
-                "description": "MilitÃ¤rischer Bereich - Unbefugtes Betreten wÃ¤hrend der Ãœbungszeiten ist verboten - Betreten auÃŸerhalb der Ãœbungszeiten geschieht auf eigene Gefahr",
+                "description": "Militärischer Bereich - Unbefugtes Betreten während der Übungszeiten ist verboten - Betreten außerhalb der Übungszeiten geschieht auf eigene Gefahr",
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Standortübungsplatz Daun"
@@ -23909,7 +23979,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "GroÃŸlittgen Water Works",
+                "name": "Großlittgen Water Works",
                 "operator": "US Airforce"
             }
         },
@@ -23982,8 +24052,8 @@
                 "addr:postcode": "56072",
                 "addr:street": "Rübenacher Forstweg",
                 "landuse": "military",
-                "military": "technical_test_center",
-                "name": "WTD 41, AuÃŸenstelle Koblenz, AuÃŸenplatz 1"
+                "military": "barracks",
+                "name": "WTD 41, Außenstelle Koblenz, Außenplatz 1"
             }
         },
         {
@@ -24065,8 +24135,8 @@
                 "addr:postcode": "56072",
                 "addr:street": "Rübenacher Forstweg",
                 "landuse": "military",
-                "military": "technical_test_center",
-                "name": "WTD 41, AuÃŸenstelle Koblenz, AuÃŸenplatz 2"
+                "military": "barracks",
+                "name": "WTD 41, Außenstelle Koblenz, Außenplatz 2"
             }
         },
         {
@@ -26273,7 +26343,7 @@
             ],
             "tags": {
                 "access": "private",
-                "description": "Grenze orientiert sich an einigen getagten angelegten MilitÃ¤r-Info-Schildern. Der Rest muÃŸ noch erwandert werden. Zutrittsregeln: https://www.blick-aktuell.de/Berichte/Zutrittsregeln-fuer-denStandortuebungsplatz-476973.html",
+                "description": "Grenze orientiert sich an einigen getagten angelegten Militär-Info-Schildern. Der Rest muß noch erwandert werden. Zutrittsregeln: https://www.blick-aktuell.de/Berichte/Zutrittsregeln-fuer-denStandortuebungsplatz-476973.html",
                 "dog": "leashed",
                 "foot:conditional": "yes @ (Fr 13:00+; Sa-Su; Mo 00:00-06:00)",
                 "horse": "private",
@@ -26614,6 +26684,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "training_area",
                 "name": "Testgelände der Bundeswehr"
             }
         },
@@ -29917,7 +29988,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Standortübungsplatz Pydna"
+                "name": "Standortübungsplatz Pydna",
+                "military": "training_area"
             }
         },
         {
@@ -32832,12 +32904,12 @@
                 "addr:city": "Koblenz",
                 "addr:housenumber": "5",
                 "addr:postcode": "56070",
-                "addr:street": "UniversitÃ¤tsstraÃŸe",
+                "addr:street": "Universitätsstraße",
                 "alt_name": "WTD 41",
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "technical_test_center",
-                "name": "Wehrtechnische Dienststelle 41 AuÃŸenstelle Koblenz",
+                "military": "office",
+                "name": "Wehrtechnische Dienststelle 41 Außenstelle Koblenz",
                 "type": "multipolygon"
             }
         },
@@ -33738,7 +33810,7 @@
                 "contact:phone": "+49 651 9129-0",
                 "contact:website": "http://www.baainbw.de/portal/a/baain/start/diensts/wtd41",
                 "landuse": "military",
-                "military": "technical_test_center",
+                "military": "barracks",
                 "name": "Wehrtechnische Dienststelle für landgebundene Fahrzeugsysteme, Pionier- und Truppentechnik",
                 "operator": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
                 "ref": "WTD41",
@@ -36238,7 +36310,7 @@
                 "addr:city": "Koblenz",
                 "addr:housenumber": "170",
                 "addr:postcode": "56072",
-                "addr:street": "RÃ¼benacher StraÃŸe",
+                "addr:street": "Rübenacher Straße",
                 "amenity": "hospital",
                 "contact:email": "BwZKrhsKoblenz@bundeswehr.org",
                 "contact:phone": "+49 261 281 89",

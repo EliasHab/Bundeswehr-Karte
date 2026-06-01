@@ -1,0 +1,21 @@
+[
+  {
+    "id": "way-24919861",
+    "name": "Standorthallenschießanlage Berlin-Tegel",
+    "lat": 52.552397,
+    "lon": 13.256631,
+    "bundesland": "Berlin",
+    "bundeslandSlug": "berlin",
+    "category": "military",
+    "subtype": "range",
+    "radiusMeters": 1000,
+    "tags": {
+      "military": "range",
+      "source": "OpenStreetMap/Overpass",
+      "osm_id": "way/24919861",
+      "bundesland": "Berlin",
+      "bundesland_slug": "berlin",
+      "note": "Öffentlicher OSM-Treffer military=range; als Mittelpunkt der OSM-Geometrie übernommen."
+    }
+  }
+]

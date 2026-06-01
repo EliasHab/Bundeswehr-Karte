@@ -21,6 +21,7 @@
  * Unterstuetzte Quellformate:
  *   - "overpass": OSM-Overpass-Export ({ elements: [...] })  <- aktuelle Daten
  *   - "points":   einfache Liste [{ name, lat, lon, ... }]   <- spaetere Quellen
+ *   - "geojson":  FeatureCollection mit Polygon-/Punkt-Geometrien
  *
  * Progressive Heatmap:
  *   loadAllFeatures() akzeptiert einen optionalen onSourceLoaded-Callback, der
@@ -47,6 +48,7 @@ async function loadSource(source) {
   }
   const json = await res.json();
   if (source.format === "points") return parsePoints(json, source);
+  if (source.format === "geojson") return parseGeoJson(json, source);
   return parseOverpass(json, source);
 }
 
@@ -89,8 +91,11 @@ function inferSpecificMilitarySubtype(tags) {
   const text = militaryTagText(tags);
   if (/(wehrtechnische dienststelle|\bwtd\s*\d+\b)/.test(text)) return "technical_test_center";
   if (/(bundeswehr[- ]dienstleistungszentrum|\bbwdlz\b|dienstleistungszentrum)/.test(text)) return "office";
+  if (/(artillerie.{0,60}(feuerstellung|schie\u00dfplatz|schiessplatz|\u00fcbungsfl\u00e4che|uebungsflaeche)|(feuerstellung|schie\u00dfplatz|schiessplatz|\u00fcbungsfl\u00e4che|uebungsflaeche).{0,60}artillerie)/.test(text)) return "training_area";
+  if (/(standort\s*[- ]?\s*(\u00fcbungsplatz|uebungsplatz)|st[o0]\s*\u00fcb\s*pl|st[o0]uebpl|st[o0]\u00fcbpl)/.test(text)) return "training_area";
   if (/(krankenhaus|hospital|sanit[aä]tszentrum|sanitaetszentrum)/.test(text)) return "hospital";
   if (/(treibstoff|tanklager|fuel|betriebsstoffdepot|betriebststoffdepot|depot.{0,80}betriebsstoff|betriebsstoff.{0,80}depot)/.test(text)) return "fuel_depot";
+  if (/(sonder\s*[- ]?\s*waffenlager|sonderwaffenlager)/.test(text)) return "depot";
   if (/(bundeswehrschule|fachschule|marineschule|unteroffiziersschule|sportschule|panzertruppenschule|artillerieschule|schule|akademie|universit[aä]t|universitaet|ausbildungszentrum|ausbildungseinrichtung)/.test(text)) return "school";
   if (/(munitionsdepot|munitionslager|materialdepot|materiallager|bundeswehrdepot|muna|depot)/.test(text)) return "depot";
   return null;
@@ -209,11 +214,14 @@ function parsePoints(json, source) {
       name:        p.name || null,
       category:    p.category || source.category || "military",
       subtype:     p.subtype || null,
+      bundesland:  p.bundesland || (p.tags && p.tags.bundesland) || null,
+      bundeslandSlug: p.bundeslandSlug || p.bundesland_slug ||
+        (p.tags && (p.tags.bundeslandSlug || p.tags.bundesland_slug)) || null,
       sourceLabel: source.label || source.id,
       center:      [lat, lon],
       geometry:    { type: "Point", coordinates: [lon, lat] },
       riskRadiusMeters:
-        p.radiusMeters || source.riskRadiusMeters || CONFIG.defaultRiskRadiusMeters,
+        p.radiusMeters ?? source.riskRadiusMeters ?? CONFIG.defaultRiskRadiusMeters,
       _area:  null,
       _small: false,
       tags:   p.tags || {}
@@ -221,6 +229,58 @@ function parsePoints(json, source) {
   }
 
   return features;
+}
+
+// ---------------------------------------------------------------------------
+// GeoJSON-Format (manuell gepflegte lokale Gebiete)
+// ---------------------------------------------------------------------------
+function parseGeoJson(json, source) {
+  const items = json && json.type === "FeatureCollection" && Array.isArray(json.features)
+    ? json.features
+    : [];
+  const features = [];
+
+  for (const item of items) {
+    const geometry = item.geometry;
+    if (!geometry || !isSupportedGeoJsonGeometry(geometry)) continue;
+
+    const props = item.properties || {};
+    const center = geometry.type === "Point"
+      ? [geometry.coordinates[1], geometry.coordinates[0]]
+      : geometryCenter(geometry);
+    if (!center) continue;
+
+    const category = props.category || source.category || "military";
+    const tags = Object.assign({}, props, {
+      name: props.name || "",
+      note: props.note || ""
+    });
+
+    features.push({
+      id:          source.id + ":" + (props.id || features.length + 1),
+      name:        props.name || null,
+      category:    category,
+      subtype:     props.subtype || extractSubtype(tags, category),
+      bundesland:  props.bundesland || null,
+      bundeslandSlug: props.bundeslandSlug || props.bundesland_slug || null,
+      sourceLabel: source.label || source.id,
+      center:      center,
+      geometry:    geometry,
+      riskRadiusMeters:
+        props.riskRadiusMeters ?? source.riskRadiusMeters ?? CONFIG.defaultRiskRadiusMeters,
+      _area:  geometry.type === "Point" ? 0 : geometryAreaSqm(geometry),
+      _small: false,
+      tags:   tags
+    });
+  }
+
+  return features;
+}
+
+function isSupportedGeoJsonGeometry(geometry) {
+  return geometry.type === "Polygon" ||
+    geometry.type === "MultiPolygon" ||
+    geometry.type === "Point";
 }
 
 // ---------------------------------------------------------------------------

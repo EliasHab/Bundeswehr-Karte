@@ -3575,7 +3575,7 @@
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Truppenübungsplatz Heuberg",
-                "short_name": "TrÃœbPl Heuberg",
+                "short_name": "TrÜbPl Heuberg",
                 "wikidata": "Q2456571",
                 "wikipedia": "de:Truppenübungsplatz Heuberg"
             }
@@ -4084,7 +4084,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "1",
                 "addr:postcode": "70567",
-                "addr:street": "SprucestraÃŸe",
+                "addr:street": "Sprucestraße",
                 "addr:suburb": "Möhringen",
                 "country": "US",
                 "landuse": "military",
@@ -6624,10 +6624,10 @@
             ],
             "tags": {
                 "addr:housenumber": "42",
-                "addr:street": "MotorstraÃŸe",
+                "addr:street": "Motorstraße",
                 "building": "yes",
                 "landuse": "military",
-                "military":"depot",
+                "military": "depot",
                 "name": "US Army - 6th ASG CFMO Warehouse",
                 "roof:shape": "flat",
                 "source": "yahoo"
@@ -6889,7 +6889,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"depot",
+                "military": "depot",
                 "name": "Lüfterhaus"
             }
         },
@@ -7771,7 +7771,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military":"communications_facility",
+                "military": "communications_facility",
                 "name": "Bundesnachrichtendienst Außenstelle Rheinhausen",
                 "old_name": "Ionosphäreninstitut",
                 "operator": "Bundesnachrichtendienst"
@@ -11020,7 +11020,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "12",
                 "addr:postcode": "68163",
-                "addr:street": "Seckenheimer LandstraÃŸe",
+                "addr:street": "Seckenheimer Landstraße",
                 "amenity": "college",
                 "education": "college",
                 "landuse": "military",
@@ -11787,7 +11787,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"training_area",
+                "military": "training_area",
                 "name": "Sportgelände der Bundeswehr"
             }
         },
@@ -13853,7 +13853,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"depot",
+                "military": "depot",
                 "name": "Eingang E1 Untertageanlage",
                 "ref": "BW UTA"
             }
@@ -14387,7 +14387,7 @@
             "tags": {
                 "landuse": "military",
                 "name": "Wilhelmsburg-Kaserne",
-                "wikipedia": "de:Bundesfestung_Ulm#Die_Wilhelmsfeste_â€“_Werke_XIII_bis_XVII"
+                "wikipedia": "de:Bundesfestung_Ulm#Die_Wilhelmsfeste_–_Werke_XIII_bis_XVII"
             }
         },
         {
@@ -18562,7 +18562,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "26",
                 "addr:postcode": "78166",
-                "addr:street": "FriedhofstraÃŸe",
+                "addr:street": "Friedhofstraße",
                 "description": "Standort der Deutsch-Französischen Brigade",
                 "landuse": "military",
                 "name": "Fürstenberg-Kaserne"
@@ -18870,7 +18870,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "198",
                 "addr:postcode": "78166",
-                "addr:street": "Villinger StraÃŸe",
+                "addr:street": "Villinger Straße",
                 "description": "Standort der Deutsch-Französischen Brigade",
                 "landuse": "military",
                 "military": "depot",
@@ -20944,7 +20944,7 @@
                 "access": "no",
                 "landuse": "military",
                 "name": "Truppenübungsplatz Heuberg",
-                "short_name": "TrÃœbPl Heuberg"
+                "short_name": "TrÜbPl Heuberg"
             }
         },
         {
@@ -21091,11 +21091,11 @@
                 }
             ],
             "tags": {
-                "description": "AuÃŸenfeuerstelle VogelbÃ¼hl",
+                "description": "Außenfeuerstelle Vogelbühl",
                 "image": "https://de.wikipedia.org/wiki/Truppen%C3%BCbungsplatz_Heuberg#/media/Datei:Truppen%C3%BCbungsplatz_Heuberg.png",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StOÃœbPl VogelbÃ¼hl"
+                "name": "StOÜbPl Vogelbühl"
             }
         },
         {
@@ -21369,7 +21369,6 @@
                 "military": "training_area"
             }
         },
-
         {
             "type": "way",
             "id": 1328313469,
@@ -22045,10 +22044,10 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "school",
+                "military": "training_area",
                 "name": "Ausbildungszentrum Spezielle Operationen Pfullendorf",
                 "operator": "Bundeswehr",
-                "short_name": "StO ÃœbPl Pfullendorf"
+                "short_name": "StO ÜbPl Pfullendorf"
             }
         },
         {
@@ -23063,7 +23062,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"communications_facility",
+                "military": "communications_facility",
                 "name": "BND Aussenstelle Rheinhausen",
                 "operator": "Bundesnachrichtendienst",
                 "source:name": "public press",
@@ -23192,11 +23191,11 @@
                 "addr:city": "Freiburg im Breisgau",
                 "addr:housenumber": "4",
                 "addr:postcode": "79115",
-                "addr:street": "Schopfheimer StraÃŸe",
+                "addr:street": "Schopfheimer Straße",
                 "alt_name": "Kleiderkammer für Bundeswehr",
                 "amenity": "military",
                 "landuse": "military",
-                "military":"depot",
+                "military": "depot",
                 "name": "Bw Bekleidungsmanagement GmbH",
                 "note:de": "Versorgungsstation",
                 "operator": "BwBM",
@@ -24247,10 +24246,10 @@
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Standortübungsplatz Bruchsal",
-                "note": "Der StandortÃ¤lteste der Bundeswehr in Bruchsal weist darauf hin, dass der StandortÃ¼bungsplatz auf dem Eichelberg als militÃ¤rischer Sicherheitsbereich ausgewiesen ist. Das Begehen der befestigten Wege auÃŸerhalb militÃ¤rischer Ãœbungszeiten ist mÃ¶glich.  Die",
+                "note": "Der Standortälteste der Bundeswehr in Bruchsal weist darauf hin, dass der Standortübungsplatz auf dem Eichelberg als militärischer Sicherheitsbereich ausgewiesen ist. Das Begehen der befestigten Wege außerhalb militärischer Übungszeiten ist möglich.  Die",
                 "opening_hours": "Mo-Su,PH open; Mo-Th 07:00-18:30, Fr 7:00-13:00 closed",
                 "operator": "Bundeswehr",
-                "short_name": "StOÃœbPl Bruchsal",
+                "short_name": "StOÜbPl Bruchsal",
                 "type": "multipolygon"
             }
         },
@@ -24998,7 +24997,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"communications_facility",
+                "military": "communications_facility",
                 "name": "SAR-Empfangsanlage Reisenbach",
                 "operator": "Bundeswehr",
                 "type": "multipolygon"
@@ -25553,7 +25552,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Radarstellung MeÃŸstetten",
+                "name": "Radarstellung Meßstetten",
                 "operator": "Bundeswehr",
                 "type": "multipolygon"
             }

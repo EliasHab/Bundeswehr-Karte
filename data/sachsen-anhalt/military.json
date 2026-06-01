@@ -164,7 +164,8 @@
                 "fixme": "ziemlich ungenau und nur geschätzt",
                 "landuse": "military",
                 "name": "Standortübungsplatz",
-                "source": "survey"
+                "source": "survey",
+                "military": "training_area"
             }
         },
         {
@@ -2099,7 +2100,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Kommandantur TrÃœbPl Klietz"
+                "name": "Kommandantur TrÜbPl Klietz"
             }
         },
         {
@@ -2257,7 +2258,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "name": "Standortübungsplatz Weissenfels"
+                "name": "Standortübungsplatz Weissenfels",
+                "military": "training_area"
             }
         },
         {
@@ -2673,7 +2675,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "5B",
                 "addr:postcode": "39288",
-                "addr:street": "Thomas-MÃ¼ntzer-StraÃŸe",
+                "addr:street": "Thomas-Müntzer-Straße",
                 "designation": "Bundeswehrkaserne",
                 "landuse": "military",
                 "name": "Clausewitz-Kaserne",
@@ -3084,7 +3086,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "barracks",
-                "name": "AuÃŸenstandort Planken"
+                "name": "Außenstandort Planken"
             }
         },
         {
@@ -3599,7 +3601,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "TÃœP Klietz"
+                "name": "TÜP Klietz"
             }
         },
         {
@@ -3803,7 +3805,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "TÃœP Klietz",
+                "name": "TÜP Klietz",
                 "wikipedia": "de:Truppenübungsplatz Klietz"
             }
         },

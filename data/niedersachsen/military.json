@@ -659,7 +659,7 @@
                 "addr:housenumber": "1",
                 "addr:postcode": "31675",
                 "addr:source": "http://www.deutschesheer.de/portal/poc/ha?uri=ci:bw.heer_ha.dienststell.hfwaffenschu.ueberuns.anfahrts",
-                "addr:street": "Achumer StraÃŸe",
+                "addr:street": "Achumer Straße",
                 "alt_name": "Flugplatz Achum",
                 "landuse": "military",
                 "military": "airfield",
@@ -1538,7 +1538,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "10",
                 "addr:postcode": "27711",
-                "addr:street": "Bremerhavener HeerstraÃŸe",
+                "addr:street": "Bremerhavener Heerstraße",
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "school",
@@ -1868,6 +1868,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military":"office",
                 "name": "Bundeswehrverwaltungszentrum Oldenburg"
             }
         },
@@ -2230,9 +2231,9 @@
                 "icao": "ETHS",
                 "landuse": "military",
                 "military": "airfield",
-                "name": "Fliegerhorst FaÃŸberg",
+                "name": "Fliegerhorst Faßberg",
                 "wikidata": "Q830708",
-                "wikipedia": "de:Fliegerhorst FaÃŸberg"
+                "wikipedia": "de:Fliegerhorst Faßberg"
             }
         },
         {
@@ -2306,6 +2307,7 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
+                "military":"depot",
                 "name": "Logistikzentrum der Bundeswehr"
             }
         },
@@ -2753,11 +2755,11 @@
                 "addr:country": "DE",
                 "addr:housenumber": "20",
                 "addr:postcode": "26409",
-                "addr:street": "Isumser StraÃŸe",
+                "addr:street": "Isumser Straße",
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Taktisches Luftwaffengeschwader 71 â€žRichthofenâ€œ",
+                "name": "Taktisches Luftwaffengeschwader 71 „Richthofen“",
                 "source:addr": "https://www.bundeswehr.de/de/organisation/luftwaffe/organisation-/luftwaffentruppenkommando/taktisches-luftwaffengeschwader-71-richthofen"
             }
         },
@@ -5047,7 +5049,7 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "military": "base",
+                "military": "depot",
                 "military_service": "navy",
                 "name": "Marinearsenal (Zentrale und Betrieb)"
             }
@@ -5611,8 +5613,8 @@
                 "historic:period": "-1994",
                 "landuse": "military",
                 "military": "airfield",
-                "name": "AuÃŸenlandeplatz Internationales Hubschrauberausbildungszentrum BÃ¼ckeburg (ETHB)",
-                "note": "AuÃŸenlandeplatz Internationales Hubschrauberausbildungszentrum\n\nEhemalige Raketenstation",
+                "name": "Außenlandeplatz Internationales Hubschrauberausbildungszentrum Bückeburg (ETHB)",
+                "note": "Außenlandeplatz Internationales Hubschrauberausbildungszentrum\n\nEhemalige Raketenstation",
                 "operator": "bundeswehr"
             }
         },
@@ -5805,6 +5807,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military":"depot",
                 "name": "Munitionsversorgungszentrum Nord"
             }
         },
@@ -6047,6 +6050,7 @@
             "tags": {
                 "fenced": "yes",
                 "landuse": "military",
+                "military":"training_area",
                 "leisure": "track",
                 "lit": "no",
                 "name": "Sportplatz",
@@ -6927,6 +6931,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military":"training_area",
                 "name": "Lüchtringer Heide"
             }
         },
@@ -7517,7 +7522,7 @@
                 "landuse": "military",
                 "military": "communications_facility",
                 "name": "Marinefunksendestelle Saterland-Ramsloh",
-                "note": "Es gibt zwei offizielle Bezeichnungen fÃ¼r diesen Standort. National heiÃŸt die Station \"Marinefunksendestelle Rhauderfehn\", die offizielle NATO Bezeichnung lautet \"NATO VLF / MSK Marinefunksendestelle Rhauderfehn\".\nDas Rufzeichen lautet DHO38.",
+                "note": "Es gibt zwei offizielle Bezeichnungen für diesen Standort. National heißt die Station \"Marinefunksendestelle Rhauderfehn\", die offizielle NATO Bezeichnung lautet \"NATO VLF / MSK Marinefunksendestelle Rhauderfehn\".\nDas Rufzeichen lautet DHO38.",
                 "operator": "Deutsche Marine",
                 "operator:wikidata": "Q56015",
                 "operator:wikipedia": "de:Deutsche Marine",
@@ -7801,7 +7806,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "training_area",
                 "name": "Standortübungsplatz",
                 "source": "Pi mal Daumen"
             }
@@ -8433,12 +8438,12 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Wehrwissenschaftliches Institut fÃ¼r Schutztechnologien â€“ ABC-Schutz",
+                "name": "Wehrwissenschaftliches Institut für Schutztechnologien – ABC-Schutz",
                 "office": "research",
                 "operator": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
                 "short_name": "WIS",
                 "wikidata": "Q1480317",
-                "wikipedia": "de:Wehrwissenschaftliches Institut fÃ¼r Schutztechnologien â€“ ABC-Schutz"
+                "wikipedia": "de:Wehrwissenschaftliches Institut für Schutztechnologien – ABC-Schutz"
             }
         },
         {
@@ -8769,7 +8774,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "59",
                 "addr:postcode": "21337",
-                "addr:street": "Bleckeder LandstraÃŸe",
+                "addr:street": "Bleckeder Landstraße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Theodor-Körner-Kaserne",
@@ -10898,6 +10903,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
+                "military":"barracks",
                 "name": "Lager Trauen"
             }
         },
@@ -11130,8 +11136,8 @@
             "tags": {
                 "description": "Bis 1995 FlaRak-Stellung 3 GGW, 327 Sqn. (NL)",
                 "landuse": "military",
-                "military": "AuÃŸenlandeplatz Heeresflieger Waffenschule BÃ¼ckeburg",
-                "name": "AuÃŸenlandeplatz Internationales Hubschrauberausbildungszentrum BÃ¼ckeburg (ETHB)",
+                "military": "Außenlandeplatz Heeresflieger Waffenschule Bückeburg",
+                "name": "Außenlandeplatz Internationales Hubschrauberausbildungszentrum Bückeburg (ETHB)",
                 "operator": "Bundeswehr"
             }
         },
@@ -12118,7 +12124,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "AuÃŸenlandeplatz Leierberg (ETHB)"
+                "name": "Außenlandeplatz Leierberg (ETHB)"
             }
         },
         {
@@ -12449,7 +12455,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Artillerie-Feuerstellung Nr. 35"
+                "name": "Artillerie-Feuerstellung Nr. 35",
+                "military": "training_area"
             }
         },
         {
@@ -14198,7 +14205,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "training_area",
                 "name": "Standortübungsplatz Nienburg"
             }
         },
@@ -14242,7 +14249,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Artillerie-Feuerstellung Nr. 36"
+                "name": "Artillerie-Feuerstellung Nr. 36",
+                "military": "training_area"
             }
         },
         {
@@ -14424,7 +14432,7 @@
                 "fence_type": "chain_link;barbed_wire",
                 "height": "2.2",
                 "landuse": "military",
-                "name": "AuÃŸenlandeplatz Heeresfliegerwaffenschule BÃ¼ckeburg",
+                "name": "Außenlandeplatz Heeresfliegerwaffenschule Bückeburg",
                 "operator": "Bundeswehr",
                 "military": "airfield"
             }
@@ -14894,7 +14902,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "1(A)",
                 "addr:postcode": "26419",
-                "addr:street": "Upjeversche StraÃŸe",
+                "addr:street": "Upjeversche Straße",
                 "landuse": "military",
                 "military": "barracks",
                 "military_service": "air_force",
@@ -15361,7 +15369,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "training_area",
                 "name": "Von-Düring-Kaserne",
                 "old_name": "Lent-Kaserne"
             }
@@ -22724,7 +22732,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz Helstorf"
+                "name": "Standortübungsplatz Helstorf",
+                "military": "training_area"
             }
         },
         {
@@ -23045,6 +23054,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military":"training_area",
                 "name": "Schäferhof"
             }
         },
@@ -23452,7 +23462,7 @@
                 "fence_type": "chain_link",
                 "height": "2.2",
                 "landuse": "military",
-                "military": "danger_area",
+                "military": "communications_facility",
                 "name": "Gefahrenbereich bei Bottendorf"
             }
         },
@@ -24069,7 +24079,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "StandortÃ¼bungsplatz GroÃŸe HÃ¶he",
+                "name": "Standortübungsplatz Große Höhe",
                 "note": "Punkte mit \"knowledge\" sind der Biotopkarte entnommen",
                 "note:Biotopkarte:url": "http://www.umwelt.niedersachsen.de/service/umweltkarten/natur_landschaft/weitere_den_naturschutz_wertvolle_bereiche/biotopkartierung/kartierte-biotope-in-niedersachsen-8871.html",
                 "note_1": "Der Flugplatz gehört der BW, ist aber verpachtet.",
@@ -24415,6 +24425,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military":"barracks",
                 "name": "Scheibenhof West Munster"
             }
         },
@@ -24858,7 +24869,7 @@
             ],
             "tags": {
                 "addr:housenumber": "200",
-                "addr:street": "AbernettistraÃŸe",
+                "addr:street": "Abernettistraße",
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "barracks",
@@ -24916,6 +24927,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military":"training_area",
                 "name": "Gefechtsstand Uhlenbusch"
             }
         },
@@ -25100,7 +25112,7 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "name": "ÃœbungsgelÃ¤nde Kiebitzwald"
+                "name": "Übungsgelände Kiebitzwald"
             }
         },
         {
@@ -25203,7 +25215,7 @@
             ],
             "tags": {
                 "aeroway": "heliport",
-                "description": "AuÃŸenlandeplatz des Heeresflugplatzes BÃ¼ckeburg-Achum",
+                "description": "Außenlandeplatz des Heeresflugplatzes Bückeburg-Achum",
                 "landuse": "military",
                 "military": "airfield"
             }
@@ -26394,7 +26406,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Artillerie-Feuerstellung Nr. 34"
+                "name": "Artillerie-Feuerstellung Nr. 34",
+                "military": "training_area"
             }
         },
         {
@@ -26951,79 +26964,7 @@
                 "name": "Marinefliegergeschwader 5 Bedarfsstützpunkt"
             }
         },
-        {
-            "type": "way",
-            "id": 1099340856,
-            "bounds": {
-                "minlat": 52.5961313,
-                "minlon": 10.0404098,
-                "maxlat": 52.5965601,
-                "maxlon": 10.0410906
-            },
-            "nodes": [
-                10064254587,
-                10064254591,
-                10064254595,
-                10064254570,
-                10064254588,
-                10064254589,
-                10064254593,
-                10064254594,
-                10064254592,
-                10064254590,
-                10064254587
-            ],
-            "geometry": [
-                {
-                    "lat": 52.5964047,
-                    "lon": 10.0404098
-                },
-                {
-                    "lat": 52.5963642,
-                    "lon": 10.0404564
-                },
-                {
-                    "lat": 52.5963168,
-                    "lon": 10.040511
-                },
-                {
-                    "lat": 52.5962243,
-                    "lon": 10.0406174
-                },
-                {
-                    "lat": 52.5961313,
-                    "lon": 10.0407245
-                },
-                {
-                    "lat": 52.5962867,
-                    "lon": 10.0410906
-                },
-                {
-                    "lat": 52.5963832,
-                    "lon": 10.0409795
-                },
-                {
-                    "lat": 52.5964724,
-                    "lon": 10.0408769
-                },
-                {
-                    "lat": 52.5965219,
-                    "lon": 10.0408199
-                },
-                {
-                    "lat": 52.5965601,
-                    "lon": 10.0407759
-                },
-                {
-                    "lat": 52.5964047,
-                    "lon": 10.0404098
-                }
-            ],
-            "tags": {
-                "landuse": "military",
-                "name": "Waffenlager"
-            }
-        },
+ 
         {
             "type": "way",
             "id": 1109630221,
@@ -27118,112 +27059,7 @@
                 "military": "fuel_depot"
             }
         },
-        {
-            "type": "way",
-            "id": 1119798804,
-            "bounds": {
-                "minlat": 52.4164769,
-                "minlon": 9.7896098,
-                "maxlat": 52.4181713,
-                "maxlon": 9.791232
-            },
-            "nodes": [
-                10241903807,
-                12639686539,
-                10241903808,
-                10241950909,
-                12639686538,
-                10241950910,
-                10241903807
-            ],
-            "geometry": [
-                {
-                    "lat": 52.4181713,
-                    "lon": 9.7896737
-                },
-                {
-                    "lat": 52.4179682,
-                    "lon": 9.7896659
-                },
-                {
-                    "lat": 52.4164989,
-                    "lon": 9.7896098
-                },
-                {
-                    "lat": 52.4164769,
-                    "lon": 9.7911686
-                },
-                {
-                    "lat": 52.4167679,
-                    "lon": 9.7911796
-                },
-                {
-                    "lat": 52.4181492,
-                    "lon": 9.791232
-                },
-                {
-                    "lat": 52.4181713,
-                    "lon": 9.7896737
-                }
-            ],
-            "tags": {
-                "heritage": "4",
-                "heritage:operator": "nld",
-                "landuse": "military",
-                "name": "Exerzierplatz",
-                "ref:nld": "30597673",
-                "wikidata": "Q115300144"
-            }
-        },
-        {
-            "type": "way",
-            "id": 1147385000,
-            "bounds": {
-                "minlat": 52.9116763,
-                "minlon": 10.1722535,
-                "maxlat": 52.912855,
-                "maxlon": 10.1743071
-            },
-            "nodes": [
-                10676454427,
-                10676454428,
-                10676454429,
-                10676454430,
-                10676454431,
-                10676454427
-            ],
-            "geometry": [
-                {
-                    "lat": 52.9116763,
-                    "lon": 10.1739835
-                },
-                {
-                    "lat": 52.9119492,
-                    "lon": 10.1743071
-                },
-                {
-                    "lat": 52.912204,
-                    "lon": 10.1742702
-                },
-                {
-                    "lat": 52.912855,
-                    "lon": 10.172748
-                },
-                {
-                    "lat": 52.9124456,
-                    "lon": 10.1722535
-                },
-                {
-                    "lat": 52.9116763,
-                    "lon": 10.1739835
-                }
-            ],
-            "tags": {
-                "landuse": "military",
-                "military": "danger_area",
-                "name": "Waffenlager"
-            }
-        },
+ 
         {
             "type": "way",
             "id": 1147385011,
@@ -27925,6 +27761,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military":"depot",
                 "name": "Sonderlager"
             }
         },
@@ -28834,9 +28671,9 @@
                 }
             ],
             "tags": {
-                "fixme": "Name des AuÃŸenlandeplatzes (aktuell Sulingen) unbekannt",
+                "fixme": "Name des Außenlandeplatzes (aktuell Sulingen) unbekannt",
                 "landuse": "military",
-                "name": "AuÃŸenlandeplatz Sulingen (ETHB)"
+                "name": "Außenlandeplatz Sulingen (ETHB)"
             }
         },
         {
@@ -28889,7 +28726,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "AuÃŸenlandeplatz Siedener Moor (ETHB)"
+                "name": "Außenlandeplatz Siedener Moor (ETHB)"
             }
         },
         {
@@ -29161,7 +28998,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "MaterialauÃŸenlager Metel"
+                "military":"depot",
+                "name": "Materialaußenlager Metel"
             }
         },
         {
@@ -29337,7 +29175,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Artillerie Feuerstellung Nr. 33"
+                "name": "Artillerie Feuerstellung Nr. 33",
+                "military": "training_area"
             }
         },
         {
@@ -29450,7 +29289,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Artillerie Feuerstellung Nr. 32"
+                "name": "Artillerie Feuerstellung Nr. 32",
+                "military": "training_area"
             }
         },
         {
@@ -29543,7 +29383,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Artillerie Feuerstellung Nr. 14"
+                "name": "Artillerie Feuerstellung Nr. 14",
+                "military": "training_area"
             }
         },
         {
@@ -29636,7 +29477,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Artillerie Feuerstellung Nr. 15"
+                "name": "Artillerie Feuerstellung Nr. 15",
+                "military": "training_area"
             }
         },
         {
@@ -29774,7 +29616,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Artillerie Feuerstellung"
+                "name": "Artillerie Feuerstellung",
+                "military": "training_area"
             }
         },
         {
@@ -29862,7 +29705,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Artillerie Feuerstellung"
+                "name": "Artillerie Feuerstellung",
+                "military": "training_area"
             }
         },
         {
@@ -29975,7 +29819,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Artillerie Feuerstellung"
+                "name": "Artillerie Feuerstellung",
+                "military": "training_area"
             }
         },
         {

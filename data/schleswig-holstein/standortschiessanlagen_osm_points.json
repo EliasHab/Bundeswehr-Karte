@@ -1,0 +1,21 @@
+[
+  {
+    "id": "way-19750629",
+    "name": "Standortschießanlage Heist",
+    "lat": 53.642774,
+    "lon": 9.681422,
+    "category": "military",
+    "subtype": "range",
+    "radiusMeters": 1000,
+    "tags": {
+      "military": "range",
+      "source": "OpenStreetMap/Overpass",
+      "osm_id": "way/19750629",
+      "bundesland": "Schleswig-Holstein",
+      "bundesland_slug": "schleswig-holstein",
+      "note": "Öffentlicher OSM-Treffer military=range; als Mittelpunkt der OSM-Geometrie übernommen."
+    },
+    "bundesland": "Schleswig-Holstein",
+    "bundeslandSlug": "schleswig-holstein"
+  }
+]

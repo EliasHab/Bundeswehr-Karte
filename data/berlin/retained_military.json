@@ -1,0 +1,20 @@
+{
+  "points": [
+    {
+      "id": "retained-be-flughafen-tegel",
+      "name": "Flughafen Tegel",
+      "lat": 52.5647992,
+      "lon": 13.2966505,
+      "category": "retained_military",
+      "subtype": "retained",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Berlin",
+        "address": "Avenue Jean Mermoz 44, 13405 Berlin",
+        "note": "Rückgabe laut Anlage aufgehoben; militärischer Teil des Flughafens Tegel, blaue Markierung ohne Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

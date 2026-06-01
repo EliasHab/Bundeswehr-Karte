@@ -1,0 +1,36 @@
+{
+  "points": [
+    {
+      "id": "retained-rp-dienstgebaeude-bad-neuenahr-ahrweiler",
+      "name": "Dienstgebäude Bad Neuenahr-Ahrweiler",
+      "lat": 50.5453822,
+      "lon": 7.1346545,
+      "category": "retained_military",
+      "subtype": "retained",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "address": "Hauptstraße 129, 53474 Bad Neuenahr-Ahrweiler",
+        "note": "Rückgabe laut Anlage aufgehoben; blaue Markierung ohne Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "retained-rp-rheinliegenschaft-koblenz",
+      "name": "Rheinliegenschaft Koblenz",
+      "lat": 50.3609,
+      "lon": 7.6065,
+      "category": "retained_military",
+      "subtype": "retained",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "address": "Konrad-Adenauer-Ufer 4, 56068 Koblenz",
+        "note": "Rückgabe laut Anlage aufgehoben; blaue Markierung ohne Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

@@ -570,7 +570,7 @@
                 }
             ],
             "tags": {
-                "fixme": "Ist nur der ungefÃ¤hre Verlauf, mÃ¼ÃŸte noch geprÃ¼ft werden",
+                "fixme": "Ist nur der ungefähre Verlauf, müßte noch geprüft werden",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Reichspräsident-Ebert-Kaserne",
@@ -1524,7 +1524,7 @@
                 "internet_access": "yes",
                 "landuse": "military",
                 "military": "barracks",
-                "name": "Helmut-Schmidt-UniversitÃ¤t â€“ UniversitÃ¤t der Bundeswehr Hamburg",
+                "name": "Helmut-Schmidt-Universität – Universität der Bundeswehr Hamburg",
                 "old_name": "Douaumont Kaserne",
                 "operator": "Bundeswehr",
                 "short_name": "HSU/UniBw Hamburg",

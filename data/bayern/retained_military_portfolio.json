@@ -1,0 +1,744 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-bayern-027-wuerzburg-stadt-veitshoechheimer-strasse-100",
+      "name": "BImA-Portfolio: 97080 Würzburg, Stadt Veitshöchheimer Straße 100",
+      "lat": 49.8067859,
+      "lon": 9.8867083,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "97080",
+        "bundestagswahlkreis": "250",
+        "address_text": "Würzburg, Stadt Veitshöchheimer Straße 100",
+        "geocode_query": "97080 Würzburg, Stadt Veitshöchheimer Straße 100, Bayern, Deutschland",
+        "geocode_display_name": "Zentrale Aufnahmestelle / Gemeinschaftsunterkunft, Veitshöchheimer Straße, 97080, Würzburg, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-028-guentersleben-zum-ochsengrund",
+      "name": "BImA-Portfolio: 97261 Güntersleben Zum Ochsengrund",
+      "lat": 49.8905249,
+      "lon": 9.9285384,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "97261",
+        "bundestagswahlkreis": "250",
+        "address_text": "Güntersleben Zum Ochsengrund",
+        "geocode_query": "97261 Güntersleben Zum Ochsengrund, Bayern, Deutschland",
+        "geocode_display_name": "Ochsengrundstraße, 97261, Güntersleben, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-029-wildflecken-markt-arnsbergstrasse-26",
+      "name": "BImA-Portfolio: 97772 Wildflecken, Markt Arnsbergstraße 26",
+      "lat": 50.3788364,
+      "lon": 9.9117156,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "97772",
+        "bundestagswahlkreis": "247",
+        "address_text": "Wildflecken, Markt Arnsbergstraße 26",
+        "geocode_query": "97772 Wildflecken, Markt Arnsbergstraße 26, Bayern, Deutschland",
+        "geocode_display_name": "Freiwillige Feuerwehr Wildflecken, Reußendorfer Straße, 97772, Wildflecken, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-030-wildflecken-markt-arnsbergstrasse-35",
+      "name": "BImA-Portfolio: 97772 Wildflecken, Markt Arnsbergstraße 35",
+      "lat": 50.3659567,
+      "lon": 9.8557976,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "97772",
+        "bundestagswahlkreis": "247",
+        "address_text": "Wildflecken, Markt Arnsbergstraße 35",
+        "geocode_query": "97772, Deutschland",
+        "geocode_display_name": "97772, Wildflecken, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-031-wildflecken-markt-an-der-alten-wache",
+      "name": "BImA-Portfolio: 97772 Wildflecken, Markt An der alten Wache",
+      "lat": 48.6737485,
+      "lon": 12.6952136,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "97772",
+        "bundestagswahlkreis": "247",
+        "address_text": "Wildflecken, Markt An der alten Wache",
+        "geocode_query": "Wildflecken, Markt An der alten Wache, Bayern, Deutschland",
+        "geocode_display_name": "Zum Alten Markt, Spitalplatz, 94405, Landau an der Isar, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-032-oberhausen-b16",
+      "name": "BImA-Portfolio: 86697 Oberhausen B16",
+      "lat": 48.7197029,
+      "lon": 11.1117174,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "86697",
+        "bundestagswahlkreis": "210",
+        "address_text": "Oberhausen B16",
+        "geocode_query": "86697 Oberhausen B16, Bayern, Deutschland",
+        "geocode_display_name": "Oberhausen, 86697, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-033-oberhausen-donauwoerther-str-19",
+      "name": "BImA-Portfolio: 86697 Oberhausen Donauwörther Str. 19",
+      "lat": 48.7270322,
+      "lon": 11.1484351,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "86697",
+        "bundestagswahlkreis": "210",
+        "address_text": "Oberhausen Donauwörther Str. 19",
+        "geocode_query": "86697 Oberhausen Donauwörther Str. 19, Bayern, Deutschland",
+        "geocode_display_name": "Donauwörther Straße, 86697, Oberhausen, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-034-altenstadt",
+      "name": "BImA-Portfolio: 86972 Altenstadt",
+      "lat": 47.823657,
+      "lon": 10.8734632,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "86972",
+        "bundestagswahlkreis": "225",
+        "address_text": "Altenstadt",
+        "geocode_query": "86972 Altenstadt, Bayern, Deutschland",
+        "geocode_display_name": "Altenstadt, 86972, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-035-laberweinting-neuhofen-huchelwies",
+      "name": "BImA-Portfolio: 84082 Laberweinting, Neuhofen Huchelwies",
+      "lat": 48.755429,
+      "lon": 12.3629635,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "84082",
+        "bundestagswahlkreis": "230",
+        "address_text": "Laberweinting, Neuhofen Huchelwies",
+        "geocode_query": "84082 Laberweinting, Neuhofen Huchelwies, Bayern, Deutschland",
+        "geocode_display_name": "Neuhofen, 84082, Laberweinting, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-036-laberweinting-neuhofen-huchelwies",
+      "name": "BImA-Portfolio: 84082 Laberweinting, Neuhofen Huchelwies",
+      "lat": 48.755429,
+      "lon": 12.3629635,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "84082",
+        "bundestagswahlkreis": "230",
+        "address_text": "Laberweinting, Neuhofen Huchelwies",
+        "geocode_query": "84082 Laberweinting, Neuhofen Huchelwies, Bayern, Deutschland",
+        "geocode_display_name": "Neuhofen, 84082, Laberweinting, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-037-laberweinting-neuhofen-huchelwies",
+      "name": "BImA-Portfolio: 84082 Laberweinting, Neuhofen Huchelwies",
+      "lat": 48.755429,
+      "lon": 12.3629635,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "84082",
+        "bundestagswahlkreis": "230",
+        "address_text": "Laberweinting, Neuhofen Huchelwies",
+        "geocode_query": "84082 Laberweinting, Neuhofen Huchelwies, Bayern, Deutschland",
+        "geocode_display_name": "Neuhofen, 84082, Laberweinting, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-038-wildflecken-reussendrofer-strasse-75",
+      "name": "BImA-Portfolio: 97772 Wildflecken Reußendrofer Straße 75",
+      "lat": 50.3788364,
+      "lon": 9.9117156,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "97772",
+        "bundestagswahlkreis": "247",
+        "address_text": "Wildflecken Reußendrofer Straße 75",
+        "geocode_query": "97772 Wildflecken Reußendrofer Straße 75, Bayern, Deutschland",
+        "geocode_display_name": "Freiwillige Feuerwehr Wildflecken, Reußendorfer Straße, 97772, Wildflecken, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-039-wildflecken-reussendrofer-strasse-75",
+      "name": "BImA-Portfolio: 97772 Wildflecken Reußendrofer Straße 75",
+      "lat": 50.3788364,
+      "lon": 9.9117156,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "97772",
+        "bundestagswahlkreis": "247",
+        "address_text": "Wildflecken Reußendrofer Straße 75",
+        "geocode_query": "97772 Wildflecken Reußendrofer Straße 75, Bayern, Deutschland",
+        "geocode_display_name": "Freiwillige Feuerwehr Wildflecken, Reußendorfer Straße, 97772, Wildflecken, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-040-wildflecken-reussendrofer-strasse-75",
+      "name": "BImA-Portfolio: 97772 Wildflecken Reußendrofer Straße 75",
+      "lat": 50.3788364,
+      "lon": 9.9117156,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "97772",
+        "bundestagswahlkreis": "247",
+        "address_text": "Wildflecken Reußendrofer Straße 75",
+        "geocode_query": "97772 Wildflecken Reußendrofer Straße 75, Bayern, Deutschland",
+        "geocode_display_name": "Freiwillige Feuerwehr Wildflecken, Reußendorfer Straße, 97772, Wildflecken, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-041-langquaid-eichbuehl-23",
+      "name": "BImA-Portfolio: 84085 Langquaid Eichbühl 23",
+      "lat": 48.8227627,
+      "lon": 12.0945521,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "84085",
+        "bundestagswahlkreis": "227",
+        "address_text": "Langquaid Eichbühl 23",
+        "geocode_query": "84085 Langquaid Eichbühl 23, Bayern, Deutschland",
+        "geocode_display_name": "Eichbühl, 84085, Langquaid, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-042-langquaid-eichbuehl-23",
+      "name": "BImA-Portfolio: 84085 Langquaid Eichbühl 23",
+      "lat": 48.8227627,
+      "lon": 12.0945521,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "84085",
+        "bundestagswahlkreis": "227",
+        "address_text": "Langquaid Eichbühl 23",
+        "geocode_query": "84085 Langquaid Eichbühl 23, Bayern, Deutschland",
+        "geocode_display_name": "Eichbühl, 84085, Langquaid, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-043-langquaid-eichbuehl-23",
+      "name": "BImA-Portfolio: 84085 Langquaid Eichbühl 23",
+      "lat": 48.8227627,
+      "lon": 12.0945521,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "84085",
+        "bundestagswahlkreis": "227",
+        "address_text": "Langquaid Eichbühl 23",
+        "geocode_query": "84085 Langquaid Eichbühl 23, Bayern, Deutschland",
+        "geocode_display_name": "Eichbühl, 84085, Langquaid, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-044-langquaid-eichbuehl-23",
+      "name": "BImA-Portfolio: 84085 Langquaid Eichbühl 23",
+      "lat": 48.8227627,
+      "lon": 12.0945521,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "84085",
+        "bundestagswahlkreis": "227",
+        "address_text": "Langquaid Eichbühl 23",
+        "geocode_query": "84085 Langquaid Eichbühl 23, Bayern, Deutschland",
+        "geocode_display_name": "Eichbühl, 84085, Langquaid, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-045-fuerstenfeldbruck-maisacherstrasse-129",
+      "name": "BImA-Portfolio: 82256 Fürstenfeldbruck Maisacherstrasse 129",
+      "lat": 48.172122,
+      "lon": 11.2286868,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "82256",
+        "bundestagswahlkreis": "214",
+        "address_text": "Fürstenfeldbruck Maisacherstrasse 129",
+        "geocode_query": "82256 Fürstenfeldbruck Maisacherstrasse 129, Bayern, Deutschland",
+        "geocode_display_name": "1.2.1 FFB Betreutes Wohnen mit TG Rothschwaiger Straße 75 Fürstenfeldbruck(BMA), Rothschwaiger Straße, 82256, Fürstenfeldbruck, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-046-geisenfeld-im-feilenmoos",
+      "name": "BImA-Portfolio: 85290 Geisenfeld Im Feilenmoos",
+      "lat": 48.6970724,
+      "lon": 11.5746672,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "85290",
+        "bundestagswahlkreis": "213",
+        "address_text": "Geisenfeld Im Feilenmoos",
+        "geocode_query": "85290 Geisenfeld Im Feilenmoos, Bayern, Deutschland",
+        "geocode_display_name": "Feilenmoos, Asylbewerberunterkunft, 85290, Geisenfeld, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-047-geisenfeld-an-der-st2335",
+      "name": "BImA-Portfolio: 85290 Geisenfeld An der St2335",
+      "lat": 48.6822134,
+      "lon": 11.5996945,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "85290",
+        "bundestagswahlkreis": "213",
+        "address_text": "Geisenfeld An der St2335",
+        "geocode_query": "85290 Geisenfeld An der St2335, Bayern, Deutschland",
+        "geocode_display_name": "Geisenfeldwinden, 85290, Geisenfeld, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-048-schwabach-regelbacher-str",
+      "name": "BImA-Portfolio: 91126 Schwabach Regelbacher Str",
+      "lat": 49.3362572,
+      "lon": 11.0213609,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "91126",
+        "bundestagswahlkreis": "213",
+        "address_text": "Schwabach Regelbacher Str",
+        "geocode_query": "91126 Schwabach Regelbacher Str, Bayern, Deutschland",
+        "geocode_display_name": "Schwabach Ansbacher Str., Nürnberger Straße, 91126, Schwabach, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-049-obermeitingen-schwabstadler-strasse-4b",
+      "name": "BImA-Portfolio: 86836 Obermeitingen Schwabstadler Straße 4b",
+      "lat": 48.1577508,
+      "lon": 10.8346469,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "86836",
+        "bundestagswahlkreis": "223",
+        "address_text": "Obermeitingen Schwabstadler Straße 4b",
+        "geocode_query": "86836 Obermeitingen Schwabstadler Straße 4b, Bayern, Deutschland",
+        "geocode_display_name": "Schwabstadler Straße, 86836, Klosterlechfeld, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-050-obermeitingen-schwabstadler-strasse-4b",
+      "name": "BImA-Portfolio: 86836 Obermeitingen Schwabstadler Straße 4b",
+      "lat": 48.1577508,
+      "lon": 10.8346469,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "86836",
+        "bundestagswahlkreis": "223",
+        "address_text": "Obermeitingen Schwabstadler Straße 4b",
+        "geocode_query": "86836 Obermeitingen Schwabstadler Straße 4b, Bayern, Deutschland",
+        "geocode_display_name": "Schwabstadler Straße, 86836, Klosterlechfeld, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-051-pfofeld-ziegelweg",
+      "name": "BImA-Portfolio: 91738 Pfofeld Ziegelweg",
+      "lat": 49.1193081,
+      "lon": 10.8623844,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "91738",
+        "bundestagswahlkreis": "240",
+        "address_text": "Pfofeld Ziegelweg",
+        "geocode_query": "91738 Pfofeld Ziegelweg, Bayern, Deutschland",
+        "geocode_display_name": "Ziegelweg, 91738, Pfofeld, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-052-pfofeld-ziegelweg",
+      "name": "BImA-Portfolio: 91738 Pfofeld Ziegelweg",
+      "lat": 49.1193081,
+      "lon": 10.8623844,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "91738",
+        "bundestagswahlkreis": "240",
+        "address_text": "Pfofeld Ziegelweg",
+        "geocode_query": "91738 Pfofeld Ziegelweg, Bayern, Deutschland",
+        "geocode_display_name": "Ziegelweg, 91738, Pfofeld, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-053-bamberg-geisfelder-strasse-96",
+      "name": "BImA-Portfolio: 96050 Bamberg Geisfelder Straße 96",
+      "lat": 49.8892643,
+      "lon": 10.9269513,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "96050",
+        "bundestagswahlkreis": "235",
+        "address_text": "Bamberg Geisfelder Straße 96",
+        "geocode_query": "96050 Bamberg Geisfelder Straße 96, Bayern, Deutschland",
+        "geocode_display_name": "Geisfelder Straße, 96050, Bamberg, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-054-bamberg-geisfelder-strasse-96",
+      "name": "BImA-Portfolio: 96050 Bamberg Geisfelder Straße 96",
+      "lat": 49.8892643,
+      "lon": 10.9269513,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "96050",
+        "bundestagswahlkreis": "235",
+        "address_text": "Bamberg Geisfelder Straße 96",
+        "geocode_query": "96050 Bamberg Geisfelder Straße 96, Bayern, Deutschland",
+        "geocode_display_name": "Geisfelder Straße, 96050, Bamberg, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-055-bamberg-geisfelder-strasse-96",
+      "name": "BImA-Portfolio: 96050 Bamberg Geisfelder Straße 96",
+      "lat": 49.8892643,
+      "lon": 10.9269513,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "96050",
+        "bundestagswahlkreis": "235",
+        "address_text": "Bamberg Geisfelder Straße 96",
+        "geocode_query": "96050 Bamberg Geisfelder Straße 96, Bayern, Deutschland",
+        "geocode_display_name": "Geisfelder Straße, 96050, Bamberg, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-056-bamberg-geisfelder-strasse-96",
+      "name": "BImA-Portfolio: 96050 Bamberg Geisfelder Straße 96",
+      "lat": 49.8892643,
+      "lon": 10.9269513,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "96050",
+        "bundestagswahlkreis": "235",
+        "address_text": "Bamberg Geisfelder Straße 96",
+        "geocode_query": "96050 Bamberg Geisfelder Straße 96, Bayern, Deutschland",
+        "geocode_display_name": "Geisfelder Straße, 96050, Bamberg, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-057-garching-ingolstaedter-landstrasse-100",
+      "name": "BImA-Portfolio: 85748 Garching Ingolstädter Landstraße 100",
+      "lat": 48.2411266,
+      "lon": 11.6022592,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "85748",
+        "bundestagswahlkreis": "211",
+        "address_text": "Garching Ingolstädter Landstraße 100",
+        "geocode_query": "85748 Garching Ingolstädter Landstraße 100, Bayern, Deutschland",
+        "geocode_display_name": "Ingolstädter Landstraße, 85748, Oberschleißheim, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-058-bamberg-geisfelder-strasse-96",
+      "name": "BImA-Portfolio: 96050 Bamberg Geisfelder Straße 96",
+      "lat": 49.8892643,
+      "lon": 10.9269513,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "96050",
+        "bundestagswahlkreis": "235",
+        "address_text": "Bamberg Geisfelder Straße 96",
+        "geocode_query": "96050 Bamberg Geisfelder Straße 96, Bayern, Deutschland",
+        "geocode_display_name": "Geisfelder Straße, 96050, Bamberg, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-059-regensburg-dieselstrasse-4",
+      "name": "BImA-Portfolio: 93053 Regensburg Dieselstraße 4",
+      "lat": 49.0054741,
+      "lon": 12.1316856,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "93053",
+        "bundestagswahlkreis": "232",
+        "address_text": "Regensburg Dieselstraße 4",
+        "geocode_query": "93053 Regensburg Dieselstraße 4, Bayern, Deutschland",
+        "geocode_display_name": "Klöpfer Holzhandel (Standort Regensburg), Dieselstraße, 93053, Regensburg, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-060-manching-immelmannstrasse-7",
+      "name": "BImA-Portfolio: 85077 Manching Immelmannstraße 7",
+      "lat": 48.7063472,
+      "lon": 11.4449307,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "85077",
+        "bundestagswahlkreis": "213",
+        "address_text": "Manching Immelmannstraße 7",
+        "geocode_query": "85077 Manching Immelmannstraße 7, Bayern, Deutschland",
+        "geocode_display_name": "Immelmannstraße, 85077, Manching, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-061-penzing-kauferinger-str",
+      "name": "BImA-Portfolio: 86929 Penzing Kauferinger Str.",
+      "lat": 48.0724561,
+      "lon": 10.9235416,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "86929",
+        "bundestagswahlkreis": "223",
+        "address_text": "Penzing Kauferinger Str.",
+        "geocode_query": "86929 Penzing Kauferinger Str., Bayern, Deutschland",
+        "geocode_display_name": "Penzing, Kauferinger Straße, Kauferinger Straße, 86929, Penzing, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-062-fuerstenfeldbruck-von-gravenreuth-str-3",
+      "name": "BImA-Portfolio: 82256 Fürstenfeldbruck Von-Gravenreuth-Str. 3",
+      "lat": 48.1913135,
+      "lon": 11.2650424,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "82256",
+        "bundestagswahlkreis": "214",
+        "address_text": "Fürstenfeldbruck Von-Gravenreuth-Str. 3",
+        "geocode_query": "82256 Fürstenfeldbruck Von-Gravenreuth-Str. 3, Bayern, Deutschland",
+        "geocode_display_name": "Von-Gravenreuth-Straße, 82256, Fürstenfeldbruck, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-bayern-063-mittenwald-tiefkarstrasse-20",
+      "name": "BImA-Portfolio: 82481 Mittenwald Tiefkarstraße 20",
+      "lat": 47.445592,
+      "lon": 11.2690789,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "plz": "82481",
+        "bundestagswahlkreis": "225",
+        "address_text": "Mittenwald Tiefkarstraße 20",
+        "geocode_query": "82481 Mittenwald Tiefkarstraße 20, Bayern, Deutschland",
+        "geocode_display_name": "Tiefkarstraße, 82481, Mittenwald, Bayern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

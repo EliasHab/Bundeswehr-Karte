@@ -850,7 +850,7 @@
                 "addr:city": "Prenzlau",
                 "addr:housenumber": "63",
                 "addr:postcode": "17291",
-                "addr:street": "Schwedter StraÃŸe",
+                "addr:street": "Schwedter Straße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Uckermark-Kaserne",
@@ -1347,6 +1347,7 @@
             ],
             "tags": {
                 "landuse": "military",
+                "military": "office",
                 "name": "Zentrum für Militärgeschichte und Sozialwissenschaften der Bundeswehr",
                 "website": "https://zms.bundeswehr.de/de",
                 "wikidata": "Q15136163",
@@ -2002,6 +2003,7 @@
                 "addr:street": "Prötzeler Chaussee",
                 "barrier": "fence",
                 "landuse": "military",
+                "military": "barracks",
                 "name": "Campus Strausberg"
             }
         },
@@ -3116,6 +3118,7 @@
                 "fence_type": "metal",
                 "height": "3",
                 "landuse": "military",
+                "military": "shelter",
                 "name": "CRC Schönewalde",
                 "note": "https://www.lr-online.de/lausitz/weisswasser/schoenewalde-ueberwacht-luftraum-in-ostdeutschland-35534468.html",
                 "wikipedia": "de:Einsatzführungsbereich 3"
@@ -4569,7 +4572,8 @@
             "tags": {
                 "landuse": "military",
                 "name": "Standortübungsplatz Storkow",
-                "name:en": "Storkow Training Area"
+                "name:en": "Storkow Training Area",
+                "military": "training_area"
             }
         },
         {
@@ -4660,9 +4664,10 @@
                 "addr:country": "DE",
                 "addr:housenumber": "13",
                 "addr:postcode": "03253",
-                "addr:street": "SchÃ¶nborner StraÃŸe",
+                "addr:street": "Schönborner Straße",
                 "fax": "+49 3532 253416",
                 "landuse": "military",
+                "military": "depot",
                 "name": "Heeresinstandsetzungslogistik Gesellschaft",
                 "phone": "+49 3532 2530",
                 "short_name": "HIL",
@@ -4904,7 +4909,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "old_name": "PistolenschieÃŸstand",
+                "old_name": "Pistolenschießstand",
                 "military": "range"
             }
         },
@@ -5295,59 +5300,6 @@
                 "name": "Havelland-Kaserne",
                 "old_name": "General-Wever-Kaserne",
                 "wikidata": "Q109924610"
-            }
-        },
-        {
-            "type": "way",
-            "id": 223467817,
-            "bounds": {
-                "minlat": 51.7987237,
-                "minlon": 14.2705886,
-                "maxlat": 51.7995032,
-                "maxlon": 14.2719639
-            },
-            "nodes": [
-                2323697337,
-                2323697338,
-                2323697334,
-                2323697332,
-                2323697329,
-                2323697333,
-                2323697337
-            ],
-            "geometry": [
-                {
-                    "lat": 51.799396,
-                    "lon": 14.2705886
-                },
-                {
-                    "lat": 51.7995032,
-                    "lon": 14.2718096
-                },
-                {
-                    "lat": 51.7991011,
-                    "lon": 14.2719019
-                },
-                {
-                    "lat": 51.7988309,
-                    "lon": 14.2719639
-                },
-                {
-                    "lat": 51.7987237,
-                    "lon": 14.2707429
-                },
-                {
-                    "lat": 51.7989987,
-                    "lon": 14.2706798
-                },
-                {
-                    "lat": 51.799396,
-                    "lon": 14.2705886
-                }
-            ],
-            "tags": {
-                "landuse": "military",
-                "name": "Kampfmittelbeseitigungsdienst"
             }
         },
         {
@@ -6217,7 +6169,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "35",
                 "addr:postcode": "14822",
-                "addr:street": "Beelitzer StraÃŸe",
+                "addr:street": "Beelitzer Straße",
                 "addr:suburb": "Brück-Ausbau",
                 "landuse": "military",
                 "military": "barracks",
@@ -6596,7 +6548,7 @@
             "tags": {
                 "building": "yes",
                 "landuse": "military",
-                "military": "checkpoint",
+                "military": "barracks",
                 "name": "Kurmark-Kaserne"
             }
         },
@@ -7426,7 +7378,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz Beelitz"
+                "name": "Standortübungsplatz Beelitz",
+                "military": "training_area"
             }
         },
         {
@@ -7972,7 +7925,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "exclusion_zone",
+                "military": "training_area",
                 "name": "Militärischer Sperrbereich bei Züllsdorf"
             }
         },
@@ -12404,7 +12357,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "exclusion_zone",
+                "military": "training_area",
                 "name": "Militärischer Sicherheitsbereich Annaburger Heide",
                 "type": "multipolygon"
             }

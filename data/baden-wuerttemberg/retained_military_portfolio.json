@@ -1,0 +1,524 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-001-achern-stadt-kirchstrasse-91",
+      "name": "BImA-Portfolio: 77855 Achern, Stadt Kirchstraße 91",
+      "lat": 48.6311098,
+      "lon": 8.073443,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "77855",
+        "bundestagswahlkreis": "284",
+        "address_text": "Achern, Stadt Kirchstraße 91",
+        "geocode_query": "77855 Achern, Stadt Kirchstraße 91, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Kirchstraße, 77855, Achern, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-002-philippsburg-huttenheim-huttenheimer-strasse",
+      "name": "BImA-Portfolio: 76661 Philippsburg-Huttenheim Huttenheimer Straße",
+      "lat": 49.2299247,
+      "lon": 8.4157967,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "76661",
+        "bundestagswahlkreis": "278",
+        "address_text": "Philippsburg-Huttenheim Huttenheimer Straße",
+        "geocode_query": "76661 Philippsburg-Huttenheim Huttenheimer Straße, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Huttenheimer Straße, 76661, Philippsburg, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-003-baden-baden-stadt-rastatterstrasse-5",
+      "name": "BImA-Portfolio: 76532 Baden-Baden, Stadt Rastatterstraße 5",
+      "lat": 48.787437,
+      "lon": 8.1841569,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "76532",
+        "bundestagswahlkreis": "273",
+        "address_text": "Baden-Baden, Stadt Rastatterstraße 5",
+        "geocode_query": "76532 Baden-Baden, Stadt Rastatterstraße 5, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Bauhof Stadt Baden-Baden, Flugstraße, 76532, Baden-Baden, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-004-iffezheim-ausser-ort-37",
+      "name": "BImA-Portfolio: 76473 Iffezheim Außer Ort 37",
+      "lat": 48.8305859,
+      "lon": 8.1116882,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "76473",
+        "bundestagswahlkreis": "273",
+        "address_text": "Iffezheim Außer Ort 37",
+        "geocode_query": "76473 Iffezheim Außer Ort 37, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Wasser- und Schifffahrtsamt Freiburg, Außenstelle Iffezheim, An der Staustufe, 76473, Iffezheim, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-005-ellwangen-jagst-k3319",
+      "name": "BImA-Portfolio: 73479 Ellwangen (Jagst) K3319",
+      "lat": 48.9615975,
+      "lon": 10.131975,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "73479",
+        "bundestagswahlkreis": "270",
+        "address_text": "Ellwangen (Jagst) K3319",
+        "geocode_query": "73479 Ellwangen (Jagst) K3319, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Ellwangen, 73479, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-006-offenburg-stadt-an-der-k5369",
+      "name": "BImA-Portfolio: 77654 Offenburg, Stadt An der K5369",
+      "lat": 48.4761467,
+      "lon": 7.9555411,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "77654",
+        "bundestagswahlkreis": "284",
+        "address_text": "Offenburg, Stadt An der K5369",
+        "geocode_query": "77654 Offenburg, Stadt An der K5369, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Ortenau Klinikum Offenburg-Kehl, Ebertplatz, 77654, Offenburg, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-007-efringen-kirchen-engetalstrasse-2-4",
+      "name": "BImA-Portfolio: 79588 Efringen-Kirchen Engetalstraße 2-4",
+      "lat": 47.6603636,
+      "lon": 7.5649592,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "79588",
+        "bundestagswahlkreis": "282",
+        "address_text": "Efringen-Kirchen Engetalstraße 2-4",
+        "geocode_query": "79588 Efringen-Kirchen Engetalstraße 2-4, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Engetalstraße, 79588, Efringen-Kirchen, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-008-neuenburg-am-rhein-stadt-befehlsausfahrt",
+      "name": "BImA-Portfolio: 79395 Neuenburg am Rhein, Stadt Befehlsausfahrt",
+      "lat": 47.8155916,
+      "lon": 7.5627871,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "79395",
+        "bundestagswahlkreis": "282",
+        "address_text": "Neuenburg am Rhein, Stadt Befehlsausfahrt",
+        "geocode_query": "79395 Neuenburg am Rhein, Stadt Befehlsausfahrt, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Neuenburg am Rhein, 79395, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-009-achern-stadt-am-achernsee-8",
+      "name": "BImA-Portfolio: 77855 Achern, Stadt Am Achernsee 8",
+      "lat": 48.6461755,
+      "lon": 8.0346761,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "77855",
+        "bundestagswahlkreis": "284",
+        "address_text": "Achern, Stadt Am Achernsee 8",
+        "geocode_query": "77855 Achern, Stadt Am Achernsee 8, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Camping am Achernsee, Am Achernsee, 77855, Achern, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-010-rheinstetten-stadt",
+      "name": "BImA-Portfolio: 76287 Rheinstetten, Stadt",
+      "lat": 48.9673624,
+      "lon": 8.3092487,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "76287",
+        "bundestagswahlkreis": "272",
+        "address_text": "Rheinstetten, Stadt",
+        "geocode_query": "76287 Rheinstetten, Stadt, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Rheinstetten-Stadtmitte, Querspange, 76287, Rheinstetten, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-011-pforzheim-stadt",
+      "name": "BImA-Portfolio: 75175 Pforzheim, Stadt",
+      "lat": 48.8902398,
+      "lon": 8.7031744,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "75175",
+        "bundestagswahlkreis": "279",
+        "address_text": "Pforzheim, Stadt",
+        "geocode_query": "75175 Pforzheim, Stadt, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Stadtbibliothek Pforzheim, Deimlingstraße, 75175, Pforzheim, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-012-pforzheim-stadt",
+      "name": "BImA-Portfolio: 75175 Pforzheim, Stadt",
+      "lat": 48.8902398,
+      "lon": 8.7031744,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "75175",
+        "bundestagswahlkreis": "279",
+        "address_text": "Pforzheim, Stadt",
+        "geocode_query": "75175 Pforzheim, Stadt, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Stadtbibliothek Pforzheim, Deimlingstraße, 75175, Pforzheim, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-013-tuebingen-schindhau-2",
+      "name": "BImA-Portfolio: 72072 Tübingen Schindhau 2",
+      "lat": 48.5030907,
+      "lon": 9.0751898,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "72072",
+        "bundestagswahlkreis": "290",
+        "address_text": "Tübingen Schindhau 2",
+        "geocode_query": "72072 Tübingen Schindhau 2, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Schindhau, 72072, Tübingen, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-014-tuebingen-wankheimer-taele-24",
+      "name": "BImA-Portfolio: 72072 Tübingen Wankheimer Täle 24",
+      "lat": 48.5106983,
+      "lon": 9.0787684,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "72072",
+        "bundestagswahlkreis": "290",
+        "address_text": "Tübingen Wankheimer Täle 24",
+        "geocode_query": "72072 Tübingen Wankheimer Täle 24, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Tübingen Wankheimer Täle, Wankheimer Täle, 72072, Tübingen, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-015-niederstetten-stadt-wildentierbach-100",
+      "name": "BImA-Portfolio: 97996 Niederstetten, Stadt Wildentierbach 100",
+      "lat": 49.3919374,
+      "lon": 9.9582461,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "97996",
+        "bundestagswahlkreis": "276",
+        "address_text": "Niederstetten, Stadt Wildentierbach 100",
+        "geocode_query": "97996 Niederstetten, Stadt Wildentierbach 100, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Heeresflugplatz Niederstetten, 97996, Niederstetten, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-016-wertheim-stadt-rotkreuz-strasse",
+      "name": "BImA-Portfolio: 97877 Wertheim, Stadt Rotkreuz Straße",
+      "lat": 49.7595605,
+      "lon": 9.4977881,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "97877",
+        "bundestagswahlkreis": "276",
+        "address_text": "Wertheim, Stadt Rotkreuz Straße",
+        "geocode_query": "97877 Wertheim, Stadt Rotkreuz Straße, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Rotkreuzstraße, 97877, Wertheim, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-017-schwaebisch-hall-stadt-wittighaeuser-strasse-27",
+      "name": "BImA-Portfolio: 74523 Schwäbisch Hall, Stadt Wittighäuser Straße 27",
+      "lat": 49.1532263,
+      "lon": 9.6929217,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "74523",
+        "bundestagswahlkreis": "268",
+        "address_text": "Schwäbisch Hall, Stadt Wittighäuser Straße 27",
+        "geocode_query": "74523 Schwäbisch Hall, Stadt Wittighäuser Straße 27, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Wittighäuser Straße, 74523, Schwäbisch Hall, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-018-engstingen-martin-niemoeller-strasse-35",
+      "name": "BImA-Portfolio: 72829 Engstingen Martin-Niemöller Straße 35",
+      "lat": 48.3607156,
+      "lon": 9.2791112,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "72829",
+        "bundestagswahlkreis": "289",
+        "address_text": "Engstingen Martin-Niemöller Straße 35",
+        "geocode_query": "72829 Engstingen Martin-Niemöller Straße 35, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Martin-Niemöller-Straße, 72829, Engstingen, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-019-gutsbezirk-muensingen-am-wanderweg-r1",
+      "name": "BImA-Portfolio: 72525 Gutsbezirk Münsingen Am Wanderweg R1",
+      "lat": 48.4126007,
+      "lon": 9.5872305,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "72525",
+        "bundestagswahlkreis": "289",
+        "address_text": "Gutsbezirk Münsingen Am Wanderweg R1",
+        "geocode_query": "72525 Gutsbezirk Münsingen Am Wanderweg R1, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Wanderweg 9, 72525, Gutsbezirk Münsingen, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-020-horb-am-neckar-gewann-kohlfeld",
+      "name": "BImA-Portfolio: 72160 Horb am Neckar Gewann Kohlfeld",
+      "lat": 48.4648438,
+      "lon": 8.6816076,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "72160",
+        "bundestagswahlkreis": "280",
+        "address_text": "Horb am Neckar Gewann Kohlfeld",
+        "geocode_query": "72160 Horb am Neckar Gewann Kohlfeld, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Kohlfeld, Breitenbaum, 72160, Horb am Neckar, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-021-sigmaringen-gewanne-ziegelaecker-u-a",
+      "name": "BImA-Portfolio: 72488 Sigmaringen Gewanne \"Ziegeläcker\" u.a.",
+      "lat": 48.090473,
+      "lon": 9.2317448,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "72488",
+        "bundestagswahlkreis": "295",
+        "address_text": "Sigmaringen Gewanne \"Ziegeläcker\" u.a.",
+        "geocode_query": "72488 Sigmaringen Gewanne \"Ziegeläcker\" u.a., Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Am Ziegelacker, 72488, Sigmaringen, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-022-sigmaringen-binger-strasse-28",
+      "name": "BImA-Portfolio: 72488 Sigmaringen Binger Strasse 28",
+      "lat": 48.0938348,
+      "lon": 9.2427672,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "72488",
+        "bundestagswahlkreis": "295",
+        "address_text": "Sigmaringen Binger Strasse 28",
+        "geocode_query": "72488 Sigmaringen Binger Strasse 28, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Binger Straße, 72488, Sigmaringen, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-023-siegelsbach-wagenbacher-strasse",
+      "name": "BImA-Portfolio: 74936 Siegelsbach Wagenbacher Straße",
+      "lat": 49.2716361,
+      "lon": 9.0880247,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "74936",
+        "bundestagswahlkreis": "267",
+        "address_text": "Siegelsbach Wagenbacher Straße",
+        "geocode_query": "74936 Siegelsbach Wagenbacher Straße, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Wagenbacher Straße, 74936, Siegelsbach, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-024-schwetzingen-stadt-friedrichsfelder-landstrasse-29",
+      "name": "BImA-Portfolio: 68723 Schwetzingen, Stadt Friedrichsfelder Landstraße 29",
+      "lat": 49.4130876,
+      "lon": 8.5637231,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "68723",
+        "bundestagswahlkreis": "278",
+        "address_text": "Schwetzingen, Stadt Friedrichsfelder Landstraße 29",
+        "geocode_query": "68723 Schwetzingen, Stadt Friedrichsfelder Landstraße 29, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Friedrichsfelder Landstraße, 68723, Schwetzingen, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-025-heidelberg-stadt-alamo-circle-53",
+      "name": "BImA-Portfolio: 69124 Heidelberg, Stadt Alamo-Circle 53",
+      "lat": 49.374988,
+      "lon": 8.623281,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "69124",
+        "bundestagswahlkreis": "274",
+        "address_text": "Heidelberg, Stadt Alamo-Circle 53",
+        "geocode_query": "69124 Heidelberg, Stadt Alamo-Circle 53, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Alamo Circle, 69124, Heidelberg, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-baden-wuerttemberg-026-ellwangen-jagst-georg-elser-u-reinhardstrasse-2",
+      "name": "BImA-Portfolio: 73479 Ellwangen (Jagst) Georg-Elser- u. Reinhardstraße 2",
+      "lat": 48.9506952,
+      "lon": 10.1292134,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "plz": "73479",
+        "bundestagswahlkreis": "270",
+        "address_text": "Ellwangen (Jagst) Georg-Elser- u. Reinhardstraße 2",
+        "geocode_query": "73479 Ellwangen (Jagst) Georg-Elser- u. Reinhardstraße 2, Baden-Württemberg, Deutschland",
+        "geocode_display_name": "Landeserstaufnahmeeinrichtung für Flüchtlinge Ellwangen (LEA), Georg-Elser-Straße, 73479, Ellwangen, Baden-Württemberg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

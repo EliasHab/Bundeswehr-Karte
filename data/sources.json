@@ -234,6 +234,270 @@
       "format": "overpass",
       "category": "military",
       "riskRadiusMeters": 1000
+    },
+    {
+      "id": "baden-wuerttemberg-standortschiessanlagen-manual",
+      "label": "Baden-Württemberg – Standortschießanlagen (manuell ergänzt)",
+      "file": "baden-wuerttemberg/standortschiessanlagen_manual.geojson",
+      "format": "geojson",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "rheinland-pfalz-standortschiessanlagen-manual",
+      "label": "Rheinland-Pfalz – Standortschießanlagen (manuell ergänzt)",
+      "file": "rheinland-pfalz/standortschiessanlagen_manual.geojson",
+      "format": "geojson",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "bayern-standortschiessanlagen-manual",
+      "label": "Bayern – Standortschießanlagen (manuell ergänzt)",
+      "file": "bayern/standortschiessanlagen_manual.geojson",
+      "format": "geojson",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "schleswig-holstein-standortschiessanlagen-osm-points",
+      "label": "Schleswig-Holstein – Standortschießanlagen aus OSM (Punkte)",
+      "file": "schleswig-holstein/standortschiessanlagen_osm_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "niedersachsen-standortschiessanlagen-osm-points",
+      "label": "Niedersachsen – Standortschießanlagen aus OSM (Punkte)",
+      "file": "niedersachsen/standortschiessanlagen_osm_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "nordrhein-westfalen-standortschiessanlagen-osm-points",
+      "label": "Nordrhein-Westfalen – Standortschießanlagen aus OSM (Punkte)",
+      "file": "nordrhein-westfalen/standortschiessanlagen_osm_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hessen-standortschiessanlagen-osm-points",
+      "label": "Hessen – Standortschießanlagen aus OSM (Punkte)",
+      "file": "hessen/standortschiessanlagen_osm_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "baden-wuerttemberg-standortschiessanlagen-osm-points",
+      "label": "Baden-Württemberg – Standortschießanlagen aus OSM (Punkte)",
+      "file": "baden-wuerttemberg/standortschiessanlagen_osm_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "rheinland-pfalz-standortschiessanlagen-osm-points",
+      "label": "Rheinland-Pfalz – Standortschießanlagen aus OSM (Punkte)",
+      "file": "rheinland-pfalz/standortschiessanlagen_osm_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "baden-wuerttemberg-retained-military",
+      "label": "Baden-Württemberg – weitergenutzte Bundeswehr-Liegenschaften",
+      "file": "baden-wuerttemberg/retained_military.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "bayern-retained-military",
+      "label": "Bayern – weitergenutzte Bundeswehr-Liegenschaften",
+      "file": "bayern/retained_military.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "berlin-retained-military",
+      "label": "Berlin – weitergenutzte Bundeswehr-Liegenschaften",
+      "file": "berlin/retained_military.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "niedersachsen-retained-military",
+      "label": "Niedersachsen – weitergenutzte Bundeswehr-Liegenschaften",
+      "file": "niedersachsen/retained_military.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "nordrhein-westfalen-retained-military",
+      "label": "Nordrhein-Westfalen – weitergenutzte Bundeswehr-Liegenschaften",
+      "file": "nordrhein-westfalen/retained_military.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "rheinland-pfalz-retained-military",
+      "label": "Rheinland-Pfalz – weitergenutzte Bundeswehr-Liegenschaften",
+      "file": "rheinland-pfalz/retained_military.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "schleswig-holstein-retained-military",
+      "label": "Schleswig-Holstein – weitergenutzte Bundeswehr-Liegenschaften",
+      "file": "schleswig-holstein/retained_military.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "berlin-standortschiessanlagen-osm-points",
+      "label": "Berlin – Standortschießanlagen aus OSM (Punkte)",
+      "file": "berlin/standortschiessanlagen_osm_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "bayern-standortschiessanlagen-osm-points",
+      "label": "Bayern – Standortschießanlagen aus OSM (Punkte)",
+      "file": "bayern/standortschiessanlagen_osm_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "thueringen-standortschiessanlagen-osm-points",
+      "label": "Thüringen – Standortschießanlagen aus OSM (Punkte)",
+      "file": "thueringen/standortschiessanlagen_osm_points.json",
+      "format": "points",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "baden-wuerttemberg-retained-military-portfolio",
+      "label": "Baden-Württemberg – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "baden-wuerttemberg/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "bayern-retained-military-portfolio",
+      "label": "Bayern – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "bayern/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "berlin-retained-military-portfolio",
+      "label": "Berlin – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "berlin/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "brandenburg-retained-military-portfolio",
+      "label": "Brandenburg – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "brandenburg/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "bremen-retained-military-portfolio",
+      "label": "Bremen – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "bremen/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "hamburg-retained-military-portfolio",
+      "label": "Hamburg – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "hamburg/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "hessen-retained-military-portfolio",
+      "label": "Hessen – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "hessen/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "mecklenburg-vorpommern-retained-military-portfolio",
+      "label": "Mecklenburg-Vorpommern – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "mecklenburg-vorpommern/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "niedersachsen-retained-military-portfolio",
+      "label": "Niedersachsen – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "niedersachsen/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "nordrhein-westfalen-retained-military-portfolio",
+      "label": "Nordrhein-Westfalen – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "nordrhein-westfalen/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "rheinland-pfalz-retained-military-portfolio",
+      "label": "Rheinland-Pfalz – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "rheinland-pfalz/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "sachsen-retained-military-portfolio",
+      "label": "Sachsen – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "sachsen/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "sachsen-anhalt-retained-military-portfolio",
+      "label": "Sachsen-Anhalt – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "sachsen-anhalt/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
+    },
+    {
+      "id": "schleswig-holstein-retained-military-portfolio",
+      "label": "Schleswig-Holstein – BImA-Portfolio aus BMVg-Liste (blaue Punkte)",
+      "file": "schleswig-holstein/retained_military_portfolio.json",
+      "format": "points",
+      "category": "retained_military",
+      "riskRadiusMeters": 0
     }
   ]
 }

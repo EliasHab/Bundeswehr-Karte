@@ -44,7 +44,8 @@ ODbL) muss in der UI erhalten bleiben.
 data/sources.json ──► dataLoader.js ──► einheitliche Features ──► app.js
                           │                                          │
                           ├─ parseOverpass()  (format: "overpass")   ├─ Heatmap (Überblick)
-                          └─ parsePoints()    (format: "points")     └─ Vektor: Puffer + Kontur
+                          ├─ parsePoints()    (format: "points")     └─ Vektor: Puffer + Kontur
+                          └─ parseGeoJson()   (format: "geojson")
                                    │
                               geo.js (OSM→GeoJSON, turf.buffer, turf.area)
 ```
@@ -160,6 +161,12 @@ Einfache Liste; um jeden Punkt entsteht ein Kreis mit `radiusMeters`:
     "category": "infrastructure", "subtype": "plant", "radiusMeters": 1000 }
 ]
 ```
+
+### `format: "geojson"`
+GeoJSON-`FeatureCollection` für manuell gepflegte Flächen/Punkte, z. B. aus dem
+Bearbeitungsmodus. Erwartet werden `Polygon`, `MultiPolygon` oder `Point`; Metadaten
+stehen in `properties`, u. a. `name`, `category`, `subtype`, `bundesland`,
+`bundeslandSlug`, `riskRadiusMeters` und `note`.
 
 ---
 

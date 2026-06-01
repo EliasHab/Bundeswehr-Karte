@@ -1,0 +1,59 @@
+[
+  {
+    "id": "way-26845495",
+    "name": "Standortschießanlage Eggestedt",
+    "lat": 53.246112,
+    "lon": 8.63948,
+    "category": "military",
+    "subtype": "range",
+    "radiusMeters": 1000,
+    "tags": {
+      "military": "range",
+      "source": "OpenStreetMap/Overpass",
+      "osm_id": "way/26845495",
+      "bundesland": "Niedersachsen",
+      "bundesland_slug": "niedersachsen",
+      "note": "Öffentlicher OSM-Treffer military=range; als Mittelpunkt der OSM-Geometrie übernommen."
+    },
+    "bundesland": "Niedersachsen",
+    "bundeslandSlug": "niedersachsen"
+  },
+  {
+    "id": "way-28175605",
+    "name": "Standortschießanlage Langendamm",
+    "lat": 52.611046,
+    "lon": 9.249107,
+    "category": "military",
+    "subtype": "range",
+    "radiusMeters": 1000,
+    "tags": {
+      "military": "range",
+      "source": "OpenStreetMap/Overpass",
+      "osm_id": "way/28175605",
+      "bundesland": "Niedersachsen",
+      "bundesland_slug": "niedersachsen",
+      "note": "Öffentlicher OSM-Treffer military=range; als Mittelpunkt der OSM-Geometrie übernommen."
+    },
+    "bundesland": "Niedersachsen",
+    "bundeslandSlug": "niedersachsen"
+  },
+  {
+    "id": "way-40236311",
+    "name": "Standortschießanlage Groß Ippener",
+    "lat": 52.958338,
+    "lon": 8.636031,
+    "category": "military",
+    "subtype": "range",
+    "radiusMeters": 1000,
+    "tags": {
+      "military": "range",
+      "source": "OpenStreetMap/Overpass",
+      "osm_id": "way/40236311",
+      "bundesland": "Niedersachsen",
+      "bundesland_slug": "niedersachsen",
+      "note": "Öffentlicher OSM-Treffer military=range; als Mittelpunkt der OSM-Geometrie übernommen."
+    },
+    "bundesland": "Niedersachsen",
+    "bundeslandSlug": "niedersachsen"
+  }
+]

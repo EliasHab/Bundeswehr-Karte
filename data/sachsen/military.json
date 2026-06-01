@@ -61,7 +61,7 @@
                 }
             ],
             "tags": {
-                "description": "SchieÃŸbahn",
+                "description": "Schießbahn",
                 "hazard": "shooting_range",
                 "landuse": "military",
                 "ref": "8",
@@ -721,7 +721,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "1",
                 "addr:postcode": "04509",
-                "addr:street": "Feldwebel-Boldt-StraÃŸe",
+                "addr:street": "Feldwebel-Boldt-Straße",
                 "alt_name": "Unteroffiziersschule des Heeres",
                 "barrier": "fence",
                 "landuse": "military",
@@ -2156,7 +2156,7 @@
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Standortübungsplatz Marienberg",
-                "short_name": "StOÃœbPl"
+                "short_name": "StOÜbPl"
             }
         },
         {
@@ -2379,7 +2379,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "name": "Standortübungsplatz Altenhain"
+                "name": "Standortübungsplatz Altenhain",
+                "military": "training_area"
             }
         },
         {
@@ -3569,7 +3570,7 @@
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Standortübungsplatz Dittersbach",
-                "short_name": "StOÃœbPI Dittersbach"
+                "short_name": "StOÜbPI Dittersbach"
             }
         },
         {
@@ -4154,12 +4155,12 @@
                 "addr:city": "Leipzig",
                 "addr:housenumber": "133",
                 "addr:postcode": "04157",
-                "addr:street": "Landsberger StraÃŸe",
+                "addr:street": "Landsberger Straße",
                 "email": "ausbkdopressestelle@bundeswehr.org",
                 "landuse": "military",
                 "military": "school",
                 "name": "General-Olbricht-Kaserne",
-                "note": "Sitz vom: Ausbildungskommando Heer (AusbKdo) AuÃŸenstelle der MAD-Stelle 7 Familienbetreuungszentrum Leipzig Kraftfahrausbildungszentrum Leipzig 9. Kompanie des FeldjÃ¤gerregiment 1 (9./FJgRgt 1) SanitÃ¤tsversorgungszentrum Leipzig\n\nehem. Kavallerie-Kaserne",
+                "note": "Sitz vom: Ausbildungskommando Heer (AusbKdo) Außenstelle der MAD-Stelle 7 Familienbetreuungszentrum Leipzig Kraftfahrausbildungszentrum Leipzig 9. Kompanie des Feldjägerregiment 1 (9./FJgRgt 1) Sanitätsversorgungszentrum Leipzig\n\nehem. Kavallerie-Kaserne",
                 "phone": "+49 341 5950",
                 "wikidata": "Q28445611"
             }
@@ -5083,7 +5084,7 @@
                 "addr:country": "DE",
                 "addr:housenumber": "30-32",
                 "addr:postcode": "09669",
-                "addr:street": "Ã„uÃŸere Freiberger StraÃŸe",
+                "addr:street": "Äußere Freiberger Straße",
                 "landuse": "military",
                 "military": "barracks",
                 "name": "Wettiner Kaserne",
@@ -5546,6 +5547,7 @@
                 "access": "private",
                 "image": "https://commons.wikimedia.org/wiki/File:Prossen_-_Blick_auf_das_Bekleidungszentrum_der_Bundeswehr_-_geo-en.hlipp.de_-_11238.jpg",
                 "landuse": "military",
+                "military": "depot",
                 "name": "Bw Bekleidungsmanagement GmbH (AZ/BSZ)",
                 "operator": "Bw Bekleidungsmanagement GmbH",
                 "short_name": "BwBM"
@@ -5612,49 +5614,6 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area"
-            }
-        },
-        {
-            "type": "way",
-            "id": 264001353,
-            "bounds": {
-                "minlat": 51.3908575,
-                "minlon": 13.2962794,
-                "maxlat": 51.393505,
-                "maxlon": 13.3019958
-            },
-            "nodes": [
-                307981658,
-                406681656,
-                2696793203,
-                2696793202,
-                307981658
-            ],
-            "geometry": [
-                {
-                    "lat": 51.3933151,
-                    "lon": 13.3019958
-                },
-                {
-                    "lat": 51.393505,
-                    "lon": 13.2966222
-                },
-                {
-                    "lat": 51.3909135,
-                    "lon": 13.2962794
-                },
-                {
-                    "lat": 51.3908575,
-                    "lon": 13.3018085
-                },
-                {
-                    "lat": 51.3933151,
-                    "lon": 13.3019958
-                }
-            ],
-            "tags": {
-                "landuse": "military",
-                "name": "Sprengplatz SKB"
             }
         },
         {
@@ -6370,64 +6329,6 @@
                 "landuse": "military",
                 "military": "training_area",
                 "name": "Truppenlager Rosenfeld"
-            }
-        },
-        {
-            "type": "way",
-            "id": 989031356,
-            "bounds": {
-                "minlat": 51.4182774,
-                "minlon": 12.2030704,
-                "maxlat": 51.4185415,
-                "maxlon": 12.20351
-            },
-            "nodes": [
-                9141315088,
-                9141315087,
-                9141315086,
-                9141315085,
-                9141315084,
-                9141315125,
-                9141315089,
-                9141315088
-            ],
-            "geometry": [
-                {
-                    "lat": 51.4185415,
-                    "lon": 12.2031637
-                },
-                {
-                    "lat": 51.4184898,
-                    "lon": 12.20351
-                },
-                {
-                    "lat": 51.4182774,
-                    "lon": 12.2034176
-                },
-                {
-                    "lat": 51.4183302,
-                    "lon": 12.2030704
-                },
-                {
-                    "lat": 51.4184211,
-                    "lon": 12.2031105
-                },
-                {
-                    "lat": 51.4184373,
-                    "lon": 12.2031169
-                },
-                {
-                    "lat": 51.4184517,
-                    "lon": 12.203124
-                },
-                {
-                    "lat": 51.4185415,
-                    "lon": 12.2031637
-                }
-            ],
-            "tags": {
-                "landuse": "military",
-                "name": "Koffer-Sprengplatz"
             }
         },
         {
@@ -12087,11 +11988,11 @@
                 "access": "no",
                 "landuse": "military",
                 "military": "training_area",
-                "name": "TruppenÃ¼bungsplatz Oberlausitz (Westteil) - Wojerske zwuÄowaniÅ¡Ä‡o Hornja ÅuÅ¾ica (zapadny dÅºÄ›l)",
+                "name": "Truppenübungsplatz Oberlausitz (Westteil) - Wojerske zwučowanišćo Hornja Łužica (zapadny dźěl)",
                 "name:de": "Truppenübungsplatz Oberlausitz (Westteil)",
                 "name:en": "oberlausitz military camp",
-                "name:hsb": "Wojerske zwuÄowaniÅ¡Ä‡o Hornja ÅuÅ¾ica (zapadny dÅºÄ›l)",
-                "short_name": "TrÃœbPl Oberlausitz",
+                "name:hsb": "Wojerske zwučowanišćo Hornja Łužica (zapadny dźěl)",
+                "short_name": "TrÜbPl Oberlausitz",
                 "type": "multipolygon",
                 "wikidata": "Q160945",
                 "wikipedia": "de:Truppenübungsplatz Oberlausitz"
