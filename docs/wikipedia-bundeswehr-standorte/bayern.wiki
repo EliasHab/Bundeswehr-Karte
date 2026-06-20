@@ -1,0 +1,1148 @@
+Die '''Liste der Bundeswehrstandorte in Bayern''' zeigt alle aktuellen Standorte, in denen Einheiten oder Posten der Bundeswehr im Bundesland [[Bayern]] stationiert sind. Verlegungen der Einheiten zu anderen Standorten, Umbenennung und Auflösungen sowie Schließungen von Liegenschaften bzw. Standorten,<ref name="SchließungenKonzept2011">{{Internetquelle | url=https://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ | titel=Stationierungsplanung nach Bundesländern | titelerg=Letzte Änderung der Tabellen: 17. April 2013 | hrsg=Bundesministerium der Verteidigung | werk=Stationierungskonzept 2011 | datum=2013-04-29 | zugriff=2013-10-26 | kommentar=Schließungen |archiv-url=https://web.archive.org/web/20130608160720/https://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ |archiv-datum=2013-06-08}}</ref> sind in Klammern beschrieben. Die Abkürzungen, welche in Klammern hinter der jeweiligen Dienststelle bzw. Teilen von einer solchen aufgeführt sind, kennzeichnen die Zugehörigkeit zur jeweiligen Teilstreitkraft bzw. zum jeweiligen Organisationsbereich und stehen für:
+
+1. Teilstreitkräfte und Zentrale Organisationsbereiche: [[Heer (Bundeswehr)|Heer]] (H), [[Luftwaffe (Bundeswehr)|Luftwaffe]] (L), [[Deutsche Marine|Marine]] (M), [[Streitkräftebasis]] (SKB), [[Cyber- und Informationsraum]] (CIR), [[Zentraler Sanitätsdienst der Bundeswehr|Zentraler Sanitätsdienst]] (ZSan)
+
+2. [[Organisationsbereich Ausrüstung, Informationstechnik und Nutzung]] (AIN).
+
+3. [[Organisationsbereich Personal]] (P).
+
+4. [[Organisationsbereich Infrastruktur, Umweltschutz und Dienstleistungen]] (IUD).
+
+Die Abkürzung ''ZMZ'' steht für die [[Zivil-Militärische Zusammenarbeit]]. Verbindungs-Dienststellen der ZMZ sind teilaktiv. Sie werden durch einen Stabsoffizier geführt, welcher als Vertreter der Bundeswehr im Kreis bzw. im Regierungsbezirk fungiert. Er ist mit dem Truppenausweis als Dienstausweis ausgerüstet.
+
+Die Liste enthält außerdem Standorte, die von der Bundeswehr wegen ihrer geringen Dienstpostenanzahl offiziell nicht mehr als „Bundeswehrstandort“ bezeichnet werden. Jedoch sind dort weiterhin Bundeswehrangehörige stationiert. Die Standorte verbleiben lediglich zu Informationszwecken in der Liste. Sie sind in der Auflistung mit dem Zusatz „weniger als 15 Dienstposten“ versehen.
+
+== Standorte ==
+
+{{Positionskarte+
+ | Deutschland Bayern
+ | width=700
+ | float=right
+ | caption=Bundeswehrstandorte in Bayern
+ | places=
+ {{Positionskarte~
+  | Deutschland Bayern
+  | label=[[Altenstadt (Oberbayern)|Altenstadt]]
+  | label_size=70
+  | marksize=15
+  | position=4
+  | long=10/52/
+  | lat=47/49/
+  | region=DE-BY
+  |mark=Legenda lotnisko.svg
+ }}
+ {{Positionskarte~
+  | Deutschland Bayern
+  | label=[[Ansbach]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=10/34/
+  | lat=49/18/
+  | region=DE-BY
+ }}
+ {{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Aschau am Inn|Aschau <br>am Inn]]
+  | label_size=70
+  | marksize=6
+  | position=1
+  | long=12/21/
+  | lat=48/12/
+  | region=DE-BY
+ }}
+ {{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Bad Reichenhall]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=12/53/
+  | lat=47/44/
+  | region=DE-BY
+ }}
+ {{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Bayerisch Eisenstein]]
+  | label_size=70
+  | marksize=6
+  | position=2 
+  | long=13/12
+  | lat=49/7
+  | region=DE-BY
+ }}
+ {{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Bischofswiesen]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=12/58/
+  | lat=47/39/
+  | region=DE-BY
+ }}
+ {{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Bogen (Stadt)|Bogen]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=12/41
+  | lat=48/55
+  | region=DE-BY
+ }}
+ {{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Cham (Oberpfalz)|Cham]]
+  | label_size=70
+  | marksize=6
+  | position=1
+  | long=12/40/
+  | lat=49/13/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Deggendorf]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=12/58/
+  | lat=48/50
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Dillingen an der Donau]]
+  | label_size=70
+  | marksize=5
+  | position=bottom
+  | long=10/30/
+  | lat=48/35/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Donauwörth]]
+  | label_size=70
+  | marksize=5
+  | position=12
+  | long=10/47/
+  | lat=48/43/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Fliegerhorst Erding|Erding]]
+  | label_size=70
+  | marksize=15
+  | position=3
+  | long=11/56/55
+  | lat=48/19/20
+  | region=DE-BY
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Feldafing]]
+  | label_size=70
+  | marksize=6
+  | position=8
+  | long=11/17/40.4
+  | lat=47/56/13.4
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Feldkirchen (Niederbayern)|Feldkirchen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=12/32/
+  | lat=48/50/
+| region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Freising]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=11/45/
+  | lat=48/24/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Freyung]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=13/33/
+  | lat=48/48/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Fliegerhorst Fürstenfeldbruck|Fürsten-<br>feldbruck]]
+  | label_size=70
+  | marksize=6
+  | position=11
+  | long=11/16/1
+  | lat=48/12/20/
+  | region=DE-BY
+   }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Fürth]]
+  | label_size=70
+  | marksize=6
+  | position=11
+  | long=10/59/
+  | lat=49/29/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Füssen]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=10/42
+  | lat=47/34/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Garching bei München|Garching]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=11/39/
+  | lat=48/15/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Garmisch-Partenkirchen]]
+  | label_size=70
+  | marksize=6
+  | position=8
+  | long=11/6/
+  | lat=47/30/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Grafenwöhr]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=11/54/
+  | lat=49/43/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Greding]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=11/21/
+  | lat=49/3/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Hammelburg]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=9/54/
+  | lat=50/7/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Hof (Saale)|Hof]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=11/55/
+  | lat=50/19/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Ingolstadt]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=11/27/1
+  | lat=48/45/23
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Fliegerhorst Kaufbeuren|Kaufbeuren]]
+  | label_size=70
+  | marksize=15
+  | position=10
+  | long=10/36/47
+  | lat=47/52/21
+  | region=DE-BY
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Kempten]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=10/19/
+  | lat=47/44/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Kleinaitingen]]
+  | label_size=70
+  | marksize=6
+  | position=11
+  | long=10/50
+  | lat=48/13/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Kümmersbruck]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=11/53/
+  | lat=49/25/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Landsberg am Lech]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=10/49/30/
+  | lat=48/4/3/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Lindenberg im Allgäu|Lindenberg]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=9/53/
+  | lat=47/36/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Manching]]
+  | label_size=70
+  | marksize=15
+  | position=bottom
+  | long=11/32/2/
+  | lat=48/42/56/
+  | region=DE-BY
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Mittenwald]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=11/16/
+  | lat=47/27/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[München]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=11/34/53
+  | lat=48/12/36
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=11/35/19
+  | lat=48/12/37
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Münchsmünster]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=11/41/
+  | lat=48/46/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Murnau am Staffelsee|Murnau]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=11/12/
+  | lat=47/40/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Fliegerhorst Neubiberg|Neubiberg]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=11/38/15/
+  | lat=48/4/27
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Fliegerhorst Neuburg|Neuburg an der Donau]]
+  | label_size=70
+  | marksize=15
+  | position=8
+  | long=11/12/42
+  | lat=48/42/42
+  | region=DE-BY
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Nürnberg]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=11/5/
+  | lat=49/27/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Oberammergau]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=11/4/
+  | lat=47/36/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Oberviechtach]]
+  | label_size=70
+  | marksize=6
+  | position=1
+  | long=12/25
+  | lat=49/28/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Ottobrunn]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=11/40/
+  | lat=48/4/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Fliegerhorst Penzing|Penzing]]
+  | label_size=70
+  | marksize=15
+  | position=bottom
+  | long=10/54/36
+  | lat=48/4/23
+  | region=DE-BY
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Pfreimd]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=12/11/
+  | lat=49/30/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Pöcking]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=11/18/17/
+  | lat=47/59/2/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Regen (Stadt)|Regen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=13/8/
+  | lat=48/58/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Regensburg]]
+  | label_size=70
+  | marksize=6
+  | position=2
+  | long=12/6/
+  | lat=49/1/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Roding]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=12/31/
+  | lat=49/12/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Roth]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=11/6/1
+  | lat=49/13/3
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Röthenbach an der Pegnitz|Röthenbach]]
+  | label_size=70
+  | marksize=6
+  | position=1
+  | long=11/15/
+  | lat=49/29/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Schneizlreuth]]
+  | label_size=70
+  | marksize=6
+  | position=10  | long=12/48/
+  | lat=47/41/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Schrobenhausen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=11/16/
+  | lat=48/34/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Schwarzenbach am Wald]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=11/37/
+  | lat=50/17/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Sonthofen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/17/11/
+  | lat=47/30/21/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Traunstein]]
+  | label_size=70
+  | marksize=6
+  | position=1
+  | long=12/39/
+  | lat=47/52/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Graben (Lechfeld)|Graben]]
+  | label_size=70
+  | marksize=15
+  | position=5
+  | long=10/51/40
+  | lat=48/11/8
+  | region=DE-BY
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Unterschleißheim]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=11/34/
+  | lat=48/17/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Veitshöchheim]]
+  | label_size=70
+  | marksize=6
+  | position=11
+  | long=9/52/
+  | lat=49/50/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Volkach]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/14/40/
+  | lat=49/51/0
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Weiden in der Oberpfalz|Weiden]]
+  | label_size=70
+  | marksize=6
+  | position=2
+  | long=12/9/
+  | lat=49/40/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Wendelstein (Mittelfranken)|Wendelstein]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=11/9/
+  | lat=49/21/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Weßling]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=11/15/
+  | lat=48/5/
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Truppenübungsplatz Wildflecken|Wildflecken]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=9/55/16.4
+  | lat=50/23/17.2
+  | region=DE-BY
+ }}
+{{Positionskarte~
+  | Deutschland Bayern 
+  | label=[[Würzburg]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/56/
+  | lat=49/48/
+  | region=DE-BY
+ }}
+ }}
+
+* [[Altenstadt (Oberbayern)|Altenstadt (Landkreis Weilheim-Schongau)]]
+** [[Heeresflugplatz Altenstadt|Franz-Josef-Strauß-Kaserne]] ([[Heeresflugplatz Altenstadt]])
+*** [[Luftlande-/Lufttransportschule]] (H)
+*** [[Feldwebel-/Unteroffizieranwärterbataillon 3]] (H)
+*** [[Sportfördergruppe der Bundeswehr]] Altenstadt ([[TerrFüKdoBw]])
+*** Sanitätsversorgungszentrum Altenstadt (ZSan)
+*** weitere Dienststellen
+
+* [[Ansbach]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Aschau am Inn]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Aschau (AIN)
+
+* [[Bad Reichenhall]]
+** [[Hochstaufen-Kaserne]], ehemals [[Rudolf Konrad (General)|General-Konrad]]-Kaserne
+*** Stab [[Gebirgsjägerbrigade 23]] (H)
+*** Stabs-/Fernmeldekompanie Gebirgsjägerbrigade 23 (H)
+*** [[Einsatz- und Ausbildungszentrum für Tragtierwesen 230]] (H)
+*** Gebirgsjägerbataillon 231 (H)
+*** Gebirgsversorgungskompanie 23 (H)
+*** Familienbetreuungszentrum Bad Reichenhall (TerrFüKdoBw)
+*** Sanitätsstaffel Einsatz Bad Reichenhall (ZSan)
+*** Sanitätsversorgungszentrum Bad Reichenhall (ZSan)
+*** Bundeswehr-Dienstleistungszentrum Bad Reichenhall (IUD)
+*** weitere Dienststellen
+
+* [[Bamberg]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Bayerisch Eisenstein]]
+** Abgesetzter Technischer Zug 358 (L)
+
+* [[Bischofswiesen]]
+** [[Jägerkaserne (Bischofswiesen)|Jägerkaserne]]
+*** Gebirgsjägerbataillon 232 (H)
+*** Ausbildungs- und Unterstützungskompanie 232 (H)
+*** [[Sportfördergruppe der Bundeswehr]] Bischofswiesen (TerrFüKdoBw)
+*** Sanitätsversorgungszentrum Bischofswiesen (ZSan)
+*** weitere Dienststellen
+
+* [[Bogen (Stadt)|Bogen]]
+** [[Graf-Aswin-Kaserne]]
+*** Panzerpionierbataillon 4 (ZMZ) (H)
+*** 5./Schweres Pionierbataillon 901 (H)
+*** Familienbetreuungszentrum Bogen (TerrFüKdoBw)
+*** Arztgruppe Bogen (ZSan)
+*** weitere Dienststellen
+** Bundeswehr-Dienstleistungszentrum Bogen (IUD)
+
+* [[Cham (Oberpfalz)|Cham]]
+** [[Nordgaukaserne]]
+*** Stab [[Panzerbrigade 12]] (H) (2018 aus Amberg)
+*** Stabs-/Fernmeldekompanie Panzerbrigade 12 (H) (2018 aus Amberg)
+*** Ausbildungsunterstützungskompanie 112 (H)
+*** Sanitätsversorgungszentrum Cham (ZSan)
+*** weitere Dienststellen
+
+* [[Deggendorf]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Dillingen an der Donau]]
+** [[Luitpold-Kaserne (Dillingen)|Luitpold-Kaserne]]
+*** [[Informationstechnikbataillon 292]] (CIR)
+*** Familienbetreuungszentrum Dillingen (TerrFüKdoBw)
+*** Sanitätsversorgungszentrum Dillingen (ZSan)
+*** weitere Dienststellen
+
+* [[Donauwörth]]
+** [[Systemzentrum Drehflügler Heer]]
+
+* [[Erding]]
+** [[Fliegerhorst Erding]]
+*** [[Waffensystemunterstützungszentrum 1]] (L) (Verlegung nach Manching geplant)
+*** Instandsetzungszentrum 11 (L) (Verlegung nach Manching geplant)
+*** Fliegerhorststaffel Erding (L)
+*** Flugsicherungssektor Erding (L)
+*** Sanitätsversorgungszentrum Erding (ZSan)
+*** [[Innovationszentrum der Bundeswehr]] (AIN)
+** [[Wehrwissenschaftliches Institut für Werk- und Betriebsstoffe]] (AIN)
+** weitere Dienststellen
+
+* [[Feldafing]]
+** Fernmeldeschule Feldafing (Liegenschaft wird voraussichtlich 2027 aufgegeben)
+*** Teile [[Ausbildungszentrum CIR]] (CIR)
+
+* [[Feldkirchen (Niederbayern)|Feldkirchen]]
+** [[Gäubodenkaserne]]
+*** [[Sanitätslehrregiment]] (ZMZ) (ZSan)
+*** Kraftfahrausbildungszentrum Feldkirchen (SKB)
+*** [[Zentrum für Einsatzausbildung und Übungen des Sanitätsdienstes der Bundeswehr]] (ZSan) (wird aufgelöst)
+*** Sanitätsversorgungszentrum Feldkirchen (ZSan)
+*** weitere Dienststellen
+
+* [[Freising]]
+** Abgesetzter Technischer Zug 248 (L)
+
+* [[Freyung]]
+** [[Kaserne am Goldenen Steig]]
+*** Aufklärungsbataillon 8 (H)
+*** Sanitätsversorgungszentrum Freyung (ZSan)
+*** weitere Dienststellen
+
+* [[Fürstenfeldbruck]] (Liegenschaft wird vrsl. 2023 aufgegeben)
+** [[Fliegerhorst Fürstenfeldbruck]]
+*** [[Offizierschule der Luftwaffe]] (L) (verlegt nach Roth)
+*** [[Ausbildungszentrum für abbildende Aufklärung der Luftwaffe]] (L) (Verlegung nach Jagel geplant)
+*** Führungsunterstützungssektor 1 (L) (Verlegung nach Schortens geplant)
+*** Teile [[Zentrum für Geoinformationswesen der Bundeswehr]] (CIR) (verlegt nach Euskirchen)
+*** Sanitätsversorgungszentrum Fürstenfeldbruck (ZSan)
+*** Bundeswehr-Dienstleistungszentrum Fürstenfeldbruck (IUD)
+
+* [[Fürth]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Nürnberg (AIN)
+
+* [[Füssen]]
+** [[Allgäu-Kaserne]], ehemals [[Eduard Dietl|Generaloberst-Dietl]]-Kaserne
+*** Aufklärungsbataillon 10 (H)
+*** 1./Versorgungsbataillon 8 (H)
+*** 5./Versorgungsbataillon 8 (H)
+*** 6./Versorgungsbataillon 8 (H)
+*** 7./Versorgungsbataillon 8 (H)
+*** Gebirgsaufklärungskompanie 23 (H)
+*** Sanitätsversorgungszentrum Füssen (ZSan)
+*** weitere Dienststellen
+
+* [[Garching bei München]]
+** [[Christoph-Probst-Kaserne]]
+*** [[ZInstSanBw München|Zentrales Institut des Sanitätsdienstes der Bundeswehr München]] (ZSan)
+*** Außenstelle [[Bundeswehrkrankenhaus Ulm]]
+
+* [[Garmisch-Partenkirchen]]
+** [[General-Krafft-von-Dellmensingen-Kaserne]]
+*** [[Gebirgsmusikkorps der Bundeswehr]] (SKB)
+*** Dienstältester Deutscher Offizier Deutscher Anteil [[George C. Marshall Europäisches Zentrum für Sicherheitsstudien|George C. Marshall Centre]] (SKB)
+
+* [[Graben (Lechefeld)|Graben]]
+** [[Fliegerhorst Lechfeld]]
+*** [[Technisches Ausbildungszentrum der Luftwaffe]] Abt. Süd (L) (ab 2017 aus Kaufbeuren)
+*** Flugbetriebskomponente [[Taktisches Luftwaffengeschwader 74]] (L)
+*** Teile [[Ausbildungszentrum CIR]] (CIR)
+*** Sanitätsversorgungszentrum Untermeitingen (ZSan)
+*** weitere Dienststellen
+
+* [[Grafenwöhr]]
+** [[Truppenübungsplatz Grafenwöhr]]
+*** Lager Gebäude 449
+**** Deutscher militärischer Vertreter bei der Truppenübungsplatzkommandantur Grafenwöhr (SKB)
+**** Deutscher Anteil United States Army in Europe, Stabsoffizier bei Joint Multinational Readiness Corps
+**** Bundeswehr Informationstechnik Grafenwöhr
+**** Sanitätsunterstützungszentrum Kümmersbruck Teileinheiten Grafenwöhr Sanitätsbereich Übende Truppe Grafenwöhr
+**** Unterstützungspersonal Standortältester Grafenwöhr
+
+* [[Greding]]
+** [[Wehrtechnische Dienststelle für Informationstechnologie und Elektronik]] (WTD 81) (AIN)
+** weitere Dienststellen
+
+* [[Hammelburg]]
+** [[Saaleck-Kaserne]]
+*** [[Infanterieschule]] (H)
+*** [[Vereinte Nationen Ausbildungszentrum Bundeswehr]] (H)
+*** Kraftfahrausbildungszentrum Simulator Hammelburg (SKB)
+*** Sanitätsstaffel Einsatz Hammelburg (ZSan)
+*** Sanitätsunterstützungszentrum Hammelburg (ZSan)
+*** Sanitätsversorgungszentrum Hammelburg (ZSan)
+*** Sanitätsstaffel Einsatz (ZSan)
+*** Bundeswehrfeuerwehr Hammelburg (IUD)
+*** Bundeswehr-Dienstleistungszentrum Hammelburg (IUD)
+*** weitere Dienststellen
+** [[General-Heusinger-Kaserne]]
+*** Truppenunterkunft ohne feste Belegung
+** [[Truppenübungsplatz Hammelburg]] (SKB)
+*** Truppenübungsplatzkommandantur Hammelburg (SKB)
+
+* [[Hof (Saale)|Hof]]
+** [[Oberfranken-Kaserne]], ehemals General-[[Hans Hüttner|Hüttner]]-Kaserne
+*** [[Zentrale Untersuchungsstelle der Bundeswehr für Technische Aufklärung]] (CIR)
+*** weitere Dienststellen
+
+* [[Ingolstadt]]
+** [[Pionierkaserne auf der Schanz]]
+*** [[Pionierschule]] (H)
+*** Panzerpionierbataillon 8 (ZMZ) (H)
+*** Pionierbataillon 905 (na) (H)
+*** Gebirgspionierkompanie 23 (H)
+*** Deutscher Anteil Military Engineering Center of Excellence der NATO (H)
+*** Sanitätsversorgungszentrum Ingolstadt (ZSan)
+*** Bundeswehr-Dienstleistungszentrum Ingolstadt (IUD)
+*** weitere Dienststellen
+
+* [[Kaufbeuren]]
+** [[Fliegerhorst Kaufbeuren]]
+*** [[Technisches Ausbildungszentrum der Luftwaffe]] Abt. Süd (L)
+*** Arztgruppe Kaufbeuren (Sanitätsversorgungszentrum Altenstadt)(ZSan)
+*** Bundeswehr-Dienstleistungszentrum Kaufbeuren (IUD)
+*** weitere Dienststellen
+
+* [[Kempten (Allgäu)]] (zukünftig weniger als 15 Dienstposten)
+** [[Verpflegungsamt der Bundeswehr]] Außenlager Kempten (IUD) (Liegenschaft wird vrsl. 2018 aufgegeben)
+** weitere Dienststellen
+
+* [[Kleinaitingen]]
+** [[Ulrich-Kaserne]]
+*** [[Zentrum Elektronischer Kampf Fliegende Waffensysteme]] (L)
+*** [[Fachschule der Bundeswehr für Informationstechnik]] (CIR)
+*** [[Kraftfahrausbildungszentrum]] Kleinaitingen (SKB)
+*** [[Regionalstab Territoriale Aufgaben der Bundeswehr Süd]] (SKB)
+*** weitere Dienststellen
+
+* [[Kümmersbruck]]
+** [[Schweppermann-Kaserne]]
+*** Logistikbataillon 472 (SKB)
+*** Kraftfahrausbildungszentrum Kümmersbruck (SKB)
+*** Familienbetreuungszentrum Kümmersbruck (TerrFüKdoBw)
+*** Sanitätsstaffel Einsatz Kümmersbruck (ZSan)
+*** Sanitätsunterstützungszentrum Kümmersbruck (ZSan)
+*** Sanitätsversorgungszentrum Kümmersbruck (ZSan)
+*** weitere Dienststellen
+
+* [[Landsberg am Lech]]
+** [[Welfen-Kaserne (Landsberg am Lech)|Welfen-Kaserne]]
+*** [[Instandsetzungszentrum 13]] (L)
+*** Bundeswehrfeuerwehr Instandsetzungszentrum (IUD)
+** Bundeswehr-Dienstleistungszentrum Landsberg am Lech (IUD)
+** weitere Dienststellen
+
+* [[Lindenberg im Allgäu|Lindenberg i. Allgäu]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Immenstaad (AIN)
+
+* [[Manching]]
+** [[Flugplatz Ingolstadt-Manching]]
+*** [[Waffensystemunterstützungszentrum 1]] (L) (aus Erding, Zeitpunkt unklar)
+*** Instandsetzungszentrum 11 (L) (aus Erding, Zeitpunkt unklar)
+*** Systemzentrum 14 (L)
+*** [[Wehrtechnische Dienststelle 61|Wehrtechnische Dienststelle für Luftfahrzeuge-Musterprüfwesen für Luftfahrtgerät]] (WTD 61) (AIN)
+*** Bundeswehrfeuerwehr Wehrtechnische Dienststelle (IUD)
+*** weitere Dienststellen
+
+* [[Mittenwald]]
+** [[Edelweiß-Kaserne]]
+*** Gebirgsjägerbataillon 233 (H)
+*** Ausbildungs- und Unterstützungskompanie 233 (H)
+*** 2./Versorgungsbataillon 8 (H)
+*** Sanitätsversorgungszentrum Mittenwald (ZSan)
+*** weitere Dienststellen
+** [[Karwendel-Kaserne]], ehem. [[Ludwig Kübler|General-Kübler]]-Kaserne
+*** [[Gebirgs- und Winterkampfschule]] (H)
+** [[Luttensee-Kaserne]]
+*** Teile Gebirgs- und Winterkampfschule (H)
+
+* [[München]] (Siehe [[Liste der Militärkasernen in München]])
+** [[Ernst-von-Bergmann-Kaserne]]
+*** [[Sanitätsakademie der Bundeswehr]] (ZSan)
+*** [[Institut für Mikrobiologie der Bundeswehr]] (ZSan)
+*** [[Institut für Pharmakologie und Toxikologie der Bundeswehr]] (ZSan)
+*** [[Institut für Radiobiologie der Bundeswehr]] (ZSan)
+*** Sanitätsunterstützungszentrum München (ZSan)
+*** Sanitätsversorgungszentrum München (ZSan)
+*** [[Bundeswehrfachschule]] München (P)
+*** Karrierecenter der Bundeswehr (P)
+** [[Fürst-Wrede-Kaserne]]
+*** [[Landeskommando Bayern]] (SKB)
+*** 1./Feldjägerregiment 3 (SKB)
+*** 3./Feldjägerregiment 3 (SKB)
+*** Kraftfahrausbildungszentrum München (SKB)
+*** [[Militärischer Abschirmdienst|MAD]]-Stelle 6
+*** Familienbetreuungszentrum München (TerrFüKdoBw)
+*** weitere Dienststellen
+** Liegenschaft Dachauer Straße 128
+*** Bundeswehr-Dienstleistungszentrum München (IUD)
+*** Kompetenzzentrum Baumanagement (IUD)
+*** [[Truppendienstgericht Süd]] 1. Kammer (R)
+
+* [[Münchsmünster]]
+** Dienstgebäude
+*** [[Pionierschule]] Bauinstandsetzungseinrichtung (H)
+*** weitere Dienststellen
+
+* [[Murnau am Staffelsee|Murnau a. Staffelsee]]
+** [[Werdenfelser Kaserne]]
+*** [[Informationstechnikbataillon 293]] (CIR)
+*** Sanitätsversorgungszentrum Murnau (ZSan)
+*** weitere Dienststellen
+
+* [[Neubiberg]]
+** Liegenschaft Werner-Heisenberg-Weg 39, ehemals [[Fliegerhorst Neubiberg]]
+*** [[Universität der Bundeswehr München]] (P)
+*** [[Sportfördergruppe der Bundeswehr]] München (TerrFüKdoBw)
+*** Sanitätsversorgungszentrum Neubiberg (ZSan)
+*** Bundeswehrfeuerwehr Universität der Bundeswehr (IUD)
+*** weitere Dienststellen
+
+* [[Neuburg an der Donau]]
+** [[Fliegerhorst Neuburg]] und [[Wilhelm Frankl|Wilhelm-Frankl]]-Kaserne
+*** [[Taktisches Luftwaffengeschwader 74]] (L)
+**** Fliegende Gruppe Taktisches Luftwaffengeschwader 74 (L)
+**** Technische Gruppe Taktisches Luftwaffengeschwader 74 (L)
+*** Sanitätsversorgungszentrum Neuburg (ZSan)
+*** Bundeswehrfeuerwehr Flugplatz (IUD)
+*** weitere Dienststellen
+
+* [[Nürnberg]]
+** [[Karrierecenter der Bundeswehr]] (P)
+
+* [[Oberammergau]]
+** Dienstältester Deutscher Offizier Deutscher Anteil [[NATO School|NATO-Schule SHAPE]] (SKB)
+** Teile [[Bildungszentrum der Bundeswehr]] (P)
+** weitere Dienststellen
+
+* [[Oberviechtach]]
+** [[Grenzland-Kaserne (Oberviechtach)|Grenzland-Kaserne]]
+*** Panzergrenadierbataillon 122 (H) (Verlegung nach Litauen für 2025 geplant)
+*** Artilleriebataillon 131 (H) (Verlegung aus Weiden (Oberpfalz) für 2025 geplant)
+*** Arztgruppe Oberviechtach (ZSan)
+*** weitere Dienststellen
+
+* [[Ottobrunn]]
+** Teile [[Planungsamt der Bundeswehr]] (SKB)
+** weitere Dienststellen
+
+* [[Penzing (Bayern)|Penzing]]
+** [[Fliegerhorst Landsberg/Lech|Fliegerhorst Penzing]] (Liegenschaft wird vrsl. 2019 aufgegeben)
+*** Teile Bundeswehr-Dienstleistungszentrum Landsberg am Lech (IUD)
+
+* [[Pfreimd]]
+** [[Oberpfalz-Kaserne]]
+*** Panzerbataillon 104 (H)
+*** Gebirgspanzerbataillon 8 (ta) (H)
+*** 2./Versorgungsbataillon 4 (H)
+*** Sanitätsversorgungszentrum Pfreimd (ZSan)
+*** weitere Dienststellen
+
+* [[Pöcking]]
+** [[General-Fellgiebel-Kaserne]]
+*** [[Ausbildungszentrum CIR]] (CIR)
+*** Sanitätsversorgungszentrum Pöcking (ZSan)
+*** weitere Dienststellen
+
+* [[Regen (Stadt)|Regen]]
+** [[Bayerwald-Kaserne]]
+*** Panzergrenadierbataillon 112 (H)
+*** Sanitätsversorgungszentrum Regen (ZSan)
+*** weitere Dienststellen
+
+* [[Regensburg]] (weniger als 15 Dienstposten)
+** [[Bajuwaren-Kaserne]]
+*** [[Zivilberufliche Aus- und Weiterbildung]] Betreuungsstelle Regensburg
+*** weitere Dienststellen
+
+* [[Roding]]
+** [[Arnulf-Kaserne]]
+*** Versorgungsbataillon 4 (H)
+*** 8./Feldjägerregiment 3 (SKB)
+*** Sanitätsversorgungszentrum Roding (ZSan)
+*** weitere Dienststellen
+
+* [[Roth]]
+** [[Flugplatz Roth|Otto-Lilienthal-Kaserne]]
+*** [[Offizierschule der Luftwaffe]] (L) (aus Fürstenfeldbruck)
+*** 7./[[Luftwaffenausbildungsbataillon]] (L) (Verlegung nach Germersheim geplant)
+*** 8./Luftwaffenausbildungsbataillon (L) (Verlegung nach Germersheim geplant)
+*** 9./Feldjägerregiment 3 (SKB)
+*** Sanitätsversorgungszentrum Roth (ZSan)
+*** [[Heimatschutzregiment #Gliederung und Standorte|Heimatschutzregiment 1]]
+*** weitere Dienststellen
+
+* [[Röthenbach an der Pegnitz]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Nürnberg (AIN)
+
+* [[Schneizlreuth]]
+** Kaserne
+*** [[Wehrtechnische Dienststelle für Schutz- und Sondertechnik]] (WTD 52) (AIN)
+*** Bundeswehrfeuerwehr Wehrtechnische Dienststelle (IUD)
+*** weitere Dienststellen
+
+* [[Schrobenhausen]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Ulm (AIN)
+
+* [[Schwarzenbach am Wald]]
+** Radarstellung Schwarzenbach am Wald
+*** Abgesetzter Technischer Zug 357 (L)
+
+* [[Sonthofen]]
+** [[Generaloberst-Beck-Kaserne]]
+*** [[Brandschutzamt der Bundeswehr]] (IUD)
+*** weitere Dienststellen
+** [[Jägerkaserne (Sonthofen)|Jägerkaserne]] 
+*** [[Schule ABC-Abwehr und Gesetzliche Schutzaufgaben]] (SKB)
+*** Sanitätsversorgungszentrum Sonthofen (ZSan)
+*** weitere Dienststellen
+** [[Grünten-Kaserne]] 
+*** [[Sportfördergruppe der Bundeswehr]] Sonthofen (TerrFüKdoBw)
+*** 3./Versorgungsbataillon 8 (H)
+*** 4./Versorgungsbataillon 8 (H)
+*** Zahnarztgruppe Sonthofen (ZSan)
+*** weitere Dienststellen
+
+* [[Traunstein]] (weniger als 15 Dienstposten)
+** Dienstgebäude
+*** Sachgebiet Karriere- und Beratungsbüro Traunstein
+
+* [[Unterschleißheim]] (weniger als 15 Dienstposten)
+** Dienstgebäude
+*** Güteprüfstelle Bundeswehr Unterschleißheim (AIN)
+
+* [[Veitshöchheim]]
+** [[Balthasar-Neumann-Kaserne (Veitshöchheim)|Balthasar-Neumann-Kaserne]]
+*** Stab [[10. Panzerdivision (Bundeswehr)|10. Panzerdivision]] (H)
+*** Stabs-/Fernmeldekompanie 10. Panzerdivision (H)
+*** Fernmeldebataillon 10 (H)
+*** Unterstützungsbataillon Einsatz 10 (na) (H)
+*** [[Heeresmusikkorps Veitshöchheim]] (SKB)
+*** 5./Feldjägerregiment 3 (SKB)
+*** Familienbetreuungszentrum Veitshöchheim (TerrFüKdoBw)
+*** Sanitätsversorgungszentrum Veitshöchheim (ZSan)
+*** [[Bundeswehrfachschule]] Würzburg (P)
+*** Bundeswehr-Dienstleistungszentrum Veitshöchheim (IUD)
+*** weitere Dienststellen
+
+* [[Volkach]]
+** [[Mainfranken-Kaserne]]
+*** [[Logistikregiment 4]]
+*** Logistikbataillon 467 (SKB)
+*** Sanitätsversorgungszentrum Volkach (ZSan)
+*** weitere Dienststellen
+
+* [[Weiden in der Oberpfalz]]
+** [[Major-Radloff-Kaserne]]
+*** Artilleriebataillon 131 (H) (Verlegung nach Oberviechtach für 2025 geplant)
+*** Panzerartilleriebataillon 375 (H)
+*** Ausbildungsunterstützungskompanie 122 (H)
+*** Sanitätsversorgungszentrum Weiden (ZSan)
+*** weitere Dienststellen
+
+* [[Wendelstein (Mittelfranken)|Wendelstein]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Nürnberg (AIN)
+
+* [[Weßling]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Ottobrunn (AIN)
+
+* [[Wildflecken]]
+** [[Rhön-Kaserne]]
+*** [[Gefechtssimulationszentrum Heer]] (H)
+*** Truppenübungsplatzkommandantur Wildflecken (SKB)
+*** [[Bundeswehrfeuerwehr]] Wildflecken (IUD)
+*** Arztgruppe Wildflecken (ZSan)
+*** weitere Dienststellen
+** [[Truppenübungsplatz Wildflecken]]
+
+* [[Würzburg]] (weniger als 15 Dienstposten)
+** Dienstgebäude Wenzelstraße 19
+*** Karriereberatungsbüro Würzburg
+
+== Einzelnachweise ==
+<references />
+{{Navigationsleiste Bundeswehrstandorte in Deutschland}}
+
+[[Kategorie:Liste (militärische Einrichtungen)|Bundeswehrstandorte #Bayern]]

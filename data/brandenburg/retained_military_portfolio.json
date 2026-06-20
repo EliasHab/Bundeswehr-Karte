@@ -1,0 +1,304 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-brandenburg-066-am-mellensee-forst-kummersdorf-5",
+      "name": "BImA-Portfolio: 15838 Am Mellensee Forst Kummersdorf 5",
+      "lat": 52.1445182,
+      "lon": 13.3266037,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "15838",
+        "bundestagswahlkreis": "62",
+        "address_text": "Am Mellensee Forst Kummersdorf 5",
+        "geocode_query": "15838 Am Mellensee Forst Kummersdorf 5, Brandenburg, Deutschland",
+        "geocode_display_name": "Forst Kummersdorf, 15838, Am Mellensee, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-067-stahnsdorf-hildegardstrasse",
+      "name": "BImA-Portfolio: 14532 Stahnsdorf Hildegardstraße",
+      "lat": 52.3756861,
+      "lon": 13.2116192,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "14532",
+        "bundestagswahlkreis": "61",
+        "address_text": "Stahnsdorf Hildegardstraße",
+        "geocode_query": "14532 Stahnsdorf Hildegardstraße, Brandenburg, Deutschland",
+        "geocode_display_name": "Hildegardstraße, 14532, Stahnsdorf, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-068-gross-glienicke-an-der-landstrasse-nach-seeburg",
+      "name": "BImA-Portfolio: 14476 Groß Glienicke An der Landstraße nach Seeburg",
+      "lat": 52.4634296,
+      "lon": 13.0011259,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "14476",
+        "bundestagswahlkreis": "58",
+        "address_text": "Groß Glienicke An der Landstraße nach Seeburg",
+        "geocode_query": "14476, Deutschland",
+        "geocode_display_name": "14476, Potsdam, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-069-am-mellensee-an-der-foersterwiese-1",
+      "name": "BImA-Portfolio: 15838 Am Mellensee An der Försterwiese 1",
+      "lat": 52.0970945,
+      "lon": 13.3677582,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "15838",
+        "bundestagswahlkreis": "62",
+        "address_text": "Am Mellensee An der Försterwiese 1",
+        "geocode_query": "15838 Am Mellensee An der Försterwiese 1, Brandenburg, Deutschland",
+        "geocode_display_name": "An der Försterwiese, 15838, Am Mellensee, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-070-am-mellensee-an-der-str-nach-luckenwalde-2-4",
+      "name": "BImA-Portfolio: 15838 Am Mellensee An der Str. nach Luckenwalde 2-4",
+      "lat": 52.0949495,
+      "lon": 13.363325,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "15838",
+        "bundestagswahlkreis": "62",
+        "address_text": "Am Mellensee An der Str. nach Luckenwalde 2-4",
+        "geocode_query": "15838 Am Mellensee An der Str. nach Luckenwalde 2-4, Brandenburg, Deutschland",
+        "geocode_display_name": "Straße nach Luckenwalde, 15838, Am Mellensee, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-071-nuthe-urstromtal-ohne",
+      "name": "BImA-Portfolio: 14947 Nuthe-Urstromtal ohne",
+      "lat": 52.1311888,
+      "lon": 13.210377,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "14947",
+        "bundestagswahlkreis": "62",
+        "address_text": "Nuthe-Urstromtal ohne",
+        "geocode_query": "14947 Nuthe-Urstromtal ohne, Brandenburg, Deutschland",
+        "geocode_display_name": "Nuthe-Urstromtal, 14947, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-072-am-mellensee-an-der-str-nach-luckenwalde-2-4",
+      "name": "BImA-Portfolio: 15838 Am Mellensee An der Str. nach Luckenwalde 2-4",
+      "lat": 52.0949495,
+      "lon": 13.363325,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "15838",
+        "bundestagswahlkreis": "62",
+        "address_text": "Am Mellensee An der Str. nach Luckenwalde 2-4",
+        "geocode_query": "15838 Am Mellensee An der Str. nach Luckenwalde 2-4, Brandenburg, Deutschland",
+        "geocode_display_name": "Straße nach Luckenwalde, 15838, Am Mellensee, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-073-waldsieversdorf-strasse-zum-roten-luch-1a",
+      "name": "BImA-Portfolio: 15377 Waldsieversdorf Straße zum Roten Luch 1A",
+      "lat": 52.5248433,
+      "lon": 14.0386319,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "15377",
+        "bundestagswahlkreis": "59",
+        "address_text": "Waldsieversdorf Straße zum Roten Luch 1A",
+        "geocode_query": "15377 Waldsieversdorf Straße zum Roten Luch 1A, Brandenburg, Deutschland",
+        "geocode_display_name": "LKV Waldsieversdorf, Straße zum Roten Luch, 15377, Waldsieversdorf, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-074-storkow-mark-moellendorfer-strasse-4",
+      "name": "BImA-Portfolio: 15859 Storkow (Mark) Möllendorfer Straße 4",
+      "lat": 52.1601995,
+      "lon": 14.0156727,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "15859",
+        "bundestagswahlkreis": "63",
+        "address_text": "Storkow (Mark) Möllendorfer Straße 4",
+        "geocode_query": "15859 Storkow (Mark) Möllendorfer Straße 4, Brandenburg, Deutschland",
+        "geocode_display_name": "Möllendorfer Straße, 15859, Limsdorf, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-075-hennersdorf-finsterwalder-strasse",
+      "name": "BImA-Portfolio: 03253 Hennersdorf Finsterwalder Straße",
+      "lat": 51.6366182,
+      "lon": 13.6106731,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "03253",
+        "bundestagswahlkreis": "65",
+        "address_text": "Hennersdorf Finsterwalder Straße",
+        "geocode_query": "03253 Hennersdorf Finsterwalder Straße, Brandenburg, Deutschland",
+        "geocode_display_name": "Finsterwalder Chaussee, 03253, Doberlug-Kirchhain, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-076-niederlehme-wernsdorfer-strasse-1",
+      "name": "BImA-Portfolio: 15713 Niederlehme Wernsdorfer Straße 1",
+      "lat": 52.3412759,
+      "lon": 13.6598109,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "15713",
+        "bundestagswahlkreis": "62",
+        "address_text": "Niederlehme Wernsdorfer Straße 1",
+        "geocode_query": "15713 Niederlehme Wernsdorfer Straße 1, Brandenburg, Deutschland",
+        "geocode_display_name": "Wernsdorfer Straße, 15713, Königs Wusterhausen, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-077-falkenhagen",
+      "name": "BImA-Portfolio: 15306 Falkenhagen",
+      "lat": 52.4296181,
+      "lon": 14.3557996,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "15306",
+        "bundestagswahlkreis": "59",
+        "address_text": "Falkenhagen",
+        "geocode_query": "15306 Falkenhagen, Brandenburg, Deutschland",
+        "geocode_display_name": "Falkenhagen Bunker, 15306, Falkenhagen (Mark), Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-078-strausberg-proetzeler-chaussee-25",
+      "name": "BImA-Portfolio: 15344 Strausberg Prötzeler Chaussee 25",
+      "lat": 52.5915054,
+      "lon": 13.9187624,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "15344",
+        "bundestagswahlkreis": "59",
+        "address_text": "Strausberg Prötzeler Chaussee 25",
+        "geocode_query": "15344 Strausberg Prötzeler Chaussee 25, Brandenburg, Deutschland",
+        "geocode_display_name": "von-Hardenberg-Kaserne, Prötzeler Chaussee, 15344, Strausberg, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-079-storkow-mark-beeskower-chaussee-15a",
+      "name": "BImA-Portfolio: 15859 Storkow (Mark) Beeskower Chaussee 15A",
+      "lat": 52.2386993,
+      "lon": 13.9433263,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "15859",
+        "bundestagswahlkreis": "63",
+        "address_text": "Storkow (Mark) Beeskower Chaussee 15A",
+        "geocode_query": "15859 Storkow (Mark) Beeskower Chaussee 15A, Brandenburg, Deutschland",
+        "geocode_display_name": "Kurmark-Kaserne (Informationstechnikbataillon 381), Beeskower Chaussee, 15859, Storkow (Mark), Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-brandenburg-080-strausberg-muehlenweg-6",
+      "name": "BImA-Portfolio: 15344 Strausberg Mühlenweg 6",
+      "lat": 52.5785968,
+      "lon": 13.8910141,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Brandenburg",
+        "plz": "15344",
+        "bundestagswahlkreis": "59",
+        "address_text": "Strausberg Mühlenweg 6",
+        "geocode_query": "15344 Strausberg Mühlenweg 6, Brandenburg, Deutschland",
+        "geocode_display_name": "Mühlenweg, 15344, Strausberg, Brandenburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

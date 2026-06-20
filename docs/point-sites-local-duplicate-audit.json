@@ -1,0 +1,1291 @@
+{
+  "pointCount": 66,
+  "areaCount": 1095,
+  "items": [
+    {
+      "id": "baden-wuerttemberg-military-wikipedia-points:pt/wikipedia-baden-wuerttemberg-lauda-konigshofen",
+      "file": "baden-wuerttemberg/military_wikipedia_points.json",
+      "source": "Baden-Württemberg – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Baden-W?rttemberg",
+      "name": "Abgesetzter Technischer Zug 247 (Lauda-Königshofen)",
+      "subtype": "communications_facility",
+      "center": [
+        49.55,
+        9.716666666666667
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "baden-wuerttemberg-military-wikipedia-points:pt/wikipedia-baden-wuerttemberg-me-stetten",
+      "file": "baden-wuerttemberg/military_wikipedia_points.json",
+      "source": "Baden-Württemberg – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Baden-W?rttemberg",
+      "name": "Abgesetzter Technischer Zug 249 (Meßstetten)",
+      "subtype": "communications_facility",
+      "center": [
+        48.18333333333333,
+        8.966666666666667
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "baden-wuerttemberg-military:relation/10473560",
+          "file": "baden-wuerttemberg/military.json",
+          "name": "Radarstellung Meßstetten",
+          "subtype": "",
+          "distanceKm": 1.56,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "baden-wuerttemberg-military-wikipedia-points:pt/wikipedia-baden-wuerttemberg-setzingen",
+      "file": "baden-wuerttemberg/military_wikipedia_points.json",
+      "source": "Baden-Württemberg – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Baden-W?rttemberg",
+      "name": "Munitionslager (Setzingen)",
+      "subtype": "depot",
+      "center": [
+        48.53333333333333,
+        10.133333333333333
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "baden-wuerttemberg-military-wikipedia-points:pt/wikipedia-baden-wuerttemberg-ummendorf",
+      "file": "baden-wuerttemberg/military_wikipedia_points.json",
+      "source": "Baden-Württemberg – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Baden-W?rttemberg",
+      "name": "Instandsetzungszentrum 12 (Ummendorf)",
+      "subtype": "research_facility",
+      "center": [
+        48.06666666666667,
+        9.833333333333334
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "baden-wuerttemberg-military:way/40977626",
+          "file": "baden-wuerttemberg/military.json",
+          "name": "Standort bei Ummendorf",
+          "subtype": "training_area",
+          "distanceKm": 1.021,
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "bayern-military-wikipedia-points:pt/wikipedia-bayern-altenstadt",
+      "file": "bayern/military_wikipedia_points.json",
+      "source": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Bayern",
+      "name": "Franz-Josef-Strauß-Kaserne (Altenstadt)",
+      "subtype": "barracks",
+      "center": [
+        47.81666666666667,
+        10.866666666666667
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "bayern-military:way/364779602",
+          "file": "bayern/military.json",
+          "name": "Franz-Josef-Strauß-Kaserne",
+          "subtype": "barracks",
+          "distanceKm": 1.684,
+          "score": 13
+        },
+        {
+          "id": "bayern-military:way/364797103",
+          "file": "bayern/military.json",
+          "name": "Heeresflugplatz Altenstadt",
+          "subtype": "airfield",
+          "distanceKm": 2.113,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "bayern-military-wikipedia-points:pt/wikipedia-bayern-bayerisch-eisenstein",
+      "file": "bayern/military_wikipedia_points.json",
+      "source": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Bayern",
+      "name": "Abgesetzter Technischer Zug 358 (Bayerisch Eisenstein)",
+      "subtype": "communications_facility",
+      "center": [
+        49.11666666666667,
+        13.2
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "bayern-military-wikipedia-points:pt/wikipedia-bayern-dillingen-an-der-donau",
+      "file": "bayern/military_wikipedia_points.json",
+      "source": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Bayern",
+      "name": "Luitpold-Kaserne (Dillingen an der Donau)",
+      "subtype": "barracks",
+      "center": [
+        48.583333333333336,
+        10.5
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "bayern-military:way/96205193",
+          "file": "bayern/military.json",
+          "name": "Luitpoldkaserne",
+          "subtype": "barracks",
+          "distanceKm": 0.39,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "bayern-military-wikipedia-points:pt/wikipedia-bayern-donauworth",
+      "file": "bayern/military_wikipedia_points.json",
+      "source": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Bayern",
+      "name": "Systemzentrum Drehflügler Heer (Donauwörth)",
+      "subtype": "research_facility",
+      "center": [
+        48.71666666666667,
+        10.783333333333333
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "bayern-military-wikipedia-points:pt/wikipedia-bayern-freising",
+      "file": "bayern/military_wikipedia_points.json",
+      "source": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Bayern",
+      "name": "Abgesetzter Technischer Zug 248 (Freising)",
+      "subtype": "communications_facility",
+      "center": [
+        48.4,
+        11.75
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "bayern-military-wikipedia-points:pt/wikipedia-bayern-kummersbruck",
+      "file": "bayern/military_wikipedia_points.json",
+      "source": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Bayern",
+      "name": "Schweppermann-Kaserne (Kümmersbruck)",
+      "subtype": "barracks",
+      "center": [
+        49.416666666666664,
+        11.883333333333333
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "bayern-military:way/29244833",
+          "file": "bayern/military.json",
+          "name": "Schweppermannkaserne",
+          "subtype": "barracks",
+          "distanceKm": 1.909,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "bayern-military-wikipedia-points:pt/wikipedia-bayern-nurnberg",
+      "file": "bayern/military_wikipedia_points.json",
+      "source": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Bayern",
+      "name": "Karrierecenter der Bundeswehr (Nürnberg)",
+      "subtype": "office",
+      "center": [
+        49.45,
+        11.083333333333334
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "bayern-military-wikipedia-points:pt/wikipedia-bayern-ottobrunn",
+      "file": "bayern/military_wikipedia_points.json",
+      "source": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Bayern",
+      "name": "Planungsamt der Bundeswehr (Ottobrunn)",
+      "subtype": "office",
+      "center": [
+        48.06666666666667,
+        11.666666666666666
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "bayern-military-wikipedia-points:pt/wikipedia-bayern-schneizlreuth",
+      "file": "bayern/military_wikipedia_points.json",
+      "source": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Bayern",
+      "name": "Kaserne (Schneizlreuth)",
+      "subtype": "barracks",
+      "center": [
+        47.68333333333333,
+        12.8
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "bayern-military-wikipedia-points:pt/wikipedia-bayern-schwarzenbach-am-wald",
+      "file": "bayern/military_wikipedia_points.json",
+      "source": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Bayern",
+      "name": "Radarstellung Schwarzenbach am Wald (Schwarzenbach am Wald)",
+      "subtype": "communications_facility",
+      "center": [
+        50.28333333333333,
+        11.616666666666667
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "bayern-military-wikipedia-points:pt/wikipedia-bayern-volkach",
+      "file": "bayern/military_wikipedia_points.json",
+      "source": "Bayern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Bayern",
+      "name": "Mainfranken-Kaserne (Volkach)",
+      "subtype": "barracks",
+      "center": [
+        49.85,
+        10.244444444444444
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "bayern-military:way/26962548",
+          "file": "bayern/military.json",
+          "name": "Mainfrankenkaserne",
+          "subtype": "barracks",
+          "distanceKm": 0.097,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "brandenburg-military-wikipedia-points:pt/wikipedia-brandenburg-cottbus",
+      "file": "brandenburg/military_wikipedia_points.json",
+      "source": "Brandenburg – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Brandenburg",
+      "name": "Brandenburger Platz 59 (Cottbus)",
+      "subtype": "base",
+      "center": [
+        51.766666666666666,
+        14.333333333333334
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "brandenburg-military-wikipedia-points:pt/wikipedia-brandenburg-dobern",
+      "file": "brandenburg/military_wikipedia_points.json",
+      "source": "Brandenburg – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Brandenburg",
+      "name": "Hohe Bergstraße (Döbern)",
+      "subtype": "base",
+      "center": [
+        51.61666666666667,
+        14.6
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "brandenburg-military-wikipedia-points:pt/wikipedia-brandenburg-frankfurt",
+      "file": "brandenburg/military_wikipedia_points.json",
+      "source": "Brandenburg – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Brandenburg",
+      "name": "Stendaler Straße 27 (Frankfurt)",
+      "subtype": "base",
+      "center": [
+        52.35,
+        14.55
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "brandenburg-military-wikipedia-points:pt/wikipedia-brandenburg-markische-heide",
+      "file": "brandenburg/military_wikipedia_points.json",
+      "source": "Brandenburg – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Brandenburg",
+      "name": "Spreewald-Kaserne (Märkische Heide)",
+      "subtype": "barracks",
+      "center": [
+        52.05,
+        14.05
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "hessen-military-wikipedia-points:pt/wikipedia-hessen-frankenberg",
+      "file": "hessen/military_wikipedia_points.json",
+      "source": "Hessen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Hessen",
+      "name": "Burgwald-Kaserne (Frankenberg)",
+      "subtype": "barracks",
+      "center": [
+        51.06666666666667,
+        8.8
+      ],
+      "status": "check-nearby",
+      "candidates": [
+        {
+          "id": "hessen-military:way/1442366464",
+          "file": "hessen/military.json",
+          "name": "Standortübungsplatz Frankenberg",
+          "subtype": "training_area",
+          "distanceKm": 4.972,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "hessen-military-wikipedia-points:pt/wikipedia-hessen-homberg",
+      "file": "hessen/military_wikipedia_points.json",
+      "source": "Hessen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Hessen",
+      "name": "Wassmuthshäuser Straße 43 (Homberg)",
+      "subtype": "base",
+      "center": [
+        51.03333333333333,
+        9.4
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "hessen-military-wikipedia-points:pt/wikipedia-hessen-kassel",
+      "file": "hessen/military_wikipedia_points.json",
+      "source": "Hessen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Hessen",
+      "name": "Liegenschaft Johanna-Vogt-Straße 6 (Kassel)",
+      "subtype": "office",
+      "center": [
+        51.31666666666667,
+        9.5
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "hessen-military-wikipedia-points:pt/wikipedia-hessen-offenbach-am-main",
+      "file": "hessen/military_wikipedia_points.json",
+      "source": "Hessen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Hessen",
+      "name": "Zentrum für Geoinformationswesen der Bundeswehr (Offenbach am Main)",
+      "subtype": "office",
+      "center": [
+        50.1,
+        8.766666666666667
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "hessen-military-wikipedia-points:pt/wikipedia-hessen-stadtallendorf",
+      "file": "hessen/military_wikipedia_points.json",
+      "source": "Hessen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Hessen",
+      "name": "Herrenwald-Kaserne (Stadtallendorf)",
+      "subtype": "barracks",
+      "center": [
+        50.82222222222222,
+        9.027222222222223
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "hessen-military:way/118809678",
+          "file": "hessen/military.json",
+          "name": "Standort bei Stadtallendorf",
+          "subtype": "training_area",
+          "distanceKm": 0.34,
+          "score": 7
+        },
+        {
+          "id": "hessen-military:way/1476979895",
+          "file": "hessen/military.json",
+          "name": "Standort bei Stadtallendorf",
+          "subtype": "obstacle_course",
+          "distanceKm": 0.363,
+          "score": 7
+        },
+        {
+          "id": "hessen-military:relation/20198220",
+          "file": "hessen/military.json",
+          "name": "Standort bei Stadtallendorf",
+          "subtype": "training_area",
+          "distanceKm": 1.02,
+          "score": 5
+        },
+        {
+          "id": "hessen-military:way/93119188",
+          "file": "hessen/military.json",
+          "name": "Standort bei Stadtallendorf",
+          "subtype": "training_area",
+          "distanceKm": 1.596,
+          "score": 5
+        },
+        {
+          "id": "hessen-military:way/140548101",
+          "file": "hessen/military.json",
+          "name": "Bundeswehr-Sportplatz",
+          "subtype": "training_area",
+          "distanceKm": 0.51,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "mecklenburg-vorpommern-military-wikipedia-points:pt/wikipedia-mecklenburg-vorpommern-cammin-prangendorf",
+      "file": "mecklenburg-vorpommern/military_wikipedia_points.json",
+      "source": "Mecklenburg-Vorpommern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Mecklenburg-Vorpommern",
+      "name": "Graf-Yorck-Kaserne (Cammin-Prangendorf)",
+      "subtype": "barracks",
+      "center": [
+        53.983333333333334,
+        12.35
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "mecklenburg-vorpommern-military-wikipedia-points:pt/wikipedia-mecklenburg-vorpommern-kramerhof-ot-parow",
+      "file": "mecklenburg-vorpommern/military_wikipedia_points.json",
+      "source": "Mecklenburg-Vorpommern – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Mecklenburg-Vorpommern",
+      "name": "Strelasund-Kaserne (Kramerhof, OT Parow)",
+      "subtype": "barracks",
+      "center": [
+        54.3570673,
+        13.0779422
+      ],
+      "status": "check-nearby",
+      "candidates": [
+        {
+          "id": "mecklenburg-vorpommern-military:relation/3256229",
+          "file": "mecklenburg-vorpommern/military.json",
+          "name": "Marinetechnikschule Parow",
+          "subtype": "school",
+          "distanceKm": 1.366,
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "niedersachsen-military-wikipedia-points:pt/wikipedia-niedersachsen-bremervorde",
+      "file": "niedersachsen/military_wikipedia_points.json",
+      "source": "Niedersachsen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Niedersachsen",
+      "name": "Elbe-Weser-Kaserne (Bremervörde)",
+      "subtype": "barracks",
+      "center": [
+        53.483333333333334,
+        9.133333333333333
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "niedersachsen-military-wikipedia-points:pt/wikipedia-niedersachsen-visselhovede",
+      "file": "niedersachsen/military_wikipedia_points.json",
+      "source": "Niedersachsen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Niedersachsen",
+      "name": "Abgesetzter Technischer Zug 243 (Visselhövede)",
+      "subtype": "communications_facility",
+      "center": [
+        52.983333333333334,
+        9.583333333333334
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "niedersachsen-military-wikipedia-points:pt/wikipedia-niedersachsen-westerstede",
+      "file": "niedersachsen/military_wikipedia_points.json",
+      "source": "Niedersachsen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Niedersachsen",
+      "name": "Bundeswehrkrankenhaus Westerstede (Westerstede)",
+      "subtype": "hospital",
+      "center": [
+        53.25,
+        7.916666666666667
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-ahlen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Westfalen-Kaserne (Ahlen)",
+      "subtype": "barracks",
+      "center": [
+        51.766666666666666,
+        7.883333333333333
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-arnsberg",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Dienstgebäude Clemens-August-Straße 15 (Arnsberg)",
+      "subtype": "office",
+      "center": [
+        51.4,
+        8.066666666666666
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-bochum",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Dienstgebäude Universitätsstraße 90 (Bochum)",
+      "subtype": "office",
+      "center": [
+        51.483333333333334,
+        7.216666666666667
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-detmold",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Dienstgebäude Heidenoldendorfer Straße 136 (Detmold)",
+      "subtype": "office",
+      "center": [
+        51.94194444444444,
+        8.842777777777778
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-dortmund",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Dienstgebäude Ostenhellweg 35 (Dortmund)",
+      "subtype": "office",
+      "center": [
+        51.516666666666666,
+        7.466666666666667
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-hagen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Dienstgebäude Körnerstraße 40 (Hagen)",
+      "subtype": "office",
+      "center": [
+        51.36666666666667,
+        7.483333333333333
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-hamm",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Dienstgebäude Bismarckstraße 2 (Hamm)",
+      "subtype": "office",
+      "center": [
+        51.666666666666664,
+        7.816666666666666
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-herford",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Dienstgebäude Bäckerstraße 9 (Herford)",
+      "subtype": "office",
+      "center": [
+        52.12222222222222,
+        8.681111111111111
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-julich",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Liegenschaft Wilhelm-Johnen-Straße 1 (Jülich)",
+      "subtype": "office",
+      "center": [
+        50.916666666666664,
+        6.35
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-monchengladbach",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Dienstgebäude Hardter Straße 9 (Mönchengladbach)",
+      "subtype": "office",
+      "center": [
+        51.18333333333333,
+        6.45
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-recklinghausen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Dienstgebäude Herner Straße 33–39 (Recklinghausen)",
+      "subtype": "office",
+      "center": [
+        51.61666666666667,
+        7.2
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-siegen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Dienstgebäude Emilienstraße 45 (Siegen)",
+      "subtype": "office",
+      "center": [
+        50.86666666666667,
+        8.016666666666667
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "nordrhein-westfalen-military:way/567865031",
+          "file": "nordrhein-westfalen/military.json",
+          "name": "Standort bei Siegen",
+          "subtype": "training_area",
+          "distanceKm": 1.439,
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-stolberg",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Güteprüfstelle Bundeswehr Köln (Stolberg)",
+      "subtype": "office",
+      "center": [
+        50.766666666666666,
+        6.233333333333333
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "nordrhein-westfalen-military:way/922530985",
+          "file": "nordrhein-westfalen/military.json",
+          "name": "Gefahrenbereich Stolberg-Liester 3",
+          "subtype": "danger_area",
+          "distanceKm": 0.864,
+          "score": 6
+        },
+        {
+          "id": "nordrhein-westfalen-military:way/922530979",
+          "file": "nordrhein-westfalen/military.json",
+          "name": "Gefahrenbereich Stolberg-Liester 1",
+          "subtype": "danger_area",
+          "distanceKm": 0.879,
+          "score": 6
+        },
+        {
+          "id": "nordrhein-westfalen-military:way/922530980",
+          "file": "nordrhein-westfalen/military.json",
+          "name": "Gefahrenbereich Stolberg-Liester 2",
+          "subtype": "danger_area",
+          "distanceKm": 0.887,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-uedem",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Luftverteidigungs-Anlage Uedem (Uedem)",
+      "subtype": "communications_facility",
+      "center": [
+        51.666666666666664,
+        6.283333333333333
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "nordrhein-westfalen-military-wikipedia-points:pt/wikipedia-nordrhein-westfalen-winterberg",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "source": "Nordrhein-Westfalen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Bundeswehrstandort Winterberg",
+      "subtype": "base",
+      "center": [
+        51.2,
+        8.533333333333333
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "nordrhein-westfalen-military:way/61966821",
+          "file": "nordrhein-westfalen/military.json",
+          "name": "Standort bei Winterberg",
+          "subtype": "training_area",
+          "distanceKm": 1.045,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "rheinland-pfalz-military-wikipedia-points:pt/wikipedia-rheinland-pfalz-cochem",
+      "file": "rheinland-pfalz/military_wikipedia_points.json",
+      "source": "Rheinland-Pfalz – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Rheinland-Pfalz",
+      "name": "Brauheck-Kaserne (Cochem)",
+      "subtype": "barracks",
+      "center": [
+        50.15,
+        7.166666666666667
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "rheinland-pfalz-military-wikipedia-points:pt/wikipedia-rheinland-pfalz-gerolstein",
+      "file": "rheinland-pfalz/military_wikipedia_points.json",
+      "source": "Rheinland-Pfalz – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Rheinland-Pfalz",
+      "name": "Eifel-Kaserne (Gerolstein)",
+      "subtype": "barracks",
+      "center": [
+        50.21666666666667,
+        6.666666666666667
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "sachsen-military-wikipedia-points:pt/wikipedia-sachsen-konigsbruck",
+      "file": "sachsen/military_wikipedia_points.json",
+      "source": "Sachsen – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Sachsen",
+      "name": "Flugmedizinisches Institut der Luftwaffe – Abteilung Flugphysiologie (Königsbrück)",
+      "subtype": "research_facility",
+      "center": [
+        51.266666666666666,
+        13.9
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "sachsen-military:way/543937083",
+          "file": "sachsen/military.json",
+          "name": "Flugphysiologisches Trainingszentrum",
+          "subtype": "",
+          "distanceKm": 0.755,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "sachsen-anhalt-military-wikipedia-points:pt/wikipedia-sachsen-anhalt-gardelegen-letzlingen",
+      "file": "sachsen-anhalt/military_wikipedia_points.json",
+      "source": "Sachsen-Anhalt – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Sachsen-Anhalt",
+      "name": "Altmark-Kaserne (Gardelegen Letzlingen)",
+      "subtype": "barracks",
+      "center": [
+        52.4468421,
+        11.533344
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "sachsen-anhalt-military-wikipedia-points:pt/wikipedia-sachsen-anhalt-magdeburg",
+      "file": "sachsen-anhalt/military_wikipedia_points.json",
+      "source": "Sachsen-Anhalt – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Sachsen-Anhalt",
+      "name": "Liegenschaft Am Buckauer Tor 2 (Magdeburg)",
+      "subtype": "office",
+      "center": [
+        52.13333333333333,
+        11.616666666666667
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "sachsen-anhalt-military-wikipedia-points:pt/wikipedia-sachsen-anhalt-naumburg",
+      "file": "sachsen-anhalt/military_wikipedia_points.json",
+      "source": "Sachsen-Anhalt – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Sachsen-Anhalt",
+      "name": "Liegenschaft Kösener Straße 41–47, 50–52 (Naumburg)",
+      "subtype": "office",
+      "center": [
+        51.15,
+        11.816666666666666
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "sachsen-anhalt-military:way/193921641",
+          "file": "sachsen-anhalt/military.json",
+          "name": "Standort bei Naumburg (Saale)",
+          "subtype": "training_area",
+          "distanceKm": 1.885,
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "schleswig-holstein-military-wikipedia-points:pt/wikipedia-schleswig-holstein-brekendorf",
+      "file": "schleswig-holstein/military_wikipedia_points.json",
+      "source": "Schleswig-Holstein – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Schleswig-Holstein",
+      "name": "Abgesetzter Technischer Zug 245 (Brekendorf)",
+      "subtype": "communications_facility",
+      "center": [
+        54.416666666666664,
+        9.633333333333333
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "schleswig-holstein-military-wikipedia-points:pt/wikipedia-schleswig-holstein-oldenburg-in-holstein",
+      "file": "schleswig-holstein/military_wikipedia_points.json",
+      "source": "Schleswig-Holstein – Bundeswehrstandorte aus Wikipedia (grobe Punkte)",
+      "state": "Schleswig-Holstein",
+      "name": "Truppenübungsplatzkommandantur Putlos (Oldenburg in Holstein)",
+      "subtype": "training_area",
+      "center": [
+        54.329772,
+        10.846221
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "schleswig-holstein-military:way/95994358",
+          "file": "schleswig-holstein/military.json",
+          "name": "Standort bei Oldenburg in Holstein",
+          "subtype": "training_area",
+          "distanceKm": 5.599,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "id": "schleswig-holstein-standortschiessanlagen-osm-points:pt/way-19750629",
+      "file": "schleswig-holstein/standortschiessanlagen_osm_points.json",
+      "source": "Schleswig-Holstein – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Schleswig-Holstein",
+      "name": "Standortschießanlage Heist",
+      "subtype": "range",
+      "center": [
+        53.642774,
+        9.681422
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "schleswig-holstein-military:way/1237570262",
+          "file": "schleswig-holstein/military.json",
+          "name": "Standortübungsplatz Appen",
+          "subtype": "training_area",
+          "distanceKm": 0.03,
+          "score": 5
+        },
+        {
+          "id": "schleswig-holstein-military:way/1237570263",
+          "file": "schleswig-holstein/military.json",
+          "name": "Standortübungsplatz Appen",
+          "subtype": "training_area",
+          "distanceKm": 0.941,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "niedersachsen-standortschiessanlagen-osm-points:pt/way-26845495",
+      "file": "niedersachsen/standortschiessanlagen_osm_points.json",
+      "source": "Niedersachsen – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Niedersachsen",
+      "name": "Standortschießanlage Eggestedt",
+      "subtype": "range",
+      "center": [
+        53.246112,
+        8.63948
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "niedersachsen-standortschiessanlagen-osm-points:pt/way-28175605",
+      "file": "niedersachsen/standortschiessanlagen_osm_points.json",
+      "source": "Niedersachsen – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Niedersachsen",
+      "name": "Standortschießanlage Langendamm",
+      "subtype": "range",
+      "center": [
+        52.611046,
+        9.249107
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "niedersachsen-military:way/25204517",
+          "file": "niedersachsen/military.json",
+          "name": "Clausewitz-Kaserne",
+          "subtype": "barracks",
+          "distanceKm": 0.627,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "niedersachsen-standortschiessanlagen-osm-points:pt/way-40236311",
+      "file": "niedersachsen/standortschiessanlagen_osm_points.json",
+      "source": "Niedersachsen – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Niedersachsen",
+      "name": "Standortschießanlage Groß Ippener",
+      "subtype": "range",
+      "center": [
+        52.958338,
+        8.636031
+      ],
+      "status": "check-nearby",
+      "candidates": [
+        {
+          "id": "niedersachsen-military:way/357719073",
+          "file": "niedersachsen/military.json",
+          "name": "Standortübungsplatz Große Höhe",
+          "subtype": "training_area",
+          "distanceKm": 4.972,
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "nordrhein-westfalen-standortschiessanlagen-osm-points:pt/way-29109607",
+      "file": "nordrhein-westfalen/standortschiessanlagen_osm_points.json",
+      "source": "Nordrhein-Westfalen – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Standortschießanlage Stommeln",
+      "subtype": "range",
+      "center": [
+        51.052334,
+        6.780482
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "nordrhein-westfalen-military:way/32457161",
+          "file": "nordrhein-westfalen/military.json",
+          "name": "Standort bei Blechhof",
+          "subtype": "training_area",
+          "distanceKm": 0.768,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "nordrhein-westfalen-standortschiessanlagen-osm-points:pt/way-94177935",
+      "file": "nordrhein-westfalen/standortschiessanlagen_osm_points.json",
+      "source": "Nordrhein-Westfalen – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Standortschießanlage Billiger Wald",
+      "subtype": "range",
+      "center": [
+        50.634955,
+        6.749916
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "nordrhein-westfalen-military:way/94177933",
+          "file": "nordrhein-westfalen/military.json",
+          "name": "Funksendestelle Billiger Wald",
+          "subtype": "",
+          "distanceKm": 1.455,
+          "score": 9
+        }
+      ]
+    },
+    {
+      "id": "nordrhein-westfalen-standortschiessanlagen-osm-points:pt/way-229668064",
+      "file": "nordrhein-westfalen/standortschiessanlagen_osm_points.json",
+      "source": "Nordrhein-Westfalen – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Nordrhein-Westfalen",
+      "name": "Standortschießanlage Geilenkirchen",
+      "subtype": "range",
+      "center": [
+        50.987799,
+        6.111692
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "nordrhein-westfalen-military:way/39209137",
+          "file": "nordrhein-westfalen/military.json",
+          "name": "Selfkant-Kaserne",
+          "subtype": "",
+          "distanceKm": 0.689,
+          "score": 4
+        },
+        {
+          "id": "nordrhein-westfalen-military:way/24908316",
+          "file": "nordrhein-westfalen/military.json",
+          "name": "NATO E-3A Airbase Geilenkirchen",
+          "subtype": "airfield",
+          "distanceKm": 5.678,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "hessen-standortschiessanlagen-osm-points:pt/way-93119219",
+      "file": "hessen/standortschiessanlagen_osm_points.json",
+      "source": "Hessen – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Hessen",
+      "name": "Standortschießanlage Stadtallendorf",
+      "subtype": "range",
+      "center": [
+        50.801577,
+        9.047443
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "hessen-military:way/93119188",
+          "file": "hessen/military.json",
+          "name": "Standort bei Stadtallendorf",
+          "subtype": "training_area",
+          "distanceKm": 1.506,
+          "score": 6
+        },
+        {
+          "id": "hessen-military:relation/20198220",
+          "file": "hessen/military.json",
+          "name": "Standort bei Stadtallendorf",
+          "subtype": "training_area",
+          "distanceKm": 1.939,
+          "score": 6
+        },
+        {
+          "id": "hessen-military:way/1476979895",
+          "file": "hessen/military.json",
+          "name": "Standort bei Stadtallendorf",
+          "subtype": "obstacle_course",
+          "distanceKm": 2.353,
+          "score": 5
+        },
+        {
+          "id": "hessen-military:way/118809678",
+          "file": "hessen/military.json",
+          "name": "Standort bei Stadtallendorf",
+          "subtype": "training_area",
+          "distanceKm": 2.987,
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "hessen-standortschiessanlagen-osm-points:pt/way-103920332",
+      "file": "hessen/standortschiessanlagen_osm_points.json",
+      "source": "Hessen – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Hessen",
+      "name": "Bundeswehr StOSchAnl Kalbsburg",
+      "subtype": "range",
+      "center": [
+        51.097795,
+        9.254451
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "baden-wuerttemberg-standortschiessanlagen-osm-points:pt/way-97419088",
+      "file": "baden-wuerttemberg/standortschiessanlagen_osm_points.json",
+      "source": "Baden-Württemberg – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Baden-W?rttemberg",
+      "name": "Standortschießanlage Bruchsal",
+      "subtype": "range",
+      "center": [
+        49.091234,
+        8.590273
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "baden-wuerttemberg-military:relation/5555675",
+          "file": "baden-wuerttemberg/military.json",
+          "name": "Standortübungsplatz Bruchsal",
+          "subtype": "training_area",
+          "distanceKm": 0.9,
+          "score": 7
+        },
+        {
+          "id": "baden-wuerttemberg-military:way/587720947",
+          "file": "baden-wuerttemberg/military.json",
+          "name": "Standort bei Bruchsal",
+          "subtype": "training_area",
+          "distanceKm": 2.894,
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "rheinland-pfalz-standortschiessanlagen-osm-points:pt/way-137635257",
+      "file": "rheinland-pfalz/standortschiessanlagen_osm_points.json",
+      "source": "Rheinland-Pfalz – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Rheinland-Pfalz",
+      "name": "Standortschießanlage Algenrodt",
+      "subtype": "range",
+      "center": [
+        49.723363,
+        7.279672
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "berlin-standortschiessanlagen-osm-points:pt/way-24919861",
+      "file": "berlin/standortschiessanlagen_osm_points.json",
+      "source": "Berlin – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Berlin",
+      "name": "Standorthallenschießanlage Berlin-Tegel",
+      "subtype": "range",
+      "center": [
+        52.552397,
+        13.256631
+      ],
+      "status": "check-nearby",
+      "candidates": [
+        {
+          "id": "berlin-military:way/863534306",
+          "file": "berlin/military.json",
+          "name": "Flughafen Tegel",
+          "subtype": "barracks",
+          "distanceKm": 3.036,
+          "score": 5
+        },
+        {
+          "id": "berlin-military:way/425740647",
+          "file": "berlin/military.json",
+          "name": "Standort bei Berlin",
+          "subtype": "training_area",
+          "distanceKm": 7.827,
+          "score": 4
+        },
+        {
+          "id": "berlin-military:way/24931203",
+          "file": "berlin/military.json",
+          "name": "Bundeswehrkrankenhaus Berlin",
+          "subtype": "hospital",
+          "distanceKm": 7.984,
+          "score": 4
+        },
+        {
+          "id": "berlin-military:way/425740648",
+          "file": "berlin/military.json",
+          "name": "Standort bei Berlin",
+          "subtype": "training_area",
+          "distanceKm": 8.069,
+          "score": 4
+        },
+        {
+          "id": "berlin-military:way/1481988163",
+          "file": "berlin/military.json",
+          "name": "Standort bei Berlin",
+          "subtype": "training_area",
+          "distanceKm": 11.137,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "bayern-standortschiessanlagen-osm-points:pt/way-120608699",
+      "file": "bayern/standortschiessanlagen_osm_points.json",
+      "source": "Bayern – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Bayern",
+      "name": "Standort-Hallenschießanlage Bad Reichenhall/Bischofswiesen",
+      "subtype": "range",
+      "center": [
+        47.639289,
+        12.961361
+      ],
+      "status": "no-local-area-match",
+      "candidates": []
+    },
+    {
+      "id": "thueringen-standortschiessanlagen-osm-points:pt/way-204516160",
+      "file": "thueringen/standortschiessanlagen_osm_points.json",
+      "source": "Thüringen – Standortschießanlagen aus OSM (Punkte)",
+      "state": "Th?ringen",
+      "name": "Standortschießbahn Sondershausen",
+      "subtype": "range",
+      "center": [
+        51.374846,
+        10.906943
+      ],
+      "status": "duplicate-likely",
+      "candidates": [
+        {
+          "id": "thueringen-military:way/71183364",
+          "file": "thueringen/military.json",
+          "name": "Standortübungsplatz Sondershausen",
+          "subtype": "training_area",
+          "distanceKm": 2.084,
+          "score": 5
+        }
+      ]
+    }
+  ]
+}

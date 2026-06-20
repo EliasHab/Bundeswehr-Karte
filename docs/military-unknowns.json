@@ -1,0 +1,5351 @@
+{
+  "generatedAt": "2026-05-31",
+  "source": "local OSM Overpass JSON files in data/*/military.json",
+  "count": 361,
+  "entries": [
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/30601861",
+      "inferredSubtype": "barracks",
+      "center": [
+        49.470897050000005,
+        8.5529689
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "barracks",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/40977626",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.06423985,
+        9.820087149999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/51518837",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.944137100000006,
+        7.6039726000000005
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/51829333",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.55473795,
+        9.80537365
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/88280881",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.403512899999996,
+        9.95826855
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/104669025",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.46357655,
+        9.782012
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/110264557",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.26162895,
+        7.7067636
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/132666730",
+      "inferredSubtype": "training_area",
+      "center": [
+        47.82374385,
+        7.6336107
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "note": "FIXME, estimated",
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/143623084",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.01823005,
+        9.876995
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/217349055",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.32146,
+        9.1343941
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/219000378",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.8977057,
+        7.5981571
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/271456975",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.41190915,
+        9.63211465
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/300274817",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.256566,
+        7.70551725
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/308653024",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.1287364,
+        9.0252542
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Heuberg",
+        "osm": "way/22911818",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/438272800",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.315177399999996,
+        9.13882695
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/550947288",
+      "inferredSubtype": "danger_area",
+      "center": [
+        47.7062636,
+        9.15272335
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Das gesamte Gelände ist von Munition und sonstigen Kampfmitteln belastet",
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/587720947",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.11733295,
+        8.58723375
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/679565819",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.2720502,
+        9.0220966
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/988888964",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.151448450000004,
+        9.0837868
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/1229499039",
+      "inferredSubtype": "training_area",
+      "center": [
+        49.0439898,
+        8.35227145
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Standortübungsplatz",
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/1252214338",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.15113825,
+        8.991136099999999
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Heuberg",
+        "osm": "way/22911818",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/1267213008",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.31544245,
+        9.1398638
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "way/1446361332",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        47.90825615,
+        9.25314955
+      ],
+      "containingNamedArea": {
+        "name": "Staufer-Kaserne",
+        "osm": "way/216945354",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "relation/10473544",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.15312405,
+        8.96961685
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Heuberg",
+        "osm": "way/22911818",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "baden-wuerttemberg",
+      "osm": "relation/20315890",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.329924899999995,
+        9.10964065
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/19027407",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.525077100000004,
+        10.27311565
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/24327040",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.23513975,
+        11.61393725
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Blindgänger und Gefahr für Leib und Leben; Unbefugtes Betreten verboten",
+        "note": "Sign: Militärischer Sicherheitsbereich; Gebiet ist nicht mehr abgesperrt.",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/30630689",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.99591005,
+        13.13516375
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/30689635",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.5157767,
+        10.283734549999998
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/33081422",
+      "inferredSubtype": "danger_area",
+      "center": [
+        50.31695115,
+        11.8748521
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/34689228",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.9222665,
+        12.716750699999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/40759742",
+      "inferredSubtype": "range",
+      "center": [
+        48.8486333,
+        11.439177749999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Schießanlage",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/45029052",
+      "inferredSubtype": "depot",
+      "center": [
+        48.24275625,
+        11.6068456
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "storage",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/70130228",
+      "inferredSubtype": "danger_area",
+      "center": [
+        48.437929249999996,
+        11.6909557
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/90043332",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.75240945,
+        10.3157061
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/121126397",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.9757158,
+        10.8602682
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/122098600",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.47531945,
+        12.424484249999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/126368671",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.06610415,
+        10.880052599999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/129735616",
+      "inferredSubtype": "training_area",
+      "center": [
+        47.987823,
+        11.30665325
+      ],
+      "containingNamedArea": {
+        "name": "Standortübungsplatz Maxhof",
+        "osm": "way/336913515",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "description": "Hand grenade training area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/148001645",
+      "inferredSubtype": "depot",
+      "center": [
+        49.2155695,
+        11.123647550000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "storage",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/154105162",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.0774102,
+        11.177302050000002
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/169774058",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.45803965,
+        10.86268905
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/176087030",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.8153748,
+        13.531348300000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/207061678",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        49.43142615,
+        10.38676085
+      ],
+      "containingNamedArea": {
+        "name": "Standortübungsplatz",
+        "osm": "relation/12897347",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "note": "Hindernisbahn",
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/227034520",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.700482449999996,
+        11.9242431
+      ],
+      "containingNamedArea": {
+        "name": "Camp Aachen",
+        "osm": "way/1078745490",
+        "subtype": "base"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/227034521",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.700709700000004,
+        11.9206758
+      ],
+      "containingNamedArea": {
+        "name": "Camp Aachen",
+        "osm": "way/1078745490",
+        "subtype": "base"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/227034525",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.70132905,
+        11.9224192
+      ],
+      "containingNamedArea": {
+        "name": "Camp Aachen",
+        "osm": "way/1078745490",
+        "subtype": "base"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/232115490",
+      "inferredSubtype": "danger_area",
+      "center": [
+        48.1957879,
+        11.25515235
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/253472707",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        49.31966495,
+        10.606986500000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/286842337",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.98101645,
+        12.58102585
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/308140781",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        47.66962205,
+        10.8285415
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/350782979",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.31707645,
+        11.87341795
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/350782982",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.3248417,
+        11.862920249999998
+      ],
+      "containingNamedArea": {
+        "name": "Funkanlage",
+        "osm": "way/39166950",
+        "subtype": "danger_area"
+      },
+      "publicOsmHints": {
+        "description": "Militärischer Sicherheitsbereich",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/356741383",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.5952518,
+        11.079866599999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/356741569",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.59632315,
+        11.0819008
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/358241373",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.75720715,
+        11.4446858
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/427251761",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.7912146,
+        9.971868700000002
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "note": "Teilw. unteriridische Militäranlage. Lt. Bebaungsplan \"Fläche mit besonderer Zweckbestimmung: Militärisch genutzte Fläche\"",
+        "military": "yes",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/801392868",
+      "inferredSubtype": "depot",
+      "center": [
+        49.88738725,
+        9.9382998
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Munitionsdepot",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/860695972",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.8221157,
+        11.04316335
+      ],
+      "containingNamedArea": {
+        "name": "Standortübungsplatz Hohenpeißenberg-Guselried",
+        "osm": "way/102958348",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/860695973",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.8220697,
+        11.04295725
+      ],
+      "containingNamedArea": {
+        "name": "Standortübungsplatz Hohenpeißenberg-Guselried",
+        "osm": "way/102958348",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/874850298",
+      "inferredSubtype": "depot",
+      "center": [
+        50.07484565,
+        9.9248946
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "ammunition",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/874899707",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.069026,
+        9.881663450000001
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Hammelburg",
+        "osm": "way/96835829",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/874899708",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.06736965,
+        9.8789035
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Hammelburg",
+        "osm": "way/96835829",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/955389512",
+      "inferredSubtype": "danger_area",
+      "center": [
+        48.755777800000004,
+        11.79819215
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Sperrbereich des Nationalen Naturerbes \"Siegenburg\" (Kampfmittelbelastung)",
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/978175040",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.64008595,
+        12.802049499999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/978175041",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.6477168,
+        12.8162062
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/1025631976",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.71370605,
+        11.53443235
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/1090778476",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        50.09092765,
+        9.8951432
+      ],
+      "containingNamedArea": {
+        "name": "Saaleck-Kaserne",
+        "osm": "relation/2869359",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/1090778493",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        50.07532005,
+        9.89153265
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Hammelburg",
+        "osm": "way/96835829",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/1280975919",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        48.7538639,
+        11.4546761
+      ],
+      "containingNamedArea": {
+        "name": "Pionierkaserne auf der Schanz",
+        "osm": "way/30055014",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/1322682230",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.01993885,
+        13.1144429
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/1341530062",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        47.4617809,
+        11.28207785
+      ],
+      "containingNamedArea": {
+        "name": "Edelweiß-Kaserne",
+        "osm": "way/270261824",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/1392437535",
+      "inferredSubtype": "military_area",
+      "center": [
+        48.335759949999996,
+        11.9338301
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "way/1461558680",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.21425455,
+        11.1191994
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "relation/2164008",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.69320015,
+        10.465747400000001
+      ],
+      "containingNamedArea": {
+        "name": "Standortübungsplatz Bodelsberg",
+        "osm": "way/421440271",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "relation/6926372",
+      "inferredSubtype": "military_area",
+      "center": [
+        47.6717721,
+        10.8280751
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bayern",
+      "osm": "relation/9331530",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.3052491,
+        10.6385728
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "berlin",
+      "osm": "way/53532276",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.4497844,
+        13.5515394
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "berlin",
+      "osm": "way/112602532",
+      "inferredSubtype": "radar_facility",
+      "center": [
+        52.48258955,
+        13.399861699999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "operator": "Bundeswehr",
+        "military": "radar_facility",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "berlin",
+      "osm": "way/225122062",
+      "inferredSubtype": "barracks",
+      "center": [
+        52.4669445,
+        13.13529045
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "barracks",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "berlin",
+      "osm": "way/425740647",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.53499,
+        13.3687006
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "berlin",
+      "osm": "way/425740648",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.5343408,
+        13.3721091
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "berlin",
+      "osm": "way/895056987",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.423809649999995,
+        13.5699508
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "berlin",
+      "osm": "way/1067003354",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        52.444940450000004,
+        13.122431500000001
+      ],
+      "containingNamedArea": {
+        "name": "Blücher-Kaserne",
+        "osm": "way/26589372",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "berlin",
+      "osm": "way/1481988163",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.5437553,
+        13.42054825
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/28002381",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.350821100000005,
+        13.537430350000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/60708647",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.00324725,
+        13.985172200000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/77747215",
+      "inferredSubtype": "barracks",
+      "center": [
+        52.387553350000005,
+        12.970485400000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "barracks",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/126630410",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.48714,
+        14.0956583
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/130194280",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.7842518,
+        13.66516705
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/161306011",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.51187725,
+        14.029730050000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "old_name": "Pistolenschießstand",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/229467894",
+      "inferredSubtype": "communications_facility",
+      "center": [
+        51.611872649999995,
+        14.576767
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "operator": "Abgesetzter Technischer Zug 354",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/243158345",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.406045199999994,
+        13.0687111
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/491346562",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.39301315,
+        13.340656899999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/497599478",
+      "inferredSubtype": "barracks",
+      "center": [
+        52.14442245,
+        12.50492905
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "barracks",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/535201439",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.18326,
+        13.468954499999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/1021350733",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.40339055,
+        13.0717794
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/1330215316",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        52.2393871,
+        13.93953685
+      ],
+      "containingNamedArea": {
+        "name": "Kurmark-Kaserne (Informationstechnikbataillon 381)",
+        "osm": "way/24414577",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/1450367533",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.06545745,
+        11.820632799999998
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/1450367534",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.065057499999995,
+        11.82201925
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/1450367535",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.0652556,
+        11.82131985
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/1450367536",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.064852,
+        11.82270015
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/1450367537",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.065848349999996,
+        11.81908775
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/1450367545",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.045975049999996,
+        11.800795950000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/1450367546",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.045722100000006,
+        11.800964650000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/1450367589",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.05791925,
+        11.80102715
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "brandenburg",
+      "osm": "way/1466557676",
+      "inferredSubtype": "exclusion_zone",
+      "center": [
+        51.671708800000005,
+        13.117961050000002
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "exclusion_zone",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "bremen",
+      "osm": "way/191501853",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.208882599999995,
+        8.5070896
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "hessen",
+      "osm": "way/28859943",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.85834895,
+        8.59341165
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "note": "soll an die Stadt abgegeben werden",
+        "old_name": "Stars and Stripes",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "hessen",
+      "osm": "way/93119188",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.81519575,
+        9.04704235
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "hessen",
+      "osm": "way/108314040",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.18524305,
+        9.73317655
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "hessen",
+      "osm": "way/118809678",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.825295350000005,
+        9.0271124
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "hessen",
+      "osm": "way/206694533",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.084251249999994,
+        9.4152348
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "hessen",
+      "osm": "way/883256429",
+      "inferredSubtype": "danger_area",
+      "center": [
+        51.58605565,
+        9.522275050000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Monitionsbelastetes Gebiet",
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "hessen",
+      "osm": "way/1019216152",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.0769033,
+        8.2596041
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "hessen",
+      "osm": "way/1115320139",
+      "inferredSubtype": "depot",
+      "center": [
+        50.90358885,
+        9.48774315
+      ],
+      "containingNamedArea": {
+        "name": "Standortübungsplatz Schwarzenborn",
+        "osm": "relation/5552558",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "note": "Übungs-Checkpoint \"Lager Knüll\"",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "hessen",
+      "osm": "way/1289299832",
+      "inferredSubtype": "danger_area",
+      "center": [
+        50.1676319,
+        8.742479450000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Betreten des Erdwalls verboten! Vermutung von alten Kriegswaffen! Gefahrenschild vorort beachten",
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "hessen",
+      "osm": "way/1476979895",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        50.81901065,
+        9.02826685
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "hessen",
+      "osm": "relation/20198220",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.81855295,
+        9.040522750000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/39028291",
+      "inferredSubtype": "danger_area",
+      "center": [
+        53.4361907,
+        11.2177951
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/45104055",
+      "inferredSubtype": "support",
+      "center": [
+        53.31886355,
+        11.10425375
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "support",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/55139196",
+      "inferredSubtype": "communications_facility",
+      "center": [
+        53.5084162,
+        13.434177049999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Abgesetzter Technischer Zug 352",
+        "operator": "Bundeswehr",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/72658106",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.6045369,
+        14.04147225
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/87731557",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.000748650000006,
+        11.107975
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/287496038",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.0013188,
+        12.720889849999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "operator": "Flugabwehrraketengruppe 24",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/296178557",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.9408296,
+        12.25462945
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/370312487",
+      "inferredSubtype": "range",
+      "center": [
+        53.46207005,
+        11.44217225
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "shooting_range",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/610742649",
+      "inferredSubtype": "bunker",
+      "center": [
+        53.30344085,
+        11.83034825
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/692068827",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.61359765,
+        11.43555215
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/733579459",
+      "inferredSubtype": "apartments",
+      "center": [
+        53.5255147,
+        13.2837046
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Bundeswehr-Wohnheim",
+        "operator": "Bundeswehr",
+        "military": "apartments",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/1106594516",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.64154245,
+        14.076293450000001
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Jägerbrück",
+        "osm": "way/1148251242",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/1330249721",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        53.60650265,
+        14.045288849999999
+      ],
+      "containingNamedArea": {
+        "name": "Greifen-Kaserne",
+        "osm": "way/127010129",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "mecklenburg-vorpommern",
+      "osm": "way/1492943475",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.5244713,
+        13.28535685
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/42937445",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.41892825,
+        9.77923585
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "operator": "Deutsche Bundeswehr",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/60403460",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.87512555,
+        7.404408849999999
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/92204648",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.55468435,
+        7.7788954
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/96691256",
+      "inferredSubtype": "barracks",
+      "center": [
+        52.415849800000004,
+        9.79272475
+      ],
+      "containingNamedArea": {
+        "name": "Scharnhorst-Kaserne",
+        "osm": "relation/13290759",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "barracks",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/114185414",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.9219201,
+        10.1692678
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/148711566",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.9956082,
+        9.403606700000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/151208870",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.48266235,
+        7.65244285
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/159693582",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.17758025,
+        8.04499225
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/180344216",
+      "inferredSubtype": "bunker",
+      "center": [
+        53.155469499999995,
+        8.237282749999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "note": "now it's used by music bands (since it's soundproofed)",
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/190016290",
+      "inferredSubtype": "danger_area",
+      "center": [
+        53.40411005,
+        9.246626200000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/193702862",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.424669800000004,
+        9.7441295
+      ],
+      "containingNamedArea": {
+        "name": "Hauptfeldwebel-Lagenstein-Kaserne",
+        "osm": "way/25764402",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "description": "Ausbildungsfläche für Einsatzfahrten",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/194522974",
+      "inferredSubtype": "barracks",
+      "center": [
+        52.7986706,
+        9.92802675
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "barracks",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/195818449",
+      "inferredSubtype": "barracks",
+      "center": [
+        52.8410761,
+        9.719722449999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "barracks",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/195818455",
+      "inferredSubtype": "barracks",
+      "center": [
+        52.841660250000004,
+        9.70297405
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "barracks",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/201710872",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.224793250000005,
+        8.5657239
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/213714009",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.542339600000005,
+        8.1375379
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/218906333",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.7978148,
+        7.34108625
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/218906334",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.753547600000005,
+        7.30726795
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/218906335",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.81210475,
+        7.4034302499999995
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/218906337",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.76336225,
+        7.308298949999999
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/218906339",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.7740389,
+        7.3113191
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/273479545",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.606949549999996,
+        9.182924
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/323126927",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.15666685,
+        7.371014000000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/333389290",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.7652446,
+        9.76869455
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/345561951",
+      "inferredSubtype": "danger_area",
+      "center": [
+        52.761280150000005,
+        10.56744035
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/384504975",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.487542149999996,
+        7.6623399
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "operator": "Bundeswehr",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315114",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.855899550000004,
+        10.308596099999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315115",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.856325299999995,
+        10.309346999999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315116",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.856737949999996,
+        10.310120300000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315117",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.856170500000005,
+        10.3103059
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315118",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.85654985,
+        10.31101515
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315120",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.85678875,
+        10.31181965
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315121",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.85729995,
+        10.312405349999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315122",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.857148699999996,
+        10.3108448
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315191",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.850447149999994,
+        10.3183009
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315192",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.850297749999996,
+        10.317370050000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315193",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.85013025000001,
+        10.316433750000002
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315194",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.849924,
+        10.31805645
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315195",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.84975885,
+        10.3171154
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315196",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.849599850000004,
+        10.316166599999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315197",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.8499718,
+        10.31550245
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315198",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.849818150000004,
+        10.3145583
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315199",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.84944,
+        10.31525765
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315200",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.84929295,
+        10.3143332
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315201",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.84969125000001,
+        10.313642399999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315202",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.8495241,
+        10.312661649999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315203",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.8489443,
+        10.31232615
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315205",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.849311799999995,
+        10.30971205
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315206",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.849181,
+        10.310665
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/475315207",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.848639649999996,
+        10.31037765
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/477535218",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.85576015,
+        10.309586549999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/542441206",
+      "inferredSubtype": "airfield",
+      "center": [
+        52.58029195,
+        8.93266105
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Außenlandeplatz des Heeresflugplatzes Bückeburg-Achum",
+        "military": "airfield",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/545932660",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.86506355,
+        7.44606785
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/545936641",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.9038182,
+        7.467383399999999
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/549989994",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.761783,
+        7.34816285
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/624136028",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.8971892,
+        7.4512715499999995
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/624136030",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.9095309,
+        7.4405772500000005
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/624136443",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.8423819,
+        7.39044585
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/624136526",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.8331891,
+        7.4080703
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/624137667",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.799119000000005,
+        7.364502249999999
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/624137730",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.793607449999996,
+        7.3624978500000005
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/624137849",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.7822708,
+        7.35498195
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/624270851",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.78785155,
+        7.389477599999999
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/624462667",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.829822300000004,
+        7.3721569
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/625129193",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.88625195,
+        7.4403173
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/625131493",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.8746266,
+        7.4588827
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/737355177",
+      "inferredSubtype": "bunker",
+      "center": [
+        52.897816199999994,
+        7.452417199999999
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1028729656",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.915766899999994,
+        8.05008845
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1071449661",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.9801912,
+        10.11483665
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1149384604",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.4622474,
+        9.41118935
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1182405389",
+      "inferredSubtype": "base",
+      "center": [
+        52.73434255,
+        7.30213325
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "base",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1182427780",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.7586831,
+        7.313047600000001
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1182427781",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.754158849999996,
+        7.3167519
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1182427782",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.7523224,
+        7.311549599999999
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1182427783",
+      "inferredSubtype": "base",
+      "center": [
+        52.7506384,
+        7.3164488500000004
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "base",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1182438401",
+      "inferredSubtype": "training_area",
+      "center": [
+        52.77647675,
+        7.31139185
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1182438418",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.7736736,
+        7.3235528500000004
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1182448193",
+      "inferredSubtype": "base",
+      "center": [
+        52.7256226,
+        7.30600115
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "military": "base",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1189576882",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.842294249999995,
+        7.3903482
+      ],
+      "containingNamedArea": {
+        "name": "Wehrtechnische Dienststelle für Waffen und Munition",
+        "osm": "way/177801988",
+        "subtype": "military_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1330284330",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        53.33630805,
+        9.2319725
+      ],
+      "containingNamedArea": {
+        "name": "Fallschirmjäger-Kaserne",
+        "osm": "way/24461215",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1330284331",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        53.336361999999994,
+        9.23212505
+      ],
+      "containingNamedArea": {
+        "name": "Fallschirmjäger-Kaserne",
+        "osm": "way/24461215",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1330284333",
+      "inferredSubtype": "training_area",
+      "center": [
+        53.3393206,
+        9.23734525
+      ],
+      "containingNamedArea": {
+        "name": "Fallschirmjäger-Kaserne",
+        "osm": "way/24461215",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1330284334",
+      "inferredSubtype": "training_area",
+      "center": [
+        53.33857745,
+        9.23703425
+      ],
+      "containingNamedArea": {
+        "name": "Fallschirmjäger-Kaserne",
+        "osm": "way/24461215",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1330284335",
+      "inferredSubtype": "training_area",
+      "center": [
+        53.339056299999996,
+        9.23664585
+      ],
+      "containingNamedArea": {
+        "name": "Fallschirmjäger-Kaserne",
+        "osm": "way/24461215",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "way/1376377414",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.6826206,
+        8.50260145
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "relation/9132119",
+      "inferredSubtype": "danger_area",
+      "center": [
+        52.3586191,
+        7.9190819999999995
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "relation/17965088",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.837198650000005,
+        9.43665705
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "niedersachsen",
+      "osm": "relation/19448845",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.4934224,
+        8.050060649999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/24727996",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.72943635,
+        6.3995225
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/32064332",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.7866535,
+        7.14618565
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/32457161",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.057981,
+        6.7740897
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/43202654",
+      "inferredSubtype": "barracks",
+      "center": [
+        52.24642849999999,
+        8.9415118
+      ],
+      "containingNamedArea": {
+        "name": "Pionierübungsplatz (Land) Lerbeck",
+        "osm": "relation/1728255",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "barracks",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/61966821",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.1928532,
+        8.523522
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/77179080",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.29590175,
+        6.3391497999999995
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/98322686",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.40446915,
+        8.9804171
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/102026223",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.405865750000004,
+        6.7997132
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/126908903",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.7733453,
+        9.39798795
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/130077901",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.181688050000005,
+        7.639037
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/143867267",
+      "inferredSubtype": "depot",
+      "center": [
+        52.28814685,
+        8.633341099999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "ammunition",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/161777435",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.8549923,
+        7.11661795
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/217882570",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.62082635,
+        6.7446815
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/257742361",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.0138472,
+        6.33615975
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/320489670",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.7809333,
+        9.3741391
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/320518188",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.783803750000004,
+        9.35870745
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/333949236",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.72848165,
+        7.8640045999999995
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/413374123",
+      "inferredSubtype": "office",
+      "center": [
+        50.89635345,
+        6.951219350000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "office",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/505665656",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.8939663,
+        6.96807295
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/567865031",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.8794934,
+        8.02012505
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294474",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8664352,
+        8.84249485
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294475",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.86614415,
+        8.842500900000001
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294476",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8658692,
+        8.842500900000001
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294477",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.865581,
+        8.842500900000001
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294478",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.865297749999996,
+        8.8424982
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294479",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.86497315,
+        8.842511600000002
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294481",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.864721349999996,
+        8.84324115
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294482",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8650046,
+        8.84324115
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294483",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.865309350000004,
+        8.8432385
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294484",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8655777,
+        8.843235799999999
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294485",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8658692,
+        8.84323315
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294486",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.86643235,
+        8.84176595
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294487",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.86615075,
+        8.84176595
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294488",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.866429,
+        8.84102565
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294489",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.866135850000006,
+        8.8410337
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294490",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8658659,
+        8.8410391
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294491",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8658609,
+        8.84176595
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294492",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8664373,
+        8.83956655
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294493",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.86644725,
+        8.84028805
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294494",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.866155750000004,
+        8.8395719
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294495",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.86615905,
+        8.84029345
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294496",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.865867550000004,
+        8.83956925
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294498",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.86586425,
+        8.84028805
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294499",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8646021,
+        8.8425197
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294500",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8647876,
+        8.841782049999999
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294501",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8647876,
+        8.8410498
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294502",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.86482075,
+        8.8403068
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294503",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8648125,
+        8.839574599999999
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294504",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.86517355,
+        8.839561199999999
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294505",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8655363,
+        8.8395692
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294506",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8655462,
+        8.840301499999999
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294507",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8651818,
+        8.84030415
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294508",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8655131,
+        8.8410471
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294509",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.8651553,
+        8.84104445
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294510",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.86551145,
+        8.8417767
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/674294511",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.86514375,
+        8.841771300000001
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Senne",
+        "osm": "relation/9505413",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/922530979",
+      "inferredSubtype": "danger_area",
+      "center": [
+        50.7610706,
+        6.24219285
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/922530980",
+      "inferredSubtype": "danger_area",
+      "center": [
+        50.76055855,
+        6.24149635
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/922530985",
+      "inferredSubtype": "danger_area",
+      "center": [
+        50.7623744,
+        6.2435954
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/923089293",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.84589165,
+        7.12579305
+      ],
+      "containingNamedArea": {
+        "name": "Standortübungsplatz Wahner Heide",
+        "osm": "way/485645576",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/925730932",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.53465725,
+        6.2229075
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/1164291087",
+      "inferredSubtype": "training_area",
+      "center": [
+        52.26205735,
+        7.4886916
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/1322846518",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.293686300000005,
+        6.4116418500000005
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/1382667334",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.85752185,
+        7.126545849999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/1453299374",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.8027441,
+        6.11632295
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "way/1453336980",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.80648275,
+        6.1224559
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "relation/16738861",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.97043695,
+        7.9868193000000005
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "nordrhein-westfalen",
+      "osm": "relation/19875611",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.058167749999996,
+        6.5932893
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/34791068",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.358139449999996,
+        7.58175585
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/37755015",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.44501495,
+        7.8186324
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/97505997",
+      "inferredSubtype": "barracks",
+      "center": [
+        49.325990250000004,
+        8.40546215
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "barracks",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/99839487",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.26863605,
+        7.39848165
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/100055552",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.1565082,
+        7.03106915
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/107129681",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.57412425,
+        8.02533765
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/367087256",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.7079909,
+        7.30824215
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/375667573",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.4224606,
+        7.5343927
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/449214031",
+      "inferredSubtype": "depot",
+      "center": [
+        49.96528445,
+        6.6868604000000005
+      ],
+      "containingNamedArea": {
+        "name": "Spangdahlem Airbase",
+        "osm": "way/81974947",
+        "subtype": "airfield"
+      },
+      "publicOsmHints": {
+        "note": "Vermutlich Munitionslager",
+        "military": "ammunition",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/461683484",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.622226,
+        8.093384700000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/737519897",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        50.31421545,
+        7.60730375
+      ],
+      "containingNamedArea": {
+        "name": "Rittersturz-Kaserne",
+        "osm": "way/37106133",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/738292711",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.38456065,
+        8.0136438
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/842431871",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.4411744,
+        7.6414215500000005
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/842431890",
+      "inferredSubtype": "military_area",
+      "center": [
+        49.4388959,
+        7.636072
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/979554396",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.33551285,
+        7.6360057
+      ],
+      "containingNamedArea": {
+        "name": "Standortübungsplatz Koblenz-Schmidtenhöhe",
+        "osm": "way/933331960",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/994080602",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.3578798,
+        7.58315485
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/1090755274",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        49.204504,
+        8.355719700000002
+      ],
+      "containingNamedArea": {
+        "name": "Südpfalz-Kaserne",
+        "osm": "way/624868301",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/1390894689",
+      "inferredSubtype": "depot",
+      "center": [
+        50.62412445,
+        8.09724515
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "amunition",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "rheinland-pfalz",
+      "osm": "way/1452574412",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.3739615,
+        7.62591065
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "saarland",
+      "osm": "way/510422641",
+      "inferredSubtype": "bunker",
+      "center": [
+        49.3047057,
+        7.0555673
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen",
+      "osm": "way/22722587",
+      "inferredSubtype": "range",
+      "center": [
+        51.46191125,
+        14.78925645
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Oberlausitz (Westteil) - Wojerske zwučowanišćo Hornja Łužica (zapadny dźěl)",
+        "osm": "relation/11145619",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "description": "Schießbahn",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen",
+      "osm": "way/22722630",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.4452776,
+        14.731589199999998
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Oberlausitz (Westteil) - Wojerske zwučowanišćo Hornja Łužica (zapadny dźěl)",
+        "osm": "relation/11145619",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "description": "Feuerstellungsraum 2",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen",
+      "osm": "way/22722632",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.449449900000005,
+        14.7015485
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Oberlausitz (Westteil) - Wojerske zwučowanišćo Hornja Łužica (zapadny dźěl)",
+        "osm": "relation/11145619",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "description": "Feuerstellungsraum 1",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen",
+      "osm": "way/22722653",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.436450050000005,
+        14.7521886
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Oberlausitz (Westteil) - Wojerske zwučowanišćo Hornja Łužica (zapadny dźěl)",
+        "osm": "relation/11145619",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen",
+      "osm": "way/22722675",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.426692599999996,
+        14.6731727
+      ],
+      "containingNamedArea": {
+        "name": "Truppenübungsplatz Oberlausitz (Westteil) - Wojerske zwučowanišćo Hornja Łužica (zapadny dźěl)",
+        "osm": "relation/11145619",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "description": "Feuerstellungsraum 4",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen",
+      "osm": "way/47855093",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.0787689,
+        13.76004955
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "operator": "Bundeswehr",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen",
+      "osm": "way/172314524",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.6403134,
+        13.04677735
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen",
+      "osm": "way/343169066",
+      "inferredSubtype": "military_area",
+      "center": [
+        50.65581885,
+        13.153305249999999
+      ],
+      "containingNamedArea": {
+        "name": "Erzgebirgskaserne",
+        "osm": "way/107699668",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen",
+      "osm": "way/558450714",
+      "inferredSubtype": "obstacle_course",
+      "center": [
+        51.07513205,
+        13.77490265
+      ],
+      "containingNamedArea": {
+        "name": "Graf-Stauffenberg-Kaserne",
+        "osm": "relation/2869320",
+        "subtype": "barracks"
+      },
+      "publicOsmHints": {
+        "military": "obstacle_course",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen-anhalt",
+      "osm": "way/117806930",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.6532574,
+        12.06923565
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen-anhalt",
+      "osm": "way/193921641",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.15080005,
+        11.7897026
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen-anhalt",
+      "osm": "way/668329388",
+      "inferredSubtype": "training_area",
+      "center": [
+        52.610714200000004,
+        12.000361900000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "operator": "Bundeswehr",
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen-anhalt",
+      "osm": "way/689513287",
+      "inferredSubtype": "training_area",
+      "center": [
+        51.62581305,
+        11.631565649999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen-anhalt",
+      "osm": "way/758589882",
+      "inferredSubtype": "danger_area",
+      "center": [
+        52.32709905,
+        11.9744309
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen-anhalt",
+      "osm": "way/904422534",
+      "inferredSubtype": "danger_area",
+      "center": [
+        52.4396756,
+        12.1172571
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Gebiet im Ortsbereich Genthin-Wald durch Munitionsreste der Silva Metallwerk GmbH (im Betrieb 1935-1945) kontaminiert; Verlauf des Sperrgebiets entlang B107 durch Schilder gekennzeichnet",
+        "military": "danger_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen-anhalt",
+      "osm": "way/1002424204",
+      "inferredSubtype": "military_area",
+      "center": [
+        51.7703457,
+        13.09718315
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen-anhalt",
+      "osm": "way/1005926089",
+      "inferredSubtype": "training_area",
+      "center": [
+        52.70469665,
+        12.11631675
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "sachsen-anhalt",
+      "osm": "way/1018875770",
+      "inferredSubtype": "military_area",
+      "center": [
+        52.21560115,
+        11.711389650000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/26099037",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.362363200000004,
+        10.137912
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/33230448",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.1804855,
+        7.8838782
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/33787158",
+      "inferredSubtype": "communications_facility",
+      "center": [
+        54.440567200000004,
+        9.66119025
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Radarstellung",
+        "operator": "Bundeswehr",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/34083151",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.37793175,
+        10.542039599999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/41845478",
+      "inferredSubtype": "communications_facility",
+      "center": [
+        54.316049449999994,
+        9.5713997
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "note": "Anflugfunkfeuer",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/69163378",
+      "inferredSubtype": "barracks",
+      "center": [
+        54.308825999999996,
+        10.8585037
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "barracks",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/95994358",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.28400465,
+        10.883113049999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "description": "Panzerverladerampe",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/96422995",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.127354999999994,
+        10.657331200000002
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/108120753",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.5166575,
+        9.142424550000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/108813233",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.46116775,
+        9.92452415
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/111828498",
+      "inferredSubtype": "training_area",
+      "center": [
+        54.39189075,
+        9.23346935
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "note": "Ehemalige Hawk-Stellung der Bundeswehr, wird weiterhin als ÜPl. für Lufttransporte (Helikopter) genutzt.",
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/125401324",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.1757048,
+        7.8925287
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/134935297",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.6911721,
+        9.00384455
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/154032808",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.5770488,
+        9.53966785
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/154957404",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.39018215,
+        10.18708275
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/168991200",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.78135815,
+        8.9596669
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/247809048",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.1737923,
+        10.6550188
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/274629416",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.80291015,
+        9.2709004
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/274678035",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.7925752,
+        9.234006050000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/274919496",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.8379927,
+        9.0798968
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/302161283",
+      "inferredSubtype": "military_area",
+      "center": [
+        53.65882965,
+        9.954434500000001
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/307951026",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.5592907,
+        9.473674899999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/401345807",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.32651695,
+        9.67032535
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/403395075",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.13500345,
+        10.6291936
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/435816294",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.8103264,
+        9.458635350000002
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/501563416",
+      "inferredSubtype": "training_area",
+      "center": [
+        54.17586395,
+        9.2386815
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/606683965",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.36065255,
+        10.601266299999999
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/717272816",
+      "inferredSubtype": "training_area",
+      "center": [
+        54.35876355,
+        9.2001639
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "training_area",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/981957531",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.38160925,
+        10.93566835
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "schleswig-holstein",
+      "osm": "way/1115581831",
+      "inferredSubtype": "military_area",
+      "center": [
+        54.4339744,
+        10.3167951
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "thueringen",
+      "osm": "way/476685902",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.3366287,
+        11.0081742
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "thueringen",
+      "osm": "way/476722346",
+      "inferredSubtype": "bunker",
+      "center": [
+        51.35442515,
+        11.0382251
+      ],
+      "containingNamedArea": null,
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "thueringen",
+      "osm": "way/658772908",
+      "inferredSubtype": "bunker",
+      "center": [
+        50.813717600000004,
+        10.82998125
+      ],
+      "containingNamedArea": {
+        "name": "Standortübungsplatz Ohrdruf",
+        "osm": "way/144959632",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    },
+    {
+      "state": "thueringen",
+      "osm": "way/660941508",
+      "inferredSubtype": "bunker",
+      "center": [
+        50.85764965,
+        10.7449875
+      ],
+      "containingNamedArea": {
+        "name": "Standortübungsplatz Ohrdruf",
+        "osm": "way/144959632",
+        "subtype": "training_area"
+      },
+      "publicOsmHints": {
+        "military": "bunker",
+        "landuse": "military"
+      }
+    }
+  ]
+}

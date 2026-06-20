@@ -1,0 +1,417 @@
+Die '''Liste der Bundeswehrstandorte in Mecklenburg-Vorpommern''' zeigt alle derzeit aktuellen Standorte, in denen Einheiten oder Posten der Bundeswehr im Bundesland [[Mecklenburg-Vorpommern]] stationiert sind. Verlegungen der Einheiten zu anderen Standorten, Umbenennung und Auflösungen sowie Schließungen von Liegenschaften bzw. Standorten,<ref name="SchließungenKonzept2011">{{Internetquelle | url=http://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ | titel=Stationierungsplanung nach Bundesländern | titelerg=Letzte Änderung der Tabellen: 17. April 2013 | hrsg=Bundesministerium der Verteidigung | werk=Stationierungskonzept 2011 | datum=2013-04-29 | zugriff=2013-10-26 | kommentar=Schließungen}}</ref> sind in Klammern beschrieben. Die Abkürzungen, welche in Klammern hinter der jeweiligen Dienststelle bzw. Teilen von einer solchen aufgeführt sind, kennzeichnen die Zugehörigkeit zur jeweiligen Teilstreitkraft bzw. zum jeweiligen Organisationsbereich und stehen für:
+
+1. Teilstreitkräfte und Zentrale Organisationsbereiche:
+[[Heer (Bundeswehr)|Heer]] (H),
+[[Luftwaffe (Bundeswehr)|Luftwaffe]] (L),
+[[Deutsche Marine|Marine]] (M),
+[[Streitkräftebasis]] (SKB),
+[[Cyber- und Informationsraum]] (CIR),
+[[Zentraler Sanitätsdienst der Bundeswehr|Zentraler Sanitätsdienst]] (ZSan).
+
+2. [[Organisationsbereich Ausrüstung, Informationstechnik und Nutzung]] (AIN).
+
+3. [[Organisationsbereich Personal]] (P).
+
+4. [[Organisationsbereich Infrastruktur, Umweltschutz und Dienstleistungen]] (IUD).
+
+Die Abkürzung ''ZMZ'' steht für die [[Zivil-Militärische Zusammenarbeit]]. Verbindungs-Dienststellen der ZMZ sind teilaktiv. Sie werden durch einen Stabsoffizier geführt, welcher als Vertreter der Bundeswehr im Kreis bzw. im Regierungsbezirk fungiert. Er ist mit dem Truppenausweis als Dienstausweis ausgerüstet.
+
+Die Liste enthält außerdem Standorte, die von der Bundeswehr wegen ihrer geringen Dienstpostenanzahl offiziell nicht mehr als „Bundeswehrstandort“ bezeichnet werden. Jedoch sind dort weiterhin Bundeswehrangehörige stationiert. Die Standorte verbleiben lediglich zu Informationszwecken in der Liste. Sie sind in der Auflistung mit dem Zusatz „weniger als 15 Dienstposten“ versehen.
+
+== Standorte ==
+{{Positionskarte+
+ | Deutschland Mecklenburg-Vorpommern
+ | width=700
+ | float=right
+ | caption=Bundeswehrstandorte in Mecklenburg-Vorpommern
+ | places=
+ {{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Bad Sülze]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=12/39/
+  | lat=54/7/
+  | region=DE-MV
+ }}
+ {{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Cammin (bei Rostock)|Cammin]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=12/21/
+  | lat=53/59/
+  | region=DE-MV
+ }}
+ {{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Cölpin]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=13/26/
+  | lat=53/31/
+  | region=DE-MV
+ }}
+ {{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Eggesin]]
+  | label_size=70
+  | marksize=6
+  | position=11
+  | long=14/5/
+  | lat=53/41/
+  | region=DE-MV
+ }}
+ {{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Gnoien]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=12/43/
+  | lat=53/58/
+  | region=DE-MV
+ }}
+ {{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Golchen]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=13/17/
+  | lat=53/48/
+  | region=DE-MV
+ }}
+ {{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Hagenow]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=11/12/
+  | lat=53/26/
+  | region=DE-MV
+ }}
+ {{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Kalkhorst]]
+  | label_size=70
+  | marksize=6
+  | position=6
+  | long=11/3
+  | lat=53/58
+  | region=DE-MV
+ }}
+ {{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Parow]]
+  | label_size=70
+  | marksize=6
+  | position=11
+  | long=13/4/47
+  | lat=54/21/43.8
+  | region=DE-MV
+ }}
+ {{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Laage]]
+  | label_size=70
+  | marksize=15
+  | position=3
+  | long=12/16/42  
+  | lat=53/55/5
+  | region=DE-MV
+  |mark=Legenda lotnisko.svg
+ }}
+ {{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Marlow]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=12/34/
+  | lat=54/9/
+  | region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Neubrandenburg]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=13/16/
+  | lat=53/33/
+  | region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Putgarten]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=13/25/
+  | lat=54/40/
+  | region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Rechlin]]
+  | label_size=70
+  | marksize=6
+  | position=9  | long=12/43
+  | lat=53/20
+  | region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Rostock]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=12/6/58/
+  | lat=54/10/35/
+  | region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Sanitz]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=12/23
+  | lat=54/5
+| region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Schwerin]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=11/25/
+  | lat=53/38/
+  | region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Stralsund]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=13/5/
+  | lat=54/19/
+  | region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Torgelow]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=14/1
+  | lat=53/38/
+  | region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Trollenhagen]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=13/17/
+  | lat=53/36/
+  | region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Utzedel]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=13/7/
+  | lat=53/52/
+  | region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Viereck (Vorpommern)|Viereck]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=14/3/
+  | lat=53/33/
+  | region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Waren (Müritz)|Waren]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=12/41
+  | lat=53/31/
+  | region=DE-MV
+ }}
+{{Positionskarte~
+  | Deutschland Mecklenburg-Vorpommern 
+  | label=[[Wolgast]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=13/46/
+  | lat=54/3/
+  | region=DE-MV
+ }}
+ }}
+
+* [[Bad Sülze]]
+** [[Recknitztal-Kaserne (Bad Sülze)|Recknitztal-Kaserne]]
+*** [[Flugabwehrraketengruppe 24]] (L)
+*** Sanitätsversorgungszentrum Bad Sülze (ZSan)
+*** weitere Dienststellen
+
+* [[Cammin (bei Rostock)|Cammin]]-Prangendorf
+** [[Graf-Yorck-Kaserne]]
+*** Stabs-/Versorgungsstaffel [[Flugabwehrraketengruppe 21]] (L)
+*** 3./Flugabwehrraketengruppe 21 (L)
+*** 4./Flugabwehrraketengruppe 21 (L)
+*** weitere Dienststellen
+
+* [[Cölpin]]
+** Abgesetzter Technischer Zug 352 - [[RRP 117]] (L)
+** weitere Dienststellen
+
+* [[Eggesin]]
+** Teile [[Bundeswehr-Dienstleistungszentrum]] Torgelow - Zentrale Materialerhaltung (IUD)
+
+* [[Gnoien]]
+** Teile [[Flugabwehrraketengruppe 24]] (L)
+
+* [[Golchen]]
+** Munitionslager (SKB)
+
+* [[Hagenow]]
+** [[Ernst-Moritz-Arndt-Kaserne (Hagenow)|Ernst-Moritz-Arndt-Kaserne]]
+*** [[Panzergrenadierbataillon 401]] (H)
+*** Ausbildungs- und Unterstützungskompanie 401 (H)
+*** 1./Versorgungsbataillon 142 (H)
+*** 3./Versorgungsbataillon 142 (H)
+*** [[Sanitätsversorgungszentrum]] Hagenow (ZSan)
+*** weitere Dienststellen
+
+* [[Kalkhorst]]
+** [[Radarstellung Kalkhorst]]
+*** Abgesetzter Technischer Zug 356 (L)
+
+* [[Kramerhof]], OT [[Parow]]
+** [[Strelasund-Kaserne]]
+*** [[Marinetechnikschule]] (M)
+*** Sanitätsversorgungszentrum Kramerhof (ZSan)
+*** weitere Dienststellen
+
+* [[Laage]]
+** [[Fliegerhorst Laage]]
+*** [[Taktisches Luftwaffengeschwader 73 „Steinhoff“]] (L)
+**** Fliegende Gruppe Taktisches Luftwaffengeschwader 73 „Steinhoff“ (L)
+**** Technische Gruppe Taktisches Luftwaffengeschwader 73 „Steinhoff“ (L)
+*** Systemzentrum 24 (L) (aus Trollenhagen, Zeitpunkt unklar)
+*** Sanitätsversorgungszentrum Laage (ZSan)
+*** Bundeswehrfeuerwehr Flugplatz (IUD)
+*** weitere Dienststellen
+
+* [[Marlow]]
+** Marinefunksendestelle (M)
+
+* [[Neubrandenburg]]
+** [[Tollense-Kaserne]]
+*** Stab [[Panzergrenadierbrigade 41]] (H)
+*** Stabs-/Fernmeldekompanie Panzergrenadierbrigade 41 (H)
+*** 5./[[Feldjägerregiment 1]] (SKB)
+*** [[Heeresmusikkorps Neubrandenburg]] (SKB)
+*** Familienbetreuungszentrum Neubrandenburg ([[TerrFüKdoBw]])
+*** Sanitätsunterstützungszentrum Neubrandenburg (ZSan)
+*** weitere Dienststellen
+
+* [[Putgarten]]
+** Abgesetzter Technischer Zug 351 - [[RRP 117]] (L)
+
+* [[Rechlin]] (Prüfung Nutzungskonzept bis vrsl. Ende 2019)
+** Materialdepot Müritz (SKB)
+
+* [[Rostock]]
+** [[Hanse-Kaserne]]
+*** [[Marinekommando]] (M)
+*** Teile [[Militärischer Abschirmdienst|MAD]]-Stelle 7
+** [[Marinestützpunkt Warnemünde|Marinestützpunkt Hohe Düne]]
+*** [[Marinestützpunktkommando Warnemünde]] (M)
+*** [[1. Korvettengeschwader]] (M)
+*** Teile Marinekommando (M)
+*** Führungsunterstützungszentrum Marine (M)
+*** Familienbetreuungszentrum Warnemünde (TerrFüKdoBw)
+*** Sanitätsversorgungszentrum Rostock (ZSan)
+*** Bundeswehrfeuerwehr Marinestützpunkt (IUD)
+*** Teile Marinearsenal Arsenalbetrieb Kiel (AIN)
+** [[Marinearsenal Warnowwerft]] (AIN)
+** Bundeswehr-Dienstleistungszentrum Rostock (IUD)
+** weitere Dienststellen
+
+* [[Sanitz]]
+** [[Siebenbuche-Kaserne]]
+*** Stab [[Flugabwehrraketengruppe 21]] (L)
+*** 1./Flugabwehrraketengruppe 21 (L)
+*** 2./Flugabwehrraketengruppe 21 (L)
+*** weitere Dienststellen
+
+* [[Schwerin]]
+** [[Werder-Kaserne]]
+*** [[Landeskommando Mecklenburg-Vorpommern]] (SKB)
+*** Familienbetreuungszentrum Schwerin (TerrFüKdoBw)
+** Karrierecenter der Bundeswehr (P)
+
+* [[Stralsund]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Torgelow]]
+** [[Ferdinand-von-Schill-Kaserne]]
+*** Jägerbataillon 413 (H)
+*** 2./Versorgungsbataillon 142 (H)
+*** Sanitätsstaffel Einsatz Torgelow (ZSan)
+*** Sanitätsversorgungszentrum Torgelow (ZSan)
+** Greifen-Kaserne
+*** weitere Dienststellen
+** Bundeswehr-Dienstleistungszentrum Torgelow (IUD)
+
+* [[Trollenhagen]]
+** [[Fliegerhorst Trollenhagen]]
+*** Systemzentrum 24 (L) (Verlegung nach Laage geplant, Zeitpunkt unklar)
+*** Ausbildungswerkstatt der Luftwaffe Trollenhagen (L) (soll aufgelöst werden)
+*** Sanitätsversorgungszentrum Trollenhagen (ZSan)
+
+* [[Utzedel]]
+** [[Kaserne Demminer Land]]
+*** Betriebsstoffdepot (SKB)
+*** Bundeswehrfeuerwehr Betriebststoffdepot (IUD)
+*** weitere Dienststellen
+
+* [[Viereck (Vorpommern)|Viereck]]
+** [[Kürassier-Kaserne]]
+*** Panzergrenadierbataillon 411 (H)
+*** Ausbildungs- und Unterstützungskompanie 411 (H)
+*** Panzergrenadierbataillon 908 (na) (H)
+*** weitere Dienststellen
+
+* [[Waren (Müritz)]]
+** Materiallager (SKB)
+
+* [[Wolgast]] (weniger als 15 Dienstposten)
+** [[Peene-Werft]]
+*** Marinearsenal – Technischer Systemservice (AIN)
+
+== Einzelnachweise ==
+<references />
+{{Navigationsleiste Bundeswehrstandorte in Deutschland}}
+
+[[Kategorie:Liste (militärische Einrichtungen)|Bundeswehrstandorte #Mecklenburgvorpommern]]

@@ -1,0 +1,890 @@
+{
+  "generatedAt": "2026-05-31",
+  "count": 52,
+  "points": [
+    {
+      "id": "wikipedia-baden-wuerttemberg-lauda-konigshofen",
+      "name": "Abgesetzter Technischer Zug 247 (Lauda-Königshofen)",
+      "lat": 49.55,
+      "lon": 9.716666666666667,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Baden-W%C3%BCrttemberg",
+        "bundesland": "Baden-Wuerttemberg",
+        "wikipedia_location": "Lauda-Königshofen",
+        "wikipedia_facilities": "Abgesetzter Technischer Zug 247",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-baden-wuerttemberg-me-stetten",
+      "name": "Abgesetzter Technischer Zug 249 (Meßstetten)",
+      "lat": 48.18333333333333,
+      "lon": 8.966666666666667,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Baden-W%C3%BCrttemberg",
+        "bundesland": "Baden-Wuerttemberg",
+        "wikipedia_location": "Meßstetten",
+        "wikipedia_facilities": "Abgesetzter Technischer Zug 249",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-baden-wuerttemberg-setzingen",
+      "name": "Munitionslager (Setzingen)",
+      "lat": 48.53333333333333,
+      "lon": 10.133333333333333,
+      "category": "military",
+      "subtype": "depot",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Baden-W%C3%BCrttemberg",
+        "bundesland": "Baden-Wuerttemberg",
+        "wikipedia_location": "Setzingen",
+        "wikipedia_facilities": "Munitionslager",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-baden-wuerttemberg-ummendorf",
+      "name": "Instandsetzungszentrum 12 (Ummendorf)",
+      "lat": 48.06666666666667,
+      "lon": 9.833333333333334,
+      "category": "military",
+      "subtype": "research_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Baden-W%C3%BCrttemberg",
+        "bundesland": "Baden-Wuerttemberg",
+        "wikipedia_location": "Ummendorf (bei Biberach)",
+        "wikipedia_facilities": "Instandsetzungszentrum 12",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-altenstadt",
+      "name": "Franz-Josef-Strauß-Kaserne (Altenstadt)",
+      "lat": 47.81666666666667,
+      "lon": 10.866666666666667,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Altenstadt (Landkreis Weilheim-Schongau)",
+        "wikipedia_facilities": "Franz-Josef-Strauß-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-bayerisch-eisenstein",
+      "name": "Abgesetzter Technischer Zug 358 (Bayerisch Eisenstein)",
+      "lat": 49.11666666666667,
+      "lon": 13.2,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Bayerisch Eisenstein",
+        "wikipedia_facilities": "Abgesetzter Technischer Zug 358",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-dillingen-an-der-donau",
+      "name": "Luitpold-Kaserne (Dillingen an der Donau)",
+      "lat": 48.583333333333336,
+      "lon": 10.5,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Dillingen an der Donau",
+        "wikipedia_facilities": "Luitpold-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-donauworth",
+      "name": "Systemzentrum Drehflügler Heer (Donauwörth)",
+      "lat": 48.71666666666667,
+      "lon": 10.783333333333333,
+      "category": "military",
+      "subtype": "research_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Donauwörth",
+        "wikipedia_facilities": "Systemzentrum Drehflügler Heer",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-freising",
+      "name": "Abgesetzter Technischer Zug 248 (Freising)",
+      "lat": 48.4,
+      "lon": 11.75,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Freising",
+        "wikipedia_facilities": "Abgesetzter Technischer Zug 248",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-kummersbruck",
+      "name": "Schweppermann-Kaserne (Kümmersbruck)",
+      "lat": 49.416666666666664,
+      "lon": 11.883333333333333,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Kümmersbruck",
+        "wikipedia_facilities": "Schweppermann-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-nurnberg",
+      "name": "Karrierecenter der Bundeswehr (Nürnberg)",
+      "lat": 49.45,
+      "lon": 11.083333333333334,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Nürnberg",
+        "wikipedia_facilities": "Karrierecenter der Bundeswehr",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-ottobrunn",
+      "name": "Planungsamt der Bundeswehr (Ottobrunn)",
+      "lat": 48.06666666666667,
+      "lon": 11.666666666666666,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Ottobrunn",
+        "wikipedia_facilities": "Planungsamt der Bundeswehr",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-schneizlreuth",
+      "name": "Kaserne (Schneizlreuth)",
+      "lat": 47.68333333333333,
+      "lon": 12.8,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Schneizlreuth",
+        "wikipedia_facilities": "Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-schwarzenbach-am-wald",
+      "name": "Radarstellung Schwarzenbach am Wald (Schwarzenbach am Wald)",
+      "lat": 50.28333333333333,
+      "lon": 11.616666666666667,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Schwarzenbach am Wald",
+        "wikipedia_facilities": "Radarstellung Schwarzenbach am Wald",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-bayern-volkach",
+      "name": "Mainfranken-Kaserne (Volkach)",
+      "lat": 49.85,
+      "lon": 10.244444444444444,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Bayern",
+        "bundesland": "Bayern",
+        "wikipedia_location": "Volkach",
+        "wikipedia_facilities": "Mainfranken-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-brandenburg-cottbus",
+      "name": "Brandenburger Platz 59 (Cottbus)",
+      "lat": 51.766666666666666,
+      "lon": 14.333333333333334,
+      "category": "military",
+      "subtype": "base",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Brandenburg",
+        "bundesland": "Brandenburg",
+        "wikipedia_location": "Cottbus",
+        "wikipedia_facilities": "Brandenburger Platz 59; Sielower Landstraße 66",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-brandenburg-dobern",
+      "name": "Hohe Bergstraße (Döbern)",
+      "lat": 51.61666666666667,
+      "lon": 14.6,
+      "category": "military",
+      "subtype": "base",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Brandenburg",
+        "bundesland": "Brandenburg",
+        "wikipedia_location": "Döbern",
+        "wikipedia_facilities": "Hohe Bergstraße",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-brandenburg-frankfurt",
+      "name": "Stendaler Straße 27 (Frankfurt)",
+      "lat": 52.35,
+      "lon": 14.55,
+      "category": "military",
+      "subtype": "base",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Brandenburg",
+        "bundesland": "Brandenburg",
+        "wikipedia_location": "Frankfurt (Oder)",
+        "wikipedia_facilities": "Stendaler Straße 27",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-brandenburg-markische-heide",
+      "name": "Spreewald-Kaserne (Märkische Heide)",
+      "lat": 52.05,
+      "lon": 14.05,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Brandenburg",
+        "bundesland": "Brandenburg",
+        "wikipedia_location": "Märkische Heide",
+        "wikipedia_facilities": "Spreewald-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-hessen-frankenberg",
+      "name": "Burgwald-Kaserne (Frankenberg)",
+      "lat": 51.06666666666667,
+      "lon": 8.8,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Hessen",
+        "bundesland": "Hessen",
+        "wikipedia_location": "Frankenberg (Eder)",
+        "wikipedia_facilities": "Burgwald-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-hessen-homberg",
+      "name": "Wassmuthshäuser Straße 43 (Homberg)",
+      "lat": 51.03333333333333,
+      "lon": 9.4,
+      "category": "military",
+      "subtype": "base",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Hessen",
+        "bundesland": "Hessen",
+        "wikipedia_location": "Homberg (Efze)",
+        "wikipedia_facilities": "Wassmuthshäuser Straße 43",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-hessen-kassel",
+      "name": "Liegenschaft Johanna-Vogt-Straße 6 (Kassel)",
+      "lat": 51.31666666666667,
+      "lon": 9.5,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Hessen",
+        "bundesland": "Hessen",
+        "wikipedia_location": "Kassel",
+        "wikipedia_facilities": "Liegenschaft Johanna-Vogt-Straße 6; Liegenschaft Elisabeth-Consbruch-Straße 2; Liegenschaft Johanna-Vogt-Str. 6; Liegenschaft Falderbaumstraße 16b; Liegenschaft Druseltalstr. 5–9",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-hessen-offenbach-am-main",
+      "name": "Zentrum für Geoinformationswesen der Bundeswehr (Offenbach am Main)",
+      "lat": 50.1,
+      "lon": 8.766666666666667,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Hessen",
+        "bundesland": "Hessen",
+        "wikipedia_location": "Offenbach am Main",
+        "wikipedia_facilities": "Zentrum für Geoinformationswesen der Bundeswehr",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-hessen-stadtallendorf",
+      "name": "Herrenwald-Kaserne (Stadtallendorf)",
+      "lat": 50.82222222222222,
+      "lon": 9.027222222222223,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Hessen",
+        "bundesland": "Hessen",
+        "wikipedia_location": "Stadtallendorf",
+        "wikipedia_facilities": "Herrenwald-Kaserne; Hessen-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-mecklenburg-vorpommern-cammin-prangendorf",
+      "name": "Graf-Yorck-Kaserne (Cammin-Prangendorf)",
+      "lat": 53.983333333333334,
+      "lon": 12.35,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Mecklenburg-Vorpommern",
+        "bundesland": "Mecklenburg-Vorpommern",
+        "wikipedia_location": "Cammin-Prangendorf",
+        "wikipedia_facilities": "Graf-Yorck-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-mecklenburg-vorpommern-kramerhof-ot-parow",
+      "name": "Strelasund-Kaserne (Kramerhof, OT Parow)",
+      "lat": 54.3570673,
+      "lon": 13.0779422,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Mecklenburg-Vorpommern",
+        "bundesland": "Mecklenburg-Vorpommern",
+        "wikipedia_location": "Kramerhof, OT Parow",
+        "wikipedia_facilities": "Strelasund-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-niedersachsen-bremervorde",
+      "name": "Elbe-Weser-Kaserne (Bremervörde)",
+      "lat": 53.483333333333334,
+      "lon": 9.133333333333333,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Niedersachsen",
+        "bundesland": "Niedersachsen",
+        "wikipedia_location": "Bremervörde",
+        "wikipedia_facilities": "Elbe-Weser-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-niedersachsen-visselhovede",
+      "name": "Abgesetzter Technischer Zug 243 (Visselhövede)",
+      "lat": 52.983333333333334,
+      "lon": 9.583333333333334,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Niedersachsen",
+        "bundesland": "Niedersachsen",
+        "wikipedia_location": "Visselhövede",
+        "wikipedia_facilities": "Abgesetzter Technischer Zug 243",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-niedersachsen-westerstede",
+      "name": "Bundeswehrkrankenhaus Westerstede (Westerstede)",
+      "lat": 53.25,
+      "lon": 7.916666666666667,
+      "category": "military",
+      "subtype": "hospital",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Niedersachsen",
+        "bundesland": "Niedersachsen",
+        "wikipedia_location": "Westerstede",
+        "wikipedia_facilities": "Bundeswehrkrankenhaus Westerstede",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-ahlen",
+      "name": "Westfalen-Kaserne (Ahlen)",
+      "lat": 51.766666666666666,
+      "lon": 7.883333333333333,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Ahlen",
+        "wikipedia_facilities": "Westfalen-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-arnsberg",
+      "name": "Dienstgebäude Clemens-August-Straße 15 (Arnsberg)",
+      "lat": 51.4,
+      "lon": 8.066666666666666,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Arnsberg",
+        "wikipedia_facilities": "Dienstgebäude Clemens-August-Straße 15",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-bochum",
+      "name": "Dienstgebäude Universitätsstraße 90 (Bochum)",
+      "lat": 51.483333333333334,
+      "lon": 7.216666666666667,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Bochum",
+        "wikipedia_facilities": "Dienstgebäude Universitätsstraße 90",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-detmold",
+      "name": "Dienstgebäude Heidenoldendorfer Straße 136 (Detmold)",
+      "lat": 51.94194444444444,
+      "lon": 8.842777777777778,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Detmold",
+        "wikipedia_facilities": "Dienstgebäude Heidenoldendorfer Straße 136",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-dortmund",
+      "name": "Dienstgebäude Ostenhellweg 35 (Dortmund)",
+      "lat": 51.516666666666666,
+      "lon": 7.466666666666667,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Dortmund",
+        "wikipedia_facilities": "Dienstgebäude Ostenhellweg 35",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-hagen",
+      "name": "Dienstgebäude Körnerstraße 40 (Hagen)",
+      "lat": 51.36666666666667,
+      "lon": 7.483333333333333,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Hagen",
+        "wikipedia_facilities": "Dienstgebäude Körnerstraße 40",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-hamm",
+      "name": "Dienstgebäude Bismarckstraße 2 (Hamm)",
+      "lat": 51.666666666666664,
+      "lon": 7.816666666666666,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Hamm",
+        "wikipedia_facilities": "Dienstgebäude Bismarckstraße 2",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-herford",
+      "name": "Dienstgebäude Bäckerstraße 9 (Herford)",
+      "lat": 52.12222222222222,
+      "lon": 8.681111111111111,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Herford",
+        "wikipedia_facilities": "Dienstgebäude Bäckerstraße 9",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-julich",
+      "name": "Liegenschaft Wilhelm-Johnen-Straße 1 (Jülich)",
+      "lat": 50.916666666666664,
+      "lon": 6.35,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Jülich",
+        "wikipedia_facilities": "Liegenschaft Wilhelm-Johnen-Straße 1; Dienstgebäude Poststraße 18",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-monchengladbach",
+      "name": "Dienstgebäude Hardter Straße 9 (Mönchengladbach)",
+      "lat": 51.18333333333333,
+      "lon": 6.45,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Mönchengladbach",
+        "wikipedia_facilities": "Dienstgebäude Hardter Straße 9; Dienstgebäude Lürriper Straße 52",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-recklinghausen",
+      "name": "Dienstgebäude Herner Straße 33–39 (Recklinghausen)",
+      "lat": 51.61666666666667,
+      "lon": 7.2,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Recklinghausen",
+        "wikipedia_facilities": "Dienstgebäude Herner Straße 33–39",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-siegen",
+      "name": "Dienstgebäude Emilienstraße 45 (Siegen)",
+      "lat": 50.86666666666667,
+      "lon": 8.016666666666667,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Siegen",
+        "wikipedia_facilities": "Dienstgebäude Emilienstraße 45; Dienstgebäude Spandauer Straße 5",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-stolberg",
+      "name": "Güteprüfstelle Bundeswehr Köln (Stolberg)",
+      "lat": 50.766666666666666,
+      "lon": 6.233333333333333,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Stolberg (Rheinland)",
+        "wikipedia_facilities": "Güteprüfstelle Bundeswehr Köln",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-uedem",
+      "name": "Luftverteidigungs-Anlage Uedem (Uedem)",
+      "lat": 51.666666666666664,
+      "lon": 6.283333333333333,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Uedem",
+        "wikipedia_facilities": "Luftverteidigungs-Anlage Uedem; Abgesetzter Technischer Zug 241 – Radar-Gerätestellung Marienbaum",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-nordrhein-westfalen-winterberg",
+      "name": "Bundeswehrstandort Winterberg",
+      "lat": 51.2,
+      "lon": 8.533333333333333,
+      "category": "military",
+      "subtype": "base",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
+        "bundesland": "Nordrhein-Westfalen",
+        "wikipedia_location": "Winterberg",
+        "wikipedia_facilities": "",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-rheinland-pfalz-cochem",
+      "name": "Brauheck-Kaserne (Cochem)",
+      "lat": 50.15,
+      "lon": 7.166666666666667,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Rheinland-Pfalz",
+        "bundesland": "Rheinland-Pfalz",
+        "wikipedia_location": "Cochem",
+        "wikipedia_facilities": "Brauheck-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-rheinland-pfalz-gerolstein",
+      "name": "Eifel-Kaserne (Gerolstein)",
+      "lat": 50.21666666666667,
+      "lon": 6.666666666666667,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Rheinland-Pfalz",
+        "bundesland": "Rheinland-Pfalz",
+        "wikipedia_location": "Gerolstein",
+        "wikipedia_facilities": "Eifel-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-sachsen-konigsbruck",
+      "name": "Flugmedizinisches Institut der Luftwaffe – Abteilung Flugphysiologie (Königsbrück)",
+      "lat": 51.266666666666666,
+      "lon": 13.9,
+      "category": "military",
+      "subtype": "research_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Sachsen",
+        "bundesland": "Sachsen",
+        "wikipedia_location": "Königsbrück",
+        "wikipedia_facilities": "Flugmedizinisches Institut der Luftwaffe – Abteilung Flugphysiologie",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-sachsen-anhalt-gardelegen-letzlingen",
+      "name": "Altmark-Kaserne (Gardelegen Letzlingen)",
+      "lat": 52.4468421,
+      "lon": 11.533344,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Sachsen-Anhalt",
+        "bundesland": "Sachsen-Anhalt",
+        "wikipedia_location": "Hansestadt Gardelegen, Ortsteil Letzlingen",
+        "wikipedia_facilities": "Altmark-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-sachsen-anhalt-magdeburg",
+      "name": "Liegenschaft Am Buckauer Tor 2 (Magdeburg)",
+      "lat": 52.13333333333333,
+      "lon": 11.616666666666667,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Sachsen-Anhalt",
+        "bundesland": "Sachsen-Anhalt",
+        "wikipedia_location": "Magdeburg",
+        "wikipedia_facilities": "Liegenschaft Am Buckauer Tor 2; Liegenschaft August-Bebel-Damm 12",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-sachsen-anhalt-naumburg",
+      "name": "Liegenschaft Kösener Straße 41–47, 50–52 (Naumburg)",
+      "lat": 51.15,
+      "lon": 11.816666666666666,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Sachsen-Anhalt",
+        "bundesland": "Sachsen-Anhalt",
+        "wikipedia_location": "Naumburg (Saale)",
+        "wikipedia_facilities": "Liegenschaft Kösener Straße 41–47, 50–52",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-schleswig-holstein-brekendorf",
+      "name": "Abgesetzter Technischer Zug 245 (Brekendorf)",
+      "lat": 54.416666666666664,
+      "lon": 9.633333333333333,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Schleswig-Holstein",
+        "bundesland": "Schleswig-Holstein",
+        "wikipedia_location": "Brekendorf",
+        "wikipedia_facilities": "Abgesetzter Technischer Zug 245",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-schleswig-holstein-oldenburg-in-holstein",
+      "name": "Truppenübungsplatzkommandantur Putlos (Oldenburg in Holstein)",
+      "lat": 54.329772,
+      "lon": 10.846221,
+      "category": "military",
+      "subtype": "training_area",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Schleswig-Holstein",
+        "bundesland": "Schleswig-Holstein",
+        "wikipedia_location": "Oldenburg in Holstein",
+        "wikipedia_facilities": "Truppenübungsplatzkommandantur Putlos; Spezialpionierausbildungs- und Übungszentrum; Sanitätsstaffel Einsatz Oldenburg/Holstein; Bundeswehrfeuerwehr Truppenübungsplatz",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    }
+  ]
+}

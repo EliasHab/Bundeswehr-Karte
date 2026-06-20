@@ -1,0 +1,275 @@
+Die '''Liste der Bundeswehrstandorte in Berlin''' zeigt alle aktuellen [[Liegenschaft]]en, in denen [[Truppenteil]]e oder sonstige [[Dienststelle]]n der Bundeswehr im Bundesland [[Berlin]] stationiert sind. Verlegungen zu anderen Standorten, Umbenennung und Auflösungen sowie Schließungen von Liegenschaften<ref name="SchließungenKonzept2011">{{Internetquelle | url=http://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ | titel=Stationierungsplanung nach Bundesländern | titelerg=Letzte Änderung der Tabellen: 17. April 2013 | hrsg=Bundesministerium der Verteidigung | werk=Stationierungskonzept 2011 | datum=2013-04-29 | zugriff=2013-10-26 | kommentar=Schließungen}}</ref> sind in Klammern beschrieben. Die Abkürzungen, welche in Klammern aufgeführt sind, kennzeichnen die Zugehörigkeit zur jeweiligen [[Teilstreitkraft]] bzw. [[Organisationsbereich (Bundeswehr)|Organisationsbereich]] und stehen für:
+
+1. Teilstreitkräfte und Unterstützungsbereich:
+[[Heer (Bundeswehr)|Heer]] (H)
+[[Luftwaffe (Bundeswehr)|Luftwaffe]] (L)
+[[Deutsche Marine|Marine]] (M)
+[[Cyber- und Informationsraum]] (CIR)
+[[Unterstützungsbereich]] (UstgBer)
+
+2. [[Organisationsbereich Ausrüstung, Informationstechnik und Nutzung]] (AIN)
+
+3. [[Organisationsbereich Personal]] (P)
+
+4. [[Organisationsbereich Infrastruktur, Umweltschutz und Dienstleistungen]] (IUD)
+
+5. [[Militärseelsorge (Bundeswehr)|Militärseelsorge]] (MS)
+
+== Liegenschaften ==
+{{Positionskarte+
+ | Deutschland Berlin
+ | width=700
+ | float=right
+ | caption=Bundeswehrstandorte in Berlin
+ | places=
+ {{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Julius-Leber-Kaserne (Berlin)|Julius-Leber-Kaserne]]
+  | label_size=70
+  | marksize=6
+  | position=2
+  | long=13/19/26  
+  | lat=52/33/34
+  | region=DE-BE
+   }}
+ {{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Militärhistorisches Museum Flugplatz Berlin-Gatow|Luftwaffenmuseum]]
+  | label_size=70
+  | marksize=15
+  | position=2
+  | long=13/8/19.4  
+  | lat=52/28/19
+  | region=DE-BE
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Berlin
+  | label=[[General-Steinhoff-Kaserne]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=13.161851
+  | lat=52.465359
+  | region=DE-BE
+ }}
+{{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Blücher-Kaserne (Berlin)|Blücher-Kaserne]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=13.126542
+  | lat=52.447346
+  | region=DE-BE
+   }}
+{{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Dahme-Spree-Kaserne]]
+  | label_size=70
+  | marksize=6
+  | position=2
+  | long=13/34/24  
+  | lat=52/25/34
+  | region=DE-BE
+   }}
+{{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Bendlerblock]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=13/21/41  
+  | lat=52/30/25
+  | region=DE-BE
+   }}
+{{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Planungsamt der Bundeswehr|Planungsamt]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=13/33/4.5  
+  | lat=52/26/55.9
+  | region=DE-BE
+  }}
+{{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Bundesakademie für Sicherheitspolitik|BAKS]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=13/24/22  
+  | lat=52/34/36  | region=DE-BE
+  }}
+{{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Bundeswehrkrankenhaus Berlin|Bundeswehrkrankenhaus]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=13/22/13  
+  | lat=52/32/6
+  | region=DE-BE
+  }}
+{{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Flughafen Berlin-Tegel|Berlin-Tegel]]
+  | label_size=70
+  | marksize=15
+  | position=6
+  | long=13/17/16  
+  | lat=52/33/35
+  | region=DE-BE
+  |mark=Legenda lotnisko.svg
+  }}
+{{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Flughafen Berlin-Tempelhof|Tempelhof]]
+  | label_size=70
+  | marksize=6
+  | position=6
+  | long=13/24/6  
+  | lat=52/28/25
+  | region=DE-BE
+  }}
+{{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Evangelisches Kirchenamt für die Bundeswehr|EKA Bw]]
+  | label_size=70
+  | marksize=6
+  | position=8
+  | long=13.331753  
+  | lat=52.507912
+  | region=DE-BE
+  }}
+{{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Katholisches Militärbischofsamt|KMBA]]
+  | label_size=70
+  | marksize=6
+  | position=2
+  | long=13.389666  
+  | lat=52.522081  
+  | region=DE-BE
+  }}
+{{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Zentrum Informationsarbeit Bundeswehr|Redaktion der Bw]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=13.377796  
+  | lat=52.522680
+  | region=DE-BE
+  }}
+  {{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Cyber Innovation Hub der Bundeswehr|CIHBw]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=13/19/43.2 
+  | lat=52/31/11.2
+  | region=DE-BE
+  }}
+    {{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Karrierecenter der Bundeswehr|Ausstellungsraum]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=13/23/17.07 
+  | lat=52/31/10.41
+  | region=DE-BE
+  }}
+ {{Positionskarte~
+  | Deutschland Berlin
+  | label=[[Veteranenbüro]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=13.369262
+  | lat=52.528321
+  | region=DE-BE
+  }}
+   {{Positionskarte~
+  | Deutschland Berlin
+  | label=Wohnheim [[Flugbereitschaft des Bundesministeriums der Verteidigung|FlBschftBMVg]]
+  | label_size=70
+  | marksize=6
+  | position=6
+  | long=13.5771
+  | lat=52.4186
+  | region=DE-BE
+  }}
+}}
+
+*[[Datei:Julius-Leber-Kaserne Anhaltiner Weg.JPG|mini|Hauptgebäude der Julius-Leber-Kaserne Berlin]][[Berlin]]
+**[[Julius-Leber-Kaserne (Berlin)|Julius-Leber-Kaserne]]
+***[[Territoriales Führungskommando der Bundeswehr]] 
+*** [[Landeskommando Berlin]]
+*** [[Stabsmusikkorps der Bundeswehr]] (UstgBer)
+***[[Stab (Militär)|Stab]] Feldjägerregiment 1 (UstgBer)
+*** 1./[[Feldjägerregiment 1]] (UstgBer)
+*** 2./Feldjägerregiment 1 (UstgBer) (Schutzkompanie [[Bundesministerium der Verteidigung|BMVg]])
+*** 3./Feldjägerregiment 1 (UstgBer) (Dienstkommando)
+***13./Feldjägerregiment 1 (UstgBer) ([[Eskorte]]n- und [[Personenschutz]]-Kompanie)
+***[[Wachbataillon beim Bundesministerium der Verteidigung]] (UstgBer)
+***[[Sportfördergruppe der Bundeswehr]] Berlin (UstgBer)
+*** [[Familienbetreuungszentrum]] Berlin (UstgBer)
+*** Teile [[Marinekommando]] (M)
+*** [[Sanitätsunterstützungszentrum]] Berlin (UstgBer)
+*** [[Sanitätsversorgungszentrum]] Berlin-Wedding (UstgBer)
+*** [[Bundeswehr-Dienstleistungszentrum]] Berlin (IUD)
+*** Evangelisches Militärpfarramt Berlin I (MS)
+*** Katholisches Militärpfarramt Berlin I (MS)
+*** Katholisches Militärdekanat Berlin (MS)
+**[[Datei:Flugplatz Gatow Kulturdenkmal 09085643 20160608 110730 Hangar 3 innen.jpg|mini|Luftwaffenmuseum in Berlin-Gatow]][[General-Steinhoff-Kaserne]]
+***[[Kommando Luftwaffe]] (L)
+*** [[Bundeswehrfachschule]] Berlin (P)
+*** [[Militärhistorisches Museum Flugplatz Berlin-Gatow]] (UstgBer)
+*** Sanitätsversorgungszentrum Berlin-Gatow (UstgBer)
+*** weitere Dienststellen
+** [[Blücher-Kaserne (Berlin)|Blücher-Kaserne]]
+*** Teile Sanitätsregiment 1 (UstgBer)
+** [[Dahme-Spree-Kaserne]]
+*** Teile [[Bildungszentrum der Bundeswehr]] (P)
+*** [[Karrierecenter der Bundeswehr]] (P)
+**[[Datei:Bundesministerium der Verteidigung in Berlin.jpg|mini|Bundesministerium der Verteidigung]]Dienstgebäude BMVg, Stauffenbergstraße 18 ([[Bendlerblock]])
+***[[Bundesministerium der Verteidigung]], [[Dienstsitz]] Berlin<!--Das BMVg ist formal kein Teil der Bundeswehr, sondern dieser übergeordnet, wird im allgemeinen Verständnis aber der Bundeswehr zugeordnet.-->
+** Franklinstraße 10
+*** [[Cyber Innovation Hub der Bundeswehr]] (CIR)
+*** Teile [[Zentrum für Softwarekompetenz der Bundeswehr]] (CIR)
+** Oberspreestraße 61L
+*** [[Planungsamt der Bundeswehr]] (BMVg)
+**[[Schloss Schönhausen|Schlossanlage Schönhausen]]
+***[[Bundesakademie für Sicherheitspolitik]] (UstgBer)
+** [[Scharnhorststraße (Berlin-Mitte)|Scharnhorststraße]] 13
+***[[Bundeswehrkrankenhaus Berlin]] (UstgBer)
+***[[Zentrale Institute des Sanitätsdienstes der Bundeswehr|Zentrales Institut des Sanitätsdienstes der Bundeswehr Kiel]], Außenstelle Berlin (UstgBer)
+*** Sanitätsversorgungszentrum Berlin-Mitte (UstgBer)
+***[[Sanitätsmateriallager|Bundeswehrapotheke]] (UstgBer)
+***Evangelisches Militärpfarramt Berlin II (MS)
+***[[Datei:Das Veteranenbüro der Bundeswehr.jpeg|mini|Veteranenbüro der Bundeswehr]]Katholisches Militärpfarramt Berlin II (MS)
+** [[Flughafen Berlin-Tegel]]
+** Radarstellung [[Flughafen Berlin-Tempelhof]] ([[Columbiadamm]] 76)
+*** Abgesetzter Technischer Zug 353 [[Berlin-Tempelhof]] (L)
+** Jebensstraße 3
+*** [[Evangelisches Kirchenamt für die Bundeswehr]] (MS)
+** Am Weidendamm 2
+*** [[Deutsches Militärordinariat|Katholisches Militärbischofsamt]] (MS)
+** Reinhardtstraße 52 
+*** [[Zentrum Informationsarbeit Bundeswehr|Redaktion der Bundeswehr]]
+** [[Datei:Showroom der Bundeswehr in Berlin.jpg|mini|Ausstellungsraum der Bundeswehr am Bahnhof Friedrichstraße]]Friedrichstraße 147 (seit 19. November 2014)<ref>{{Internetquelle|url=https://www.bmvg.de/resource/resource/MzEzNTM4MmUzMzMyMmUzMTM1MzMyZTM2MzIzMDMwMzAzMDMwMzAzMDY5MzI2ZTMwNzk3Nzc4NjgyMDIwMjAyMDIw/PrTerminHinw-Showroom-Bundeswehr.pdf |titel=Bundesministerin der Verteidigung Ursula von der Leyen eröffnet ersten „Showroom der Bundeswehr“ in Berlin |titelerg=Presseterminhinweis |hrsg=bmvg.de |datum=2014-11-18|format=pdf |abruf=2016-12-16 |archiv-url=https://web.archive.org/web/20161220144414/https://www.bmvg.de/resource/resource/MzEzNTM4MmUzMzMyMmUzMTM1MzMyZTM2MzIzMDMwMzAzMDMwMzAzMDY5MzI2ZTMwNzk3Nzc4NjgyMDIwMjAyMDIw/PrTerminHinw-Showroom-Bundeswehr.pdf |archiv-datum=2016-12-20 |offline=ja |archiv-bot=2019-04-26 05:05:43 InternetArchiveBot}}</ref>
+*** Ausstellungsraum der Bundeswehr (Karrierecenter der Bundeswehr, Hauptstadtbüro)
+** Jean-Monnet-Straße 4 (seit 17. Januar 2024)<ref>{{Internetquelle |url=https://www.bmvg.de/de/presse/einweihung-des-veteranenbueros-der-bundeswehr-5726754 |titel=Einweihung des Veteranenbüros der Bundeswehr |werk=bmvg.de |hrsg=[[Bundesministerium der Verteidigung]] |datum=2024-01-15 |sprache=de |abruf=2024-03-08}}</ref>
+*** [[Veteranenbüro]] der Bundeswehr
+** Walchenseestraße 30
+*** Wohnheim [[Flugbereitschaft des Bundesministeriums der Verteidigung]]<ref>{{Internetquelle |url=https://www.bbr.bund.de/BBR/DE/Bauprojekte/Berlin/Sicherheit/Sportanlagen%20f%C3%BCr%20die%20Flugbereitschaft%20der%20Bundeswehr/sportanlagen.html?nn=2238888 |titel=Sportanlagen für die Flugbereitschaft der Bundeswehr: Neubau Sporthalle (klein) und Neubau Beachvolleyballanlage |werk=[[Bundesamt für Bauwesen und Raumordnung]] |abruf=2024-05-30}}</ref>
+
+== Einzelnachweise ==
+<references />
+{{Navigationsleiste Bundeswehrstandorte in Deutschland}}
+
+[[Kategorie:Liste (militärische Einrichtungen)|Bundeswehrliegenschaften in Berlin]]

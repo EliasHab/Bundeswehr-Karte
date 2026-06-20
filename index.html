@@ -3,13 +3,40 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Risiko-Karte Deutschland – potenzielle Gefahrenbereiche</title>
+
+    <!-- Content-Security-Policy: nur die tatsaechlich genutzten Fremd-Origins erlauben.
+         'unsafe-inline' bleibt fuer das Inline-Script (Footer-Jahr/Navigation) und die
+         von Leaflet gesetzten Inline-Styles noetig. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://unpkg.com https://*.tile.openstreetmap.org https://server.arcgisonline.com https://*.tile.opentopomap.org; connect-src 'self' https://nominatim.openstreetmap.org https://formsubmit.co; worker-src 'self' blob:; object-src 'none'; base-uri 'self'"
+    />
+    <title>Militärkarte Deutschland – Militärstandorte auf einen Blick</title>
     <meta
       name="description"
-      content="Informationskarte potenzieller Gefahrenbereiche in Deutschland im Kriegsfall. Kein Anspruch auf Vollständigkeit. Datenquelle: OpenStreetMap."
+      content="Interaktive Karte aller militärischen Standorte in Deutschland: Kasernen, Flugplätze, Übungsplätze, Marine, Radar und mehr – über 1.300 Standorte aus 16 Bundesländern, auf Basis öffentlicher Daten (OpenStreetMap, Wikipedia)."
+    />
+    <meta name="theme-color" content="#1c1008" />
+    <meta name="color-scheme" content="light" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:title" content="Militärkarte Deutschland – Militärstandorte auf einen Blick" />
+    <meta
+      property="og:description"
+      content="Interaktive Karte aller militärischen Standorte in Deutschland auf Basis öffentlicher Daten."
     />
 
-    <!-- Leaflet -->
+    <!-- Schriften (wie in der Referenz: Cormorant Garamond + DM Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Leaflet (für die eingebettete Karte) -->
     <link
       rel="stylesheet"
       href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
@@ -17,70 +44,567 @@
       crossorigin=""
     />
 
-    <link rel="stylesheet" href="css/styles.css" />
+    <!-- Karten-Oberfläche zuerst, danach das Startseiten-Theme (überschreibt Akzente) -->
+    <link rel="stylesheet" href="css/styles.css?v=2" />
+    <link rel="stylesheet" href="css/landing.css?v=2" />
   </head>
   <body>
-    <div class="app">
-      <header class="topbar">
-        <div class="topbar-main">
-          <h1>Risiko-Karte Deutschland</h1>
-          <p class="subtitle">
-            Potenzielle Gefahrenbereiche im Kriegsfall – Informationspunkt
-          </p>
+    <a class="skip-link" href="#karte">Zur Karte springen</a>
+
+    <!-- ===================== Header / Navigation ===================== -->
+    <header class="site-header">
+      <div class="container nav">
+        <a class="nav-brand" href="index.html" aria-label="Militärkarte Deutschland – Startseite">
+          <span class="nav-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <span class="nav-brand-text">
+            Militärkarte
+            <small>Deutschland</small>
+          </span>
+        </a>
+
+        <nav aria-label="Hauptnavigation">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#karte">Karte</a></li>
+            <li><a href="#funktionen">Funktionen</a></li>
+            <li><a href="#ansichten">Ansichten</a></li>
+            <li><a href="#datenquellen">Datenquellen</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            class="nav-toggle"
+            id="nav-toggle"
+            type="button"
+            aria-label="Menü öffnen"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            <span></span>
+          </button>
+          <a class="nav-cta" href="#karte">Karte ansehen</a>
         </div>
-        <button id="info-toggle" class="info-toggle" aria-expanded="false">
-          ⓘ Hinweise
-        </button>
-      </header>
-
-      <div id="info-panel" class="info-panel" hidden>
-        <p>
-          <strong>Was zeigt diese Karte?</strong> Rot markierte Bereiche kennzeichnen
-          potenzielle Angriffsziele (derzeit militärische Anlagen). Um jede Anlage ist
-          eine <strong>Gefahrenzone von 1&nbsp;km</strong> dargestellt. Beim Herauszoomen
-          zeigt eine Heatmap die Risiko-Schwerpunkte, beim Hineinzoomen die einzelnen Zonen.
-        </p>
-        <p>
-          <strong>Kein Anspruch auf Vollständigkeit.</strong> Diese Karte dient
-          ausschließlich der Information. Derzeit sind nur Daten für <em>Berlin</em>
-          enthalten; weitere Bundesländer und Zieltypen folgen.
-        </p>
-        <p class="muted">
-          Datenquelle: © OpenStreetMap-Mitwirkende, Lizenz ODbL.
-        </p>
       </div>
+    </header>
 
-      <div id="map"></div>
-      <div id="status" class="status" style="display: none"></div>
-      <div id="zoom-hint" class="zoom-hint"></div>
-    </div>
+    <main id="main">
+      <!-- ===================== Hero ===================== -->
+      <section class="hero" aria-labelledby="hero-title">
+        <!-- Geschichteter Landschafts-Hintergrund (reines SVG, themefreundlich) -->
+        <svg class="hero-bg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#9aabb7" />
+              <stop offset="48%" stop-color="#b9b9b0" />
+              <stop offset="78%" stop-color="#dcd0bf" />
+              <stop offset="100%" stop-color="#ece3d6" />
+            </linearGradient>
+            <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ece3d6" stop-opacity="0" />
+              <stop offset="100%" stop-color="#ece3d6" stop-opacity="0.95" />
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="1440" height="900" fill="url(#sky)" />
+          <path d="M0 560 L160 520 L320 548 L480 486 L640 530 L820 478 L980 522 L1140 472 L1300 516 L1440 486 L1440 900 L0 900 Z" fill="#9a948c" opacity="0.45" />
+          <path d="M0 630 L180 575 L340 618 L520 540 L700 606 L880 536 L1040 596 L1220 532 L1380 588 L1440 560 L1440 900 L0 900 Z" fill="#7c7068" opacity="0.55" />
+          <rect x="0" y="540" width="1440" height="220" fill="url(#haze)" />
+        </svg>
 
-    <!-- Bibliotheken -->
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <span class="hero-badge reveal is-visible">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Öffentliche Daten &middot; 16 Bundesländer
+            </span>
+
+            <h1 id="hero-title">
+              Militär&shy;standorte<br />in Deutschland
+            </h1>
+
+            <p class="hero-script">Kasernen, Flugplätze &amp; Anlagen, offen kartiert</p>
+
+            <p class="hero-lead">
+              Eine interaktive Karte, die zeigt, wo sich militärische Standorte
+              in Deutschland befinden – von Kasernen über Flugplätze bis zu
+              Übungsplätzen und Marinestützpunkten. Vollständig auf Basis frei
+              zugänglicher Daten.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-dark" href="#karte">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+                Karte ansehen
+              </a>
+              <a class="link-arrow" href="#ansichten">
+                Wie es funktioniert
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===================== Stats ===================== -->
+      <section class="stats" aria-label="Kennzahlen">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat reveal">
+              <div class="stat-num">16</div>
+              <div class="stat-label">Bundesländer abgedeckt</div>
+            </div>
+            <div class="stat reveal">
+              <div class="stat-num">1.300<span class="unit">+</span></div>
+              <div class="stat-label">Erfasste Standorte</div>
+            </div>
+            <div class="stat reveal">
+              <div class="stat-num">12</div>
+              <div class="stat-label">Filterbare Anlagentypen</div>
+            </div>
+            <div class="stat reveal">
+              <div class="stat-num">100<span class="unit">%</span></div>
+              <div class="stat-label">Öffentliche Daten</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Karte (nativ) ===================== -->
+      <section class="map-section" id="karte" aria-labelledby="karte-title">
+        <div class="container">
+          <div class="section-head left" style="margin-bottom: 32px">
+            <span class="eyebrow">Interaktive Karte</span>
+            <h2 class="section-title" id="karte-title">Alle Standorte erkunden</h2>
+            <p class="section-sub">
+              Zoomen, klicken, filtern: Weit herausgezoomt zeigt eine Heatmap die
+              Schwerpunkte, hineingezoomt erscheinen die einzelnen Anlagen mit ihrer
+              Kontur. Über die Bedienfelder lässt sich nach Anlagentyp filtern und
+              ein Standort im Umkreis auswerten.
+            </p>
+          </div>
+        </div>
+
+        <div class="map-layout">
+          <aside class="map-sidebar" id="map-sidebar" aria-label="Kartensteuerung"></aside>
+          <div class="map-embed">
+            <div id="map"></div>
+            <button
+              type="button"
+              id="fullscreen-toggle"
+              class="map-fullscreen-btn"
+              aria-label="Karte im Vollbild anzeigen"
+              aria-pressed="false"
+              title="Vollbild"
+            >
+              <svg class="icon-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+              <svg class="icon-compress" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+            </button>
+            <div id="status" class="status" style="display: none"></div>
+            <div id="zoom-hint" class="zoom-hint"></div>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="map-legend-note">
+            <span class="lg"><span class="swatch" style="background: #e23b3b"></span> Militärische Anlage</span>
+            <span class="lg">Kartendaten &copy; OpenStreetMap-Mitwirkende (ODbL)</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Funktionen ===================== -->
+      <section class="section section-white" id="funktionen" aria-labelledby="funktionen-title">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Funktionen</span>
+            <h2 class="section-title" id="funktionen-title">Was die Karte kann</h2>
+            <p class="section-script">von der Übersicht bis zum einzelnen Standort</p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card reveal">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+              </div>
+              <h3>Interaktive Karte</h3>
+              <p>
+                Jeder Standort zeigt im Popup Name, Anlagentyp, Bundesland und
+                Datenquelle – mit präziser Anlagenkontur statt grobem Punkt.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </div>
+              <h3>Standort- &amp; Umkreissuche</h3>
+              <p>
+                Adresse oder Ort suchen oder den eigenen Standort setzen – die
+                Karte listet alle Anlagen im Umkreis mit Entfernung und Richtung.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+              </div>
+              <h3>Filter nach Anlagentyp</h3>
+              <p>
+                Flugplätze, Kasernen, Übungsplätze, Radar, Marine oder Depots
+                gezielt ein- und ausblenden – passend zur jeweiligen Frage.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <h3>Heatmap-Überblick</h3>
+              <p>
+                Weit herausgezoomt verdichtet eine Heatmap die Standort-Schwerpunkte
+                – ideal für den schnellen Gesamteindruck Deutschlands.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <h3>Detailinfos je Standort</h3>
+              <p>
+                Anlagengrenzen aus OpenStreetMap, deutsche Typ-Bezeichnungen und
+                Quellenlinks – nachvollziehbar und überprüfbar.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              </div>
+              <h3>Mehrere Kartenhintergründe</h3>
+              <p>
+                Zwischen Standard-, Satelliten- und Geländeansicht wechseln, um
+                Standorte im passenden Kontext zu betrachten.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Kartenansichten ===================== -->
+      <section class="section section-sand" id="ansichten" aria-labelledby="ansichten-title">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Kartenansichten</span>
+            <h2 class="section-title" id="ansichten-title">Drei Perspektiven</h2>
+            <p class="section-sub">Wechsle jederzeit zwischen Standard-, Satellit- und Geländeansicht – jede liefert anderen Erkenntnisgewinn.</p>
+          </div>
+
+          <!-- Ansicht 01: Standard – Bild links, Text rechts -->
+          <div class="view-row reveal">
+            <div class="view-text">
+              <span class="eyebrow">Ansicht 01</span>
+              <h3 class="view-title">Standard</h3>
+              <p class="view-desc">Die OpenStreetMap-Basiskarte zeigt Städte, Straßen und Ortsgrenzen im Kontext. Sie ist ideal für die erste Orientierung: Erkenne auf einen Blick, in welcher Siedlungsumgebung ein Standort liegt, welche Verkehrsachsen ihn erschließen und wie dicht benachbarte Ortschaften angesiedelt sind.</p>
+            </div>
+            <div class="view-img">
+              <img src="img/map-standard.jpg" alt="Standard-Ansicht: OpenStreetMap-Karte mit Militärstandorten in Deutschland" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Ansicht 02: Satellit – Text links, Bild rechts -->
+          <div class="view-row view-row--reverse reveal">
+            <div class="view-text">
+              <span class="eyebrow">Ansicht 02</span>
+              <h3 class="view-title">Satellit</h3>
+              <p class="view-desc">Hochauflösende Luftbilder von Esri und Maxar machen die tatsächliche bauliche Struktur sichtbar. Erkenne Rollbahnen, Gebäudecluster und Sicherheitszonen direkt auf dem Bild. Die eingeblendeten Ortsnamen und Grenzen bleiben erhalten, damit der räumliche Kontext nie verloren geht.</p>
+            </div>
+            <div class="view-img">
+              <img src="img/map-satellite.jpg" alt="Satellit-Ansicht: Esri-Luftbilder mit Militärstandorten in Deutschland" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Ansicht 03: Gelände – Bild links, Text rechts -->
+          <div class="view-row reveal">
+            <div class="view-text">
+              <span class="eyebrow">Ansicht 03</span>
+              <h3 class="view-title">Gelände</h3>
+              <p class="view-desc">Die topografische OpenTopoMap-Darstellung zeigt Höhenlinien, Waldgebiete und natürliche Geländeformen. Sie hilft bei der Beurteilung von Sichtlinien, Einflugschneisen und strategisch genutzten Erhebungen – und erklärt häufig, warum ein bestimmter Standort genau dort angelegt wurde.</p>
+            </div>
+            <div class="view-img">
+              <img src="img/map-terrain.jpg" alt="Gelände-Ansicht: OpenTopoMap mit Höhenlinien und Militärstandorten" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Datenquellen ===================== -->
+      <section class="section section-dark" id="datenquellen" aria-labelledby="quellen-title">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Transparenz</span>
+            <h2 class="section-title" id="quellen-title">Ausschließlich öffentliche Daten</h2>
+            <p class="section-sub">
+              Diese Karte verarbeitet keine geheimen oder operativen Informationen.
+              Alle Standorte stammen aus frei zugänglichen, dokumentierten Quellen.
+            </p>
+          </div>
+
+          <div class="sources-grid">
+            <article class="source-card reveal">
+              <h3>OpenStreetMap <span class="tag">ODbL</span></h3>
+              <p>
+                Militärische Flächen (<code>landuse=military</code>) mit Geometrie
+                und Tags, abgefragt über die Overpass-API. Hauptquelle für
+                Anlagengrenzen und Standorte.
+              </p>
+              <p>
+                © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende
+              </p>
+            </article>
+
+            <article class="source-card reveal">
+              <h3>Wikipedia <span class="tag">CC BY-SA</span></h3>
+              <p>
+                Öffentliche Standortlisten der Bundeswehr ergänzen die Karte um
+                Standorte, die in OSM (noch) nicht als Fläche erfasst sind.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== FAQ ===================== -->
+      <section class="section section-white" id="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Häufige Fragen</span>
+            <h2 class="section-title" id="faq-title">Gut zu wissen</h2>
+          </div>
+
+          <div class="faq">
+            <details>
+              <summary>
+                Was genau zeigt die Karte?
+                <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+              </summary>
+              <p>
+                Die Karte zeigt die Lage militärischer Standorte in Deutschland –
+                Kasernen, Flugplätze, Übungsplätze, Radar-/Funkanlagen,
+                Marinestützpunkte, Depots und mehr. Die Detailansicht zeigt die
+                jeweilige Anlagenkontur.
+              </p>
+            </details>
+
+            <details>
+              <summary>
+                Ist die Darstellung vollständig?
+                <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+              </summary>
+              <p>
+                Nein. Es besteht <strong>kein Anspruch auf Vollständigkeit</strong>.
+                Die Daten stammen aus öffentlichen Quellen, die laufend ergänzt
+                werden. Einzelne Anlagen können fehlen oder ungenau verortet sein.
+              </p>
+            </details>
+
+            <details>
+              <summary>
+                Woher kommen die Daten?
+                <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+              </summary>
+              <p>
+                Ausschließlich aus öffentlich zugänglichen Quellen: OpenStreetMap
+                (ODbL), öffentliche Wikipedia-Standortlisten (CC BY-SA) und
+                öffentliche Liegenschaftslisten. Details im Abschnitt
+                <a href="#datenquellen">Datenquellen</a>.
+              </p>
+            </details>
+
+            <details>
+              <summary>
+                Brauche ich ein Konto?
+                <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+              </summary>
+              <p>
+                Nein. Die Karte läuft vollständig im Browser, ohne Anmeldung und
+                ohne Installation.
+              </p>
+            </details>
+          </div>
+
+          <div style="max-width: 840px; margin: 48px auto 0">
+            <div class="disclaimer reveal">
+              <span class="di" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              </span>
+              <div>
+                <h3>Wichtiger Hinweis</h3>
+                <p>
+                  Diese Anwendung dient ausschließlich Informations- und
+                  Dokumentationszwecken auf Basis öffentlich verfügbarer Daten. Sie
+                  erhebt keinen Anspruch auf Vollständigkeit oder Richtigkeit und
+                  enthält keine nicht-öffentlichen oder operativen Informationen.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CTA ===================== -->
+      <section class="section section-sand" aria-labelledby="cta-title">
+        <div class="container">
+          <div class="cta-band">
+            <h2 id="cta-title">Karte jetzt erkunden</h2>
+            <p class="section-script">alle Standorte, ein Blick</p>
+            <p>
+              Öffnen Sie die interaktive Karte, zoomen Sie in Ihre Region und
+              entdecken Sie, wo sich militärische Standorte befinden.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-alert" href="#karte">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+                Zur Karte
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== Footer ===================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="nav-brand" href="index.html" aria-label="Militärkarte Deutschland – Startseite">
+              <span class="nav-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <span class="nav-brand-text">
+                Militärkarte
+                <small>Deutschland</small>
+              </span>
+            </a>
+            <p>
+              Interaktive Karte militärischer Standorte in Deutschland – auf Basis
+              öffentlicher Daten. Reiner Informationszweck, kein Anspruch auf
+              Vollständigkeit.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Karte</h4>
+            <ul>
+              <li><a href="#karte">Interaktive Karte</a></li>
+              <li><a href="#funktionen">Funktionen</a></li>
+              <li><a href="#ansichten">Ansichten</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Information</h4>
+            <ul>
+              <li><a href="#datenquellen">Datenquellen</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OSM-Lizenz (ODbL)</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Hinweis</h4>
+            <ul>
+              <li>Reiner Informationszweck</li>
+              <li>Nur öffentliche Daten</li>
+              <li>Kein Anspruch auf Vollständigkeit</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; <span id="year">2026</span> Militärkarte Deutschland</span>
+          <span class="footer-legal">
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutz</a>
+          </span>
+          <span>
+            Kartendaten &copy;
+            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende (ODbL)
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===================== Karten-Bibliotheken ===================== -->
     <script
       src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
       integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
       crossorigin=""
     ></script>
-    <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
-    <script src="https://unpkg.com/@turf/turf@7.1.0/turf.min.js"></script>
+    <script
+      src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"
+      integrity="sha384-mFKkGiGvT5vo1fEyGCD3hshDdKmW3wzXW/x+fWriYJArD0R3gawT6lMvLboM22c0"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://unpkg.com/@turf/turf@7.1.0/turf.min.js"
+      integrity="sha384-V2sTNoSKrI8N2u8kNbpZ2kJh54vI+OABRWz1t5/4m+fJuVeIoIkmILoRhQ/XRqrS"
+      crossorigin="anonymous"
+    ></script>
 
-    <!-- App -->
+    <!-- Karten-App (ohne PDF-Export) -->
     <script src="js/config.js"></script>
     <script src="js/geo.js"></script>
     <script src="js/dataLoader.js"></script>
-    <script src="js/app.js"></script>
+    <script src="js/app.js?v=2"></script>
+    <script src="js/submit.js?v=1"></script>
 
+    <!-- Startseiten-Interaktionen -->
     <script>
-      // Hinweis-Panel ein-/ausblenden
+      // Jahr im Footer
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Mobile-Navigation
       (function () {
-        var btn = document.getElementById("info-toggle");
-        var panel = document.getElementById("info-panel");
-        btn.addEventListener("click", function () {
-          var open = panel.hasAttribute("hidden");
-          if (open) panel.removeAttribute("hidden");
-          else panel.setAttribute("hidden", "");
-          btn.setAttribute("aria-expanded", String(open));
+        var toggle = document.getElementById("nav-toggle");
+        var links = document.getElementById("nav-links");
+        if (!toggle || !links) return;
+        toggle.addEventListener("click", function () {
+          var open = links.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", String(open));
+          toggle.setAttribute("aria-label", open ? "Menü schließen" : "Menü öffnen");
         });
+        links.addEventListener("click", function (e) {
+          if (e.target.closest("a")) {
+            links.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          }
+        });
+      })();
+
+      // Scroll-Reveal
+      (function () {
+        var els = document.querySelectorAll(".reveal");
+        if (!("IntersectionObserver" in window) || !els.length) {
+          els.forEach(function (el) { el.classList.add("is-visible"); });
+          return;
+        }
+        var io = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                io.unobserve(entry.target);
+              }
+            });
+          },
+          { rootMargin: "0px 0px -10% 0px", threshold: 0.1 }
+        );
+        els.forEach(function (el) { io.observe(el); });
       })();
     </script>
   </body>

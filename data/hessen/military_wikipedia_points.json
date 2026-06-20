@@ -1,0 +1,55 @@
+{
+  "points": [
+    {
+      "id": "wikipedia-hessen-frankenberg",
+      "name": "Burgwald-Kaserne (Frankenberg)",
+      "lat": 51.06666666666667,
+      "lon": 8.8,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Hessen",
+        "bundesland": "Hessen",
+        "wikipedia_location": "Frankenberg (Eder)",
+        "wikipedia_facilities": "Burgwald-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-hessen-kassel",
+      "name": "Liegenschaft Johanna-Vogt-Straße 6 (Kassel)",
+      "lat": 51.31666666666667,
+      "lon": 9.5,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Hessen",
+        "bundesland": "Hessen",
+        "wikipedia_location": "Kassel",
+        "wikipedia_facilities": "Liegenschaft Johanna-Vogt-Straße 6; Liegenschaft Elisabeth-Consbruch-Straße 2; Liegenschaft Johanna-Vogt-Str. 6; Liegenschaft Falderbaumstraße 16b; Liegenschaft Druseltalstr. 5–9",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-hessen-offenbach-am-main",
+      "name": "Zentrum für Geoinformationswesen der Bundeswehr (Offenbach am Main)",
+      "lat": 50.1,
+      "lon": 8.766666666666667,
+      "category": "military",
+      "subtype": "office",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Hessen",
+        "bundesland": "Hessen",
+        "wikipedia_location": "Offenbach am Main",
+        "wikipedia_facilities": "Zentrum für Geoinformationswesen der Bundeswehr",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    }
+  ]
+}

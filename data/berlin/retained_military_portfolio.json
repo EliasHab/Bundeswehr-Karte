@@ -1,0 +1,44 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-berlin-064-berlin-neuendorfer-strasse-64-69",
+      "name": "BImA-Portfolio: 13585 Berlin Neuendorfer Straße 64-69",
+      "lat": 52.5516898,
+      "lon": 13.2050939,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Berlin",
+        "plz": "13585",
+        "bundestagswahlkreis": "77",
+        "address_text": "Berlin Neuendorfer Straße 64-69",
+        "geocode_query": "13585 Berlin Neuendorfer Straße 64-69, Berlin, Deutschland",
+        "geocode_display_name": "Autohaus Gatz & Maerker GbR, Neuendorfer Straße, 13585, Berlin",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-berlin-065-berlin-fuerstenwalder-allee-401",
+      "name": "BImA-Portfolio: 12589 Berlin Fürstenwalder Allee 401",
+      "lat": 52.4326566,
+      "lon": 13.7254516,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Berlin",
+        "plz": "12589",
+        "bundestagswahlkreis": "82",
+        "address_text": "Berlin Fürstenwalder Allee 401",
+        "geocode_query": "12589 Berlin Fürstenwalder Allee 401, Berlin, Deutschland",
+        "geocode_display_name": "Fürstenwalder Allee, 12589, Berlin",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

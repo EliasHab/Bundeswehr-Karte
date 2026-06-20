@@ -1,0 +1,123 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.2501768,
+              51.0980221
+            ],
+            [
+              9.2508471,
+              51.0967661
+            ],
+            [
+              9.2546171,
+              51.0974039
+            ],
+            [
+              9.2551881,
+              51.0962738
+            ],
+            [
+              9.2587248,
+              51.0968543
+            ],
+            [
+              9.2579853,
+              51.0981246
+            ],
+            [
+              9.2572289,
+              51.0990675
+            ],
+            [
+              9.256815,
+              51.098986
+            ],
+            [
+              9.2566359,
+              51.0992617
+            ],
+            [
+              9.2565997,
+              51.0993159
+            ],
+            [
+              9.2501768,
+              51.0980221
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-103920332-bundeswehr-stoschanl-kalbsburg",
+        "name": "Bundeswehr StOSchAnl Kalbsburg",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Hessen",
+        "bundeslandSlug": "hessen",
+        "riskRadiusMeters": 1000,
+        "source": "OpenStreetMap/Nominatim",
+        "source_url": "https://www.openstreetmap.org/way/103920332",
+        "osm_type": "way",
+        "osm_id": 103920332,
+        "osm_category": "military",
+        "osm_subtype": "range",
+        "display_name": "Bundeswehr StOSchAnl Kalbsburg, L 3150, Kalbsburg, Fritzlar, Schwalm-Eder-Kreis, Hessen, 34582, Deutschland",
+        "note": "Genaue Geometrie aus öffentlichem OSM/Nominatim-Treffer; ersetzt grobe Punktmarkierung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.411646,
+              51.0219905
+            ],
+            [
+              9.4120736,
+              51.0217541
+            ],
+            [
+              9.4129621,
+              51.0223899
+            ],
+            [
+              9.4125345,
+              51.0226264
+            ],
+            [
+              9.411646,
+              51.0219905
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-195425517-wassmuthshaeuser-strasse-43-homberg",
+        "name": "Wassmuthshäuser Straße 43 (Homberg)",
+        "category": "military",
+        "subtype": "base",
+        "bundesland": "Hessen",
+        "bundeslandSlug": "hessen",
+        "riskRadiusMeters": 1000,
+        "source": "OpenStreetMap/Nominatim",
+        "source_url": "https://www.openstreetmap.org/way/195425517",
+        "osm_type": "way",
+        "osm_id": 195425517,
+        "osm_category": "building",
+        "osm_subtype": "yes",
+        "display_name": "43, Waßmuthshäuser Straße, Homberg (Efze), Schwalm-Eder-Kreis, Hessen, 34576, Deutschland",
+        "note": "Genaue Geometrie aus öffentlichem OSM/Nominatim-Treffer; ersetzt grobe Punktmarkierung."
+      }
+    }
+  ]
+}

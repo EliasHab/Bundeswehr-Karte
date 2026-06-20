@@ -1,0 +1,986 @@
+Die '''Liste der Bundeswehrstandorte in Nordrhein-Westfalen''' zeigt alle derzeit aktuellen Standorte, in denen Einheiten oder Posten der Bundeswehr im Bundesland [[Nordrhein-Westfalen]] stationiert sind. Verlegungen der Einheiten zu anderen Standorten, Umbenennung und Auflösungen sowie Schließungen von Liegenschaften bzw. Standorten,<ref name="SchließungenKonzept2011">{{Internetquelle | url=http://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ | titel=Stationierungsplanung nach Bundesländern | titelerg=Letzte Änderung der Tabellen: 17. April 2013 | hrsg=Bundesministerium der Verteidigung | werk=Stationierungskonzept 2011 | datum=2013-04-29 | zugriff=2013-10-26 | kommentar=Schließungen}}</ref> sind in Klammern beschrieben. Die Abkürzungen, welche in Klammern hinter der jeweiligen Dienststelle bzw. Teilen von einer solchen aufgeführt sind, kennzeichnen die Zugehörigkeit zur jeweiligen Teilstreitkraft bzw. zum jeweiligen Organisationsbereich und stehen für:
+
+1. Teilstreitkräfte und Zentrale Organisationsbereiche:
+[[Heer (Bundeswehr)|Heer]] (H),
+[[Luftwaffe (Bundeswehr)|Luftwaffe]] (L),
+[[Deutsche Marine|Marine]] (M),
+[[Unterstützungsbereich]] (U),
+[[Cyber- und Informationsraum]] (CIR),
+[[Zentraler Sanitätsdienst der Bundeswehr|Zentraler Sanitätsdienst]] (ZSan).
+
+2. [[Organisationsbereich Ausrüstung, Informationstechnik und Nutzung]] (AIN).
+
+3. [[Organisationsbereich Personal]] (P).
+
+4. [[Organisationsbereich Infrastruktur, Umweltschutz und Dienstleistungen]] (IUD).
+
+Die Abkürzung ''ZMZ'' steht für die [[Zivil-Militärische Zusammenarbeit]]. Verbindungs-Dienststellen der ZMZ sind teilaktiv. Sie werden durch einen Stabsoffizier geführt, welcher als Vertreter der Bundeswehr im Kreis bzw. im Regierungsbezirk fungiert. Er ist mit dem Truppenausweis als Dienstausweis ausgerüstet.
+
+Die Liste enthält außerdem Standorte, die von der Bundeswehr wegen ihrer geringen Dienstpostenanzahl offiziell nicht mehr als „Bundeswehrstandort“ bezeichnet werden. Jedoch sind dort weiterhin Bundeswehrangehörige stationiert. Die Standorte verbleiben lediglich zu Informationszwecken in der Liste. Sie sind in der Auflistung mit dem Zusatz „weniger als 15 Dienstposten“ versehen.
+
+== Standorte ==
+
+{{Positionskarte+
+ | Deutschland Nordrhein-Westfalen
+ | width=700
+ | float=right
+ | caption=Bundeswehrstandorte in Nordrhein-Westfalen
+ | places=
+ {{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Aachen]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=6/7/58
+  | lat=50/45/30
+  | region=DE-NW
+ }}
+ {{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Ahlen]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=7/53
+  | lat=51/46
+  | region=DE-NW
+ }}
+ {{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Arnsberg]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=8/4
+  | lat=51/24
+  | region=DE-NW
+ }}
+ {{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Augustdorf]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=8/46/3
+  | lat=51/54/48
+  | region=DE-NW
+ }}
+ {{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Bochum]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=7/13
+  | lat=51/29
+  | region=DE-NW
+ }}
+ {{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Bonn]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=7/2/25
+  | lat=50/41/57
+  | region=DE-NW
+ }}
+ {{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Brakel]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=9/11
+  | lat=51/43
+  | region=DE-NW
+ }}
+  {{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Detmold]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=8/50/34
+  | lat=51/56/31
+  | region=DE-NW
+ }}
+ {{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Dorsten]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=6/58
+  | lat=51/40
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Dortmund]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=7/28/
+  | lat=51/31
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Düsseldorf]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=6/47
+  | lat=51/14
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Erndtebrück]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=8/15
+  | lat=50/59
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Eschweiler]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=6/16
+  | lat=50/49
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Euskirchen]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=6/45/47
+  | lat=50/40/27
+| region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Geilenkirchen]]
+  | label_size=70
+  | marksize=15
+  | position=2
+  | long=6/2/32
+  | lat=50/57/38
+  | region=DE-NW
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Gronau (Westf.)|Gronau]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/3
+  | lat=52/13
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Hagen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/29
+  | lat=51/22
+  | region=DE-NW
+ }}
+ {{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Hamm]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=7/49
+  | lat=51/40
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Herford]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/40/52
+  | lat=52/7/20
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Hilden]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=6/56
+  | lat=51/10
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Höxter]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=9/23
+  | lat=51/46
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Hürth]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=6/52
+  | lat=50/52
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Jülich]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=6/21
+  | lat=50/55
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Kalkar]]
+  | label_size=70
+  | marksize=6
+  | position=11
+  | long=6/18
+  | lat=51/44
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Kerpen]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=6/42
+  | lat=50/52
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Köln-Wahn]]
+  | label_size=70
+  | marksize=15
+  | position=3
+  | long=7/6/55/
+  | lat=50/51/51
+  | region=DE-NW
+  | mark=Legenda lotnisko.svg
+ }}
+ {{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Köln]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=6/57/29
+  | lat=50/56/29
+  | region=DE-NW
+ }}
+
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Königswinter]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/11
+  | lat=50/41
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Marienbaum]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=6/22/32
+  | lat=51/41/53
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Mechernich]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=6/39
+  | lat=50/35
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Minden]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=8/52/23
+  | lat=52/16/43
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Mönchengladbach]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=6/27
+  | lat=51/11
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Münster]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/38
+  | lat=51/58
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Neuss]]
+  | label_size=70
+  | marksize=6
+  | position=10
+  | long=6/41
+  | lat=51/12
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Fliegerhorst Nörvenich|Nörvenich]]
+  | label_size=70
+  | marksize=15
+  | position=bottom
+  | long=6/39/29
+  | lat=50/49/52
+  | region=DE-NW
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Ochtrup]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=7/11
+  | lat=52/12
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Paderborn]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/45
+  | lat=51/43
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Porta Westfalica (Stadt)|Porta Westfalica]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=8/56/10
+  | lat=52/14/49
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Recklinghausen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/12
+  | lat=51/37
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Remscheid]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/12
+  | lat=51/11
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Rheinbach]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=6/57
+  | lat=50/38
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Rheine]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/26
+  | lat=52/17
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Sankt Augustin]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=7/11
+  | lat=50/46
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Sendenhorst]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/50
+  | lat=51/51
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Siegburg]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=7/12
+  | lat=50/48
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Siegen]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=8/1
+  | lat=50/52
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Stolberg (Rheinland)|Stolberg]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=6/14
+  | lat=50/46
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Straelen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=6/16
+  | lat=51/27
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Uedem]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=6/17
+  | lat=51/40
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Unna]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=7/41
+  | lat=51/32
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Warendorf]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/0
+  | lat=51/57
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Wesel]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=6/37
+  | lat=51/40
+  | region=DE-NW
+ }}
+{{Positionskarte~
+  | Deutschland Nordrhein-Westfalen
+  | label=[[Winterberg]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=8/32
+  | lat=51/12
+  | region=DE-NW
+ }}
+ }}
+* [[Aachen]]
+** Liegenschaft Debyestraße 21
+*** Bundeswehr-Dienstleistungszentrum Aachen (IUD)
+** [[Dr.-Leo-Löwenstein-Kaserne]] (bis 21. Januar 2014 Gallwitz-Kaserne)
+*** [[Technische Schule des Heeres]] – Fachschule des Heeres für Technik (H)
+*** weitere Dienststellen
+** [[Lützow-Kaserne (Aachen)|Lützow-Kaserne]]
+*** Technische Schule des Heeres (H)
+*** Beratungsbüro Aachen Teile Karriereberatungsbüro (P)
+*** weitere Dienststellen
+** [[Theodor-Körner-Kaserne (Aachen)|Theodor-Körner-Kaserne]]
+*** [[Kraftfahrausbildungszentrum]] Aachen (U)
+*** Technische Schule des Heeres (H)
+*** Integriertes Fach- und Ausbilderzentrum [[SASPF]] der Bundeswehr (IFAZ SASPF Bw) (U)
+*** Sanitätsversorgungszentrum Aachen (ZSan)
+*** weitere Dienststellen
+
+* [[Ahlen]]
+** [[Westfalen-Kaserne]]
+*** Aufklärungsbataillon 7 (H)
+*** Rekrutenkompanie 3 (H)
+*** Sanitätsversorgungszentrum Ahlen (ZSan)
+*** weitere Dienststellen
+
+* [[Arnsberg]]
+** Dienstgebäude Clemens-August-Straße 15
+*** Karriereberatungsbüro Arnsberg
+
+* [[Augustdorf]]
+** [[Generalfeldmarschall-Rommel-Kaserne (Augustdorf)|Generalfeldmarschall-Rommel-Kaserne]]
+*** Stab [[Panzerbrigade 21]] (H)
+*** Stabs-/Fernmeldekompanie Panzerbrigade 21 (H)
+*** Panzerbataillon 203 (H) (Verlegung nach Litauen geplant)
+*** [[Artilleriebataillon 215]] (H)
+*** [[Panzergrenadierbataillon 212]] (H)
+*** Ausbildungs- und Unterstützungskompanie 212 (H)
+*** 2./Versorgungsbataillon 7 (H)
+*** 5./[[Feldjägerregiment 2]] (U)
+*** Kraftfahrausbildungszentrum Augustdorf (U)
+*** Familienbetreuungszentrum Augustdorf ([[TerrFüKdoBw]])
+*** Sanitätsunterstützungszentrum Augustdorf (ZSan)
+**** Facharztzentrum Augustdorf (ZSan)
+**** Sanitätsversorgungszentrum Augustdorf (ZSan)
+**** Sanitätsstaffel Einsatz Augustdorf (ZSan)
+*** Bundeswehr-Dienstleistungszentrum Augustdorf (IUD)
+*** Beratungsbüro Augustdorf (P)
+*** weitere Dienststellen
+
+* [[Bochum]]
+** Dienstgebäude Universitätsstraße 90
+*** Karriereberatungsbüro Bochum (P)
+
+* [[Bonn]]
+** [[Hardthöhe]]
+*** [[Bundesministerium der Verteidigung]]
+*** Stabs- und Unterstützungszug Bundesministerium der Verteidigung (U)
+*** [[Unterstützungskommando der Bundeswehr]] (U)
+*** [[Streitkräfteamt]] (U)
+*** [[Kommando Informationstechnik der Bundeswehr]] (CIR)
+*** 6./[[Feldjägerregiment 2]] (U)
+*** Facharztzentrum Bonn (ZSan)
+*** Sanitätsversorgungszentrum Bonn (ZSan)
+*** [[Bundesamt für Infrastruktur, Umweltschutz und Dienstleistungen der Bundeswehr]] (IUD)
+** Liegenschaft Euskirchener Straße 80
+*** [[Bundeswehr-Dienstleistungszentrum]] Bonn (IUD)
+** Liegenschaft [[Robert-Schuman-Platz]]
+*** [[Zentrum Militärmusik der Bundeswehr]] (U)
+** Liegenschaft Johanna-Kinkel-Straße 2–4
+*** [[Kommando Cyber- und Informationsraum]] (CIR)
+** Liegenschaft Godesberger Allee
+*** [[Kommando Cyber- und Informationsraum]] (CIR)
+** Dienstgebäude Königswinterer Straße 554–556
+*** [[Bildungszentrum der Bundeswehr]] (Abteilung IV – Bundesakademie) (P)
+*** Teile [[Bundesamt für das Personalmanagement der Bundeswehr]] (P)
+*** Beratungsbüro Bonn (P)
+** Teile [[Ausbildungszentrum CIR]] (CIR)<ref>{{Internetquelle |url=https://www.fmring.de/ausbildungszentrum-cir-flyer/ |titel=Ausbildungszentrum CIR – Flyer |werk=fernmeldering.de |datum=2024-01-08 |abruf=2024-04-01}}</ref>
+** weitere Dienststellen
+
+* [[Brakel]]
+** Radarstellung Auenhausen
+*** Abgesetzter Technischer Zug 242 Auenhausen (L)
+
+* [[Detmold]]
+** Dienstgebäude Heidenoldendorfer Straße 136
+*** Karriereberatungsbüro Detmold (P)
+
+* [[Dorsten]]
+** [[Heeresmunitionsanstalt Wulfen|Munitionsdepot]] (U)
+** [[Bundeswehrfeuerwehr]] Munitionsdepot (IUD)
+** weitere Dienststellen
+
+* [[Dortmund]]
+** Dienstgebäude Ostenhellweg 35
+*** Karriereberatungsbüro Dortmund (P)
+
+* [[Düsseldorf]]
+** Liegenschaft Mörsenbroicher Weg 150/Wilhelm-Raabe-Straße 46
+*** [[Landeskommando Nordrhein-Westfalen]] (U)
+*** Kompetenzzentrum Baumanagement (IUD)
+*** Teile [[Bundesamt für das Personalmanagement der Bundeswehr]] (P)
+*** Bundeswehr-Dienstleistungszentrum Düsseldorf (IUD)
+** Liegenschaft Ludwig-Beck-Straße 23
+*** [[Karrierecenter der Bundeswehr]] (P)
+** Liegenschaft Knittkuhler Straße ([[Mobilmachungsstützpunkt]])
+** Dienstgebäude Grafenberger Allee 300
+*** [[Sachgebiet (Organisation)|Sachgebiet]] Karriere- und Beratungsbüro Düsseldorf (P)
+*** Beratungsbüro Düsseldorf (P)
+*** weitere Dienststellen
+
+* [[Erndtebrück]]
+** [[Hachenberg-Kaserne]]
+*** [[Einsatzführungsbereich 2]] (L)
+*** Einsatzführungsausbildungsinspektion 23 (L)
+*** Air and Space Software Center (L) - (ehm. Systemzentrum 25) 
+*** Ausbildungsgruppe IV [[Technisches Ausbildungszentrum der Luftwaffe]] (L)
+*** Sanitätsversorgungszentrum Erndtebrück (ZSan)
+*** weitere Dienststellen
+
+* [[Eschweiler]]
+** [[Donnerberg-Kaserne]]
+*** Technische Schule des Heeres; Lehrgruppe A (H)
+*** weitere Dienststellen
+
+* [[Euskirchen]]
+** [[Mercator-Kaserne]]
+*** [[Big Band der Bundeswehr]] (U)
+*** [[Zentrum für Geoinformationswesen der Bundeswehr]] (CIR)
+*** Deutsche Delegation Brunssum – Deutscher Anteil NATO Detachment Satellite Ground Station (U)
+** [[Rudolf-Christoph von Gersdorff|Generalmajor-Freiherr-von-Gersdorff]]-Kaserne
+*** [[Zentrum für Cyber-Sicherheit der Bundeswehr]] (CIR)
+*** Teile [[Zentrum für Softwarekompetenz der Bundeswehr]] (CIR)
+*** Teile [[Zentrum für Geoinformationswesen der Bundeswehr]] (CIR)
+*** Familienbetreuungszentrum Euskirchen (TerrFüKdoBw)
+*** Sanitätsversorgungszentrum Euskirchen (ZSan)
+*** weitere Dienststellen
+** Campus [[Flamersheim]]
+*** [[Zentrum für Softwarekompetenz der Bundeswehr]] (CIR)
+
+* [[Geilenkirchen]]
+** [[Air Base Geilenkirchen|NATO Air-Base Teveren]]
+*** Dienstältester Deutscher Offizier Deutscher Anteil NATO Airborne Early Warning „[[AWACS]]“ (L)
+*** Sanitätsversorgungszentrum Geilenkirchen (ZSan)
+** [[Selfkant-Kaserne]]
+*** [[Zentrum für Verifikationsaufgaben der Bundeswehr]] (U)
+*** weitere Dienststellen
+
+* [[Gronau (Westfalen)]]
+** Materiallager (U)
+
+* [[Hagen]]
+** Dienstgebäude Körnerstraße 40
+*** Karriereberatungsbüro Hagen (P)
+
+* [[Hamm]]
+** Dienstgebäude Bismarckstraße 2
+*** Karriereberatungsbüro Hamm (P)
+
+* [[Herford]]
+** Dienstgebäude Bäckerstraße 9
+*** Karriereberatungsbüro Herford (P)
+
+* [[Hilden]]
+** [[Waldkaserne]]
+*** 1./[[Feldjägerregiment 2]] (U)
+*** 7./Feldjägerregiment 2 (U)
+*** [[Ausbildungsmusikkorps der Bundeswehr]] (U)
+*** [[Militärischer Abschirmdienst|MAD]]-Stelle 3
+*** weitere Dienststellen
+
+* [[Höxter]]
+** [[Hammerstein-Equord-Kaserne]]
+*** [[ABC-Abwehrregiment 7]] (ZMZ) (U)
+*** ABC-Abwehrbataillon 906 (na) (U)
+*** Sanitätsversorgungszentrum Höxter (ZSan)
+*** weitere Dienststellen
+** Dienstgebäude Triftweg 2
+*** Beratungsbüro Höxter (P)
+
+* [[Hürth]]
+** [[Bundessprachenamt]] (P)
+*** Bundessprachenamt I. Inspektion (P)
+*** Bundessprachenamt II. Inspektion (P)
+** weitere Dienststellen
+
+* [[Jülich]]
+** Liegenschaft Wilhelm-Johnen-Straße 1
+*** [[Mechatronikzentrum der Bundeswehr]] (U)
+*** Ausbildungswerkstatt Jülich
+** Dienstgebäude Poststraße 18
+*** Beratungsbüro Düren Teile Karriereberatungsbüro Jülich
+
+* [[Kalkar]]
+** [[Von-Seydlitz-Kaserne]]
+*** [[Zentrum Luftoperationen]] (L)
+*** Luftwaffenunterstützungsgruppe Kalkar (L)
+*** Führungsunterstützungssektor 3 (L)
+*** Dienstältester Deutscher Offizier Deutscher Anteil [[Joint Air Power Competence Centre]] (L)
+*** Sanitätsversorgungszentrum Kalkar (ZSan)
+*** Bundeswehrfeuerwehr Zentrum Luftoperationen (IUD)
+*** weitere Dienststellen
+
+* [[Kerpen]]
+** [[Boelcke-Kaserne (Kerpen)|Boelcke-Kaserne]]
+*** Teile [[Taktisches Luftwaffengeschwader 31 „Boelcke“]] (L)
+*** Sanitätsversorgungszentrum Kerpen (ZSan)
+*** weitere Dienststellen
+
+* [[Köln]]
+** [[Luftwaffenkaserne Wahn]] ([[Köln-Wahnheide]])
+*** Teile [[Kommando Luftwaffe]] (L)
+*** [[Luftwaffentruppenkommando]] (L)
+*** [[Flugbereitschaft des Bundesministeriums der Verteidigung]] (L)
+**** Fliegende Gruppe Flugbereitschaft des Bundesministeriums der Verteidigung (L)
+**** Technische Gruppe Flugbereitschaft des Bundesministeriums der Verteidigung (L)
+*** [[Zentrum für Luft- und Raumfahrtmedizin der Luftwaffe]] (L)
+*** [[Führungsunterstützungszentrum der Luftwaffe]] (L) (Verlegung nach Schortens geplant)
+*** Führungsunterstützungssektor 2 (L) (Verlegung nach Schortens geplant)
+*** [[Generalarzt der Luftwaffe]] (L)
+*** Luftwaffenunterstützungsgruppe Wahn (L)
+*** Sanitätsunterstützungszentrum Köln-Wahn (ZSan)
+**** Sanitätsstaffel Einsatz Köln-Wahn (ZSan)
+**** Facharztzentrum Köln-Wahn (ZSan)
+**** Sanitätsversorgungszentrum Köln-Wahn (ZSan)
+*** Bundeswehr-Dienstleistungszentrum Köln (IUD)
+*** [[Bundeswehrfeuerwehr]] Köln (IUD)
+** [[Konrad-Adenauer-Kaserne]] ([[Köln-Raderthal]])
+*** [[Bundesamt für den Militärischen Abschirmdienst]]
+*** Sanitätsversorgungszentrum Köln-Raderthal (ZSan)
+*** [[Jugendoffizier]] Köln (U)
+*** Unterstützungspersonal Kasernenkommandant Köln 1
+** [[Lüttich-Kaserne (Köln)|Lüttich-Kaserne]] ([[Köln-Longerich]])
+*** [[Bundesamt für das Personalmanagement der Bundeswehr]] (P)
+*** [[Sportfördergruppe der Bundeswehr]] Köln (TerrFüKdoBw)
+** [[Gereon-Kaserne]] ([[Köln-Westhoven]])
+*** Teile [[Bundesamt für das Personalmanagement der Bundeswehr]] (P)
+** Dienstliegenschaft Köln Colonia-Allee
+*** [[Amt für Heeresentwicklung]] (H)
+*** Teile [[Bundeswehr-Dienstleistungszentrum]]
+*** Teile [[Bundessprachenamt]]
+** Liegenschaft Kardorfer Straße 1
+*** [[Bundeswehrfachschule]] Köln (P)
+** Dienstgebäude Brühler Straße 309/309a
+*** Teile Bundesamt für das Personalmanagement der Bundeswehr (P)
+*** Teile Amt für Heeresentwicklung (H)
+*** Teile Karrierecenter der Bundeswehr (P)
+** Liegenschaft Gereonstraße 1–3
+*** [[Karrierecenter der Bundeswehr|Beratungsbüro]] Köln
+** Dienstgebäude Lindenallee 61/Bonnstraße 547 (Evangelische Standortkirche)
+*** Evangelisches Militärpfarramt Köln I (MilSeels)
+** weitere Dienststellen
+
+* [[Königswinter]]
+** Materiallager Königswinter-Eudenbach (U)
+
+* [[Mechernich]]
+** [[Bleiberg-Kaserne]]
+*** [[Kalibrierzentrum der Bundeswehr]] (U)
+**** Regionallabor 1
+*** Bundeswehrdepot West (U)
+*** Materiallager Mechernich (U)
+*** [[Bundeswehrfeuerwehr]] Mechernich (IUD)
+*** [[Feldpostleitstelle]] Mechernich
+*** Sanitätsversorgungszentrum Mechernich (ZSan)
+*** weitere Dienststellen
+
+* [[Minden]]
+** [[Herzog-von-Braunschweig-Kaserne]]
+*** [[Panzerlehrbrigade 9#Deutsch/Britisches Pionierbrückenbataillon 130|Deutsch/Britisches Pionierbrückenbataillon 130]] (H)
+*** weitere Dienststellen
+** Pionierübungsplatz (Wasser)
+
+* [[Mönchengladbach]]
+** Dienstgebäude Hardter Straße 9
+*** [[Zentrum Kraftfahrwesen der Bundeswehr]] (U)
+** Dienstgebäude Lürriper Straße 52
+*** Sachgebiet Karriere- und Beratungsbüro Mönchengladbach (P)
+*** Beratungsbüro Mönchengladbach (P)
+** weitere Dienststellen
+
+* [[Münster]]
+** Liegenschaft Schlossplatz 15
+*** Deutscher Anteil [[1. Deutsch-Niederländisches Korps|I. Deutsch-Niederländisches Korps]] (H)
+*** Deutscher Anteil 1./Fernmeldebataillon I. Deutsch-Niederländisches Korps (H)
+*** Dienstältester Deutscher Offizier Deutscher Anteil Air Operations Coordination Centre I. (GE/NL) Korps (L)
+** [[Blücher-Kaserne (Münster)|Blücher-Kaserne]] (Prüfung Nutzungskonzept bis vrsl. Ende 2019)
+*** Deutscher Anteil Stabs- und Unterstützungsbataillon I. Deutsch-Niederländisches Korps (H)
+** [[Lützow-Kaserne (Münster)|Lützow-Kaserne]]
+*** 2./[[Feldjägerregiment 2]] (U)
+*** [[Luftwaffenmusikkorps Münster]] (U)
+*** Sanitätsversorgungszentrum Münster (ZSan)
+*** [[Heimatschutzregiment #Gliederung und Standorte|Heimatschutzregiment 2]]
+*** weitere Dienststellen
+** Liegenschaft Hohenzollernring 40
+*** [[Truppendienstgericht Nord]] (R)
+** Liegenschaft Josefine-Mauser-Straße 51/Hoher Heckenweg 282
+*** Bundeswehr-Dienstleistungszentrum Münster (IUD)
+** Liegenschaft Nieberdingstr. 18/22/24
+*** Teile Karrierecenter der Bundeswehr (P)
+*** [[Bundessprachenamt]] Sprachenzentrum West (P)
+*** Bundessprachenamt IV. Inspektion (P)
+*** Kompetenzzentrum Travel Management – Abrechnungsstelle Münster TM8 (IUD)
+** [[Luftwaffen-Kaserne Manfred-von-Richthofen-Str.(Münster)|Luftwaffen-Kaserne]]
+*** weitere Dienststellen
+
+* [[Neuss]]
+** Güteprüfstelle Bundeswehr Düsseldorf (AIN)
+
+* [[Nörvenich]]
+** [[Fliegerhorst Nörvenich]]
+*** [[Taktisches Luftwaffengeschwader 31 „Boelcke“]] (L)
+**** Fliegende Gruppe Taktisches Luftwaffengeschwader 31 „Boelcke“ (L)
+**** Technische Gruppe Taktisches Luftwaffengeschwader 31 „Boelcke“ (L)
+*** Sanitätsversorgungszentrum Nörvenich (ZSan) (ab vrsl. 2018)
+*** Bundeswehrfeuerwehr Flugplatz (IUD)
+*** weitere Dienststellen
+** [[Kaserne Haus Hardt]]
+*** Teile [[Taktisches Luftwaffengeschwader 31 „Boelcke“]] (L) (ab vrsl. 2018)
+*** Ausbildungswerkstatt Luftwaffe Nörvenich (L)
+
+* [[Ochtrup]]
+** Materiallager (U)
+** weitere Dienststellen
+
+* [[Paderborn]]
+** [[Truppenübungsplatz Senne]]
+*** Deutscher Militärischer Vertreter Senne (U)
+*** Deutsches Verbindungskommando [[21st Theater Sustainment Command]] (Vereinigte Staaten) und Headquarters British Forces Germany - G9 (Vereinigtes Königreich) Teile Paderborn
+*** Schießplatzaufbau Deutscher Militärischer Vertreter Senne (U)
+*** Sanitätsunterstützungszentrum Augustdorf Teileinheiten Paderborn Sanitätsbereich Übende Truppe Senne (ZSan)
+** Dienstgebäude Königsplatz
+*** Karriereberatungsbüro Paderborn (P)
+
+* [[Porta Westfalica (Stadt)|Porta Westfalica]]
+** Pionierübungsplatz (Land) [[Lerbeck]]
+*** weitere Dienststellen
+
+* [[Recklinghausen]]
+** Dienstgebäude Herner Straße 33–39
+*** Karriereberatungsbüro Recklinghausen (P)
+
+* [[Remscheid]]
+** Güteprüfstelle Bundeswehr Düsseldorf (AIN)
+
+* [[Rheinbach]]
+** [[Tomburg-Kaserne]]
+*** [[Betriebszentrum IT-System der Bundeswehr]] (CIR)
+*** Teile [[Kommando Strategische Aufklärung]] (CIR)
+*** Sanitätsversorgungszentrum Rheinbach (ZSan)
+*** weitere Dienststellen
+
+* [[Rheine]]
+** [[Heeresflugplatz Rheine-Bentlage|Theodor-Blank-Kaserne]]
+*** Sanitätsregiment 4 (ZSan) (ab April 2020)
+*** Teile Bundeswehrdienstleistungszentrum Münster (IUD)
+** Materiallager Rheine (U)
+** weitere Dienststellen
+
+* [[Sankt Augustin]]
+** Teile [[Bundesamt für das Personalmanagement der Bundeswehr]] (P)
+
+* [[Sendenhorst]]
+** Funksendestelle Albersloh (L)
+
+* [[Siegburg]]
+** [[Brückberg-Kaserne]]
+*** [[Musikkorps der Bundeswehr]] (U)
+*** Teile [[Bundesamt für das Personalmanagement der Bundeswehr]] (P)
+*** weitere Dienststellen
+
+* [[Siegen]]
+** Dienstgebäude Emilienstraße 45
+*** Jugendoffizier Siegen (U)
+** Dienstgebäude Spandauer Straße 5
+*** Karriereberatungsbüro Siegen (P)
+
+* [[Stolberg (Rheinland)]]
+** Güteprüfstelle Bundeswehr Köln (AIN)
+
+* [[Straelen]]
+** Materiallager (U)
+** weitere Dienststellen
+
+* [[Uedem]]
+** [[Luftverteidigungs-Anlage Uedem]]
+*** [[Weltraumkommando der Bundeswehr]]
+*** Dienstältester Deutscher Offizier Deutscher Anteil [[Combined Air Operations Centre]] (CAOC) (L)
+*** Teile [[Zentrum Luftoperationen]] (L)
+*** National Military Representative (DEU) [[SHAPE]] – Deutscher Anteil NATO CSA (U)
+*** weitere Dienststellen
+** Abgesetzter Technischer Zug 241 – [[Radar-Gerätestellung Marienbaum]] (L)
+
+* [[Unna]]
+** [[Glückauf-Kaserne]]
+*** 1./[[Versorgungsbataillon 7]] (H)
+*** 3./Versorgungsbataillon 7 (H)
+*** Kraftfahrausbildungszentrum Unna (U)
+*** Logistikzentrum der Bundeswehr [[Logistikzentrum der Bundeswehr|(LogZBw)]] Logistische Steuerstelle 8 (U)
+*** Familienbetreuungszentrum Unna (TerrFüKdoBw)
+*** Sanitätsversorgungszentrum Unna (ZSan)
+*** weitere Dienststellen
+
+* [[Warendorf]]
+** [[Sportschule der Bundeswehr]] (U)
+** [[Sportfördergruppe der Bundeswehr]] Warendorf (TerrFüKdoBw)
+** Zentrum für Sportmedizin der Bundeswehr (ZSan)
+** weitere Dienststellen
+
+* [[Wesel]]
+** [[Schill-Kaserne (Wesel)|Schill-Kaserne]]
+*** [[Dienstältester Deutscher Offizier / Deutscher Anteil 1st NATO Signal Battalion]] (CIR)
+*** weitere Dienststellen
+
+* [[Winterberg]]
+** weitere Dienststellen
+
+== Einzelnachweise ==
+<references />
+
+{{Hinweis Seiten-Koordinaten|linked=1}}
+
+{{Navigationsleiste Bundeswehrstandorte in Deutschland}}
+
+[[Kategorie:Liste (militärische Einrichtungen)|Bundeswehrstandorte #Nordrheinwestfalen]]

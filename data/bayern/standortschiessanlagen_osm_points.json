@@ -1,0 +1,21 @@
+[
+  {
+    "id": "way-120608699",
+    "name": "Standort-Hallenschießanlage Bad Reichenhall/Bischofswiesen",
+    "lat": 47.639289,
+    "lon": 12.961361,
+    "bundesland": "Bayern",
+    "bundeslandSlug": "bayern",
+    "category": "military",
+    "subtype": "range",
+    "radiusMeters": 1000,
+    "tags": {
+      "military": "range",
+      "source": "OpenStreetMap/Overpass",
+      "osm_id": "way/120608699",
+      "bundesland": "Bayern",
+      "bundesland_slug": "bayern",
+      "note": "Öffentlicher OSM-Treffer military=range; als Mittelpunkt der OSM-Geometrie übernommen."
+    }
+  }
+]

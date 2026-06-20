@@ -1,7 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "Bash(python -m http.server 8000)"
+      "Bash(python -m http.server 8000)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -sL -o data/kreise.geojson \"https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/4_kreise/4_niedrig.geo.json\")",
+      "Bash(rm -f data/kreise.geojson)",
+      "Bash(curl -sL -o data/kreise_ods.geojson \"https://public.opendatasoft.com/api/explore/v2.1/catalog/datasets/georef-germany-kreis/exports/geojson?lang=de&timezone=Europe%2FBerlin\")"
     ]
   }
 }

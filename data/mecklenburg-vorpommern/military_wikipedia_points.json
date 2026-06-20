@@ -1,0 +1,38 @@
+{
+  "points": [
+    {
+      "id": "wikipedia-mecklenburg-vorpommern-cammin-prangendorf",
+      "name": "Graf-Yorck-Kaserne (Cammin-Prangendorf)",
+      "lat": 53.983333333333334,
+      "lon": 12.35,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Mecklenburg-Vorpommern",
+        "bundesland": "Mecklenburg-Vorpommern",
+        "wikipedia_location": "Cammin-Prangendorf",
+        "wikipedia_facilities": "Graf-Yorck-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    },
+    {
+      "id": "wikipedia-mecklenburg-vorpommern-kramerhof-ot-parow",
+      "name": "Strelasund-Kaserne (Kramerhof, OT Parow)",
+      "lat": 54.3570673,
+      "lon": 13.0779422,
+      "category": "military",
+      "subtype": "barracks",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Mecklenburg-Vorpommern",
+        "bundesland": "Mecklenburg-Vorpommern",
+        "wikipedia_location": "Kramerhof, OT Parow",
+        "wikipedia_facilities": "Strelasund-Kaserne",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    }
+  ]
+}

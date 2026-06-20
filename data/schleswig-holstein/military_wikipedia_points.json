@@ -1,0 +1,21 @@
+{
+  "points": [
+    {
+      "id": "wikipedia-schleswig-holstein-brekendorf",
+      "name": "Abgesetzter Technischer Zug 245 (Brekendorf)",
+      "lat": 54.416666666666664,
+      "lon": 9.633333333333333,
+      "category": "military",
+      "subtype": "communications_facility",
+      "radiusMeters": 1000,
+      "tags": {
+        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Schleswig-Holstein",
+        "bundesland": "Schleswig-Holstein",
+        "wikipedia_location": "Brekendorf",
+        "wikipedia_facilities": "Abgesetzter Technischer Zug 245",
+        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
+      }
+    }
+  ]
+}

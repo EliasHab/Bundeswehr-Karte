@@ -1,0 +1,24 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-bremen-081-bremen-betonstrasse",
+      "name": "BImA-Portfolio: 28777 Bremen Betonstraße",
+      "lat": 53.2040573,
+      "lon": 8.5243155,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bremen",
+        "plz": "28777",
+        "bundestagswahlkreis": "55",
+        "address_text": "Bremen Betonstraße",
+        "geocode_query": "28777 Bremen Betonstraße, Bremen, Deutschland",
+        "geocode_display_name": "Betonstraße, 28777, Stadtgebiet Bremen, Freie Hansestadt Bremen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

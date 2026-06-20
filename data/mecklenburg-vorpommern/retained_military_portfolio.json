@@ -1,0 +1,104 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-mecklenburg-vorpommern-097-guestrow-devwinkel-teterower-chaussee-25",
+      "name": "BImA-Portfolio: 18273 Güstrow/Devwinkel Teterower Chaussee 25",
+      "lat": 53.775586,
+      "lon": 12.2486041,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Mecklenburg-Vorpommern",
+        "plz": "18273",
+        "bundestagswahlkreis": "17",
+        "address_text": "Güstrow/Devwinkel Teterower Chaussee 25",
+        "geocode_query": "18273 Güstrow/Devwinkel Teterower Chaussee 25, Mecklenburg-Vorpommern, Deutschland",
+        "geocode_display_name": "Teterower Chaussee, 18273, Güstrow, Mecklenburg-Vorpommern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-mecklenburg-vorpommern-098-trollenhagen-flughafenstrasse-10",
+      "name": "BImA-Portfolio: 17039 Trollenhagen Flughafenstraße 10",
+      "lat": 53.6045054,
+      "lon": 13.2995513,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Mecklenburg-Vorpommern",
+        "plz": "17039",
+        "bundestagswahlkreis": "16",
+        "address_text": "Trollenhagen Flughafenstraße 10",
+        "geocode_query": "17039 Trollenhagen Flughafenstraße 10, Mecklenburg-Vorpommern, Deutschland",
+        "geocode_display_name": "Flughafen Trollenhagen, Flughafenstraße, 17039, Trollenhagen, Mecklenburg-Vorpommern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-mecklenburg-vorpommern-099-schwerin-goerries-zeppelinstrasse-3",
+      "name": "BImA-Portfolio: 19061 Schwerin-Görries Zeppelinstraße 3",
+      "lat": 53.6101566,
+      "lon": 11.3722882,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Mecklenburg-Vorpommern",
+        "plz": "19061",
+        "bundestagswahlkreis": "12",
+        "address_text": "Schwerin-Görries Zeppelinstraße 3",
+        "geocode_query": "19061 Schwerin-Görries Zeppelinstraße 3, Mecklenburg-Vorpommern, Deutschland",
+        "geocode_display_name": "Zeppelinstraße, 19061, Schwerin, Mecklenburg-Vorpommern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-mecklenburg-vorpommern-100-luebtheen-luebbendorfer-chaussee-1",
+      "name": "BImA-Portfolio: 19249 Lübtheen Lübbendorfer Chaussee 1",
+      "lat": 53.3182881,
+      "lon": 11.1023703,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Mecklenburg-Vorpommern",
+        "plz": "19249",
+        "bundestagswahlkreis": "12",
+        "address_text": "Lübtheen Lübbendorfer Chaussee 1",
+        "geocode_query": "19249 Lübtheen Lübbendorfer Chaussee 1, Mecklenburg-Vorpommern, Deutschland",
+        "geocode_display_name": "Lübbendorfer Chaussee, 19249, Lübtheen, Mecklenburg-Vorpommern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-mecklenburg-vorpommern-101-trollenhagen-zum-fliegerhorst-3",
+      "name": "BImA-Portfolio: 17039 Trollenhagen Zum Fliegerhorst 3",
+      "lat": 53.5915161,
+      "lon": 13.2999983,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Mecklenburg-Vorpommern",
+        "plz": "17039",
+        "bundestagswahlkreis": "16",
+        "address_text": "Trollenhagen Zum Fliegerhorst 3",
+        "geocode_query": "17039 Trollenhagen Zum Fliegerhorst 3, Mecklenburg-Vorpommern, Deutschland",
+        "geocode_display_name": "Zum Fliegerhorst, 17039, Trollenhagen, Mecklenburg-Vorpommern",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

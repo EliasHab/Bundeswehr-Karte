@@ -1,0 +1,764 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-108-herford-saarstr-2",
+      "name": "BImA-Portfolio: 32049 Herford Saarstr. 2",
+      "lat": 52.1318328,
+      "lon": 8.6881803,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "32049",
+        "bundestagswahlkreis": "132",
+        "address_text": "Herford Saarstr. 2",
+        "geocode_query": "32049 Herford Saarstr. 2, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Saarstraße, 32049, Herford, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-109-koeln-koelner-strasse-262",
+      "name": "BImA-Portfolio: 51149 Köln Kölner Straße 262",
+      "lat": 50.9066919,
+      "lon": 7.0213225,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "51149",
+        "bundestagswahlkreis": "92",
+        "address_text": "Köln Kölner Straße 262",
+        "geocode_query": "51149 Köln Kölner Straße 262, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Gereon-Kaserne, Kölner Straße, 51149, Köln, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-110-bueren-stoeckerbusch-1",
+      "name": "BImA-Portfolio: 33142 Büren Stöckerbusch 1",
+      "lat": 51.5485752,
+      "lon": 8.6453552,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "33142",
+        "bundestagswahlkreis": "136",
+        "address_text": "Büren Stöckerbusch 1",
+        "geocode_query": "33142 Büren Stöckerbusch 1, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Stöckerbusch, 33142, Bad Wünnenberg, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-111-everswinkel-mehringen",
+      "name": "BImA-Portfolio: 48351 Everswinkel Mehringen",
+      "lat": 51.9087877,
+      "lon": 7.9005401,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "48351",
+        "bundestagswahlkreis": "129",
+        "address_text": "Everswinkel Mehringen",
+        "geocode_query": "48351 Everswinkel Mehringen, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Mehringen, 48351, Everswinkel, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-112-hamm-alter-uentroper-weg-2",
+      "name": "BImA-Portfolio: 59071 Hamm Alter Uentroper Weg 2",
+      "lat": 51.6902624,
+      "lon": 7.8587547,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "59071",
+        "bundestagswahlkreis": "144",
+        "address_text": "Hamm Alter Uentroper Weg 2",
+        "geocode_query": "59071 Hamm Alter Uentroper Weg 2, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Bundesverwaltungsamt, Alter Uentroper Weg, 59071, Hamm, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-113-hamm-schuetzenstr-2",
+      "name": "BImA-Portfolio: 59071 Hamm Schützenstr. 2",
+      "lat": 51.6925107,
+      "lon": 7.8556639,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "59071",
+        "bundestagswahlkreis": "144",
+        "address_text": "Hamm Schützenstr. 2",
+        "geocode_query": "59071 Hamm Schützenstr. 2, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Schützenstraße, 59071, Hamm, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-114-koeln-flughafenstr-1",
+      "name": "BImA-Portfolio: 51147 Köln Flughafenstr. 1",
+      "lat": 50.856412,
+      "lon": 7.1120369,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "51147",
+        "bundestagswahlkreis": "92",
+        "address_text": "Köln Flughafenstr. 1",
+        "geocode_query": "51147 Köln Flughafenstr. 1, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Flughafenstraße, 51147, Köln, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-115-minden-kutenhauser-strasse-72",
+      "name": "BImA-Portfolio: 32425 Minden Kutenhauser Straße 72",
+      "lat": 52.3115004,
+      "lon": 8.9116215,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "32425",
+        "bundestagswahlkreis": "132",
+        "address_text": "Minden Kutenhauser Straße 72",
+        "geocode_query": "32425 Minden Kutenhauser Straße 72, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Kutenhauser Straße, 32425, Minden, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-116-selm-auf-der-koppel-100",
+      "name": "BImA-Portfolio: 59379 Selm Auf der Koppel 100",
+      "lat": 51.653285,
+      "lon": 7.4941488,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "59379",
+        "bundestagswahlkreis": "144",
+        "address_text": "Selm Auf der Koppel 100",
+        "geocode_query": "59379 Selm Auf der Koppel 100, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Auf der Koppel, 59379, Selm, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-117-moenchengladbach-am-rickelrather-weg-35",
+      "name": "BImA-Portfolio: 41179 Mönchengladbach Am Rickelrather Weg 35",
+      "lat": 51.1619637,
+      "lon": 6.3205703,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "41179",
+        "bundestagswahlkreis": "108",
+        "address_text": "Mönchengladbach Am Rickelrather Weg 35",
+        "geocode_query": "41179 Mönchengladbach Am Rickelrather Weg 35, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Am Rickelrather Weg, 41179, Mönchengladbach, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-118-dueren-im-eichenbruch-201",
+      "name": "BImA-Portfolio: 52355 Düren Im Eichenbruch 201",
+      "lat": 50.7778758,
+      "lon": 6.4159414,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "52355",
+        "bundestagswahlkreis": "89",
+        "address_text": "Düren Im Eichenbruch 201",
+        "geocode_query": "52355 Düren Im Eichenbruch 201, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Tennisgemeinschaft Gürzenich-Wald e.V., Im Eichenbruch, 52355, Düren, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-119-dueren-im-eichenbruch-201",
+      "name": "BImA-Portfolio: 52355 Düren Im Eichenbruch 201",
+      "lat": 50.7778758,
+      "lon": 6.4159414,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "52355",
+        "bundestagswahlkreis": "89",
+        "address_text": "Düren Im Eichenbruch 201",
+        "geocode_query": "52355 Düren Im Eichenbruch 201, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Tennisgemeinschaft Gürzenich-Wald e.V., Im Eichenbruch, 52355, Düren, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-120-dueren-im-eichenbruch-201",
+      "name": "BImA-Portfolio: 52355 Düren Im Eichenbruch 201",
+      "lat": 50.7778758,
+      "lon": 6.4159414,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "52355",
+        "bundestagswahlkreis": "89",
+        "address_text": "Düren Im Eichenbruch 201",
+        "geocode_query": "52355 Düren Im Eichenbruch 201, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Tennisgemeinschaft Gürzenich-Wald e.V., Im Eichenbruch, 52355, Düren, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-121-haltern-am-see-stadt",
+      "name": "BImA-Portfolio: 45721 Haltern am See, Stadt",
+      "lat": 51.7412932,
+      "lon": 7.182726,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "45721",
+        "bundestagswahlkreis": "121",
+        "address_text": "Haltern am See, Stadt",
+        "geocode_query": "45721 Haltern am See, Stadt, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Feuerwehr Haltern Stadt, Holtwicker Straße, 45721, Haltern am See, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-122-niederkruechten-roermonder-strasse-40",
+      "name": "BImA-Portfolio: 41372 Niederkrüchten Roermonder Straße 40",
+      "lat": 51.2099528,
+      "lon": 6.1336276,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "41372",
+        "bundestagswahlkreis": "110",
+        "address_text": "Niederkrüchten Roermonder Straße 40",
+        "geocode_query": "41372 Niederkrüchten Roermonder Straße 40, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Roermonder Straße, 41372, Niederkrüchten, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-123-rheine-ohner-damm-46",
+      "name": "BImA-Portfolio: 48432 Rheine Ohner Damm 46",
+      "lat": 52.280048,
+      "lon": 7.3909956,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "48432",
+        "bundestagswahlkreis": "123",
+        "address_text": "Rheine Ohner Damm 46",
+        "geocode_query": "48432 Rheine Ohner Damm 46, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Ohner Damm, 48432, Rheine, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-124-rheine-ohner-damm-46",
+      "name": "BImA-Portfolio: 48432 Rheine Ohner Damm 46",
+      "lat": 52.280048,
+      "lon": 7.3909956,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "48432",
+        "bundestagswahlkreis": "123",
+        "address_text": "Rheine Ohner Damm 46",
+        "geocode_query": "48432 Rheine Ohner Damm 46, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Ohner Damm, 48432, Rheine, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-125-reichshof-mohrenbacher-strasse-k53",
+      "name": "BImA-Portfolio: 51580 Reichshof Mohrenbacher Straße K53",
+      "lat": 50.9234478,
+      "lon": 7.760012,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "51580",
+        "bundestagswahlkreis": "98",
+        "address_text": "Reichshof Mohrenbacher Straße K53",
+        "geocode_query": "51580 Reichshof Mohrenbacher Straße K53, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Mohrenbacher Straße, 51580, Reichshof, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-126-hamm-frielicker-weg-211",
+      "name": "BImA-Portfolio: 59073 Hamm Frielicker Weg 211",
+      "lat": 51.7170069,
+      "lon": 7.8316476,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "59073",
+        "bundestagswahlkreis": "144",
+        "address_text": "Hamm Frielicker Weg 211",
+        "geocode_query": "59073 Hamm Frielicker Weg 211, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Frielicker Weg, 59073, Hamm, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-127-troisdorf-alte-koelner-strasse-1",
+      "name": "BImA-Portfolio: 53842 Troisdorf Alte Kölner Straße 1",
+      "lat": 50.8582298,
+      "lon": 7.1844655,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "53842",
+        "bundestagswahlkreis": "96",
+        "address_text": "Troisdorf Alte Kölner Straße 1",
+        "geocode_query": "53842 Troisdorf Alte Kölner Straße 1, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Alte Kölner Straße, 53842, Troisdorf, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-128-bielefeld-detmolder-str-440",
+      "name": "BImA-Portfolio: 33605 Bielefeld Detmolder Str. 440",
+      "lat": 51.9970897,
+      "lon": 8.5890431,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "33605",
+        "bundestagswahlkreis": "131",
+        "address_text": "Bielefeld Detmolder Str. 440",
+        "geocode_query": "33605 Bielefeld Detmolder Str. 440, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Detmolder Straße, 33605, Bielefeld, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-129-bielefeld-jagdweg-3",
+      "name": "BImA-Portfolio: 33605 Bielefeld Jagdweg 3",
+      "lat": 51.99733,
+      "lon": 8.5834118,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "33605",
+        "bundestagswahlkreis": "131",
+        "address_text": "Bielefeld Jagdweg 3",
+        "geocode_query": "33605 Bielefeld Jagdweg 3, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Naafi, Jagdweg, 33605, Bielefeld, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-130-bielefeld-lipper-hellweg-243",
+      "name": "BImA-Portfolio: 33605 Bielefeld Lipper Hellweg 243",
+      "lat": 51.9926921,
+      "lon": 8.5859513,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "33605",
+        "bundestagswahlkreis": "131",
+        "address_text": "Bielefeld Lipper Hellweg 243",
+        "geocode_query": "33605 Bielefeld Lipper Hellweg 243, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Lipper Hellweg, 33605, Bielefeld, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-131-duesseldorf-gruetersaaper-weg",
+      "name": "BImA-Portfolio: 40213 Düsseldorf Grütersaaper Weg",
+      "lat": 51.264793,
+      "lon": 6.8536761,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "40213",
+        "bundestagswahlkreis": "105",
+        "address_text": "Düsseldorf Grütersaaper Weg",
+        "geocode_query": "40213 Düsseldorf Grütersaaper Weg, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Segelfluggelände Düsseldorf-Wolfsaap, Grütersaaper Weg, 40472, Düsseldorf, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-132-eschweiler-phoenixstrasse-1",
+      "name": "BImA-Portfolio: 52249 Eschweiler Phönixstraße 1",
+      "lat": 50.806508,
+      "lon": 6.2400837,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "52249",
+        "bundestagswahlkreis": "87",
+        "address_text": "Eschweiler Phönixstraße 1",
+        "geocode_query": "52249 Eschweiler Phönixstraße 1, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Eschweiler-Aue, Phönixstraße, 52249, Eschweiler, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-133-krefeld-stadt-stockweg-10",
+      "name": "BImA-Portfolio: 47804 Krefeld, Stadt Stockweg 10",
+      "lat": 51.2962091,
+      "lon": 6.4991649,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "47804",
+        "bundestagswahlkreis": "109",
+        "address_text": "Krefeld, Stadt Stockweg 10",
+        "geocode_query": "47804 Krefeld, Stadt Stockweg 10, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Stockweg, 47804, Krefeld, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-134-moenchengladbach-kaldenkirchener-strasse-131",
+      "name": "BImA-Portfolio: 41065 Mönchengladbach Kaldenkirchener Straße 131",
+      "lat": 51.2254705,
+      "lon": 6.4311287,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "41065",
+        "bundestagswahlkreis": "108",
+        "address_text": "Mönchengladbach Kaldenkirchener Straße 131",
+        "geocode_query": "41065 Mönchengladbach Kaldenkirchener Straße 131, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Kaldenkirchener Straße, 41066, Mönchengladbach, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-135-soest-hiddingser-weg-125",
+      "name": "BImA-Portfolio: 59494 Soest Hiddingser Weg 125",
+      "lat": 51.5507305,
+      "lon": 8.11226,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "59494",
+        "bundestagswahlkreis": "145",
+        "address_text": "Soest Hiddingser Weg 125",
+        "geocode_query": "59494 Soest Hiddingser Weg 125, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Hiddingser Weg, 59494, Soest, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-136-siegen-herderstrasse-2",
+      "name": "BImA-Portfolio: 57072 Siegen Herderstraße 2",
+      "lat": 50.8839,
+      "lon": 8.0182952,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "57072",
+        "bundestagswahlkreis": "147",
+        "address_text": "Siegen Herderstraße 2",
+        "geocode_query": "57072 Siegen Herderstraße 2, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Herderstraße, 57072, Siegen, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-137-iserlohn-im-elsensiepen-15",
+      "name": "BImA-Portfolio: 58640 Iserlohn Im Elsensiepen 15",
+      "lat": 51.4053148,
+      "lon": 7.7256657,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "58640",
+        "bundestagswahlkreis": "149",
+        "address_text": "Iserlohn Im Elsensiepen 15",
+        "geocode_query": "58640 Iserlohn Im Elsensiepen 15, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Im Elsensiepen, 58640, Iserlohn, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-138-duesseldorf-knittkuhler-str-2",
+      "name": "BImA-Portfolio: 40629 Düsseldorf Knittkuhler Str. 2",
+      "lat": 51.2595479,
+      "lon": 6.8792203,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "40629",
+        "bundestagswahlkreis": "105",
+        "address_text": "Düsseldorf Knittkuhler Str. 2",
+        "geocode_query": "40629 Düsseldorf Knittkuhler Str. 2, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Knittkuhler Straße, 40629, Düsseldorf, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-139-muenster-hoher-heckenweg-284",
+      "name": "BImA-Portfolio: 48149 Münster Hoher Heckenweg 284",
+      "lat": 51.9920793,
+      "lon": 7.6503325,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "48149",
+        "bundestagswahlkreis": "128",
+        "address_text": "Münster Hoher Heckenweg 284",
+        "geocode_query": "48149 Münster Hoher Heckenweg 284, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Hoher Heckenweg, 48157, Münster, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-140-moenchengladbach-queens-avenue-u-a-114",
+      "name": "BImA-Portfolio: 41179 Mönchengladbach Queens Avenue u.a. 114",
+      "lat": 51.1755603,
+      "lon": 6.3155786,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "41179",
+        "bundestagswahlkreis": "108",
+        "address_text": "Mönchengladbach Queens Avenue u.a. 114",
+        "geocode_query": "41179 Mönchengladbach Queens Avenue u.a. 114, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Queens Avenue, 41179, Mönchengladbach, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-141-guetersloh-princess-royal-barracks-269",
+      "name": "BImA-Portfolio: 33334 Gütersloh Princess Royal Barracks 269",
+      "lat": 51.9256265,
+      "lon": 8.3050548,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "33334",
+        "bundestagswahlkreis": "131",
+        "address_text": "Gütersloh Princess Royal Barracks 269",
+        "geocode_query": "33334 Gütersloh Princess Royal Barracks 269, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "ehem. Princess Royal Barracks, Gütersloh, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-142-bielefeld-jagdweg-75",
+      "name": "BImA-Portfolio: 33604 Bielefeld Jagdweg 75",
+      "lat": 51.9924212,
+      "lon": 8.5802131,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "33604",
+        "bundestagswahlkreis": "131",
+        "address_text": "Bielefeld Jagdweg 75",
+        "geocode_query": "33604 Bielefeld Jagdweg 75, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Jagdweg, 33605, Bielefeld, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-143-guetersloh-mansergh-barracks-1",
+      "name": "BImA-Portfolio: 33332 Gütersloh Mansergh Barracks 1",
+      "lat": 51.8975446,
+      "lon": 8.4105867,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "33332",
+        "bundestagswahlkreis": "131",
+        "address_text": "Gütersloh Mansergh Barracks 1",
+        "geocode_query": "33332 Gütersloh Mansergh Barracks 1, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Ehem. Mansergh Barracks, Gütersloh, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-144-paderborn-husarenstrasse-1",
+      "name": "BImA-Portfolio: 33098 Paderborn Husarenstraße 1",
+      "lat": 51.7565702,
+      "lon": 8.7186202,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "33098",
+        "bundestagswahlkreis": "136",
+        "address_text": "Paderborn Husarenstraße 1",
+        "geocode_query": "33098 Paderborn Husarenstraße 1, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Husarenstraße, 33104, Paderborn, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-nordrhein-westfalen-145-bielefeld-oldentruper-strasse-65",
+      "name": "BImA-Portfolio: 33604 Bielefeld Oldentruper Straße 65",
+      "lat": 52.0131675,
+      "lon": 8.5615408,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Nordrhein-Westfalen",
+        "plz": "33604",
+        "bundestagswahlkreis": "131",
+        "address_text": "Bielefeld Oldentruper Straße 65",
+        "geocode_query": "33604 Bielefeld Oldentruper Straße 65, Nordrhein-Westfalen, Deutschland",
+        "geocode_display_name": "Oldentruper Straße, 33604, Bielefeld, Nordrhein-Westfalen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

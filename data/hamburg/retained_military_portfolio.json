@@ -1,0 +1,24 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-hamburg-082-hamburg-mueggenburgerstrasse-23",
+      "name": "BImA-Portfolio: 20539 Hamburg Müggenburgerstraße 23",
+      "lat": 53.5206718,
+      "lon": 10.011993,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hamburg",
+        "plz": "20539",
+        "bundestagswahlkreis": "18",
+        "address_text": "Hamburg Müggenburgerstraße 23",
+        "geocode_query": "20539 Hamburg Müggenburgerstraße 23, Hamburg, Deutschland",
+        "geocode_display_name": "Veddel ESTW-A, Harburger Chaussee, 20539, Hamburg",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+Die '''Liste der Bundeswehrstandorte in Sachsen-Anhalt''' zeigt alle derzeit aktuellen Standorte, in denen Einheiten oder Posten der Bundeswehr im Bundesland [[Sachsen-Anhalt]] stationiert sind. Verlegungen der Einheiten zu anderen Standorten, Umbenennung und Auflösungen sowie Schließungen von Liegenschaften bzw. Standorten,<ref name="SchließungenKonzept2011">{{Internetquelle | url=http://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ | titel=Stationierungsplanung nach Bundesländern | titelerg=Letzte Änderung der Tabellen: 17. April 2013 | hrsg=Bundesministerium der Verteidigung | werk=Stationierungskonzept 2011 | datum=2013-04-29 | zugriff=2013-10-26 | kommentar=Schließungen}}</ref> sind in Klammern beschrieben. Die Abkürzungen, welche in Klammern hinter der jeweiligen Dienststelle bzw. Teilen von einer solchen aufgeführt sind, kennzeichnen die Zugehörigkeit zur jeweiligen Teilstreitkraft bzw. zum jeweiligen Organisationsbereich und stehen für:
+
+1. Teilstreitkräfte und Zentrale Organisationsbereiche:
+[[Heer (Bundeswehr)|Heer]] (H),
+[[Luftwaffe (Bundeswehr)|Luftwaffe]] (L),
+[[Deutsche Marine|Marine]] (M),
+[[Streitkräftebasis]] (SKB),
+[[Cyber- und Informationsraum]] (CIR),
+[[Zentraler Sanitätsdienst der Bundeswehr|Zentraler Sanitätsdienst]] (ZSan).
+
+2. [[Organisationsbereich Ausrüstung, Informationstechnik und Nutzung]] (AIN).
+
+3. [[Organisationsbereich Personal]] (P).
+
+4. [[Organisationsbereich Infrastruktur, Umweltschutz und Dienstleistungen]] (IUD).
+
+Die Abkürzung ''ZMZ'' steht für die [[Zivil-Militärische Zusammenarbeit]]. Verbindungs-Dienststellen der ZMZ sind teilaktiv. Sie werden durch einen Stabsoffizier geführt, welcher als Vertreter der Bundeswehr im Kreis bzw. im Regierungsbezirk fungiert. Er ist mit dem Truppenausweis als Dienstausweis ausgerüstet.
+
+Die Liste enthält außerdem Standorte, die von der Bundeswehr wegen ihrer geringen Dienstpostenanzahl offiziell nicht mehr als „Bundeswehrstandort“ bezeichnet werden. Jedoch sind dort weiterhin Bundeswehrangehörige stationiert. Die Standorte verbleiben lediglich zu Informationszwecken in der Liste. Sie sind in der Auflistung mit dem Zusatz „weniger als 15 Dienstposten“ versehen.
+
+== Standorte ==
+
+{{Positionskarte+
+ | Deutschland Sachsen-Anhalt
+ | width=700
+ | float=right
+ | caption=Bundeswehrstandorte in Sachsen-Anhalt
+ | places=
+{{Positionskarte~
+  | Deutschland Sachsen-Anhalt
+  | label=[[Blankenburg (Harz)|Blankenburg]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=10/58
+  | lat=51/48
+  | region=DE-ST
+ }}
+{{Positionskarte~
+  | Deutschland Sachsen-Anhalt
+  | label=[[Burg (bei Magdeburg)|Burg]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=11/54/42
+  | lat=52/15/2
+  | region=DE-ST
+ }}
+{{Positionskarte~
+  | Deutschland Sachsen-Anhalt
+  | label=[[Truppenübungsplatz Altmark|TrÜbPl Altmark]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=11/32/10
+  | lat=52/26/36
+  | region=DE-ST
+ }}
+{{Positionskarte~
+  | Deutschland Sachsen-Anhalt
+  | label=[[Halberstadt]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=11/3
+  | lat=51/54
+  | region=DE-ST
+ }}
+{{Positionskarte~
+  | Deutschland Sachsen-Anhalt
+  | label=[[Halle (Saale)|Halle]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=11/58
+  | lat=51/29
+  | region=DE-ST
+ }}
+{{Positionskarte~
+  | Deutschland Sachsen-Anhalt
+  | label=[[Havelberg]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=12/4
+  | lat=52/50
+  | region=DE-ST
+ }}
+{{Positionskarte~
+  | Deutschland Sachsen-Anhalt
+  | label=[[Magdeburg]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=11/37
+  | lat=52/8
+  | region=DE-ST
+ }}
+{{Positionskarte~
+  | Deutschland Sachsen-Anhalt
+  | label=[[Truppenübungsplatz Altengrabow|TrÜbPl Altengrabow]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=12/13/17.4
+  | lat=52/9/26.3
+  | region=DE-ST
+ }}
+{{Positionskarte~
+  | Deutschland Sachsen-Anhalt
+  | label=[[Naumburg (Saale)|Naumburg]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=11/49
+  | lat=51/9
+  | region=DE-ST
+ }}
+{{Positionskarte~
+  | Deutschland Sachsen-Anhalt
+  | label=[[Weißenfels]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=11/59/18
+  | lat=51/11/33
+  | region=DE-ST
+ }}
+ }}
+* [[Blankenburg (Harz)]]
+** [[Feldwebel-Anton-Schmid-Kaserne]]
+*** Versorgungs- und Instandsetzungszentrum Sanitätsmaterial Blankenburg (ZMZ) (ZSan)
+*** Bundeswehrfeuerwehr Versorgungs- und Instandsetzungszentrum (IUD)
+*** weitere Dienststellen
+
+* [[Burg (bei Magdeburg)]]
+** [[Clausewitz-Kaserne (Burg)|Clausewitz-Kaserne]]
+*** Stab [[Logistikregiment 1]] (SKB)
+*** Stabskompanie Logistikregiment 1 (SKB) (ab 2021)
+*** Logistikbataillon 171 „SACHSEN-ANHALT“ (SKB)
+*** Kraftfahrausbildungszentrum Burg (SKB)
+*** 8./[[Feldjägerregiment 1]] (SKB)
+*** Logistikzentrum der Bundeswehr [[Logistikzentrum der Bundeswehr|(LogZBw)]] Logistische Steuerstelle 3 (SKB)
+*** Familienbetreuungszentrum Burg ([[TerrFüKdoBw]])
+*** Sanitätsversorgungszentrum Burg (ZSan)
+*** Bundeswehr-Dienstleistungszentrum Burg (IUD)
+*** weitere Dienststellen
+
+* Hansestadt [[Gardelegen]], Ortsteil [[Letzlingen]] {{Anker|Gardelegen}}
+** [[Altmark-Kaserne]]
+*** [[Gefechtsübungszentrum Heer]] (H)
+*** Sanitätsstaffel Einsatz Gardelegen (ZSan)
+*** Sanitätsversorgungszentrum Gardelegen (ZSan)
+*** Bundeswehrfeuerwehr Truppenübungsplatz (IUD)
+*** weitere Dienststellen
+
+* [[Halberstadt]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+* [[Halle (Saale)]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Havelberg]]
+** [[Elb-Havel-Kaserne]]
+*** Panzerpionierbataillon 803 (ZMZ) (H)
+*** Schweres Pionierbataillon 901 (ta) (H)
+*** 4./Versorgungsbataillon 142 (H)
+*** Sanitätsversorgungszentrum Havelberg (ZSan)
+*** weitere Dienststellen
+
+* [[Magdeburg]]
+** Liegenschaft Am Buckauer Tor 2
+*** [[Landeskommando Sachsen-Anhalt]] (SKB)
+*** weitere Dienststellen
+** Liegenschaft August-Bebel-Damm 12
+*** Karrierecenter der Bundeswehr (P)
+
+* [[Möckern]]
+** [[Truppenübungsplatz Altengrabow]] (SKB)
+** Bundeswehrfeuerwehr Truppenübungsplatz (IUD)
+** weitere Dienststellen
+
+* [[Naumburg (Saale)]]
+** Liegenschaft Kösener Straße 41–47, 50–52
+*** [[Bundeswehrfachschule]] Naumburg (Saale) (P)
+*** [[Bundessprachenamt]] Außenstelle Naumburg (P)
+**** Bundessprachenamt III. Inspektion (P)
+*** weitere Dienststellen
+
+* [[Weißenfels]]
+** [[Sachsen-Anhalt-Kaserne]]
+*** [[Kommando Sanitätsdienstliche Einsatzunterstützung]] (ZSan)
+*** Sanitätsregiment 1 (ZMZ) (ZSan)
+*** Sanitätsversorgungszentrum Weißenfels (ZSan)
+*** weitere Dienststellen
+** Bundeswehr-Dienstleistungszentrum Weißenfels (IUD)
+
+== Einzelnachweise ==
+<references />
+{{Navigationsleiste Bundeswehrstandorte in Deutschland}}
+
+[[Kategorie:Liste (militärische Einrichtungen)|Bundeswehrstandorte #Sachsenanhalt]]

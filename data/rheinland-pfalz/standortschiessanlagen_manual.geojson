@@ -1,0 +1,62 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.340892195701601,
+              49.20786920617637
+            ],
+            [
+              8.34068298339844,
+              49.20817413461812
+            ],
+            [
+              8.339878320693972,
+              49.208331855488
+            ],
+            [
+              8.339717388153078,
+              49.20826876720044
+            ],
+            [
+              8.335554599761965,
+              49.208854083221674
+            ],
+            [
+              8.335222005844118,
+              49.208054967404976
+            ],
+            [
+              8.340082168579103,
+              49.207413562471544
+            ],
+            [
+              8.34090292453766,
+              49.20784817655934
+            ],
+            [
+              8.340892195701601,
+              49.20786920617637
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "local:mpu8bfkb-6y5x1j",
+        "name": "Standortschießanlage Germersheim",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Rheinland-Pfalz",
+        "bundeslandSlug": "rheinland-pfalz",
+        "riskRadiusMeters": 1000,
+        "note": "Standortschießanlage; manuell aus öffentlicher Kartenansicht ergänzt.",
+        "source": "Benutzerimport eigene-gebiete (1).geojson"
+      }
+    }
+  ]
+}

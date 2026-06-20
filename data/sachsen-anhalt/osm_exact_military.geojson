@@ -1,0 +1,144 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.5290502,
+              52.4465169
+            ],
+            [
+              11.5301322,
+              52.4445058
+            ],
+            [
+              11.5307669,
+              52.4433302
+            ],
+            [
+              11.5316327,
+              52.4416557
+            ],
+            [
+              11.5347369,
+              52.441712
+            ],
+            [
+              11.5347374,
+              52.4416681
+            ],
+            [
+              11.534738,
+              52.4416152
+            ],
+            [
+              11.5347384,
+              52.4415832
+            ],
+            [
+              11.5347448,
+              52.4415039
+            ],
+            [
+              11.5347548,
+              52.4413304
+            ],
+            [
+              11.5356833,
+              52.4413522
+            ],
+            [
+              11.5356735,
+              52.4415544
+            ],
+            [
+              11.5385226,
+              52.4416012
+            ],
+            [
+              11.5385053,
+              52.4417653
+            ],
+            [
+              11.5383651,
+              52.4418451
+            ],
+            [
+              11.5356263,
+              52.4476212
+            ],
+            [
+              11.5468487,
+              52.4497659
+            ],
+            [
+              11.5463551,
+              52.4503936
+            ],
+            [
+              11.5443381,
+              52.4498967
+            ],
+            [
+              11.5438875,
+              52.4507337
+            ],
+            [
+              11.5409693,
+              52.4500798
+            ],
+            [
+              11.5398749,
+              52.4524598
+            ],
+            [
+              11.5377954,
+              52.4520221
+            ],
+            [
+              11.5333321,
+              52.4511435
+            ],
+            [
+              11.5312712,
+              52.4507356
+            ],
+            [
+              11.5331061,
+              52.4473228
+            ],
+            [
+              11.5323345,
+              52.4471673
+            ],
+            [
+              11.5290502,
+              52.4465169
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-364447899-altmark-kaserne-gardelegen-letzlingen",
+        "name": "Altmark-Kaserne (Gardelegen Letzlingen)",
+        "category": "military",
+        "subtype": "barracks",
+        "bundesland": "Sachsen-Anhalt",
+        "bundeslandSlug": "sachsen-anhalt",
+        "riskRadiusMeters": 1000,
+        "source": "OpenStreetMap/Nominatim",
+        "source_url": "https://www.openstreetmap.org/way/364447899",
+        "osm_type": "way",
+        "osm_id": 364447899,
+        "osm_category": "military",
+        "osm_subtype": "barracks",
+        "display_name": "Altmark-Kaserne, 1, Salchauer Chaussee, Letzlingen, Gardelegen, Altmarkkreis Salzwedel, Sachsen-Anhalt, 39638, Deutschland",
+        "note": "Genaue Geometrie aus öffentlichem OSM/Nominatim-Treffer; ersetzt grobe Punktmarkierung."
+      }
+    }
+  ]
+}

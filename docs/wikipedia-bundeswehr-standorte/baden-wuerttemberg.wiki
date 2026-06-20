@@ -1,0 +1,634 @@
+Die '''Liste der Bundeswehrstandorte in Baden-Württemberg''' zeigt alle derzeit aktuellen Standorte, in denen Einheiten oder Posten der Bundeswehr im Bundesland [[Baden-Württemberg]] stationiert sind. Verlegungen der Einheiten zu anderen Standorten, Umbenennung und Auflösungen sowie Schließungen von Liegenschaften bzw. Standorten,<ref name="SchließungenKonzept2011">{{Internetquelle | url=http://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ | titel=Stationierungsplanung nach Bundesländern | titelerg=Letzte Änderung der Tabellen: 17. April 2013 | hrsg=Bundesministerium der Verteidigung | werk=Stationierungskonzept 2011 | datum=2013-04-29 | abruf=2013-10-26 | kommentar=Schließungen}}</ref> sind in Klammern beschrieben. Die Abkürzungen, welche in Klammern hinter der jeweiligen Dienststelle bzw. Teilen von einer solchen aufgeführt sind, kennzeichnen die Zugehörigkeit zur jeweiligen Teilstreitkraft bzw. zum jeweiligen Organisationsbereich und stehen für:
+
+1. Teilstreitkräfte und Zentrale Organisationsbereiche:
+[[Heer (Bundeswehr)|Heer]] (H),
+[[Luftwaffe (Bundeswehr)|Luftwaffe]] (L),
+[[Deutsche Marine|Marine]] (M),
+[[Streitkräftebasis]] (SKB),
+[[Cyber- und Informationsraum]] (CIR),
+[[Zentraler Sanitätsdienst der Bundeswehr|Zentraler Sanitätsdienst]] (ZSan).
+
+2. [[Organisationsbereich Ausrüstung, Informationstechnik und Nutzung]] (AIN).
+
+3. [[Organisationsbereich Personal]] (P).
+
+4. [[Organisationsbereich Infrastruktur, Umweltschutz und Dienstleistungen]] (IUD).
+
+Die Abkürzung ''ZMZ'' steht für die [[Zivil-Militärische Zusammenarbeit]]. Verbindungs-Dienststellen der ZMZ sind teilaktiv. Sie werden durch einen Stabsoffizier geführt, welcher als Vertreter der Bundeswehr im Kreis bzw. im Regierungsbezirk fungiert. Er ist mit dem Truppenausweis als Dienstausweis ausgerüstet.
+
+Die Liste enthält außerdem Standorte, die von der Bundeswehr wegen ihrer geringen Dienstpostenanzahl offiziell nicht mehr als „Bundeswehrstandort“ bezeichnet werden. Jedoch sind dort weiterhin Bundeswehrangehörige stationiert. Die Standorte verbleiben lediglich zu Informationszwecken in der Liste. Sie sind in der Auflistung mit dem Zusatz „weniger als 15 Dienstposten“ versehen.
+
+== Standorte ==
+{{Positionskarte+
+ | Deutschland Baden-Württemberg
+ | width=700
+ | float=right
+ | caption=Bundeswehrstandorte in Baden-Württemberg
+ | places=
+ {{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Baden-Baden]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/14
+  | lat=48/46
+  | region=DE-BW
+ }}
+ {{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Bruchsal]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=8/36
+  | lat=49/7
+  | region=DE-BW
+ }}
+ {{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Calw]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=8.771563
+  | lat=48.708497
+  | region=DE-BW
+ }}
+ {{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Donaueschingen]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=8/30
+  | lat=47/57  
+  | region=DE-BW
+ }}
+  {{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Dornstadt]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=9/57
+  | lat=48/28
+  | region=DE-BW
+ }}
+ {{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Dunningen]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/30/
+  | lat=48/13/
+  | region=DE-BW
+ }}
+ {{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Ellwangen (Jagst)|Ellwangen]]
+  | label_size=70
+  | marksize=6
+  | position=7
+  | long=10/8
+  | lat=48/58
+  | region=DE-BW
+ }}
+ {{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Freiburg im Breisgau|Freiburg]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=7/51
+  | lat=48/0
+  | region=DE-BW
+ }}
+ {{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Friedrichshafen]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=9/29
+  | lat=47/39
+  | region=DE-BW
+ }}
+ {{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Hardheim]]
+  | label_size=70
+  | marksize=6
+  | position=2
+  | long=9/28
+  | lat=49/37
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Heidelberg]]
+  | label_size=70
+  | marksize=6
+  | position=6
+  | long=8/43
+  | lat=49/25
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Immenstaad am Bodensee|Immenstaad]]
+  | label_size=70
+  | marksize=6
+  | position=1
+  | long=9/22
+  | lat=47/40  
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Karlsruhe]]
+  | label_size=70
+  | marksize=6
+  | position=6
+  | long=8/24/3
+  | lat=49/2/36
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Konstanz]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/11
+  | lat=47/40 
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Lauda-Königshofen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/43
+  | lat=49/33
+| region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Laupheim]]
+  | label_size=70
+  | marksize=15
+  | position=9
+  | long=9/53
+  | lat=48/14
+  | region=DE-BW
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Mannheim]]
+  | label_size=70
+  | marksize=6
+  | position=11
+  | long=8/30/41.6
+  | lat=49/28/34.8
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Meßstetten]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=8/58
+  | lat=48/11
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Müllheim im Markgräflerland|Müllheim]]
+  | label_size=70
+  | marksize=6
+  | position=1
+  | long=7/38
+  | lat=47/48
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Neckarzimmern]]
+  | label_size=70
+  | marksize=6
+  | position=1
+  | long=9/8
+  | lat=49/19
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Niederstetten]]
+  | label_size=70
+  | marksize=15
+  | position=9
+  | long=9/55
+  | lat=49/24
+  | region=DE-BW
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Oberkochen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=10/6
+  | lat=48/47
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Oberndorf am Neckar]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=8/34
+  | lat=48/17
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Pforzheim]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=8/42  
+  | lat=48/53
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Pfullendorf]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=9/15
+  | lat=47/55  
+| region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Ravensburg]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/37
+  | lat=47/47
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Schwäbisch Gmünd]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/48
+  | lat=48/48
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Setzingen]]
+  | label_size=70
+  | marksize=6
+  | position=12
+  | long=10/8
+  | lat=48/32 
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Stuttgart]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=9/15/7.9
+  | lat=48/48/34.6
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Stetten am kalten Markt]]
+  | label_size=70
+  | marksize=6
+  | position=4
+  | long=9/3/52
+  | lat=48/7/45
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/4/17.8
+  | lat=48/7/48.7
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Stockach]]
+  | label_size=70
+  | marksize=6
+  | position=9
+  | long=9/1
+  | lat=47/51
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Todtnau]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=7/57
+  | lat=47/50
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Überlingen]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/9
+  | lat=47/46
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Ulm]]
+  | label_size=70
+  | marksize=6
+  | position=8
+  | long=9/59
+  | lat=48/24
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Ummendorf (bei Biberach)|Ummendorf]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/50
+  | lat=48/4  
+| region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Walldürn]]
+  | label_size=70
+  | marksize=6
+  | position=bottom
+  | long=9/22
+  | lat=49/35
+  | region=DE-BW
+ }}
+{{Positionskarte~
+  | Deutschland Baden-Württemberg
+  | label=[[Weinheim]]
+  | label_size=70
+  | marksize=6
+  | position=3
+  | long=8/40
+  | lat=49/33
+  | region=DE-BW
+ }}
+ }}
+
+* [[Baden-Baden]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Freiburg (AIN)
+
+* [[Bruchsal]]
+** [[General-Dr.-Speidel-Kaserne]]
+*** [[ABC-Abwehrkommando der Bundeswehr]] (SKB)
+*** [[ABC-Abwehrbataillon 750]] (ZMZ) (SKB)
+*** ABC-Abwehrbataillon 907 (na) (SKB)
+*** 6./Feldjägerregiment 3 (SKB)
+*** [[Sportfördergruppe der Bundeswehr]] Bruchsal (SKB)
+*** Sanitätsversorgungszentrum Bruchsal (ZSan)
+*** Bundeswehr-Dienstleistungszentrum Bruchsal (IUD)
+*** Heimatschutzkompanie Oberrhein (na)
+*** weitere kleine Dienststellen
+
+* [[Calw]]
+** [[Graf-Zeppelin-Kaserne]]
+*** [[Kommando Spezialkräfte]] (H)
+*** weitere kleine Dienststellen
+
+* [[Donaueschingen]]
+** [[Fürstenberg-Kaserne]]
+*** [[Jägerbataillon 292]] (H)
+*** Deutscher Anteil 3./Deutsch-Französisches Versorgungsbataillon (H)
+*** Sanitätsversorgungszentrum Donaueschingen (ZSan)
+*** weitere kleine Dienststellen
+
+* [[Dornstadt]]
+** [[Rommel-Kaserne (Dornstadt)|Rommel-Kaserne]]
+*** [[Sanitätsregiment 3]] (ZMZ) (ZSan)
+*** Kraftfahrausbildungszentrum Dornstadt (SKB)
+*** Kraftfahrausbildungszentrum Simulator Dornstadt (SKB)
+*** Logistikzentrum der Bundeswehr [[Logistikzentrum der Bundeswehr|(LogZBw)]] Logistische Steuerstelle 6 (SKB)
+*** Sanitätsversorgungszentrum Dornstadt (ZSan)
+*** weitere kleine Dienststellen
+
+* [[Dunningen]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Oberndorf (AIN)
+
+* [[Ellwangen (Jagst)]]
+** [[Reinhardt-Kaserne]]
+*** [[Bundessprachenamt]] Sprachenzentrum Süd (P)
+*** Bundessprachenamt V. Inspektion (P)
+*** weitere Dienststellen
+
+* [[Freiburg im Breisgau]] (weniger als 15 Dienstposten)
+** weitere kleine Dienststellen
+
+* [[Friedrichshafen]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Immenstaad (AIN)
+** Güteprüfstelle Bundeswehr Friedrichshafen (AIN)
+
+* [[Hardheim]]
+** [[Carl-Schurz-Kaserne (Hardheim)|Carl-Schurz-Kaserne]]
+*** Stabs-/Führungsunterstützungskompanie Special Operations Component Command (H)
+*** Panzerbataillon 363 (H) (ab Ende 2019)
+*** weitere Dienststellen
+** Materialdepot (SKB)
+
+* [[Heidelberg]] (weniger als 15 Dienstposten)
+** weitere kleine Dienststellen
+
+* [[Immenstaad am Bodensee]] (weniger als 15 Dienststellen)
+** Güteprüfstelle Bundeswehr Immenstaad (AIN)
+
+* [[Karlsruhe]]
+** [[Kirchfeld-Kaserne]]
+*** Teile Bundeswehrfachschule Karlsruhe (P)
+*** Flugsicherungssektor Karlsruhe (L)
+** [[Bundeswehrfachschule]] Karlsruhe (P)
+** Materiallager (SKB)
+** Teile [[Ausbildungszentrum CIR]] (CIR)<ref>{{Internetquelle |url=https://www.fmring.de/ausbildungszentrum-cir-flyer/ |titel=Ausbildungszentrum CIR – Flyer |werk=fernmeldering.de |datum=2024-01-08 |abruf=2024-04-01}}</ref> 
+** weitere kleine Dienststellen
+
+* [[Konstanz]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Immenstaad (AIN)
+
+* [[Lauda-Königshofen]]
+** Abgesetzter Technischer Zug 247 (L)
+
+* [[Laupheim]]
+** [[Flugplatz Laupheim|Kurt-Georg-Kiesinger-Kaserne]]
+*** [[Hubschraubergeschwader 64]] (L)
+**** Fliegende Gruppe Hubschraubergeschwader 64 (L)
+**** Technische Gruppe Hubschraubergeschwader 64 (L)
+*** Sanitätsversorgungszentrum Laupheim (ZSan)
+*** Bundeswehrfeuerwehr Flugplatz (IUD)
+*** weitere kleine Dienststellen
+
+* [[Mannheim]]
+** Liegenschaft Seckenheimer Landstraße 10–12
+*** [[Bildungszentrum der Bundeswehr]] (P)
+*** [[Hochschule des Bundes für öffentliche Verwaltung]] – Fachbereich Bundeswehrverwaltung (P)
+** Liegenschaft Badener Platz 4, ehem. Loretto-Kaserne (Liegenschaft wird vrsl. 2025 aufgegeben{{Zukunft|2025}})
+*** weitere Dienststellen
+
+* [[Meßstetten]]
+** Abgesetzter Technischer Zug 249 (L)
+
+* [[Müllheim im Markgräflerland|Müllheim]]
+** [[Müllheim im Markgräflerland#Garnisonsstadt|Robert-Schuman-Kaserne]]
+*** Deutscher Anteil Stab [[Deutsch-Französische Brigade]] (H)
+*** Deutscher Anteil Stabs- und Fernmeldekompanie Deutsch-Französische Brigade (H)
+*** Deutscher Anteil Deutsch-Französisches Versorgungsbataillon (H)
+*** Sanitätsversorgungszentrum Müllheim (ZSan)
+*** weitere kleine Dienststellen
+
+* [[Neckarzimmern]]
+** Materiallager (SKB)
+** Bundeswehrfeuerwehr Materialdepot (IUD)
+** weitere kleine Dienststellen
+
+* [[Niederstetten]]
+** [[Heeresflugplatz Niederstetten|Hermann-Köhl-Kaserne]]
+*** [[Transporthubschrauberregiment 30]] (H)
+*** Sanitätsversorgungszentrum Niederstetten (ZSan)
+*** Bundeswehrfeuerwehr Flugplatz (IUD)
+*** weitere kleine Dienststellen
+** Munitionslager Wermutshausen (SKB)
+
+* [[Oberkochen]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Ulm (AIN)
+
+* [[Oberndorf am Neckar]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Oberndorf (AIN)
+
+* [[Pforzheim]] (über 70 Dienstposten)
+** Materiallager Huchenfeld (SKB), reaktiviert: 1. April 2023<ref>{{Internetquelle|autor=Bundeswehr/Streitkräftebasis|url=https://www.bundeswehr.de/de/organisation/streitkraeftebasis/aktuelles/zwei-zusaetzliche-materiallager-fuer-die-bundeswehr-5607780|titel=Zwei zusätzliche Materiallager für die Bundeswehr|datum=2023-04-03|abruf=2023-04-22}}</ref>
+
+* [[Pfullendorf]]
+** [[Staufer-Kaserne]], ehemals Generaloberst-von-Fritsch-Kaserne
+*** [[Ausbildungszentrum Spezielle Operationen|Ausbildungs- und Übungszentrum Spezielle Operationen]] (H)
+*** Spezialausbildungskompanie 209 (H)
+*** Teile Ausbildungs- und Versuchszentrum [[Kommando Spezialkräfte]] (H)
+*** Sanitätsversorgungszentrum Pfullendorf (ZSan)
+*** Heimatschutzkompanie Linzgau<ref>{{Internetquelle |autor=Martin Hattenberger |url=https://www.swr.de/swraktuell/baden-wuerttemberg/friedrichshafen/neue-heimatschutzkompanie-geht-in-dienst-100.html |titel=Neue Heimatschutzkompanie in Pfullendorf offiziell im Dienst |werk=[[SWR Aktuell]] |datum=2024-12-11 |sprache=de |abruf=2025-01-30}}</ref>
+*** weitere kleine Dienststellen
+
+* [[Ravensburg]] (weniger als 15 Dienstposten)
+** weitere Dienststellen
+
+* [[Schwäbisch Gmünd]] (weniger als 15 Dienstposten)
+** weitere kleine Dienststellen
+
+* [[Setzingen]]
+** Munitionslager (SKB)
+** weitere kleine Dienststellen
+
+* [[Stuttgart]]
+** [[Theodor-Heuss-Kaserne]]
+*** [[Landeskommando Baden-Württemberg]] (SKB)
+*** [[Militärischer Abschirmdienst|MAD]]-Stelle 5
+*** Kompetenzzentrum Baumanagement (IUD)
+** Heilbronner Straße 188
+*** Karrierecenter der Bundeswehr (P)
+*** [[Bundesamt für das Personalmanagement der Bundeswehr]] – Servicezentrum Süd (P)
+** weitere kleine Dienststellen
+
+* [[Stetten am kalten Markt]]
+** [[Alb-Kaserne]]
+*** [[Artilleriebataillon 295]] (H)
+*** 2./Feldjägerregiment 3 (SKB)
+*** [[Kampfmittelabwehrschule]] (H)
+*** Sanitätsunterstützungszentrum Stetten am kalten Markt (ZSan)
+*** Sanitätsversorgungszentrum Stetten am kalten Markt (ZSan)
+*** weitere kleine Dienststellen
+** [[Lager Heuberg]]
+*** Bundeswehrdienstleistungszentrum Stetten am kalten Markt
+*** Bundeswehrfeuerwehr
+*** Evangelisches und Katholisches Militärpfarramt
+*** Feuerwehrschule der Bundeswehr
+*** Heimatschutzkompanie Schwäbische Alb
+*** 5./Jägerbataillon 292
+*** Panzerpionierkompanie 550
+*** Sanitätsstaffel Einsatz Stetten am kalten Markt (ZSan)
+*** [[Schule ABC-Abwehr und Gesetzliche Schutzaufgaben]] (IUD)
+*** Truppenübungsplatzkommandantur [[Truppenübungsplatz Heuberg]] (SKB)
+*** weitere kleine Dienststellen
+
+* [[Stockach]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Immenstaad (AIN)
+
+* [[Todtnau]]
+** [[Schwarzwald-Kaserne]]
+*** [[Sportfördergruppe der Bundeswehr]] Todtnau (SKB)
+*** weitere kleine Dienststellen
+
+* [[Überlingen]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Immenstaad (AIN)
+
+* [[Ulm]]
+** [[Wilhelmsburg-Kaserne]]
+*** [[Multinationales Kommando Operative Führung|Multinationales Kommando Operative Führung / Multinational Joint Headquarters Ulm]] (SKB)
+*** Unterstützungsverband Multinationales Kommando Operative Führung (SKB)
+*** 7./Feldjägerregiment 3 (SKB)
+*** [[Heeresmusikkorps Ulm]] (SKB)
+*** weitere kleine Dienststellen
+** [[Bleidorn-Kaserne (Ulm)|Bleidorn-Kaserne]]
+*** Bundeswehr-Dienstleistungszentrum Ulm (IUD)
+** Liegenschaft Oberer Eselsberg 40
+*** [[Bundeswehrkrankenhaus Ulm]] (ZSan)
+*** Bundeswehrapotheke (ZSan)
+
+* [[Ummendorf (bei Biberach)]]
+** Instandsetzungszentrum 12 (L)
+** weitere kleine Dienststellen
+
+* [[Walldürn]]
+** [[Nibelungenkaserne (Walldürn)|Nibelungen-Kaserne]]
+*** Logistikbataillon 461 (SKB)
+*** Sanitätsversorgungszentrum Walldürn (ZSan)
+*** Heimatschutzkompanie Odenwald (na)
+*** weitere kleine Dienststellen
+** Munitionsdepot Altheim (SKB)
+
+* [[Weinheim]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Heidelberg (AIN)
+
+== Einzelnachweise ==
+<references />
+{{Navigationsleiste Bundeswehrstandorte in Deutschland}}
+
+[[Kategorie:Liste (militärische Einrichtungen)|Bundeswehrstandorte #Badenwurttemberg]]

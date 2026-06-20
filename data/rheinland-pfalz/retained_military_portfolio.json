@@ -1,0 +1,224 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-rheinland-pfalz-146-bergweiler-zum-mesenberg-19",
+      "name": "BImA-Portfolio: 54518 Bergweiler Zum Mesenberg 19",
+      "lat": 49.9647082,
+      "lon": 6.819875,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "plz": "54518",
+        "bundestagswahlkreis": "201",
+        "address_text": "Bergweiler Zum Mesenberg 19",
+        "geocode_query": "54518 Bergweiler Zum Mesenberg 19, Rheinland-Pfalz, Deutschland",
+        "geocode_display_name": "Zum Werthelstein, 54518, Bergweiler, Rheinland-Pfalz",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-rheinland-pfalz-147-kirchheimbolanden-frankenstrasse-21",
+      "name": "BImA-Portfolio: 67292 Kirchheimbolanden Frankenstraße 21",
+      "lat": 49.6647569,
+      "lon": 7.9795355,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "plz": "67292",
+        "bundestagswahlkreis": "208",
+        "address_text": "Kirchheimbolanden Frankenstraße 21",
+        "geocode_query": "67292 Kirchheimbolanden Frankenstraße 21, Rheinland-Pfalz, Deutschland",
+        "geocode_display_name": "Frankenstraße, 67292, Kirchheimbolanden, Rheinland-Pfalz",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-rheinland-pfalz-148-mehlingen-an-der-heide-7",
+      "name": "BImA-Portfolio: 67678 Mehlingen An der Heide 7",
+      "lat": 49.4923758,
+      "lon": 7.8482018,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "plz": "67678",
+        "bundestagswahlkreis": "208",
+        "address_text": "Mehlingen An der Heide 7",
+        "geocode_query": "67678 Mehlingen An der Heide 7, Rheinland-Pfalz, Deutschland",
+        "geocode_display_name": "An der Heide, 67678, Mehlingen, Rheinland-Pfalz",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-rheinland-pfalz-149-dichtelbach-im-wald-1",
+      "name": "BImA-Portfolio: 55494 Dichtelbach Im Wald 1",
+      "lat": 50.0037079,
+      "lon": 7.6412007,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "plz": "55494",
+        "bundestagswahlkreis": "199",
+        "address_text": "Dichtelbach Im Wald 1",
+        "geocode_query": "55494 Dichtelbach Im Wald 1, Rheinland-Pfalz, Deutschland",
+        "geocode_display_name": "Im Schulwald, 55494, Rheinböllen, Rheinland-Pfalz",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-rheinland-pfalz-150-kaiserslautern-mannheimer-strasse-3413",
+      "name": "BImA-Portfolio: 67657 Kaiserslautern Mannheimer Straße 3413",
+      "lat": 49.4434773,
+      "lon": 7.837722,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "plz": "67657",
+        "bundestagswahlkreis": "208",
+        "address_text": "Kaiserslautern Mannheimer Straße 3413",
+        "geocode_query": "67657 Kaiserslautern Mannheimer Straße 3413, Rheinland-Pfalz, Deutschland",
+        "geocode_display_name": "Mannheimer Straße, 67657, Kaiserslautern, Rheinland-Pfalz",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-rheinland-pfalz-151-kusel-haischbachstrasse-100",
+      "name": "BImA-Portfolio: 66869 Kusel Haischbachstraße 100",
+      "lat": 49.5466749,
+      "lon": 7.4082578,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "plz": "66869",
+        "bundestagswahlkreis": "208",
+        "address_text": "Kusel Haischbachstraße 100",
+        "geocode_query": "66869 Kusel Haischbachstraße 100, Rheinland-Pfalz, Deutschland",
+        "geocode_display_name": "Haischbachstraße, 66869, Kusel, Rheinland-Pfalz",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-rheinland-pfalz-152-speyer-spaldinger-strasse-100",
+      "name": "BImA-Portfolio: 67346 Speyer Spaldinger Straße 100",
+      "lat": 49.3596786,
+      "lon": 8.4269649,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "plz": "67346",
+        "bundestagswahlkreis": "207",
+        "address_text": "Speyer Spaldinger Straße 100",
+        "geocode_query": "67346 Speyer Spaldinger Straße 100, Rheinland-Pfalz, Deutschland",
+        "geocode_display_name": "Aufnahmeeinrichtung für Asylbegehrende (AfA) Speyer, Spaldinger Straße, 67346, Speyer, Rheinland-Pfalz",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-rheinland-pfalz-153-germersheim-sondersheimerstrasse-5",
+      "name": "BImA-Portfolio: 76726 Germersheim Sondersheimerstraße 5",
+      "lat": 49.2222749,
+      "lon": 8.36659,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "plz": "76726",
+        "bundestagswahlkreis": "210",
+        "address_text": "Germersheim Sondersheimerstraße 5",
+        "geocode_query": "76726 Germersheim Sondersheimerstraße 5, Rheinland-Pfalz, Deutschland",
+        "geocode_display_name": "Germersheim, 76726, Rheinland-Pfalz",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-rheinland-pfalz-154-emmerzhausen-an-der-b54",
+      "name": "BImA-Portfolio: 57520 Emmerzhausen an der B54",
+      "lat": 50.7213879,
+      "lon": 8.0238068,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "plz": "57520",
+        "bundestagswahlkreis": "196",
+        "address_text": "Emmerzhausen an der B54",
+        "geocode_query": "57520 Emmerzhausen an der B54, Rheinland-Pfalz, Deutschland",
+        "geocode_display_name": "Emmerzhausen Hauptstraße, Hauptstraße, 57520, Emmerzhausen, Rheinland-Pfalz",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-rheinland-pfalz-155-emmerzhausen-an-der-b54",
+      "name": "BImA-Portfolio: 57520 Emmerzhausen an der B54",
+      "lat": 50.7213879,
+      "lon": 8.0238068,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "plz": "57520",
+        "bundestagswahlkreis": "196",
+        "address_text": "Emmerzhausen an der B54",
+        "geocode_query": "57520 Emmerzhausen an der B54, Rheinland-Pfalz, Deutschland",
+        "geocode_display_name": "Emmerzhausen Hauptstraße, Hauptstraße, 57520, Emmerzhausen, Rheinland-Pfalz",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-rheinland-pfalz-156-idar-oberstein-im-staebel-50",
+      "name": "BImA-Portfolio: 55743 Idar-Oberstein Im Stäbel 50",
+      "lat": 49.7204026,
+      "lon": 7.2853526,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Rheinland-Pfalz",
+        "plz": "55743",
+        "bundestagswahlkreis": "200",
+        "address_text": "Idar-Oberstein Im Stäbel 50",
+        "geocode_query": "55743 Idar-Oberstein Im Stäbel 50, Rheinland-Pfalz, Deutschland",
+        "geocode_display_name": "Im Stäbel, 55743, Idar-Oberstein, Rheinland-Pfalz",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.2761879,
+              49.7244044
+            ],
+            [
+              7.2762489,
+              49.7236632
+            ],
+            [
+              7.2800125,
+              49.7221709
+            ],
+            [
+              7.2811572,
+              49.7217051
+            ],
+            [
+              7.283156,
+              49.7235373
+            ],
+            [
+              7.2823696,
+              49.7238483
+            ],
+            [
+              7.2816754,
+              49.7239881
+            ],
+            [
+              7.2805596,
+              49.7242447
+            ],
+            [
+              7.2799878,
+              49.723675
+            ],
+            [
+              7.276945,
+              49.7250214
+            ],
+            [
+              7.2761879,
+              49.7244044
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-137635257-standortschiessanlage-algenrodt",
+        "name": "Standortschießanlage Algenrodt",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Rheinland-Pfalz",
+        "bundeslandSlug": "rheinland-pfalz",
+        "riskRadiusMeters": 1000,
+        "source": "OpenStreetMap/Nominatim",
+        "source_url": "https://www.openstreetmap.org/way/137635257",
+        "osm_type": "way",
+        "osm_id": 137635257,
+        "osm_category": "military",
+        "osm_subtype": "range",
+        "display_name": "Standortschießanlage Algenrodt, Im Stäbel, Algenrodt, Idar-Oberstein, Landkreis Birkenfeld, Rheinland-Pfalz, 55743, Deutschland",
+        "note": "Genaue Geometrie aus öffentlichem OSM/Nominatim-Treffer; ersetzt grobe Punktmarkierung."
+      }
+    }
+  ]
+}

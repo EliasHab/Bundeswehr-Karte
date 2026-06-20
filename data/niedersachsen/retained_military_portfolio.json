@@ -1,0 +1,124 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-niedersachsen-102-seedorf-godenstedt-am-droegenberg-69",
+      "name": "BImA-Portfolio: 27404 Seedorf-Godenstedt Am Drögenberg 69",
+      "lat": 53.3279965,
+      "lon": 9.2278675,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Niedersachsen",
+        "plz": "27404",
+        "bundestagswahlkreis": "30",
+        "address_text": "Seedorf-Godenstedt Am Drögenberg 69",
+        "geocode_query": "27404 Seedorf-Godenstedt Am Drögenberg 69, Niedersachsen, Deutschland",
+        "geocode_display_name": "Am Walde, 27404, Seedorf, Niedersachsen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-niedersachsen-103-celle-hohe-wende-18",
+      "name": "BImA-Portfolio: 29223 Celle Hohe Wende 18",
+      "lat": 52.6396203,
+      "lon": 10.0851582,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Niedersachsen",
+        "plz": "29223",
+        "bundestagswahlkreis": "44",
+        "address_text": "Celle Hohe Wende 18",
+        "geocode_query": "29223 Celle Hohe Wende 18, Niedersachsen, Deutschland",
+        "geocode_display_name": "Gebäude M1 - Landesaufnahmebehörde Niedersachsen - Außenstelle Celle, Hohe Wende, 29223, Celle, Niedersachsen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-niedersachsen-104-aurich-skagerrakstrasse-8",
+      "name": "BImA-Portfolio: 26603 Aurich Skagerrakstraße 8",
+      "lat": 53.4802163,
+      "lon": 7.4912997,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Niedersachsen",
+        "plz": "26603",
+        "bundestagswahlkreis": "24",
+        "address_text": "Aurich Skagerrakstraße 8",
+        "geocode_query": "26603 Aurich Skagerrakstraße 8, Niedersachsen, Deutschland",
+        "geocode_display_name": "Skagerrakstraße, 26603, Aurich, Niedersachsen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-niedersachsen-105-cuxhaven-hauptstrasse-300",
+      "name": "BImA-Portfolio: 27478 Cuxhaven Hauptstraße 300",
+      "lat": 53.8237465,
+      "lon": 8.667287,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Niedersachsen",
+        "plz": "27478",
+        "bundestagswahlkreis": "29",
+        "address_text": "Cuxhaven Hauptstraße 300",
+        "geocode_query": "27478 Cuxhaven Hauptstraße 300, Niedersachsen, Deutschland",
+        "geocode_display_name": "Volksbank Stade-Cuxhaven eG, Hauptstraße, 27478, Cuxhaven, Niedersachsen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-niedersachsen-106-ehra-lessien-am-platz-10",
+      "name": "BImA-Portfolio: 38468 Ehra-Lessien Am Platz 10",
+      "lat": 52.5818025,
+      "lon": 10.7531234,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Niedersachsen",
+        "plz": "38468",
+        "bundestagswahlkreis": "51",
+        "address_text": "Ehra-Lessien Am Platz 10",
+        "geocode_query": "38468 Ehra-Lessien Am Platz 10, Niedersachsen, Deutschland",
+        "geocode_display_name": "Am Platz, 38468, Ehra-Lessien, Niedersachsen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-niedersachsen-107-sickte-an-der-wabe",
+      "name": "BImA-Portfolio: 38173 Sickte An der Wabe",
+      "lat": 52.213433,
+      "lon": 10.6348952,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Niedersachsen",
+        "plz": "38173",
+        "bundestagswahlkreis": "49",
+        "address_text": "Sickte An der Wabe",
+        "geocode_query": "38173 Sickte An der Wabe, Niedersachsen, Deutschland",
+        "geocode_display_name": "An der Wabe, 38173, Sickte, Niedersachsen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

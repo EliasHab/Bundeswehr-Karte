@@ -1,0 +1,358 @@
+Die '''Liste der Bundeswehrstandorte in Hessen''' zeigt alle derzeit aktuellen Standorte, in denen Einheiten oder Posten der Bundeswehr im Bundesland [[Hessen]] stationiert sind. Verlegungen der Einheiten zu anderen Standorten, Umbenennung und Auflösungen sowie Schließungen von Liegenschaften bzw. Standorten,<ref name="SchließungenKonzept2011">{{Internetquelle | url=http://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ | titel=Stationierungsplanung nach Bundesländern | titelerg=Letzte Änderung der Tabellen: 17. April 2013 | hrsg=Bundesministerium der Verteidigung | werk=Stationierungskonzept 2011 | datum=2013-04-29 | zugriff=2013-10-26 | kommentar=Schließungen}}</ref> sind in Klammern beschrieben. Die Abkürzungen, welche in Klammern hinter der jeweiligen Dienststelle bzw. Teilen von einer solchen aufgeführt sind, kennzeichnen die Zugehörigkeit zur jeweiligen Teilstreitkraft bzw. zum jeweiligen Organisationsbereich und stehen für:
+
+1. Teilstreitkräfte und Zentrale Organisationsbereiche:
+[[Heer (Bundeswehr)|Heer]] (H),
+[[Luftwaffe (Bundeswehr)|Luftwaffe]] (L),
+[[Deutsche Marine|Marine]] (M),
+[[Streitkräftebasis]] (SKB),
+[[Cyber- und Informationsraum]] (CIR),
+[[Zentraler Sanitätsdienst der Bundeswehr|Zentraler Sanitätsdienst]] (ZSan).
+
+2. [[Organisationsbereich Ausrüstung, Informationstechnik und Nutzung]] (AIN).
+
+3. [[Organisationsbereich Personal]] (P).
+
+4. [[Organisationsbereich Infrastruktur, Umweltschutz und Dienstleistungen]] (IUD).
+
+Die Liste enthält außerdem Standorte, die von der Bundeswehr wegen ihrer geringen Dienstpostenanzahl offiziell nicht mehr als „Bundeswehrstandort“ bezeichnet werden. Jedoch sind dort weiterhin Bundeswehrangehörige stationiert. Die Standorte verbleiben lediglich zu Informationszwecken in der Liste. Sie sind in der Auflistung mit dem Zusatz „weniger als 15 Dienstposten“ versehen.
+
+== Standorte ==
+
+{{Positionskarte+
+ | Deutschland Hessen
+ | width=700
+ | float=right
+ | caption=Bundeswehrstandorte in Hessen
+ | places=
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Calden]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=9/24
+  | lat=51/25
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Darmstadt]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/39
+  | lat=49/52
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Egelsbach]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/40
+  | lat=49/58
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Frankenberg/Eder|Frankenberg]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/48
+  | lat=51/4
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Frankfurt am Main]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/41
+  | lat=50/7
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Friedrichsdorf]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/39
+  | lat=50/15
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Heeresflugplatz Fritzlar|Fritzlar]]
+  | label_size=70
+  | marksize=15
+  | position=9
+  | long=9/17/8
+  | lat=51/6/52
+  | region=DE-HE
+  |mark=Legenda lotnisko.svg
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Göttingen]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=9/56
+  | lat=51/32
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Homberg (Efze)]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=9/24
+  | lat=51/2
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Kassel]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=9/30
+  | lat=51/19
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Langen (Hessen)|Langen]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/41
+  | lat=49/59
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Maintal]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/50
+  | lat=50/9
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Oberursel (Taunus)|Oberursel]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/35
+  | lat=50/12
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Offenbach am Main|Offenbach]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/46
+  | lat=50/6
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Pfungstadt]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/36
+  | lat=49/48
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Schwarzenborn (Knüll)|Schwarzenborn]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=9/26
+  | lat=50/55
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Stadtallendorf]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=9/1/38
+  | lat=50/49/20
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label={{0}}
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=9/2/35
+  | lat=50/48/48
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Wiesbaden]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/14
+  | lat=50/5
+  | region=DE-HE
+ }}
+{{Positionskarte~
+  | Deutschland Hessen
+  | label=[[Wetzlar]]
+  | label_size=70
+  | marksize=6
+  | position=5
+  | long=8/30
+  | lat=50/33
+  | region=DE-HE
+ }}
+ }}
+* [[Calden]] (weniger als 15 Dienstposten)
+** Güteprüfstelle der Bundeswehr Kassel Dienstort Calden (AIN)
+
+* [[Darmstadt]] (weniger als 15 Dienstposten)
+** Michaelisstraße 35
+*** Zivilberufliche Aus- und Weiterbildung - Betreuungsstelle Darmstadt
+*** Regionaler Planungs- und Unterstützungstrupp Darmstadt
+*** Verband der Reservisten der Bundeswehr Darmstadt
+** Nieder-Ramstädter-Straße 18–20
+*** Karriere- und Beratungsbüro Darmstadt (P)
+
+* [[Frankenberg (Eder)]]
+** [[Burgwald-Kaserne]]
+*** [[Bataillon Elektronische Kampfführung 932]] (CIR)
+*** Familienbetreuungszentrum Frankenberg/Hessen ([[TerrFüKdoBw]])
+*** Sanitätsversorgungszentrum Frankenberg (Eder) (ZSan)
+*** Heeresinstandsetzungslogistik Stützpunkt Schwarzenborn Außenstelle Frankenberg (Eder)
+*** Regionale Sicherungs- und Unterstützungskompanie Nordhessen (Ergänzungstruppenteil 2)
+*** Unterstützungspersonal Regionale Sicherungs- und Unterstützungskräfte Nordhessen
+*** Unterstützungspersonal Standortältester Frankenberg/Eder
+
+* [[Frankfurt am Main]]
+** Kaserne Frankfurt-Hausen
+*** Freiwillige Reservistenarbeit Frankfurt (Main) (Nord)
+*** Freiwillige Reservistenarbeit Frankfurt (Main) (Süd)
+*** Jugendoffizier Frankfurt am Main (SKB)
+*** Karriere- und Beratungsbüro Frankfurt am Main (P)
+*** Stabszug Abgesetzter Bereich Frankfurt-Hausen
+
+* [[Friedrichsdorf]]
+** Munitionslager Köppern (SKB)
+** Bundeswehrfeuerwehr Köppern (IUD)
+** weitere Dienststellen
+
+* [[Fritzlar]]
+** [[Georg-Friedrich-Kaserne]] ([[Heeresflugplatz Fritzlar]])
+*** [[Kampfhubschrauberregiment 36]] (H)
+*** 9./[[Feldjägerregiment 2]] (SKB)
+*** Sanitätsversorgungszentrum Fritzlar (ZSan)
+*** Bundeswehrfeuerwehr Flugplatz (IUD)
+*** weitere Dienststellen
+
+* [[Homberg (Efze)]]
+** Wassmuthshäuser Straße 43
+*** Bundeswehr-Dienstleistungszentrum Homberg (IUD)
+*** BWI Informationstechnik GmbH Homberg (Efze)
+*** Lion Hellmann Bundeswehr Bekleidungsgesellschaft mbH Servicestation Homberg (Efze)
+
+* [[Kassel]]
+** Liegenschaft Johanna-Vogt-Straße 6
+*** [[Heeresmusikkorps Kassel]] (SKB)
+** Liegenschaft Elisabeth-Consbruch-Straße 2
+*** [[Bundeswehrfachschule]] Kassel (P)
+** Liegenschaft Johanna-Vogt-Str. 6
+*** BwFachS-/ZAW BetrSt KASSEL
+** Liegenschaft Falderbaumstraße 16b
+*** Karrierecenter der Bundeswehr (P)
+** Liegenschaft Druseltalstr. 5–9
+*** Karrierecenter der Bundeswehr Mainz - Beratungsbüro Kassel (P)
+
+* [[Langen (Hessen)|Langen (Landkreis Offenbach)]]
+** Teile [[Amt für Flugsicherung der Bundeswehr]] (L)
+** Flugsicherungssektor Langen (L)
+** weitere Dienststellen
+
+* [[Oberursel (Taunus)]] (weniger als 15 Dienstposten)
+** Güteprüfstelle Bundeswehr Mainz (AIN)
+
+* [[Offenbach am Main]]
+** Teile [[Zentrum für Geoinformationswesen der Bundeswehr]] (CIR)
+
+* [[Pfungstadt]]
+** Major-[[Karl Plagge|Karl-Plagge]]-Kaserne (bis 2006: Frankenstein-Kaserne)
+*** Bundeswehrdepot Süd (SKB)
+*** Materiallager Pfungstadt (SKB)
+*** Versorgungs- und Instandsetzungszentrum Sanitätsmaterial Pfungstadt
+*** Versorgungs- und Instandsetzungszentrum Sanitätsmaterial Pfungstadt Teileinheiten Bundeswehrapotheke Pfungstadt
+*** Sanitätsstaffel Sanitätsmaterialversorgung Einsatz Pfungstadt (ZSan)
+*** Bundeswehrfeuerwehr Darmstadt (IUD)
+*** Feldpostleitstelle Pfungstadt
+*** Jugendoffizier
+*** Verband der Reservisten der Bundeswehr Pfungstadt
+
+* [[Schwarzenborn (Knüll)|Schwarzenborn]]
+** [[Knüll-Kaserne]]
+*** Jägerbataillon 1 (H)
+*** Fernspähkompanie 1 (H)
+*** Ausbildungsunterstützungskompanie 1 (H)
+*** Jägerbataillon 921 (na) (H)
+*** Sanitätsversorgungszentrum Schwarzenborn (ZSan)
+*** Bundeswehrfeuerwehr Schwarzenborn (IUD)
+*** BWI Informationstechnik GmbH Schwarzenborn
+*** Freiwillige Reservistenarbeit Schwarzenborn
+*** Heeresinstandsetzungslogistik Stützpunkt Schwarzenborn
+*** Lion Hellmann Bundeswehr Bekleidungsgesellschaft mbH Servicestation Schwarzenborn
+*** Unterstützungspersonal Standortältester Schwarzenborn
+
+* [[Stadtallendorf]]
+** [[Herrenwald-Kaserne]]
+*** Stab [[Division Schnelle Kräfte]] (H)
+*** Stabs-/Fernmeldekompanie Division Schnelle Kräfte (H)
+*** 4./Versorgungsbataillon 7 (H)
+*** Sanitätsversorgungszentrum Stadtallendorf (ZSan)
+** [[Hessen-Kaserne]]
+*** Materialprüftrupp Stadtallendorf (SKB)
+
+* [[Wiesbaden]]
+** Liegenschaft Moltkering 9
+*** [[Landeskommando Hessen]] (SKB)
+*** Familienbetreuungszentrum Wiesbaden (TerrFüKdoBw)
+*** Karrierecenter der Bundeswehr Mainz (P)
+*** Kompetenzzentrum Baumanagement (IUD)
+*** Bundesverwaltungsamt - Dienstleistungszentrum - Beihilfestelle Düsseldorf Außenstelle Wiesbaden
+*** Bundeswehrsozialwerk Wiesbaden
+*** BWI Systeme GmbH Wiesbaden
+*** Jugendoffizier Wiesbaden
+*** Regionale Sicherungs- und Unterstützungskompanie Südhessen (Ergänzungstruppenteil 2)
+** US Army Airfield Erbenheim
+*** Deutscher Anteil United States Army in Europe
+
+* [[Wetzlar]] (weniger als 15 Dienstposten)
+** Charlotte-Bamberg-Straße 2
+*** Karriere- und Beratungsbüro Wetzlar (P)
+*** Jugendoffizier Wetzlar (SKB)
+
+== Einzelnachweise ==
+<references />
+{{Navigationsleiste Bundeswehrstandorte in Deutschland}}
+
+[[Kategorie:Liste (militärische Einrichtungen)|Bundeswehrstandorte #Hessen]]

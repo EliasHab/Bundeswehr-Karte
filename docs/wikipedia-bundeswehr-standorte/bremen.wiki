@@ -1,0 +1,31 @@
+Die '''Liste der Bundeswehrliegenschaften in Bremen''' zeigt alle derzeitigen [[Liegenschaft]]en, in denen Dienststellen der Bundeswehr im [[Freie Hansestadt Bremen|Land Bremen]] stationiert sind. Verlegungen von Dienststellen zu anderen Standorten, Umbenennung und Auflösungen sowie Schließungen von Liegenschaften bzw. Standorten,<ref name="SchließungenKonzept2011">{{Internetquelle | url=http://www.bundeswehr.de/portal/a/bwde/!ut/p/c4/HYtBDoAgDATf4gfo3Zu_UC-m6IoNpBoo-n3R7GEymSzN1KZ8S2CTUznRSNMqvX-cfza4YhliMTN2g1PUgGKcrGpo7f8I8mfK67H4qhtKYjRkpSsO3QuNNqa3/ | titel=Stationierungsplanung nach Bundesländern | titelerg=Letzte Änderung der Tabellen: 17. April 2013 | hrsg=Bundesministerium der Verteidigung | werk=Stationierungskonzept 2011 | datum=2013-04-29 | zugriff=2013-10-26 | kommentar=Schließungen}}</ref> sind in Klammern beschrieben. Die Abkürzungen, welche in Klammern hinter der jeweiligen Dienststelle bzw. Teilen von einer solchen aufgeführt sind, kennzeichnen die Zugehörigkeit zur jeweiligen Teilstreitkraft bzw. zum jeweiligen Organisationsbereich und stehen für: [[Luftwaffe (Bundeswehr)|Luftwaffe]] (L), [[Deutsche Marine|Marine]] (M), [[Unterstützungsbereich]] (UstgBer), [[Organisationsbereich Personal]] (P)
+
+== Liegenschaften ==
+* [[Bremen]]
+** [[Scharnhorst-Kaserne (Bremen)|Scharnhorst-Kaserne]]
+*** [[Landeskommando Bremen]] (UstgBer)
+*** [[Jugendoffizier]] Hansestadt Bremen
+*** [[Heimatschutzkompanie]] Bremen
+** Dienstgebäude Flughafendamm 40
+*** 4. Fliegende Staffel [[Lufttransportgeschwader 62]] (L)
+** Dienstgebäude Flughafendamm 45
+*** Flugsicherungssektor Bremen (L)
+** Dienstgebäude Große Sortillienstraße 60
+*** Sachgebiet Karriere- und Beratungsbüro Bremen (P)
+
+* [[Bremerhaven]]
+*{{siehe auch|Liste der militärischen Liegenschaften in Bremerhaven}}
+** Marineschule Bremen
+*** [[Marineoperationsschule]] (M)
+*** [[Evangelisches Militärpfarramt]] Bremerhaven
+*** Unterstützungspersonal [[Standortältester]] Bremen
+*** Sanitätsversorgungszentrum Bremerhaven (UstgBer)
+*** Werftliegerunterstützungszug Bremerhaven (M)
+** Dienstgebäude Bürgermeister-Smidt-Straße 207
+*** Sachgebiet Karriere- und Beratungsbüro Bremerhaven (P)
+
+== Einzelnachweise ==
+<references />
+{{Navigationsleiste Bundeswehrstandorte in Deutschland}}
+
+[[Kategorie:Liste (militärische Einrichtungen)|Bundeswehrliegenschaften in Bremen]]

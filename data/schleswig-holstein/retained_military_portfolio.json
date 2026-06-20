@@ -1,0 +1,424 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-schleswig-holstein-167-kiel-hertastrasse-7",
+      "name": "BImA-Portfolio: 24106 Kiel Hertastraße 7",
+      "lat": 54.3557791,
+      "lon": 10.1320482,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "24106",
+        "bundestagswahlkreis": "5",
+        "address_text": "Kiel Hertastraße 7",
+        "geocode_query": "24106 Kiel Hertastraße 7, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Landesamt für Vermessung und Geoinformation Schleswig-Holstein, Mercatorstraße, 24106, Kiel, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-168-kiel-arkonastr-1",
+      "name": "BImA-Portfolio: 24106 Kiel Arkonastr. 1",
+      "lat": 54.3598569,
+      "lon": 10.136284,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "24106",
+        "bundestagswahlkreis": "5",
+        "address_text": "Kiel Arkonastr. 1",
+        "geocode_query": "24106 Kiel Arkonastr. 1, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Maritimes Viertel e.V., Arkonastraße, 24106, Kiel, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-169-kampen-sylt-broenshooger-weg-5",
+      "name": "BImA-Portfolio: 25999 Kampen (Sylt) Brönshooger Weg 5",
+      "lat": 54.9499095,
+      "lon": 8.3422946,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "25999",
+        "bundestagswahlkreis": "2",
+        "address_text": "Kampen (Sylt) Brönshooger Weg 5",
+        "geocode_query": "25999 Kampen (Sylt) Brönshooger Weg 5, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Brönshooger Weg, 25999, Kampen (Sylt), Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-170-luebeck-wuestenei",
+      "name": "BImA-Portfolio: 23556 Lübeck Wüstenei",
+      "lat": 53.8911227,
+      "lon": 10.593507,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "23556",
+        "bundestagswahlkreis": "11",
+        "address_text": "Lübeck Wüstenei",
+        "geocode_query": "23556 Lübeck Wüstenei, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Wüstenei, 23556, Lübeck, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-171-sylt-ost-flughafenstrasse-1",
+      "name": "BImA-Portfolio: 25980 Sylt-Ost Flughafenstraße 1",
+      "lat": 54.9138972,
+      "lon": 8.3305107,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "25980",
+        "bundestagswahlkreis": "2",
+        "address_text": "Sylt-Ost Flughafenstraße 1",
+        "geocode_query": "25980 Sylt-Ost Flughafenstraße 1, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Terminal 1, Flughafenstraße, 25980, Sylt, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-172-kiel-boelckestrasse-100",
+      "name": "BImA-Portfolio: 24159 Kiel Boelckestraße 100",
+      "lat": 54.3830366,
+      "lon": 10.1436269,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "24159",
+        "bundestagswahlkreis": "5",
+        "address_text": "Kiel Boelckestraße 100",
+        "geocode_query": "24159 Kiel Boelckestraße 100, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Bato's Spezialitäten-Restaurant, Boelckestraße, 24159, Kiel, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-173-leck-klixbueller-chaussee",
+      "name": "BImA-Portfolio: 25917 Leck Klixbüller Chaussee",
+      "lat": 54.7769775,
+      "lon": 8.965959,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "25917",
+        "bundestagswahlkreis": "1",
+        "address_text": "Leck Klixbüller Chaussee",
+        "geocode_query": "25917 Leck Klixbüller Chaussee, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Klixbüller Chaussee, 25917, Leck, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-174-kiel-schusterkrug-1",
+      "name": "BImA-Portfolio: 24159 Kiel Schusterkrug 1",
+      "lat": 54.3841172,
+      "lon": 10.1539077,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "24159",
+        "bundestagswahlkreis": "5",
+        "address_text": "Kiel Schusterkrug 1",
+        "geocode_query": "24159 Kiel Schusterkrug 1, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Schusterkrug, 24159, Kiel, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-175-neumuenster-faerberstr-92",
+      "name": "BImA-Portfolio: 24534 Neumünster Färberstr. 92",
+      "lat": 54.0709439,
+      "lon": 9.9733585,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "24534",
+        "bundestagswahlkreis": "6",
+        "address_text": "Neumünster Färberstr. 92",
+        "geocode_query": "24534 Neumünster Färberstr. 92, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Piratenpartei Deutschland Landesverband Schleswig-Holstein, Wasbeker Straße, 24534, Neumünster, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-176-leck-ketelsburger-weg-1",
+      "name": "BImA-Portfolio: 25917 Leck Ketelsburger Weg 1",
+      "lat": 54.7909003,
+      "lon": 8.9726431,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "25917",
+        "bundestagswahlkreis": "1",
+        "address_text": "Leck Ketelsburger Weg 1",
+        "geocode_query": "25917 Leck Ketelsburger Weg 1, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Ketelsburger Weg, 25917, Leck, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-177-flensburg-stadt-am-sattelpl-19-9",
+      "name": "BImA-Portfolio: 24944 Flensburg, Stadt Am Sattelpl. 19-9",
+      "lat": 54.8186938,
+      "lon": 9.4651675,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "24944",
+        "bundestagswahlkreis": "1",
+        "address_text": "Flensburg, Stadt Am Sattelpl. 19-9",
+        "geocode_query": "24944 Flensburg, Stadt Am Sattelpl. 19-9, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Am Sattelplatz, 24944, Flensburg, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-178-leck-klixbueller-chaussee-12",
+      "name": "BImA-Portfolio: 25917 Leck Klixbüller Chaussee 12",
+      "lat": 54.7814178,
+      "lon": 8.9536124,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "25917",
+        "bundestagswahlkreis": "1",
+        "address_text": "Leck Klixbüller Chaussee 12",
+        "geocode_query": "25917 Leck Klixbüller Chaussee 12, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Klixbüller Chaussee, 25917, Leck, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-179-kiel-mecklenburger-str-48-52",
+      "name": "BImA-Portfolio: 24106 Kiel Mecklenburger Str. 48-52",
+      "lat": 54.3625754,
+      "lon": 10.1442123,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "24106",
+        "bundestagswahlkreis": "5",
+        "address_text": "Kiel Mecklenburger Str. 48-52",
+        "geocode_query": "24106 Kiel Mecklenburger Str. 48-52, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Mecklenburger Straße, 24106, Kiel, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-180-kiel-mecklenburger-strasse-48-52",
+      "name": "BImA-Portfolio: 24106 Kiel Mecklenburger Straße 48-52",
+      "lat": 54.3625754,
+      "lon": 10.1442123,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "24106",
+        "bundestagswahlkreis": "5",
+        "address_text": "Kiel Mecklenburger Straße 48-52",
+        "geocode_query": "24106 Kiel Mecklenburger Straße 48-52, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Mecklenburger Straße, 24106, Kiel, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-181-kiel-georg-feydt-weg-35",
+      "name": "BImA-Portfolio: 24109 Kiel Georg-Feydt-Weg 35",
+      "lat": 54.3159497,
+      "lon": 10.0785395,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "24109",
+        "bundestagswahlkreis": "5",
+        "address_text": "Kiel Georg-Feydt-Weg 35",
+        "geocode_query": "24109 Kiel Georg-Feydt-Weg 35, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "THW Ortsverband Kiel, Georg-Feydt-Weg, 24109, Kiel, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-182-altenholz-am-schiessstand",
+      "name": "BImA-Portfolio: 24161 Altenholz Am Schießstand",
+      "lat": 54.3956762,
+      "lon": 10.1187695,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "24161",
+        "bundestagswahlkreis": "5",
+        "address_text": "Altenholz Am Schießstand",
+        "geocode_query": "24161 Altenholz Am Schießstand, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Altenholz, 24161, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-183-kiel-uferstrasse-21",
+      "name": "BImA-Portfolio: 24106 Kiel Uferstraße 21",
+      "lat": 54.3654047,
+      "lon": 10.1352036,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "24106",
+        "bundestagswahlkreis": "5",
+        "address_text": "Kiel Uferstraße 21",
+        "geocode_query": "24106 Kiel Uferstraße 21, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Uferstraße, 24106, Kiel, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-184-seeth-hauptstrasse-100",
+      "name": "BImA-Portfolio: 25878 Seeth Hauptstraße 100",
+      "lat": 54.3655931,
+      "lon": 9.1612269,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "25878",
+        "bundestagswahlkreis": "2",
+        "address_text": "Seeth Hauptstraße 100",
+        "geocode_query": "25878 Seeth Hauptstraße 100, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Hauptstraße, 25878, Seeth, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-185-todesfelde-fredesdorfer-str",
+      "name": "BImA-Portfolio: 23826 Todesfelde Fredesdorfer Str.",
+      "lat": 53.891567,
+      "lon": 10.1766227,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "23826",
+        "bundestagswahlkreis": "8",
+        "address_text": "Todesfelde Fredesdorfer Str.",
+        "geocode_query": "23826 Todesfelde Fredesdorfer Str., Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Todesfelde, Fredesdorfer Straße, Fredesdorfer Straße, 23826, Todesfelde, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-186-heist-bueltenkoppel-19",
+      "name": "BImA-Portfolio: 25492 Heist Bültenkoppel 19",
+      "lat": 53.644297,
+      "lon": 9.7046073,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "25492",
+        "bundestagswahlkreis": "7",
+        "address_text": "Heist Bültenkoppel 19",
+        "geocode_query": "25492 Heist Bültenkoppel 19, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Tower-Restaurant Uetersen-Heist, Bültenkoppel, 25492, Heist, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-schleswig-holstein-187-leck-klixbueller-chaussee",
+      "name": "BImA-Portfolio: 25917 Leck Klixbüller Chaussee",
+      "lat": 54.7769775,
+      "lon": 8.965959,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Schleswig-Holstein",
+        "plz": "25917",
+        "bundestagswahlkreis": "1",
+        "address_text": "Leck Klixbüller Chaussee",
+        "geocode_query": "25917 Leck Klixbüller Chaussee, Schleswig-Holstein, Deutschland",
+        "geocode_display_name": "Klixbüller Chaussee, 25917, Leck, Schleswig-Holstein",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

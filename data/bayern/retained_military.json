@@ -1,0 +1,68 @@
+{
+  "points": [
+    {
+      "id": "retained-by-fliegerhorst-erding",
+      "name": "Fliegerhorst Erding",
+      "lat": 48.3106365,
+      "lon": 11.9202051,
+      "category": "retained_military",
+      "subtype": "retained",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "address": "Landshuter Straße 70, 85435 Erding",
+        "note": "Rückgabe laut Anlage aufgehoben; blaue Markierung ohne Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "retained-by-fliegerhorst-fuerstenfeldbruck",
+      "name": "Fliegerhorst Fürstenfeldbruck",
+      "lat": 48.1983281,
+      "lon": 11.2633609,
+      "category": "retained_military",
+      "subtype": "retained",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "address": "Straße der Luftwaffe 352, 82256 Fürstenfeldbruck",
+        "note": "Rückgabe laut Anlage aufgehoben; blaue Markierung ohne Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "retained-by-gruenten-kaserne",
+      "name": "Grünten-Kaserne",
+      "lat": 47.5203606,
+      "lon": 10.2883818,
+      "category": "retained_military",
+      "subtype": "retained",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "address": "Salzweg 24, 87527 Sonthofen",
+        "note": "Rückgabe laut Anlage aufgehoben; blaue Markierung ohne Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "retained-by-jaeger-kaserne-sonthofen",
+      "name": "Jäger-Kaserne",
+      "lat": 47.5166257,
+      "lon": 10.2866982,
+      "category": "retained_military",
+      "subtype": "retained",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Bayern",
+        "address": "Mühlenweg 12, 87527 Sonthofen",
+        "note": "Rückgabe laut Anlage aufgehoben; blaue Markierung ohne Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

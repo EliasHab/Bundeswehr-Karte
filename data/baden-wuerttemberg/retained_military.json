@@ -1,0 +1,20 @@
+{
+  "points": [
+    {
+      "id": "retained-bw-bleidorn-kaserne-ulm",
+      "name": "Bleidornkaserne",
+      "lat": 48.3860886,
+      "lon": 9.9734499,
+      "category": "retained_military",
+      "subtype": "retained",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Baden-Württemberg",
+        "address": "Westerlinger Straße 13/2, 89077 Ulm",
+        "note": "Rückgabe laut Anlage aufgehoben; blaue Markierung ohne Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}

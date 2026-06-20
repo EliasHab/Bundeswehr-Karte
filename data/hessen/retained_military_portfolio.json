@@ -1,0 +1,284 @@
+{
+  "points": [
+    {
+      "id": "bima-portfolio-hessen-083-darmstadt-eberstaedter-weg-87",
+      "name": "BImA-Portfolio: 64295 Darmstadt Eberstädter Weg 87",
+      "lat": 49.8393,
+      "lon": 8.5941599,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "64295",
+        "bundestagswahlkreis": "185",
+        "address_text": "Darmstadt Eberstädter Weg 87",
+        "geocode_query": "64295 Darmstadt Eberstädter Weg 87, Hessen, Deutschland",
+        "geocode_display_name": "Eberstädter Weg, 64295, Darmstadt, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-084-friedberg-hessen-usinger-str-502",
+      "name": "BImA-Portfolio: 61169 Friedberg (Hessen) Usinger Str. 502",
+      "lat": 50.3305319,
+      "lon": 8.7101225,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "61169",
+        "bundestagswahlkreis": "176",
+        "address_text": "Friedberg (Hessen) Usinger Str. 502",
+        "geocode_query": "61169 Friedberg (Hessen) Usinger Str. 502, Hessen, Deutschland",
+        "geocode_display_name": "Usinger Straße, 61169, Ockstadt, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-085-grebenhain-zum-hohenrain-12",
+      "name": "BImA-Portfolio: 36355 Grebenhain Zum Hohenrain 12",
+      "lat": 50.4895794,
+      "lon": 9.3031522,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "36355",
+        "bundestagswahlkreis": "173",
+        "address_text": "Grebenhain Zum Hohenrain 12",
+        "geocode_query": "36355 Grebenhain Zum Hohenrain 12, Hessen, Deutschland",
+        "geocode_display_name": "HR-Structures GmbH, Zum Hohenrain, 36355, Grebenhain, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-086-wetzlar-westendstrasse",
+      "name": "BImA-Portfolio: 35578 Wetzlar Westendstraße",
+      "lat": 50.5492738,
+      "lon": 8.4754256,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "35578",
+        "bundestagswahlkreis": "171",
+        "address_text": "Wetzlar Westendstraße",
+        "geocode_query": "35578 Wetzlar Westendstraße, Hessen, Deutschland",
+        "geocode_display_name": "Westendstraße, 35578, Wetzlar, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-087-wetzlar",
+      "name": "BImA-Portfolio: 35578 Wetzlar",
+      "lat": 50.544437,
+      "lon": 8.5125615,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "35578",
+        "bundestagswahlkreis": "171",
+        "address_text": "Wetzlar",
+        "geocode_query": "35578 Wetzlar, Hessen, Deutschland",
+        "geocode_display_name": "35578, Wetzlar, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-088-darmstadt-nehring-str-38-40",
+      "name": "BImA-Portfolio: 64295 Darmstadt Nehring Str. 38-40",
+      "lat": 49.8961175,
+      "lon": 8.6496934,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "64295",
+        "bundestagswahlkreis": "185",
+        "address_text": "Darmstadt Nehring Str. 38-40",
+        "geocode_query": "64295 Darmstadt Nehring Str. 38-40, Hessen, Deutschland",
+        "geocode_display_name": "J38, Mainzer Straße, 64293, Darmstadt, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-089-darmstadt-flughafenstr",
+      "name": "BImA-Portfolio: 64295 Darmstadt Flughafenstr.",
+      "lat": 49.8590836,
+      "lon": 8.6371938,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "64295",
+        "bundestagswahlkreis": "185",
+        "address_text": "Darmstadt Flughafenstr.",
+        "geocode_query": "64295 Darmstadt Flughafenstr., Hessen, Deutschland",
+        "geocode_display_name": "Darmstadt-West, 64295, Darmstadt, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-090-hanau-depotstr",
+      "name": "BImA-Portfolio: 63457 Hanau Depotstr.",
+      "lat": 50.1013437,
+      "lon": 8.9621502,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "63457",
+        "bundestagswahlkreis": "179",
+        "address_text": "Hanau Depotstr.",
+        "geocode_query": "63457 Hanau Depotstr., Hessen, Deutschland",
+        "geocode_display_name": "Depotstraße, 63457, Hanau, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-091-wetzlar-magdalenenhaeuser-weg-100",
+      "name": "BImA-Portfolio: 35578 Wetzlar Magdalenenhäuser Weg 100",
+      "lat": 50.535321,
+      "lon": 8.4723547,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "35578",
+        "bundestagswahlkreis": "171",
+        "address_text": "Wetzlar Magdalenenhäuser Weg 100",
+        "geocode_query": "35578 Wetzlar Magdalenenhäuser Weg 100, Hessen, Deutschland",
+        "geocode_display_name": "Hofgut Magdalenenhausen, Magdalenenhäuser Weg, 35578, Wetzlar, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-092-muenchhausen-dexbacher-strasse",
+      "name": "BImA-Portfolio: 35117 Münchhausen Dexbacher Straße",
+      "lat": 50.9581745,
+      "lon": 8.6455113,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "35117",
+        "bundestagswahlkreis": "170",
+        "address_text": "Münchhausen Dexbacher Straße",
+        "geocode_query": "35117 Münchhausen Dexbacher Straße, Hessen, Deutschland",
+        "geocode_display_name": "Feuerwehr Münchhausen-Oberasphe, Dexbacher Straße, 35117, Oberasphe, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-093-stadtallendorf-niederrheinische-strasse-28a",
+      "name": "BImA-Portfolio: 35260 Stadtallendorf Niederrheinische Straße 28a",
+      "lat": 50.8288139,
+      "lon": 9.0448491,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "35260",
+        "bundestagswahlkreis": "170",
+        "address_text": "Stadtallendorf Niederrheinische Straße 28a",
+        "geocode_query": "35260 Stadtallendorf Niederrheinische Straße 28a, Hessen, Deutschland",
+        "geocode_display_name": "Niederrheinische Straße, 35260, Stadtallendorf, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-094-stadtallendorf-general-nehring-strasse-3",
+      "name": "BImA-Portfolio: 35260 Stadtallendorf General-Nehring-Straße 3",
+      "lat": 50.8286069,
+      "lon": 9.0110867,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "35260",
+        "bundestagswahlkreis": "170",
+        "address_text": "Stadtallendorf General-Nehring-Straße 3",
+        "geocode_query": "35260 Stadtallendorf General-Nehring-Straße 3, Hessen, Deutschland",
+        "geocode_display_name": "Feuerwehr Stadtallendorf, Straße des 17. Juni, 35260, Stadtallendorf, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-095-fuldatal-am-fliegerhorst-16",
+      "name": "BImA-Portfolio: 34233 Fuldatal Am Fliegerhorst 16",
+      "lat": 51.3885222,
+      "lon": 9.5432961,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "34233",
+        "bundestagswahlkreis": "167",
+        "address_text": "Fuldatal Am Fliegerhorst 16",
+        "geocode_query": "34233 Fuldatal Am Fliegerhorst 16, Hessen, Deutschland",
+        "geocode_display_name": "Am Fliegerhorst, 34233, Rothwesten, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    },
+    {
+      "id": "bima-portfolio-hessen-096-neuental-depot-strasse",
+      "name": "BImA-Portfolio: 34599 Neuental Depot-Straße",
+      "lat": 51.0103876,
+      "lon": 9.2027869,
+      "category": "retained_military",
+      "subtype": "portfolio",
+      "radiusMeters": 0,
+      "tags": {
+        "source": "Anlage zum Schreiben BMVg vom 27.10.2025, Tabelle 'zur Rückgabe anstehende Bundeswehr-Liegenschaften'",
+        "source_url": "https://table.media/assets/berlin/liegenschaften_liste.pdf",
+        "bundesland": "Hessen",
+        "plz": "34599",
+        "bundestagswahlkreis": "169",
+        "address_text": "Neuental Depot-Straße",
+        "geocode_query": "34599 Neuental Depot-Straße, Hessen, Deutschland",
+        "geocode_display_name": "Fahrzeug Technik Neuental, Alsfelder Straße, 34599, Bischhausen, Hessen",
+        "note": "Grobe blaue Punktmarkierung aus öffentlich geokodierter Tabellenadresse; kein Gefahrenzonen-Puffer."
+      }
+    }
+  ]
+}
