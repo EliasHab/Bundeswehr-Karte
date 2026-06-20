@@ -16,23 +16,6 @@
         "wikipedia_facilities": "Abgesetzter Technischer Zug 245",
         "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
       }
-    },
-    {
-      "id": "wikipedia-schleswig-holstein-oldenburg-in-holstein",
-      "name": "Truppenübungsplatzkommandantur Putlos (Oldenburg in Holstein)",
-      "lat": 54.329772,
-      "lon": 10.846221,
-      "category": "military",
-      "subtype": "training_area",
-      "radiusMeters": 1000,
-      "tags": {
-        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
-        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Schleswig-Holstein",
-        "bundesland": "Schleswig-Holstein",
-        "wikipedia_location": "Oldenburg in Holstein",
-        "wikipedia_facilities": "Truppenübungsplatzkommandantur Putlos; Spezialpionierausbildungs- und Übungszentrum; Sanitätsstaffel Einsatz Oldenburg/Holstein; Bundeswehrfeuerwehr Truppenübungsplatz",
-        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
-      }
     }
   ]
 }

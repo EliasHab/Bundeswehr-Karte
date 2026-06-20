@@ -3396,7 +3396,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Koblenz"
             }
         },
         {
@@ -4399,7 +4400,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Kaiserslautern"
             }
         },
         {
@@ -11425,7 +11427,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "barracks"
+                "military": "barracks",
+                "name": "Standort bei Dudenhofen"
             }
         },
         {
@@ -11508,7 +11511,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Contwig"
             }
         },
         {
@@ -11726,7 +11730,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Gillenbeuren"
             }
         },
         {
@@ -12251,7 +12256,8 @@
             "tags": {
                 "landuse": "military",
                 "source": "Bing",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Winnen"
             }
         },
         {
@@ -20277,7 +20283,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Idar-Oberstein"
             }
         },
         {
@@ -20320,7 +20327,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Königreich"
             }
         },
         {
@@ -22224,7 +22232,8 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "depot",
-                "note": "Vermutlich Munitionslager"
+                "note": "Vermutlich Munitionslager",
+                "name": "Standort bei Binsfeld"
             }
         },
         {
@@ -23627,7 +23636,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Siedlung Kohlau"
             }
         },
         {
@@ -24986,7 +24996,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Lahnstein"
             }
         },
         {
@@ -25029,7 +25040,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Aull"
             }
         },
         {
@@ -25112,7 +25124,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Gewerbegebiet Haderwald"
             }
         },
         {
@@ -25230,7 +25243,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Kindsbach"
             }
         },
         {
@@ -26492,7 +26506,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Auf der Oberau"
             }
         },
         {
@@ -26561,7 +26576,8 @@
             "tags": {
                 "fence": "yes",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Koblenz"
             }
         },
         {
@@ -26912,7 +26928,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Germersheim"
             }
         },
         {
@@ -30047,7 +30064,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "ammunition"
+                "military": "ammunition",
+                "name": "Standort bei Rehe"
             }
         },
         {
@@ -30280,7 +30298,8 @@
             "tags": {
                 "area": "yes",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Urbar"
             }
         },
         {

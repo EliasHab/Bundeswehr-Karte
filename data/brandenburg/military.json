@@ -510,7 +510,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Kiekebusch"
             }
         },
         {
@@ -2054,7 +2055,8 @@
                 "boundary": "protected_area",
                 "landuse": "military",
                 "protect_class": "25",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Biebersdorf - Njacyna"
             }
         },
         {
@@ -2538,7 +2540,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "barracks"
+                "military": "barracks",
+                "name": "Standort bei Kuhfort"
             }
         },
         {
@@ -4719,49 +4722,6 @@
         },
         {
             "type": "way",
-            "id": 126630410,
-            "bounds": {
-                "minlat": 52.4870834,
-                "minlon": 14.0955523,
-                "maxlat": 52.4871966,
-                "maxlon": 14.0957643
-            },
-            "nodes": [
-                1403315086,
-                1403315088,
-                1403315093,
-                1403315091,
-                1403315086
-            ],
-            "geometry": [
-                {
-                    "lat": 52.4871303,
-                    "lon": 14.0955523
-                },
-                {
-                    "lat": 52.4871966,
-                    "lon": 14.0957118
-                },
-                {
-                    "lat": 52.4871497,
-                    "lon": 14.0957643
-                },
-                {
-                    "lat": 52.4870834,
-                    "lon": 14.0956048
-                },
-                {
-                    "lat": 52.4871303,
-                    "lon": 14.0955523
-                }
-            ],
-            "tags": {
-                "landuse": "military",
-                "military": "training_area"
-            }
-        },
-        {
-            "type": "way",
             "id": 130194280,
             "bounds": {
                 "minlat": 52.7805128,
@@ -4866,51 +4826,8 @@
             "tags": {
                 "barrier": "wall",
                 "landuse": "military",
-                "military": "training_area"
-            }
-        },
-        {
-            "type": "way",
-            "id": 161306011,
-            "bounds": {
-                "minlat": 52.5115889,
-                "minlon": 14.0291332,
-                "maxlat": 52.5121656,
-                "maxlon": 14.0303269
-            },
-            "nodes": [
-                1732969081,
-                1732969079,
-                1732969076,
-                1732969077,
-                1732969081
-            ],
-            "geometry": [
-                {
-                    "lat": 52.5121656,
-                    "lon": 14.029361
-                },
-                {
-                    "lat": 52.511924,
-                    "lon": 14.0291332
-                },
-                {
-                    "lat": 52.5115889,
-                    "lon": 14.0300716
-                },
-                {
-                    "lat": 52.5118267,
-                    "lon": 14.0303269
-                },
-                {
-                    "lat": 52.5121656,
-                    "lon": 14.029361
-                }
-            ],
-            "tags": {
-                "landuse": "military",
-                "old_name": "Pistolenschießstand",
-                "military": "range"
+                "military": "training_area",
+                "name": "Standort bei Vorwerk"
             }
         },
         {
@@ -5453,7 +5370,8 @@
             "tags": {
                 "landuse": "military",
                 "operator": "Abgesetzter Technischer Zug 354",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Friedrichshain - Frycowy Gaj"
             }
         },
         {
@@ -5561,7 +5479,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Potsdam"
             }
         },
         {
@@ -6431,7 +6350,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Heidehäuser"
             }
         },
         {
@@ -6474,7 +6394,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "barracks"
+                "military": "barracks",
+                "name": "Standort bei Hagelberg"
             }
         },
         {
@@ -6890,7 +6811,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Potsdam"
             }
         },
         {
@@ -7452,7 +7374,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Theodor-Storm-Viertel"
             }
         },
         {
@@ -7541,7 +7464,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Sükow"
             }
         },
         {
@@ -7584,7 +7508,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Sükow"
             }
         },
         {
@@ -7627,7 +7552,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Sükow"
             }
         },
         {
@@ -7670,7 +7596,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Sükow"
             }
         },
         {
@@ -7723,7 +7650,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Sükow"
             }
         },
         {
@@ -7766,7 +7694,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Schilde"
             }
         },
         {
@@ -7809,7 +7738,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Schilde"
             }
         },
         {
@@ -7852,7 +7782,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Schilde"
             }
         },
         {

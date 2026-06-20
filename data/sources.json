@@ -498,6 +498,62 @@
       "format": "points",
       "category": "retained_military",
       "riskRadiusMeters": 0
+    },
+    {
+      "id": "bayern-osm-exact-military",
+      "label": "Bayern – genaue OSM-Geometrien aus Punktprüfung",
+      "file": "bayern/osm_exact_military.geojson",
+      "format": "geojson",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "berlin-osm-exact-military",
+      "label": "Berlin – genaue OSM-Geometrien aus Punktprüfung",
+      "file": "berlin/osm_exact_military.geojson",
+      "format": "geojson",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "brandenburg-osm-exact-military",
+      "label": "Brandenburg – genaue OSM-Geometrien aus Punktprüfung",
+      "file": "brandenburg/osm_exact_military.geojson",
+      "format": "geojson",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "hessen-osm-exact-military",
+      "label": "Hessen – genaue OSM-Geometrien aus Punktprüfung",
+      "file": "hessen/osm_exact_military.geojson",
+      "format": "geojson",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "niedersachsen-osm-exact-military",
+      "label": "Niedersachsen – genaue OSM-Geometrien aus Punktprüfung",
+      "file": "niedersachsen/osm_exact_military.geojson",
+      "format": "geojson",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "rheinland-pfalz-osm-exact-military",
+      "label": "Rheinland-Pfalz – genaue OSM-Geometrien aus Punktprüfung",
+      "file": "rheinland-pfalz/osm_exact_military.geojson",
+      "format": "geojson",
+      "category": "military",
+      "riskRadiusMeters": 1000
+    },
+    {
+      "id": "sachsen-anhalt-osm-exact-military",
+      "label": "Sachsen-Anhalt – genaue OSM-Geometrien aus Punktprüfung",
+      "file": "sachsen-anhalt/osm_exact_military.geojson",
+      "format": "geojson",
+      "category": "military",
+      "riskRadiusMeters": 1000
     }
   ]
 }

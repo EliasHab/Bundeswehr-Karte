@@ -1868,7 +1868,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"office",
+                "military": "office",
                 "name": "Bundeswehrverwaltungszentrum Oldenburg"
             }
         },
@@ -2307,7 +2307,7 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "military":"depot",
+                "military": "depot",
                 "name": "Logistikzentrum der Bundeswehr"
             }
         },
@@ -5807,7 +5807,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"depot",
+                "military": "depot",
                 "name": "Munitionsversorgungszentrum Nord"
             }
         },
@@ -6050,7 +6050,7 @@
             "tags": {
                 "fenced": "yes",
                 "landuse": "military",
-                "military":"training_area",
+                "military": "training_area",
                 "leisure": "track",
                 "lit": "no",
                 "name": "Sportplatz",
@@ -6524,7 +6524,8 @@
             "tags": {
                 "landuse": "military",
                 "operator": "Deutsche Bundeswehr",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Langenhagen"
             }
         },
         {
@@ -6931,7 +6932,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"training_area",
+                "military": "training_area",
                 "name": "Lüchtringer Heide"
             }
         },
@@ -7237,7 +7238,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Rupennest"
             }
         },
         {
@@ -9539,7 +9541,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Nöttens"
             }
         },
         {
@@ -9898,7 +9901,8 @@
                 "roof:levels": "1",
                 "roof:shape": "hipped",
                 "source": "HiRes aerial imagery 2009",
-                "wikidata": "Q115299747"
+                "wikidata": "Q115299747",
+                "name": "Standort bei Altwarmbüchen"
             }
         },
         {
@@ -10903,7 +10907,7 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military":"barracks",
+                "military": "barracks",
                 "name": "Lager Trauen"
             }
         },
@@ -11993,7 +11997,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Faßberg"
             }
         },
         {
@@ -14591,7 +14596,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Groß Sehlingen"
             }
         },
         {
@@ -15172,7 +15178,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Klein Wiesedermeer"
             }
         },
         {
@@ -15256,7 +15263,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Georgsmarienhütte"
             }
         },
         {
@@ -19167,7 +19175,8 @@
                 "description": "Ausbildungsfläche für Einsatzfahrten",
                 "landuse": "military",
                 "surface": "asphalt",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Langenhagen"
             }
         },
         {
@@ -20330,7 +20339,8 @@
                 "barrier": "fence",
                 "fence_type": "chain_link",
                 "landuse": "military",
-                "military": "barracks"
+                "military": "barracks",
+                "name": "Standort bei Hasselhorst"
             }
         },
         {
@@ -20601,7 +20611,8 @@
                 "barrier": "fence",
                 "fence_type": "chain_link",
                 "landuse": "military",
-                "military": "barracks"
+                "military": "barracks",
+                "name": "Standort bei Oerbke"
             }
         },
         {
@@ -20904,7 +20915,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "barracks"
+                "military": "barracks",
+                "name": "Standort bei Deil"
             }
         },
         {
@@ -21341,7 +21353,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hünenstein"
             }
         },
         {
@@ -21385,7 +21398,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Wilhelmshaven"
             }
         },
         {
@@ -21428,7 +21442,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Tinnen"
             }
         },
         {
@@ -21511,7 +21526,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hemsen"
             }
         },
         {
@@ -21594,7 +21610,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Emmeln"
             }
         },
         {
@@ -21667,7 +21684,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Emmeln"
             }
         },
         {
@@ -22886,7 +22904,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Nienburger Bruch"
             }
         },
         {
@@ -23054,7 +23073,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"training_area",
+                "military": "training_area",
                 "name": "Schäferhof"
             }
         },
@@ -23323,7 +23342,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hilkenborg"
             }
         },
         {
@@ -23401,7 +23421,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Im Katzhagen"
             }
         },
         {
@@ -24192,7 +24213,8 @@
             "tags": {
                 "landuse": "military",
                 "operator": "Bundeswehr",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Schultenhausen"
             }
         },
         {
@@ -24425,7 +24447,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"barracks",
+                "military": "barracks",
                 "name": "Scheibenhof West Munster"
             }
         },
@@ -24927,7 +24949,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"training_area",
+                "military": "training_area",
                 "name": "Gefechtsstand Uhlenbusch"
             }
         },
@@ -25217,7 +25239,8 @@
                 "aeroway": "heliport",
                 "description": "Außenlandeplatz des Heeresflugplatzes Bückeburg-Achum",
                 "landuse": "military",
-                "military": "airfield"
+                "military": "airfield",
+                "name": "Standort bei Eckershausen"
             }
         },
         {
@@ -26363,7 +26386,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Amerika"
             }
         },
         {
@@ -26525,7 +26549,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Kohlenbissen"
             }
         },
         {
@@ -26964,7 +26989,6 @@
                 "name": "Marinefliegergeschwader 5 Bedarfsstützpunkt"
             }
         },
- 
         {
             "type": "way",
             "id": 1109630221,
@@ -27059,7 +27083,6 @@
                 "military": "fuel_depot"
             }
         },
- 
         {
             "type": "way",
             "id": 1147385011,
@@ -27234,7 +27257,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Großenheidorn"
             }
         },
         {
@@ -27761,7 +27785,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"depot",
+                "military": "depot",
                 "name": "Sonderlager"
             }
         },
@@ -27999,7 +28023,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Emmeln"
             }
         },
         {
@@ -28082,7 +28107,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hemsen"
             }
         },
         {
@@ -28185,7 +28211,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hemsen"
             }
         },
         {
@@ -28402,7 +28429,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Emmeln"
             }
         },
         {
@@ -28450,7 +28478,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Emmeln"
             }
         },
         {
@@ -28998,7 +29027,7 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military":"depot",
+                "military": "depot",
                 "name": "Materialaußenlager Metel"
             }
         },
@@ -29077,7 +29106,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Rupennest"
             }
         },
         {
@@ -30563,7 +30593,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Godenstedt"
             }
         },
         {
@@ -30736,7 +30767,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Godenstedt"
             }
         },
         {
@@ -30833,7 +30865,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Seedorf"
             }
         },
         {
@@ -30876,7 +30909,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Seedorf"
             }
         },
         {
@@ -30919,7 +30953,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Seedorf"
             }
         },
         {
@@ -31098,7 +31133,8 @@
             "tags": {
                 "fixme": "Ausdehnung des Gebiets in Richtung Hunte unklar",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Dreeke"
             }
         },
         {
@@ -35513,7 +35549,8 @@
             "tags": {
                 "landuse": "military",
                 "type": "multipolygon",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Stahle"
             }
         },
         {
@@ -35578,7 +35615,8 @@
                 "access": "no",
                 "landuse": "military",
                 "type": "multipolygon",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Altenhof"
             }
         },
         {

@@ -21,10 +21,48 @@ const CONFIG = {
     maxZoom: 19
   },
 
+  baseLayers: {
+    standard: {
+      label: "Standard",
+      url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+      attribution:
+        '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende (ODbL)',
+      maxZoom: 19
+    },
+    satellite: {
+      label: "Satellit",
+      url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+      attribution:
+        'Kacheln &copy; Esri &mdash; Datenquellen: Esri, Maxar, Earthstar Geographics und weitere; Kartendaten &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende (ODbL)',
+      maxZoom: 19
+    },
+    terrain: {
+      label: "Gelände",
+      url: "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",
+      attribution:
+        'Kartendarstellung &copy; <a href="https://opentopomap.org">OpenTopoMap</a>; Kartendaten &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende (ODbL)',
+      maxZoom: 17
+    }
+  },
+
   // ----- Datenquellen -----
   manifestUrl: "data/sources.json",
   dataDir: "data/",
   defaultRiskRadiusMeters: 1000,
+
+  // ----- Community-Einreichungen (per E-Mail-Freigabe) -----
+  // Nutzer koennen fehlende Standorte vorschlagen. Die Daten werden NICHT direkt
+  // zur Karte hinzugefuegt, sondern per E-Mail (FormSubmit.co) an den Betreiber
+  // gesendet, der sie nach Pruefung manuell in data/ uebernimmt.
+  // Aktivierung: Die erste Einreichung loest eine Bestaetigungsmail von FormSubmit
+  // aus – den Link darin einmal anklicken. Danach kommt jede Einreichung an.
+  // E-Mail verbergen: Nach Aktivierung liefert FormSubmit einen Alias-String;
+  // dann endpoint auf "https://formsubmit.co/ajax/<alias>" umstellen.
+  submit: {
+    enabled: true,
+    endpoint: "https://formsubmit.co/ajax/maxassistent01@gmail.com",
+    subject: "Neuer Standort-Vorschlag – Militärkarte"
+  },
 
   // Filter fuer militaerische Anlagentypen in der Kartenoberflaeche.
   militarySubtypeFilters: [

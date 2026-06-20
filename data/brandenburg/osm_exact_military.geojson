@@ -1,0 +1,170 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.3341483,
+              51.7571259
+            ],
+            [
+              14.3341836,
+              51.7570034
+            ],
+            [
+              14.334186,
+              51.7569954
+            ],
+            [
+              14.3342197,
+              51.7569987
+            ],
+            [
+              14.3342539,
+              51.757002
+            ],
+            [
+              14.3344489,
+              51.7570207
+            ],
+            [
+              14.3344447,
+              51.7570415
+            ],
+            [
+              14.3344183,
+              51.7571519
+            ],
+            [
+              14.3342162,
+              51.7571325
+            ],
+            [
+              14.3341838,
+              51.7571293
+            ],
+            [
+              14.3341483,
+              51.7571259
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-130268151-brandenburger-platz-59-cottbus",
+        "name": "Brandenburger Platz 59 (Cottbus)",
+        "category": "military",
+        "subtype": "base",
+        "bundesland": "Brandenburg",
+        "bundeslandSlug": "brandenburg",
+        "riskRadiusMeters": 1000,
+        "source": "OpenStreetMap/Nominatim",
+        "source_url": "https://www.openstreetmap.org/way/130268151",
+        "osm_type": "way",
+        "osm_id": 130268151,
+        "osm_category": "building",
+        "osm_subtype": "apartments",
+        "display_name": "59, Brandenburger Platz, Brunschwig - Brunšwik, Mitte, Cottbus - Chóśebuz, Brandenburg, 03046, Deutschland",
+        "note": "Genaue Geometrie aus öffentlichem OSM/Nominatim-Treffer; ersetzt grobe Punktmarkierung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.5863467,
+              51.6128972
+            ],
+            [
+              14.5918307,
+              51.6128972
+            ],
+            [
+              14.5918307,
+              51.6134757
+            ],
+            [
+              14.5863467,
+              51.6134757
+            ],
+            [
+              14.5863467,
+              51.6128972
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-150117452-hohe-bergstrasse-doebern",
+        "name": "Hohe Bergstraße (Döbern)",
+        "category": "military",
+        "subtype": "base",
+        "bundesland": "Brandenburg",
+        "bundeslandSlug": "brandenburg",
+        "riskRadiusMeters": 1000,
+        "source": "OpenStreetMap/Nominatim",
+        "source_url": "https://www.openstreetmap.org/way/150117452",
+        "osm_type": "way",
+        "osm_id": 150117452,
+        "osm_category": "highway",
+        "osm_subtype": "residential",
+        "display_name": "Hohe Bergstraße, Eichwege, Döbern, Döbern-Land, Spree-Neiße - Sprjewja-Nysa, Brandenburg, 03159, Deutschland",
+        "note": "OSM-Treffer liefert keine Fläche; als Bounding-Box-Polygon aus öffentlichem Nominatim-Treffer übernommen, weil die Karte Linien nicht unterstützt."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.5303717,
+              52.3551576
+            ],
+            [
+              14.530669,
+              52.3551572
+            ],
+            [
+              14.5306717,
+              52.3559386
+            ],
+            [
+              14.5303746,
+              52.355939
+            ],
+            [
+              14.5303717,
+              52.3551576
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-109722919-stendaler-strasse-27-frankfurt",
+        "name": "Stendaler Straße 27 (Frankfurt)",
+        "category": "military",
+        "subtype": "base",
+        "bundesland": "Brandenburg",
+        "bundeslandSlug": "brandenburg",
+        "riskRadiusMeters": 1000,
+        "source": "OpenStreetMap/Nominatim",
+        "source_url": "https://www.openstreetmap.org/way/109722919",
+        "osm_type": "way",
+        "osm_id": 109722919,
+        "osm_category": "building",
+        "osm_subtype": "dormitory",
+        "display_name": "Sportfördergruppe der Bundeswehr, 27, Stendaler Straße, Frankfurt (Oder) Nord, Hansa Nord, Frankfurt (Oder), Brandenburg, 15234, Deutschland",
+        "note": "Genaue Geometrie aus öffentlichem OSM/Nominatim-Treffer; ersetzt grobe Punktmarkierung."
+      }
+    }
+  ]
+}

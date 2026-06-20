@@ -1,0 +1,147 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.6368599,
+              53.2458371
+            ],
+            [
+              8.6374392,
+              53.2443482
+            ],
+            [
+              8.6385725,
+              53.2439478
+            ],
+            [
+              8.6389562,
+              53.2440181
+            ],
+            [
+              8.6390551,
+              53.244089
+            ],
+            [
+              8.6391664,
+              53.244166
+            ],
+            [
+              8.6396152,
+              53.2444899
+            ],
+            [
+              8.6397192,
+              53.2445931
+            ],
+            [
+              8.642101,
+              53.2473694
+            ],
+            [
+              8.6390282,
+              53.2482766
+            ],
+            [
+              8.6368599,
+              53.2458371
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26845495-standortschiessanlage-eggestedt",
+        "name": "Standortschießanlage Eggestedt",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Niedersachsen",
+        "bundeslandSlug": "niedersachsen",
+        "riskRadiusMeters": 1000,
+        "source": "OpenStreetMap/Nominatim",
+        "source_url": "https://www.openstreetmap.org/way/26845495",
+        "osm_type": "way",
+        "osm_id": 26845495,
+        "osm_category": "military",
+        "osm_subtype": "range",
+        "display_name": "Standortschießanlage Eggestedt, Scharmbecker Weg, Hahle, Eggestedt, Schwanewede, Landkreis Osterholz, Niedersachsen, 28790, Deutschland",
+        "note": "Genaue Geometrie aus öffentlichem OSM/Nominatim-Treffer; ersetzt grobe Punktmarkierung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.6330422,
+              52.9575808
+            ],
+            [
+              8.6337653,
+              52.9574327
+            ],
+            [
+              8.6335641,
+              52.9569819
+            ],
+            [
+              8.6377664,
+              52.9560945
+            ],
+            [
+              8.6378744,
+              52.9563758
+            ],
+            [
+              8.6390197,
+              52.9593595
+            ],
+            [
+              8.6383545,
+              52.9594563
+            ],
+            [
+              8.6386284,
+              52.9601328
+            ],
+            [
+              8.63549,
+              52.9605808
+            ],
+            [
+              8.6342015,
+              52.9604898
+            ],
+            [
+              8.6330422,
+              52.9575808
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-40236311-standortschiessanlage-gross-ippener",
+        "name": "Standortschießanlage Groß Ippener",
+        "category": "military",
+        "subtype": "range",
+        "bundesland": "Niedersachsen",
+        "bundeslandSlug": "niedersachsen",
+        "riskRadiusMeters": 1000,
+        "source": "OpenStreetMap/Nominatim",
+        "source_url": "https://www.openstreetmap.org/way/40236311",
+        "osm_type": "way",
+        "osm_id": 40236311,
+        "osm_category": "military",
+        "osm_subtype": "range",
+        "display_name": "Standortschießanlage Groß Ippener, Kirchseelter Straße, Groß Ippener, Samtgemeinde Harpstedt, Landkreis Oldenburg, Niedersachsen, 27243, Deutschland",
+        "note": "Genaue Geometrie aus öffentlichem OSM/Nominatim-Treffer; ersetzt grobe Punktmarkierung."
+      }
+    }
+  ]
+}

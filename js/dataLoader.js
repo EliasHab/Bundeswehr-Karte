@@ -72,15 +72,20 @@ function extractSubtype(tags, category) {
 
 function normalizeMilitarySubtype(value, tags) {
   const subtype = String(value).trim().toLowerCase();
-  if (subtype.indexOf("außenlandeplatz") !== -1 || subtype.indexOf("aussenlandeplatz") !== -1 || subtype.indexOf("landeplatz") !== -1) return "airfield";
+  if (subtype === "barracks") return "barracks";
+  if (subtype === "training_area" || subtype === "traning_area") return "training_area";
+  // Außenlandeplätze (Hubschrauber-Übungslandeplätze) gelten als Trainingsplätze,
+  // nicht als vollwertige Militärflugplätze.
+  if (subtype.indexOf("außenlandeplatz") !== -1 || subtype.indexOf("aussenlandeplatz") !== -1) return "training_area";
+  if (subtype.indexOf("landeplatz") !== -1) return "airfield";
   const text = militaryTagText(tags);
-  if (/(fliegerhorst|flugplatz|airfield|außenlandeplatz|aussenlandeplatz|landeplatz)/.test(text)) return "airfield";
+  if (/(außenlandeplatz|aussenlandeplatz)/.test(text)) return "training_area";
+  if (/(fliegerhorst|flugplatz|airfield|landeplatz)/.test(text)) return "airfield";
   const inferred = inferSpecificMilitarySubtype(tags);
   if (inferred) return inferred;
   if (subtype === "yes") return inferMilitarySubtype(tags) || "military_area";
   if (subtype === "shooting_range") return "range";
   if (subtype === "ammunition" || subtype === "amunition" || subtype === "ammunition;bunker") return "depot";
-  if (subtype === "traning_area") return "training_area";
   if (subtype === "radar") return "radar_facility";
   if (subtype === "communications" || subtype === "airfield radio") return "communications_facility";
   if (subtype === "storage") return "depot";
@@ -105,7 +110,8 @@ function inferMilitarySubtype(tags) {
   const text = militaryTagText(tags);
 
   if (!text && tags.landuse === "military") return "military_area";
-  if (/(fliegerhorst|flugplatz|airfield|außenlandeplatz|aussenlandeplatz|landeplatz)/.test(text)) return "airfield";
+  if (/(außenlandeplatz|aussenlandeplatz)/.test(text)) return "training_area";
+  if (/(fliegerhorst|flugplatz|airfield|landeplatz)/.test(text)) return "airfield";
   const specific = inferSpecificMilitarySubtype(tags);
   if (specific) return specific;
   if (/(radar|funk|fernmeld|sendestelle|technischer zug)/.test(text)) return "communications_facility";
@@ -113,7 +119,6 @@ function inferMilitarySubtype(tags) {
   if (/(schieß|schiess|shooting|range)/.test(text)) return "range";
   if (/(übungsplatz|uebungsplatz|truppenübungsplatz|standortübungsplatz|training)/.test(text)) return "training_area";
   if (/(kaserne|barracks)/.test(text)) return "barracks";
-  if (/(fliegerhorst|flugplatz|airfield|außenlandeplatz|aussenlandeplatz)/.test(text)) return "airfield";
   if (/(marinestützpunkt|marine|naval)/.test(text)) return "naval_base";
   if (/bunker/.test(text)) return "bunker";
   if (tags.landuse === "military") return "military_area";

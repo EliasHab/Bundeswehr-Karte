@@ -108,7 +108,11 @@ Server parallel starten – sonst Konflikt auf Port 8000.
 
 ## Verifikation nach dem Start
 
-Nach dem Öffnen von http://localhost:8000 sollte Folgendes zu sehen sein:
+Nach dem Öffnen von http://localhost:8000 erscheint zuerst die **Startseite**
+(`index.html`). Über „Karte öffnen" gelangt man zur Kartenanwendung
+(`karte.html`, direkt unter http://localhost:8000/karte.html erreichbar).
+
+Auf der Kartenseite sollte Folgendes zu sehen sein:
 
 - [ ] Rote Kopfleiste mit „Risiko-Karte Deutschland"
 - [ ] OpenStreetMap-Kacheln laden

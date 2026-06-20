@@ -1070,7 +1070,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Weserdeich"
             }
         },
         {

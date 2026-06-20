@@ -1,0 +1,237 @@
+{
+  "count": 29,
+  "items": [
+    {
+      "state": "Baden-W?rttemberg",
+      "file": "baden-wuerttemberg/military_wikipedia_points.json",
+      "name": "Abgesetzter Technischer Zug 247 (Lauda-Königshofen)",
+      "lat": 49.55,
+      "lon": 9.716666666666667,
+      "subtype": "communications_facility"
+    },
+    {
+      "state": "Baden-W?rttemberg",
+      "file": "baden-wuerttemberg/military_wikipedia_points.json",
+      "name": "Munitionslager (Setzingen)",
+      "lat": 48.53333333333333,
+      "lon": 10.133333333333333,
+      "subtype": "depot"
+    },
+    {
+      "state": "Bayern",
+      "file": "bayern/military_wikipedia_points.json",
+      "name": "Abgesetzter Technischer Zug 248 (Freising)",
+      "lat": 48.4,
+      "lon": 11.75,
+      "subtype": "communications_facility"
+    },
+    {
+      "state": "Bayern",
+      "file": "bayern/military_wikipedia_points.json",
+      "name": "Abgesetzter Technischer Zug 358 (Bayerisch Eisenstein)",
+      "lat": 49.11666666666667,
+      "lon": 13.2,
+      "subtype": "communications_facility"
+    },
+    {
+      "state": "Bayern",
+      "file": "bayern/military_wikipedia_points.json",
+      "name": "Planungsamt der Bundeswehr (Ottobrunn)",
+      "lat": 48.06666666666667,
+      "lon": 11.666666666666666,
+      "subtype": "office"
+    },
+    {
+      "state": "Bayern",
+      "file": "bayern/military_wikipedia_points.json",
+      "name": "Radarstellung Schwarzenbach am Wald (Schwarzenbach am Wald)",
+      "lat": 50.28333333333333,
+      "lon": 11.616666666666667,
+      "subtype": "communications_facility"
+    },
+    {
+      "state": "Bayern",
+      "file": "bayern/standortschiessanlagen_osm_points.json",
+      "name": "Standort-Hallenschießanlage Bad Reichenhall/Bischofswiesen",
+      "lat": 47.639289,
+      "lon": 12.961361,
+      "subtype": "range"
+    },
+    {
+      "state": "Bayern",
+      "file": "bayern/military_wikipedia_points.json",
+      "name": "Systemzentrum Drehflügler Heer (Donauwörth)",
+      "lat": 48.71666666666667,
+      "lon": 10.783333333333333,
+      "subtype": "research_facility"
+    },
+    {
+      "state": "Hessen",
+      "file": "hessen/military_wikipedia_points.json",
+      "name": "Burgwald-Kaserne (Frankenberg)",
+      "lat": 51.06666666666667,
+      "lon": 8.8,
+      "subtype": "barracks"
+    },
+    {
+      "state": "Hessen",
+      "file": "hessen/military_wikipedia_points.json",
+      "name": "Liegenschaft Johanna-Vogt-Straße 6 (Kassel)",
+      "lat": 51.31666666666667,
+      "lon": 9.5,
+      "subtype": "office"
+    },
+    {
+      "state": "Hessen",
+      "file": "hessen/military_wikipedia_points.json",
+      "name": "Zentrum für Geoinformationswesen der Bundeswehr (Offenbach am Main)",
+      "lat": 50.1,
+      "lon": 8.766666666666667,
+      "subtype": "office"
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "file": "mecklenburg-vorpommern/military_wikipedia_points.json",
+      "name": "Graf-Yorck-Kaserne (Cammin-Prangendorf)",
+      "lat": 53.983333333333334,
+      "lon": 12.35,
+      "subtype": "barracks"
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "file": "mecklenburg-vorpommern/military_wikipedia_points.json",
+      "name": "Strelasund-Kaserne (Kramerhof, OT Parow)",
+      "lat": 54.3570673,
+      "lon": 13.0779422,
+      "subtype": "barracks"
+    },
+    {
+      "state": "Niedersachsen",
+      "file": "niedersachsen/military_wikipedia_points.json",
+      "name": "Abgesetzter Technischer Zug 243 (Visselhövede)",
+      "lat": 52.983333333333334,
+      "lon": 9.583333333333334,
+      "subtype": "communications_facility"
+    },
+    {
+      "state": "Niedersachsen",
+      "file": "niedersachsen/military_wikipedia_points.json",
+      "name": "Bundeswehrkrankenhaus Westerstede (Westerstede)",
+      "lat": 53.25,
+      "lon": 7.916666666666667,
+      "subtype": "hospital"
+    },
+    {
+      "state": "Niedersachsen",
+      "file": "niedersachsen/military_wikipedia_points.json",
+      "name": "Elbe-Weser-Kaserne (Bremervörde)",
+      "lat": 53.483333333333334,
+      "lon": 9.133333333333333,
+      "subtype": "barracks"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "name": "Dienstgebäude Bismarckstraße 2 (Hamm)",
+      "lat": 51.666666666666664,
+      "lon": 7.816666666666666,
+      "subtype": "office"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "name": "Dienstgebäude Bäckerstraße 9 (Herford)",
+      "lat": 52.12222222222222,
+      "lon": 8.681111111111111,
+      "subtype": "office"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "name": "Dienstgebäude Clemens-August-Straße 15 (Arnsberg)",
+      "lat": 51.4,
+      "lon": 8.066666666666666,
+      "subtype": "office"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "name": "Dienstgebäude Hardter Straße 9 (Mönchengladbach)",
+      "lat": 51.18333333333333,
+      "lon": 6.45,
+      "subtype": "office"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "name": "Dienstgebäude Heidenoldendorfer Straße 136 (Detmold)",
+      "lat": 51.94194444444444,
+      "lon": 8.842777777777778,
+      "subtype": "office"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "name": "Dienstgebäude Herner Straße 33–39 (Recklinghausen)",
+      "lat": 51.61666666666667,
+      "lon": 7.2,
+      "subtype": "office"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "name": "Dienstgebäude Körnerstraße 40 (Hagen)",
+      "lat": 51.36666666666667,
+      "lon": 7.483333333333333,
+      "subtype": "office"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "name": "Dienstgebäude Ostenhellweg 35 (Dortmund)",
+      "lat": 51.516666666666666,
+      "lon": 7.466666666666667,
+      "subtype": "office"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "name": "Dienstgebäude Universitätsstraße 90 (Bochum)",
+      "lat": 51.483333333333334,
+      "lon": 7.216666666666667,
+      "subtype": "office"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "name": "Liegenschaft Wilhelm-Johnen-Straße 1 (Jülich)",
+      "lat": 50.916666666666664,
+      "lon": 6.35,
+      "subtype": "office"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "file": "nordrhein-westfalen/military_wikipedia_points.json",
+      "name": "Luftverteidigungs-Anlage Uedem (Uedem)",
+      "lat": 51.666666666666664,
+      "lon": 6.283333333333333,
+      "subtype": "communications_facility"
+    },
+    {
+      "state": "Sachsen-Anhalt",
+      "file": "sachsen-anhalt/military_wikipedia_points.json",
+      "name": "Liegenschaft Am Buckauer Tor 2 (Magdeburg)",
+      "lat": 52.13333333333333,
+      "lon": 11.616666666666667,
+      "subtype": "office"
+    },
+    {
+      "state": "Schleswig-Holstein",
+      "file": "schleswig-holstein/military_wikipedia_points.json",
+      "name": "Abgesetzter Technischer Zug 245 (Brekendorf)",
+      "lat": 54.416666666666664,
+      "lon": 9.633333333333333,
+      "subtype": "communications_facility"
+    }
+  ]
+}

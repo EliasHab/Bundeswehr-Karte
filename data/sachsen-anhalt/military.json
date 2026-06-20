@@ -1952,7 +1952,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Klietz"
             }
         },
         {
@@ -2742,7 +2743,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Naumburg (Saale)"
             }
         },
         {
@@ -3890,7 +3892,8 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "operator": "Bundeswehr"
+                "operator": "Bundeswehr",
+                "name": "Standort bei Storkau (Elbe)"
             }
         },
         {
@@ -4026,7 +4029,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Gerbstedt"
             }
         },
         {
@@ -4443,7 +4447,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Kremitz"
             }
         },
         {
@@ -4551,80 +4556,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
-            }
-        },
-        {
-            "type": "way",
-            "id": 1018875770,
-            "bounds": {
-                "minlat": 52.2155244,
-                "minlon": 11.7112509,
-                "maxlat": 52.2156779,
-                "maxlon": 11.7115284
-            },
-            "nodes": [
-                9397608899,
-                9397608900,
-                9397608901,
-                9397608902,
-                9397608903,
-                9397608904,
-                9397608905,
-                9397608906,
-                9397608907,
-                9397608908,
-                9397608899
-            ],
-            "geometry": [
-                {
-                    "lat": 52.2156779,
-                    "lon": 11.7113783
-                },
-                {
-                    "lat": 52.2156597,
-                    "lon": 11.7114166
-                },
-                {
-                    "lat": 52.2156085,
-                    "lon": 11.7114732
-                },
-                {
-                    "lat": 52.2155513,
-                    "lon": 11.7115284
-                },
-                {
-                    "lat": 52.2155244,
-                    "lon": 11.7113727
-                },
-                {
-                    "lat": 52.2155643,
-                    "lon": 11.7113231
-                },
-                {
-                    "lat": 52.2155574,
-                    "lon": 11.7112778
-                },
-                {
-                    "lat": 52.2155817,
-                    "lon": 11.7112509
-                },
-                {
-                    "lat": 52.2156111,
-                    "lon": 11.7113061
-                },
-                {
-                    "lat": 52.2156372,
-                    "lon": 11.7113783
-                },
-                {
-                    "lat": 52.2156779,
-                    "lon": 11.7113783
-                }
-            ],
-            "tags": {
-                "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Mahlitz"
             }
         },
         {

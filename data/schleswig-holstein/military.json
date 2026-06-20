@@ -1506,7 +1506,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Knoop"
             }
         },
         {
@@ -3933,7 +3934,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Helgoland"
             }
         },
         {
@@ -4278,7 +4280,8 @@
                 "description": "Radarstellung",
                 "landuse": "military",
                 "operator": "Bundeswehr",
-                "military": "radar_facility"
+                "military": "radar_facility",
+                "name": "Standort bei Saar"
             }
         },
         {
@@ -4406,7 +4409,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Siedlung"
             }
         },
         {
@@ -5707,7 +5711,8 @@
             "tags": {
                 "landuse": "military",
                 "note": "Anflugfunkfeuer",
-                "military": "radar_facility"
+                "military": "radar_facility",
+                "name": "Standort bei Fockbekfeld"
             }
         },
         {
@@ -6301,7 +6306,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "barracks"
+                "military": "barracks",
+                "name": "Standort bei Klein Wessek"
             }
         },
         {
@@ -6581,7 +6587,8 @@
                 "landuse": "military",
                 "railway": "loading_ramp",
                 "usage": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Oldenburg in Holstein"
             }
         },
         {
@@ -7125,7 +7132,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hof Gamal"
             }
         },
         {
@@ -8123,7 +8131,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Engelsburg"
             }
         },
         {
@@ -8251,7 +8260,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Aschauhof"
             }
         },
         {
@@ -8836,7 +8846,8 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "note": "Ehemalige Hawk-Stellung der Bundeswehr, wird weiterhin als ÜPl. für Lufttransporte (Helikopter) genutzt."
+                "note": "Ehemalige Hawk-Stellung der Bundeswehr, wird weiterhin als ÜPl. für Lufttransporte (Helikopter) genutzt.",
+                "name": "Standort bei Deesch"
             }
         },
         {
@@ -9182,7 +9193,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Helgoland"
             }
         },
         {
@@ -9355,7 +9367,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Soholmbrück"
             }
         },
         {
@@ -9966,7 +9979,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Güldenholm"
             }
         },
         {
@@ -10195,7 +10209,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Dorf Pries"
             }
         },
         {
@@ -10368,7 +10383,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Leck"
             }
         },
         {
@@ -11118,7 +11134,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Sagau"
             }
         },
         {
@@ -12328,7 +12345,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Osterbylund"
             }
         },
         {
@@ -12381,7 +12399,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Osterbylund"
             }
         },
         {
@@ -12490,7 +12509,8 @@
             "tags": {
                 "fenced": "yes",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Bramstedtlund"
             }
         },
         {
@@ -12617,7 +12637,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Bönningstedt"
             }
         },
         {
@@ -13968,7 +13989,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Idstedt-Holzkrug"
             }
         },
         {
@@ -14556,7 +14578,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Rickert"
             }
         },
         {
@@ -14624,7 +14647,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Eutin"
             }
         },
         {
@@ -14862,7 +14886,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Himmershoi"
             }
         },
         {
@@ -16198,7 +16223,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Schrum"
             }
         },
         {
@@ -16456,7 +16482,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Behrensdorf"
             }
         },
         {
@@ -16549,7 +16576,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Stapel"
             }
         },
         {
@@ -16883,7 +16911,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Heiligenhafen"
             }
         },
         {
@@ -16936,7 +16965,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Heidkate"
             }
         },
         {

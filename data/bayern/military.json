@@ -984,7 +984,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Ortwang"
             }
         },
         {
@@ -6519,7 +6520,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Kerschlhöh"
             }
         },
         {
@@ -6786,7 +6788,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Sonthofen"
             }
         },
         {
@@ -9270,7 +9273,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Sollach"
             }
         },
         {
@@ -13099,7 +13103,8 @@
             "tags": {
                 "description": "Schießanlage",
                 "landuse": "military",
-                "military": "range"
+                "military": "range",
+                "name": "Standort bei Westerhofen"
             }
         },
         {
@@ -13632,7 +13637,8 @@
             "tags": {
                 "barrier": "fence",
                 "landuse": "military",
-                "military": "storage"
+                "military": "storage",
+                "name": "Standort bei Lustheim"
             }
         },
         {
@@ -16682,7 +16688,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Binzenried"
             }
         },
         {
@@ -21166,7 +21173,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Dornstetten"
             }
         },
         {
@@ -21254,7 +21262,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Käfermühle"
             }
         },
         {
@@ -22225,7 +22234,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Sandau"
             }
         },
         {
@@ -23220,7 +23230,8 @@
             "tags": {
                 "description": "Hand grenade training area",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Gut Schmalzhof"
             }
         },
         {
@@ -24100,7 +24111,8 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "storage",
-                "source": "Bayern(2m)"
+                "source": "Bayern(2m)",
+                "name": "Standort bei Eisenhammer an der Roth"
             }
         },
         {
@@ -25067,7 +25079,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Ohlangen"
             }
         },
         {
@@ -26316,7 +26329,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Stettenhofen"
             }
         },
         {
@@ -26369,7 +26383,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hammer"
             }
         },
         {
@@ -27050,7 +27065,8 @@
                 "barrier": "fence",
                 "landuse": "military",
                 "military": "obstacle_course",
-                "note": "Hindernisbahn"
+                "note": "Hindernisbahn",
+                "name": "Standort bei Munasiedlung"
             }
         },
         {
@@ -28346,7 +28362,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Geismannskeller"
             }
         },
         {
@@ -28434,7 +28451,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Geismannskeller"
             }
         },
         {
@@ -28482,7 +28500,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Geismannskeller"
             }
         },
         {
@@ -35782,7 +35801,8 @@
                 "barrier": "fence",
                 "fence_type": "metal",
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Wengenstadt"
             }
         },
         {
@@ -36477,7 +36497,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Neuroth"
             }
         },
         {
@@ -36530,7 +36551,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Sauwald"
             }
         },
         {
@@ -37755,7 +37777,8 @@
             "tags": {
                 "landuse": "military",
                 "note:de": "Militärischer Bereich",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hohensaas"
             }
         },
         {
@@ -37970,7 +37993,8 @@
                 "description": "Militärischer Sicherheitsbereich",
                 "landuse": "military",
                 "note:de": "Militärischer Bereich",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Vogelherd"
             }
         },
         {
@@ -38028,7 +38052,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Oberammergau"
             }
         },
         {
@@ -38234,7 +38259,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Oberammergau"
             }
         },
         {
@@ -38428,7 +38454,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Ingolstadt"
             }
         },
         {
@@ -41377,7 +41404,8 @@
                 "layer": "-1",
                 "military": "range",
                 "note": "Teilw. unteriridische Militäranlage. Lt. Bebaungsplan \"Fläche mit besonderer Zweckbestimmung: Militärisch genutzte Fläche\"",
-                "start_date": "2008"
+                "start_date": "2008",
+                "name": "Standort bei Gerbrunn"
             }
         },
         {
@@ -46431,7 +46459,8 @@
                 "description": "Munitionsdepot",
                 "landuse": "military",
                 "natural": "wood",
-                "military": "depot"
+                "military": "depot",
+                "name": "Standort bei Güntersleben"
             }
         },
         {
@@ -46479,7 +46508,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Burgstall"
             }
         },
         {
@@ -46527,7 +46557,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Burgstall"
             }
         },
         {
@@ -46690,7 +46721,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "ammunition"
+                "military": "ammunition",
+                "name": "Standort bei Lager Hammelburg"
             }
         },
         {
@@ -46739,7 +46771,8 @@
             "tags": {
                 "landuse": "military",
                 "surface": "gravel",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Bonnland"
             }
         },
         {
@@ -46784,7 +46817,8 @@
                 "landuse": "military",
                 "man_made": "embankment",
                 "surface": "gravel",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Bonnland"
             }
         },
         {
@@ -47565,7 +47599,8 @@
             "tags": {
                 "access": "permissive",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Oberjettenberg"
             }
         },
         {
@@ -48039,7 +48074,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Oberjettenberg"
             }
         },
         {
@@ -48997,7 +49033,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Lindach"
             }
         },
         {
@@ -49155,7 +49192,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Lager Hammelburg"
             }
         },
         {
@@ -49213,7 +49251,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Lager Hammelburg"
             }
         },
         {
@@ -49792,7 +49831,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Feldkirchen"
             }
         },
         {
@@ -49865,7 +49905,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Katzenbach"
             }
         },
         {
@@ -49944,7 +49985,8 @@
             "tags": {
                 "access": "private",
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Mittenwald"
             }
         },
         {
@@ -50104,7 +50146,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Langengeisling"
             }
         },
         {
@@ -50295,7 +50338,8 @@
                 "hazard": "shooting_range",
                 "landuse": "military",
                 "source": "estimate; extrapolate; survey",
-                "military": "range"
+                "military": "range",
+                "name": "Standort bei Eisenhammer an der Roth"
             }
         },
         {
@@ -51324,7 +51368,8 @@
             "tags": {
                 "landuse": "military",
                 "type": "multipolygon",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Ochsenhof"
             }
         },
         {
@@ -52852,7 +52897,8 @@
                 "type": "multipolygon",
                 "wikidata": "Q2227901",
                 "wikipedia": "de:Sauwaldhof",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Sauwald"
             }
         },
         {
@@ -59698,7 +59744,8 @@
             "tags": {
                 "landuse": "military",
                 "type": "multipolygon",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Katterbach"
             }
         },
         {

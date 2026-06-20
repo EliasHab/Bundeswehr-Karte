@@ -1,23 +1,6 @@
 {
   "points": [
     {
-      "id": "wikipedia-nordrhein-westfalen-ahlen",
-      "name": "Westfalen-Kaserne (Ahlen)",
-      "lat": 51.766666666666666,
-      "lon": 7.883333333333333,
-      "category": "military",
-      "subtype": "barracks",
-      "radiusMeters": 1000,
-      "tags": {
-        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
-        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
-        "bundesland": "Nordrhein-Westfalen",
-        "wikipedia_location": "Ahlen",
-        "wikipedia_facilities": "Westfalen-Kaserne",
-        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
-      }
-    },
-    {
       "id": "wikipedia-nordrhein-westfalen-arnsberg",
       "name": "Dienstgebäude Clemens-August-Straße 15 (Arnsberg)",
       "lat": 51.4,
@@ -188,40 +171,6 @@
       }
     },
     {
-      "id": "wikipedia-nordrhein-westfalen-siegen",
-      "name": "Dienstgebäude Emilienstraße 45 (Siegen)",
-      "lat": 50.86666666666667,
-      "lon": 8.016666666666667,
-      "category": "military",
-      "subtype": "office",
-      "radiusMeters": 1000,
-      "tags": {
-        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
-        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
-        "bundesland": "Nordrhein-Westfalen",
-        "wikipedia_location": "Siegen",
-        "wikipedia_facilities": "Dienstgebäude Emilienstraße 45; Dienstgebäude Spandauer Straße 5",
-        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
-      }
-    },
-    {
-      "id": "wikipedia-nordrhein-westfalen-stolberg",
-      "name": "Güteprüfstelle Bundeswehr Köln (Stolberg)",
-      "lat": 50.766666666666666,
-      "lon": 6.233333333333333,
-      "category": "military",
-      "subtype": "office",
-      "radiusMeters": 1000,
-      "tags": {
-        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
-        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
-        "bundesland": "Nordrhein-Westfalen",
-        "wikipedia_location": "Stolberg (Rheinland)",
-        "wikipedia_facilities": "Güteprüfstelle Bundeswehr Köln",
-        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
-      }
-    },
-    {
       "id": "wikipedia-nordrhein-westfalen-uedem",
       "name": "Luftverteidigungs-Anlage Uedem (Uedem)",
       "lat": 51.666666666666664,
@@ -235,23 +184,6 @@
         "bundesland": "Nordrhein-Westfalen",
         "wikipedia_location": "Uedem",
         "wikipedia_facilities": "Luftverteidigungs-Anlage Uedem; Abgesetzter Technischer Zug 241 – Radar-Gerätestellung Marienbaum",
-        "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
-      }
-    },
-    {
-      "id": "wikipedia-nordrhein-westfalen-winterberg",
-      "name": "Bundeswehrstandort Winterberg",
-      "lat": 51.2,
-      "lon": 8.533333333333333,
-      "category": "military",
-      "subtype": "base",
-      "radiusMeters": 1000,
-      "tags": {
-        "source": "Wikipedia: Liste der Bundeswehrstandorte in Deutschland",
-        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Bundeswehrstandorte_in_Nordrhein-Westfalen",
-        "bundesland": "Nordrhein-Westfalen",
-        "wikipedia_location": "Winterberg",
-        "wikipedia_facilities": "",
         "note": "Grobe Punktposition aus Wikipedia-Positionskarte bzw. OSM/Nominatim; ergaenzt, weil keine lokale OSM-Militaerflaeche textlich gefunden wurde."
       }
     }

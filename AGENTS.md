@@ -26,7 +26,8 @@ ODbL) muss in der UI erhalten bleiben.
 
 - **MUST**: Sprache der Oberfläche und der Inhalte ist **Deutsch**.
 - **MUST**: Kein Build-Schritt, kein Framework, kein npm. Reines HTML/CSS/Vanilla-JS.
-  Bibliotheken kommen per CDN (siehe `index.html`).
+  Bibliotheken kommen per CDN (siehe `karte.html`). `index.html` ist die
+  Startseite/Landingpage; die Kartenanwendung liegt in `karte.html`.
 - **MUST**: Jede neue Datenquelle wird im Manifest `data/sources.json` registriert.
   Es gibt **keine** automatische Verzeichnis-Erkennung.
 - **MUST**: Nutzereingaben/Tag-Werte in Popups immer mit `escapeHtml` / `escapeAttr`
@@ -50,7 +51,7 @@ data/sources.json ──► dataLoader.js ──► einheitliche Features ──
                               geo.js (OSM→GeoJSON, turf.buffer, turf.area)
 ```
 
-Dateien (Skript-Reihenfolge in `index.html` ist **bindend**):
+Dateien (Skript-Reihenfolge in `karte.html` ist **bindend**):
 `config.js → geo.js → dataLoader.js → app.js`. Alle nutzen **globale** Funktionen/Objekte
 (kein Modul-System). Hinweis: Top-Level `let`/`const` landen **nicht** auf `window`;
 beim Debuggen Bezeichner direkt verwenden (z. B. `map`, nicht `window.map`).

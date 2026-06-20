@@ -2650,7 +2650,8 @@
                 "landuse": "military",
                 "note": "soll an die Stadt abgegeben werden",
                 "old_name": "Stars and Stripes",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Siedlung Tann"
             }
         },
         {
@@ -3311,7 +3312,8 @@
                 "lit": "no",
                 "sport": "multi",
                 "surface": "ground",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Stadtallendorf"
             }
         },
         {
@@ -3374,7 +3376,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Glimmerode"
             }
         },
         {
@@ -4708,7 +4711,8 @@
                 "fee": "no",
                 "landuse": "military",
                 "parking": "surface",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Stadtallendorf"
             }
         },
         {
@@ -5267,7 +5271,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Rockshausen"
             }
         },
         {
@@ -6968,7 +6973,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Wiesbaden"
             }
         },
         {
@@ -7042,7 +7048,8 @@
             "tags": {
                 "landuse": "military",
                 "note": "Übungs-Checkpoint \"Lager Knüll\"",
-                "military": "depot"
+                "military": "depot",
+                "name": "Standort bei Salzberg"
             }
         },
         {
@@ -8177,7 +8184,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Stadtallendorf"
             }
         },
         {
@@ -13625,7 +13633,8 @@
             "tags": {
                 "landuse": "military",
                 "type": "multipolygon",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Stadtallendorf"
             }
         }
     ]

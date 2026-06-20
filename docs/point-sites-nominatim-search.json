@@ -1,0 +1,3210 @@
+{
+  "Abgesetzter Technischer Zug 247 (Lauda-Königshofen)": [],
+  "Munitionslager (Setzingen)": [
+    {
+      "place_id": 144366960,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 125141203,
+      "lat": "52.9740019",
+      "lon": "10.1226924",
+      "category": "landuse",
+      "type": "military",
+      "place_rank": 24,
+      "importance": 0.08005411078049894,
+      "addresstype": "military",
+      "name": "Munitionslager",
+      "display_name": "Munitionslager, Oerrel, Munster, Heidekreis, Niedersachsen, Deutschland",
+      "address": {
+        "military": "Munitionslager",
+        "city_district": "Oerrel",
+        "town": "Munster",
+        "county": "Heidekreis",
+        "state": "Niedersachsen",
+        "ISO3166-2-lvl4": "DE-NI",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "52.9646165",
+        "52.9831922",
+        "10.1122930",
+        "10.1296163"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.112293,
+              52.9792087
+            ],
+            [
+              10.1187056,
+              52.9753309
+            ],
+            [
+              10.1187684,
+              52.9748664
+            ],
+            [
+              10.1167133,
+              52.9747105
+            ],
+            [
+              10.1164405,
+              52.9745611
+            ],
+            [
+              10.1153864,
+              52.9733187
+            ],
+            [
+              10.1149401,
+              52.9728364
+            ],
+            [
+              10.115381,
+              52.9726096
+            ],
+            [
+              10.1155555,
+              52.972344
+            ],
+            [
+              10.1156337,
+              52.9717455
+            ],
+            [
+              10.1156301,
+              52.9713949
+            ],
+            [
+              10.1154344,
+              52.9710503
+            ],
+            [
+              10.1152981,
+              52.9708971
+            ],
+            [
+              10.1147659,
+              52.9704624
+            ],
+            [
+              10.1144624,
+              52.9703636
+            ],
+            [
+              10.1144419,
+              52.9700193
+            ],
+            [
+              10.1147018,
+              52.969738
+            ],
+            [
+              10.1151222,
+              52.9695739
+            ],
+            [
+              10.1161987,
+              52.9691957
+            ],
+            [
+              10.1170652,
+              52.9689073
+            ],
+            [
+              10.1180133,
+              52.9689897
+            ],
+            [
+              10.118504,
+              52.9691092
+            ],
+            [
+              10.1177103,
+              52.9676664
+            ],
+            [
+              10.1176515,
+              52.9671087
+            ],
+            [
+              10.1180131,
+              52.9666559
+            ],
+            [
+              10.1181568,
+              52.966469
+            ],
+            [
+              10.1184132,
+              52.9658063
+            ],
+            [
+              10.1186073,
+              52.9655393
+            ],
+            [
+              10.118864,
+              52.9653035
+            ],
+            [
+              10.1193319,
+              52.9649949
+            ],
+            [
+              10.1198672,
+              52.9648096
+            ],
+            [
+              10.1205824,
+              52.964663
+            ],
+            [
+              10.1209046,
+              52.9646272
+            ],
+            [
+              10.12124,
+              52.9646165
+            ],
+            [
+              10.1216671,
+              52.9646288
+            ],
+            [
+              10.1221002,
+              52.9646814
+            ],
+            [
+              10.122555,
+              52.9647822
+            ],
+            [
+              10.1232589,
+              52.9650203
+            ],
+            [
+              10.1247579,
+              52.966042
+            ],
+            [
+              10.1256251,
+              52.9662456
+            ],
+            [
+              10.1271692,
+              52.9669378
+            ],
+            [
+              10.1274623,
+              52.9683922
+            ],
+            [
+              10.1274687,
+              52.9691945
+            ],
+            [
+              10.1277342,
+              52.9696802
+            ],
+            [
+              10.1287116,
+              52.9706981
+            ],
+            [
+              10.1289411,
+              52.9711265
+            ],
+            [
+              10.1289624,
+              52.9713929
+            ],
+            [
+              10.1289468,
+              52.9716629
+            ],
+            [
+              10.128741,
+              52.9722736
+            ],
+            [
+              10.1287263,
+              52.9727825
+            ],
+            [
+              10.1292212,
+              52.9737515
+            ],
+            [
+              10.1296163,
+              52.9742523
+            ],
+            [
+              10.1295935,
+              52.9744199
+            ],
+            [
+              10.1294833,
+              52.9751766
+            ],
+            [
+              10.1293964,
+              52.9758387
+            ],
+            [
+              10.1292623,
+              52.9768597
+            ],
+            [
+              10.1288932,
+              52.9792644
+            ],
+            [
+              10.128562,
+              52.981601
+            ],
+            [
+              10.1280815,
+              52.9824508
+            ],
+            [
+              10.1269573,
+              52.9826277
+            ],
+            [
+              10.1267953,
+              52.9828148
+            ],
+            [
+              10.1258588,
+              52.9829652
+            ],
+            [
+              10.1243126,
+              52.9831922
+            ],
+            [
+              10.1241994,
+              52.9830593
+            ],
+            [
+              10.1241713,
+              52.9830273
+            ],
+            [
+              10.1230948,
+              52.9823606
+            ],
+            [
+              10.1225788,
+              52.9822882
+            ],
+            [
+              10.1222015,
+              52.9821008
+            ],
+            [
+              10.1211793,
+              52.9817868
+            ],
+            [
+              10.1188998,
+              52.9811801
+            ],
+            [
+              10.1188106,
+              52.9810809
+            ],
+            [
+              10.1159224,
+              52.9803333
+            ],
+            [
+              10.1133325,
+              52.9796087
+            ],
+            [
+              10.112293,
+              52.9792087
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "place_id": 134188353,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 720053347,
+      "lat": "51.3817787",
+      "lon": "12.3524381",
+      "category": "military",
+      "type": "ammunition",
+      "place_rank": 30,
+      "importance": 7.936293583576742e-05,
+      "addresstype": "military",
+      "name": "Munitionslager",
+      "display_name": "Munitionslager, Wiederitzscher Weg, Möckern, Nordwest, Leipzig, Sachsen, 04157, Deutschland",
+      "address": {
+        "military": "Munitionslager",
+        "road": "Wiederitzscher Weg",
+        "suburb": "Möckern",
+        "city_district": "Nordwest",
+        "city": "Leipzig",
+        "state": "Sachsen",
+        "ISO3166-2-lvl4": "DE-SN",
+        "postcode": "04157",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "51.3815771",
+        "51.3819832",
+        "12.3521106",
+        "12.3527657"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.3521106,
+              51.3817688
+            ],
+            [
+              12.3521859,
+              51.3817239
+            ],
+            [
+              12.3522025,
+              51.381714
+            ],
+            [
+              12.3522195,
+              51.3817038
+            ],
+            [
+              12.3523222,
+              51.3816426
+            ],
+            [
+              12.3523385,
+              51.3816329
+            ],
+            [
+              12.352358,
+              51.3816213
+            ],
+            [
+              12.3524321,
+              51.3815771
+            ],
+            [
+              12.3527657,
+              51.3817885
+            ],
+            [
+              12.3524489,
+              51.3819832
+            ],
+            [
+              12.3521106,
+              51.3817688
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "place_id": 144187258,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 130866373,
+      "lat": "52.9077706",
+      "lon": "10.1164374",
+      "category": "military",
+      "type": "ammunition",
+      "place_rank": 30,
+      "importance": 5.4110780498924506e-05,
+      "addresstype": "military",
+      "name": "Munitionslager",
+      "display_name": "Munitionslager, Übungsplatzstraße, Kreutzen, Trauen, Munster, Heidekreis, Niedersachsen, 29633, Deutschland",
+      "address": {
+        "military": "Munitionslager",
+        "road": "Übungsplatzstraße",
+        "hamlet": "Kreutzen",
+        "city_district": "Trauen",
+        "town": "Munster",
+        "county": "Heidekreis",
+        "state": "Niedersachsen",
+        "ISO3166-2-lvl4": "DE-NI",
+        "postcode": "29633",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "52.9062112",
+        "52.9109612",
+        "10.1142602",
+        "10.1184196"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.1142602,
+              52.9100943
+            ],
+            [
+              10.1144285,
+              52.9091876
+            ],
+            [
+              10.1151151,
+              52.9062112
+            ],
+            [
+              10.1184196,
+              52.9063535
+            ],
+            [
+              10.1174435,
+              52.9109612
+            ],
+            [
+              10.1170682,
+              52.9109357
+            ],
+            [
+              10.1142602,
+              52.9100943
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Abgesetzter Technischer Zug 358 (Bayerisch Eisenstein)": [],
+  "Systemzentrum Drehflügler Heer (Donauwörth)": [],
+  "Abgesetzter Technischer Zug 248 (Freising)": [],
+  "Karrierecenter der Bundeswehr (Nürnberg)": [
+    {
+      "place_id": 126060780,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 143047757,
+      "lat": "49.4319994",
+      "lon": "11.0954299",
+      "category": "military",
+      "type": "KWEA",
+      "place_rank": 30,
+      "importance": 7.61417563133748e-05,
+      "addresstype": "military",
+      "name": "Karrierecenter der Bundeswehr",
+      "display_name": "Karrierecenter der Bundeswehr, Allersberger Straße, Hummelstein, Weiterer Innenstadtgürtel Süd, Nürnberg, Bayern, 90461, Deutschland",
+      "address": {
+        "military": "Karrierecenter der Bundeswehr",
+        "road": "Allersberger Straße",
+        "neighbourhood": "Hummelstein",
+        "suburb": "Weiterer Innenstadtgürtel Süd",
+        "city": "Nürnberg",
+        "state": "Bayern",
+        "ISO3166-2-lvl4": "DE-BY",
+        "postcode": "90461",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "49.4317848",
+        "49.4325137",
+        "11.0949864",
+        "11.0958714"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.0949864,
+              49.4324183
+            ],
+            [
+              11.09505,
+              49.4323717
+            ],
+            [
+              11.0950897,
+              49.4323947
+            ],
+            [
+              11.0953394,
+              49.4322117
+            ],
+            [
+              11.0953522,
+              49.4317848
+            ],
+            [
+              11.0955205,
+              49.431787
+            ],
+            [
+              11.0955076,
+              49.4322137
+            ],
+            [
+              11.0958714,
+              49.4322184
+            ],
+            [
+              11.0958682,
+              49.4323261
+            ],
+            [
+              11.09547,
+              49.432321
+            ],
+            [
+              11.0954148,
+              49.4323203
+            ],
+            [
+              11.0951509,
+              49.4325137
+            ],
+            [
+              11.0949864,
+              49.4324183
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Planungsamt der Bundeswehr (Ottobrunn)": [
+    {
+      "place_id": 145570241,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 28379200,
+      "lat": "52.4488852",
+      "lon": "13.5511451",
+      "category": "office",
+      "type": "military",
+      "place_rank": 30,
+      "importance": 8.875486381318407e-05,
+      "addresstype": "office",
+      "name": "Planungsamt der Bundeswehr",
+      "display_name": "Planungsamt der Bundeswehr, 61L, Oberspreestraße, Siedlung Wendenheide, Adlershof-Nord, Niederschöneweide, Treptow-Köpenick, Berlin, 12439, Deutschland",
+      "address": {
+        "office": "Planungsamt der Bundeswehr",
+        "house_number": "61L",
+        "road": "Oberspreestraße",
+        "neighbourhood": "Siedlung Wendenheide",
+        "quarter": "Adlershof-Nord",
+        "suburb": "Niederschöneweide",
+        "borough": "Treptow-Köpenick",
+        "city": "Berlin",
+        "ISO3166-2-lvl4": "DE-BE",
+        "postcode": "12439",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "52.4485761",
+        "52.4491580",
+        "13.5500904",
+        "13.5523557"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.5500904,
+              52.4490414
+            ],
+            [
+              13.550171,
+              52.4490244
+            ],
+            [
+              13.550307,
+              52.4489959
+            ],
+            [
+              13.5502952,
+              52.448975
+            ],
+            [
+              13.5503594,
+              52.4489616
+            ],
+            [
+              13.5503704,
+              52.4489812
+            ],
+            [
+              13.5511935,
+              52.4488088
+            ],
+            [
+              13.5511817,
+              52.4487877
+            ],
+            [
+              13.5512441,
+              52.4487747
+            ],
+            [
+              13.5512549,
+              52.4487937
+            ],
+            [
+              13.5520084,
+              52.4486359
+            ],
+            [
+              13.5519966,
+              52.448615
+            ],
+            [
+              13.5520607,
+              52.4486016
+            ],
+            [
+              13.5520718,
+              52.4486212
+            ],
+            [
+              13.552287,
+              52.4485761
+            ],
+            [
+              13.5523557,
+              52.4486979
+            ],
+            [
+              13.5501591,
+              52.449158
+            ],
+            [
+              13.5501451,
+              52.4491332
+            ],
+            [
+              13.5500904,
+              52.4490414
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Kaserne (Schneizlreuth)": [
+    {
+      "place_id": 126313503,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 9990255383,
+      "lat": "49.3546380",
+      "lon": "11.3670784",
+      "category": "place",
+      "type": "locality",
+      "place_rank": 25,
+      "importance": 0.06671685587853818,
+      "addresstype": "locality",
+      "name": "Kaserne",
+      "display_name": "Kaserne, Grub, Burgthann, Landkreis Nürnberger Land, Bayern, 90559, Deutschland",
+      "address": {
+        "locality": "Kaserne",
+        "village": "Grub",
+        "town": "Burgthann",
+        "county": "Landkreis Nürnberger Land",
+        "state": "Bayern",
+        "ISO3166-2-lvl4": "DE-BY",
+        "postcode": "90559",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "49.3446380",
+        "49.3646380",
+        "11.3570784",
+        "11.3770784"
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          11.3670784,
+          49.354638
+        ]
+      }
+    },
+    {
+      "place_id": 127649357,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 243383101,
+      "lat": "49.9231592",
+      "lon": "10.5548274",
+      "category": "highway",
+      "type": "service",
+      "place_rank": 27,
+      "importance": 0.04004886778057525,
+      "addresstype": "road",
+      "name": "Kaserne",
+      "display_name": "Kaserne, Fabrikschleichach, Rauhenebrach, Landkreis Haßberge, Bayern, 96181, Deutschland",
+      "address": {
+        "road": "Kaserne",
+        "village": "Fabrikschleichach",
+        "county": "Landkreis Haßberge",
+        "state": "Bayern",
+        "ISO3166-2-lvl4": "DE-BY",
+        "postcode": "96181",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "49.9231585",
+        "49.9233843",
+        "10.5547285",
+        "10.5551375"
+      ],
+      "geojson": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.5547285,
+            49.9233843
+          ],
+          [
+            10.5547426,
+            49.9231594
+          ],
+          [
+            10.5551375,
+            49.9231585
+          ]
+        ]
+      }
+    },
+    {
+      "place_id": 124527261,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 310533434,
+      "lat": "49.7227479",
+      "lon": "8.6145355",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 7.148928053707205e-05,
+      "addresstype": "building",
+      "name": "Kaserne",
+      "display_name": "Kaserne, 10, Am Großen Berg, Zwingenberg, Kreis Bergstraße, Hessen, 64673, Deutschland",
+      "address": {
+        "building": "Kaserne",
+        "house_number": "10",
+        "road": "Am Großen Berg",
+        "town": "Zwingenberg",
+        "municipality": "Zwingenberg",
+        "county": "Kreis Bergstraße",
+        "state": "Hessen",
+        "ISO3166-2-lvl4": "DE-HE",
+        "postcode": "64673",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "49.7226576",
+        "49.7228064",
+        "8.6144042",
+        "8.6146569"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.6144042,
+              49.7227747
+            ],
+            [
+              8.6145149,
+              49.7226576
+            ],
+            [
+              8.6146139,
+              49.7226943
+            ],
+            [
+              8.6146569,
+              49.7227227
+            ],
+            [
+              8.6146114,
+              49.7227968
+            ],
+            [
+              8.6145175,
+              49.7227731
+            ],
+            [
+              8.6144913,
+              49.7228064
+            ],
+            [
+              8.6144042,
+              49.7227747
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Radarstellung Schwarzenbach am Wald (Schwarzenbach am Wald)": [],
+  "Brandenburger Platz 59 (Cottbus)": [
+    {
+      "place_id": 133949747,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 130268151,
+      "lat": "51.7570837",
+      "lon": "14.3342975",
+      "category": "building",
+      "type": "apartments",
+      "place_rank": 30,
+      "importance": 6.671168078121641e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "59, Brandenburger Platz, Brunschwig - Brunšwik, Mitte, Cottbus - Chóśebuz, Brandenburg, 03046, Deutschland",
+      "address": {
+        "house_number": "59",
+        "road": "Brandenburger Platz",
+        "suburb": "Brunschwig - Brunšwik",
+        "city_district": "Mitte",
+        "city": "Cottbus - Chóśebuz",
+        "state": "Brandenburg",
+        "ISO3166-2-lvl4": "DE-BB",
+        "postcode": "03046",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "51.7569954",
+        "51.7571519",
+        "14.3341483",
+        "14.3344489"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.3341483,
+              51.7571259
+            ],
+            [
+              14.3341836,
+              51.7570034
+            ],
+            [
+              14.334186,
+              51.7569954
+            ],
+            [
+              14.3342197,
+              51.7569987
+            ],
+            [
+              14.3342539,
+              51.757002
+            ],
+            [
+              14.3344489,
+              51.7570207
+            ],
+            [
+              14.3344447,
+              51.7570415
+            ],
+            [
+              14.3344183,
+              51.7571519
+            ],
+            [
+              14.3342162,
+              51.7571325
+            ],
+            [
+              14.3341838,
+              51.7571293
+            ],
+            [
+              14.3341483,
+              51.7571259
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "place_id": 136146713,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 9199553080,
+      "lat": "51.7570804",
+      "lon": "14.3343198",
+      "category": "office",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 6.671168078121641e-05,
+      "addresstype": "office",
+      "name": "Karriereberatung der Bundeswehr Cottbus",
+      "display_name": "Karriereberatung der Bundeswehr Cottbus, 59, Brandenburger Platz, Brunschwig - Brunšwik, Mitte, Cottbus - Chóśebuz, Brandenburg, 03046, Deutschland",
+      "address": {
+        "office": "Karriereberatung der Bundeswehr Cottbus",
+        "house_number": "59",
+        "road": "Brandenburger Platz",
+        "suburb": "Brunschwig - Brunšwik",
+        "city_district": "Mitte",
+        "city": "Cottbus - Chóśebuz",
+        "state": "Brandenburg",
+        "ISO3166-2-lvl4": "DE-BB",
+        "postcode": "03046",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "51.7570304",
+        "51.7571304",
+        "14.3342698",
+        "14.3343698"
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          14.3343198,
+          51.7570804
+        ]
+      }
+    }
+  ],
+  "Hohe Bergstraße (Döbern)": [
+    {
+      "place_id": 135128431,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 150117452,
+      "lat": "51.6129997",
+      "lon": "14.5891144",
+      "category": "highway",
+      "type": "residential",
+      "place_rank": 26,
+      "importance": 0.05338430533302812,
+      "addresstype": "road",
+      "name": "Hohe Bergstraße",
+      "display_name": "Hohe Bergstraße, Eichwege, Döbern, Döbern-Land, Spree-Neiße - Sprjewja-Nysa, Brandenburg, 03159, Deutschland",
+      "address": {
+        "road": "Hohe Bergstraße",
+        "suburb": "Eichwege",
+        "village": "Döbern",
+        "municipality": "Döbern-Land",
+        "county": "Spree-Neiße - Sprjewja-Nysa",
+        "state": "Brandenburg",
+        "ISO3166-2-lvl4": "DE-BB",
+        "postcode": "03159",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "51.6128972",
+        "51.6134757",
+        "14.5863467",
+        "14.5918307"
+      ],
+      "geojson": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            14.5918307,
+            51.6134757
+          ],
+          [
+            14.5917368,
+            51.6134689
+          ],
+          [
+            14.5915482,
+            51.6134141
+          ],
+          [
+            14.590677,
+            51.6131609
+          ],
+          [
+            14.5905149,
+            51.6131314
+          ],
+          [
+            14.5903936,
+            51.6131093
+          ],
+          [
+            14.5896353,
+            51.6130286
+          ],
+          [
+            14.5892912,
+            51.6130095
+          ],
+          [
+            14.5890269,
+            51.6129949
+          ],
+          [
+            14.5888518,
+            51.6129916
+          ],
+          [
+            14.5878985,
+            51.6129739
+          ],
+          [
+            14.5876879,
+            51.6129711
+          ],
+          [
+            14.5873905,
+            51.6129572
+          ],
+          [
+            14.5864693,
+            51.6129042
+          ],
+          [
+            14.5863467,
+            51.6128972
+          ]
+        ]
+      }
+    }
+  ],
+  "Stendaler Straße 27 (Frankfurt)": [
+    {
+      "place_id": 146480913,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 109722919,
+      "lat": "52.3555481",
+      "lon": "14.5305217",
+      "category": "building",
+      "type": "dormitory",
+      "place_rank": 30,
+      "importance": 6.626916914621221e-05,
+      "addresstype": "building",
+      "name": "Sportfördergruppe der Bundeswehr",
+      "display_name": "Sportfördergruppe der Bundeswehr, 27, Stendaler Straße, Frankfurt (Oder) Nord, Hansa Nord, Frankfurt (Oder), Brandenburg, 15234, Deutschland",
+      "address": {
+        "building": "Sportfördergruppe der Bundeswehr",
+        "house_number": "27",
+        "road": "Stendaler Straße",
+        "neighbourhood": "Frankfurt (Oder) Nord",
+        "suburb": "Hansa Nord",
+        "town": "Frankfurt (Oder)",
+        "state": "Brandenburg",
+        "ISO3166-2-lvl4": "DE-BB",
+        "postcode": "15234",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "52.3551572",
+        "52.3559390",
+        "14.5303717",
+        "14.5306717"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.5303717,
+              52.3551576
+            ],
+            [
+              14.530669,
+              52.3551572
+            ],
+            [
+              14.5306717,
+              52.3559386
+            ],
+            [
+              14.5303746,
+              52.355939
+            ],
+            [
+              14.5303717,
+              52.3551576
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Spreewald-Kaserne (Märkische Heide)": [
+    {
+      "place_id": 146686424,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 649078706,
+      "lat": "52.0216823",
+      "lon": "14.0103913",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 5.044708934152769e-05,
+      "addresstype": "highway",
+      "name": "Kaserne",
+      "display_name": "Kaserne, Krugauer Dorfstraße, Krugau, Märkische Heide, Dahme-Spreewald, Brandenburg, 15913, Deutschland",
+      "address": {
+        "highway": "Kaserne",
+        "road": "Krugauer Dorfstraße",
+        "village": "Krugau",
+        "municipality": "Märkische Heide",
+        "county": "Dahme-Spreewald",
+        "state": "Brandenburg",
+        "ISO3166-2-lvl4": "DE-BB",
+        "postcode": "15913",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "52.0216323",
+        "52.0217323",
+        "14.0103413",
+        "14.0104413"
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          14.0103913,
+          52.0216823
+        ]
+      }
+    }
+  ],
+  "Burgwald-Kaserne (Frankenberg)": [],
+  "Wassmuthshäuser Straße 43 (Homberg)": [
+    {
+      "place_id": 139433732,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 195425517,
+      "lat": "51.0221902",
+      "lon": "9.4123040",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 5.4692149233188636e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "43, Waßmuthshäuser Straße, Homberg (Efze), Schwalm-Eder-Kreis, Hessen, 34576, Deutschland",
+      "address": {
+        "house_number": "43",
+        "road": "Waßmuthshäuser Straße",
+        "town": "Homberg (Efze)",
+        "municipality": "Homberg (Efze)",
+        "county": "Schwalm-Eder-Kreis",
+        "state": "Hessen",
+        "ISO3166-2-lvl4": "DE-HE",
+        "postcode": "34576",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "51.0217541",
+        "51.0226264",
+        "9.4116460",
+        "9.4129621"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.411646,
+              51.0219905
+            ],
+            [
+              9.4120736,
+              51.0217541
+            ],
+            [
+              9.4129621,
+              51.0223899
+            ],
+            [
+              9.4125345,
+              51.0226264
+            ],
+            [
+              9.411646,
+              51.0219905
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Liegenschaft Johanna-Vogt-Straße 6 (Kassel)": [],
+  "Zentrum für Geoinformationswesen der Bundeswehr (Offenbach am Main)": [
+    {
+      "place_id": 117124232,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 6691517,
+      "lat": "50.6739669",
+      "lon": "6.7642793",
+      "category": "military",
+      "type": "barracks",
+      "place_rank": 30,
+      "importance": 0.24632300460320036,
+      "addresstype": "military",
+      "name": "Zentrum für Geoinformationswesen der Bundeswehr",
+      "display_name": "Zentrum für Geoinformationswesen der Bundeswehr, 250, Frauenberger Straße, Euskirchen, Kreis Euskirchen, Nordrhein-Westfalen, 53879, Deutschland",
+      "address": {
+        "military": "Zentrum für Geoinformationswesen der Bundeswehr",
+        "house_number": "250",
+        "road": "Frauenberger Straße",
+        "city_district": "Euskirchen",
+        "town": "Euskirchen",
+        "county": "Kreis Euskirchen",
+        "state": "Nordrhein-Westfalen",
+        "ISO3166-2-lvl4": "DE-NW",
+        "postcode": "53879",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "50.6733489",
+        "50.6745897",
+        "6.7626594",
+        "6.7647219"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.7626594,
+              50.6735404
+            ],
+            [
+              6.7627376,
+              50.6734915
+            ],
+            [
+              6.7627794,
+              50.6734921
+            ],
+            [
+              6.7627995,
+              50.673505
+            ],
+            [
+              6.7628133,
+              50.6734967
+            ],
+            [
+              6.7628037,
+              50.6734908
+            ],
+            [
+              6.7628045,
+              50.6734801
+            ],
+            [
+              6.7628461,
+              50.6734537
+            ],
+            [
+              6.7628633,
+              50.6734537
+            ],
+            [
+              6.7629764,
+              50.6735262
+            ],
+            [
+              6.7629771,
+              50.6735372
+            ],
+            [
+              6.7629675,
+              50.6735428
+            ],
+            [
+              6.7629813,
+              50.673551
+            ],
+            [
+              6.76305,
+              50.6735076
+            ],
+            [
+              6.7630668,
+              50.6735076
+            ],
+            [
+              6.7630912,
+              50.673523
+            ],
+            [
+              6.7630904,
+              50.6735339
+            ],
+            [
+              6.7630695,
+              50.6735471
+            ],
+            [
+              6.7630766,
+              50.6735518
+            ],
+            [
+              6.7630857,
+              50.6735462
+            ],
+            [
+              6.7631271,
+              50.6735468
+            ],
+            [
+              6.7631359,
+              50.6735522
+            ],
+            [
+              6.7631731,
+              50.6735283
+            ],
+            [
+              6.7631643,
+              50.6735228
+            ],
+            [
+              6.763165,
+              50.6734969
+            ],
+            [
+              6.7633999,
+              50.6733489
+            ],
+            [
+              6.7634415,
+              50.6733495
+            ],
+            [
+              6.7636736,
+              50.6734988
+            ],
+            [
+              6.7636725,
+              50.6735249
+            ],
+            [
+              6.7636641,
+              50.6735307
+            ],
+            [
+              6.7637008,
+              50.6735541
+            ],
+            [
+              6.7637098,
+              50.6735486
+            ],
+            [
+              6.7637512,
+              50.6735486
+            ],
+            [
+              6.7638398,
+              50.6736057
+            ],
+            [
+              6.7638398,
+              50.6736318
+            ],
+            [
+              6.7638309,
+              50.6736373
+            ],
+            [
+              6.7638438,
+              50.6736459
+            ],
+            [
+              6.7638652,
+              50.6736326
+            ],
+            [
+              6.763882,
+              50.6736326
+            ],
+            [
+              6.7639477,
+              50.6736748
+            ],
+            [
+              6.7639477,
+              50.6736854
+            ],
+            [
+              6.7639265,
+              50.6736986
+            ],
+            [
+              6.7639399,
+              50.6737072
+            ],
+            [
+              6.7639485,
+              50.6737013
+            ],
+            [
+              6.7639903,
+              50.6737022
+            ],
+            [
+              6.7639982,
+              50.6737078
+            ],
+            [
+              6.764036,
+              50.6736838
+            ],
+            [
+              6.7640268,
+              50.6736783
+            ],
+            [
+              6.7640279,
+              50.6736515
+            ],
+            [
+              6.7642621,
+              50.6735044
+            ],
+            [
+              6.7643032,
+              50.673505
+            ],
+            [
+              6.7643107,
+              50.6735096
+            ],
+            [
+              6.7645262,
+              50.6736478
+            ],
+            [
+              6.7645357,
+              50.6736541
+            ],
+            [
+              6.764535,
+              50.6736808
+            ],
+            [
+              6.7645265,
+              50.6736861
+            ],
+            [
+              6.7645633,
+              50.6737096
+            ],
+            [
+              6.7645723,
+              50.6737041
+            ],
+            [
+              6.7646137,
+              50.6737041
+            ],
+            [
+              6.7646222,
+              50.6737099
+            ],
+            [
+              6.7646297,
+              50.6737053
+            ],
+            [
+              6.764609,
+              50.6736916
+            ],
+            [
+              6.764609,
+              50.673681
+            ],
+            [
+              6.7646331,
+              50.6736663
+            ],
+            [
+              6.7646466,
+              50.6736657
+            ],
+            [
+              6.7646515,
+              50.6736665
+            ],
+            [
+              6.7647219,
+              50.6737123
+            ],
+            [
+              6.7647219,
+              50.6737232
+            ],
+            [
+              6.7646981,
+              50.6737381
+            ],
+            [
+              6.7646809,
+              50.6737381
+            ],
+            [
+              6.7646777,
+              50.6737362
+            ],
+            [
+              6.7646703,
+              50.6737408
+            ],
+            [
+              6.7647027,
+              50.6737615
+            ],
+            [
+              6.7647027,
+              50.6737881
+            ],
+            [
+              6.7643411,
+              50.6740147
+            ],
+            [
+              6.7642987,
+              50.6740412
+            ],
+            [
+              6.7642571,
+              50.6740412
+            ],
+            [
+              6.764248,
+              50.6740354
+            ],
+            [
+              6.7642348,
+              50.6740439
+            ],
+            [
+              6.7642555,
+              50.6740572
+            ],
+            [
+              6.7642555,
+              50.6740682
+            ],
+            [
+              6.7641885,
+              50.6741101
+            ],
+            [
+              6.7641718,
+              50.6741095
+            ],
+            [
+              6.7641508,
+              50.6740963
+            ],
+            [
+              6.7641379,
+              50.6741045
+            ],
+            [
+              6.7641463,
+              50.6741098
+            ],
+            [
+              6.7641471,
+              50.6741364
+            ],
+            [
+              6.7641379,
+              50.674142
+            ],
+            [
+              6.7641742,
+              50.6741658
+            ],
+            [
+              6.7641832,
+              50.6741604
+            ],
+            [
+              6.7642245,
+              50.6741604
+            ],
+            [
+              6.7644568,
+              50.6743099
+            ],
+            [
+              6.7644561,
+              50.674336
+            ],
+            [
+              6.7642217,
+              50.6744835
+            ],
+            [
+              6.76418,
+              50.6744829
+            ],
+            [
+              6.7641715,
+              50.6744776
+            ],
+            [
+              6.7641336,
+              50.674501
+            ],
+            [
+              6.7641426,
+              50.6745065
+            ],
+            [
+              6.7641426,
+              50.674533
+            ],
+            [
+              6.7640526,
+              50.6745897
+            ],
+            [
+              6.7640105,
+              50.6745892
+            ],
+            [
+              6.7636117,
+              50.6743326
+            ],
+            [
+              6.7636117,
+              50.6743064
+            ],
+            [
+              6.763643,
+              50.6742865
+            ],
+            [
+              6.763535,
+              50.6742175
+            ],
+            [
+              6.7632866,
+              50.6743733
+            ],
+            [
+              6.7632452,
+              50.6743724
+            ],
+            [
+              6.7632364,
+              50.674367
+            ],
+            [
+              6.7632289,
+              50.6743717
+            ],
+            [
+              6.76325,
+              50.6743849
+            ],
+            [
+              6.76325,
+              50.6743958
+            ],
+            [
+              6.7632259,
+              50.674411
+            ],
+            [
+              6.7632088,
+              50.6744116
+            ],
+            [
+              6.7631488,
+              50.6743723
+            ],
+            [
+              6.7631375,
+              50.6743649
+            ],
+            [
+              6.7631375,
+              50.6743545
+            ],
+            [
+              6.7631613,
+              50.6743393
+            ],
+            [
+              6.763178,
+              50.6743393
+            ],
+            [
+              6.7631812,
+              50.6743412
+            ],
+            [
+              6.7631886,
+              50.6743366
+            ],
+            [
+              6.7631563,
+              50.6743159
+            ],
+            [
+              6.7631563,
+              50.6742895
+            ],
+            [
+              6.7634282,
+              50.674119
+            ],
+            [
+              6.7633252,
+              50.6740532
+            ],
+            [
+              6.763326,
+              50.673998
+            ],
+            [
+              6.7633081,
+              50.6739973
+            ],
+            [
+              6.7633086,
+              50.6739772
+            ],
+            [
+              6.7633091,
+              50.673956
+            ],
+            [
+              6.7633268,
+              50.6739565
+            ],
+            [
+              6.7633279,
+              50.6739015
+            ],
+            [
+              6.7629394,
+              50.673651
+            ],
+            [
+              6.7628846,
+              50.6736858
+            ],
+            [
+              6.7628434,
+              50.6736853
+            ],
+            [
+              6.7626594,
+              50.673567
+            ],
+            [
+              6.7626594,
+              50.6735404
+            ]
+          ],
+          [
+            [
+              6.7634347,
+              50.674055
+            ],
+            [
+              6.763483,
+              50.6740849
+            ],
+            [
+              6.7634881,
+              50.6740815
+            ],
+            [
+              6.7635308,
+              50.6740816
+            ],
+            [
+              6.7635384,
+              50.6740875
+            ],
+            [
+              6.7635459,
+              50.674083
+            ],
+            [
+              6.763525,
+              50.6740697
+            ],
+            [
+              6.7635248,
+              50.6740578
+            ],
+            [
+              6.763548,
+              50.6740434
+            ],
+            [
+              6.7635664,
+              50.6740433
+            ],
+            [
+              6.7636376,
+              50.674088
+            ],
+            [
+              6.7636372,
+              50.6741004
+            ],
+            [
+              6.7636132,
+              50.6741143
+            ],
+            [
+              6.7635962,
+              50.6741143
+            ],
+            [
+              6.7635927,
+              50.6741128
+            ],
+            [
+              6.7635867,
+              50.6741182
+            ],
+            [
+              6.7636179,
+              50.6741375
+            ],
+            [
+              6.7636181,
+              50.6741652
+            ],
+            [
+              6.7636113,
+              50.6741688
+            ],
+            [
+              6.7637194,
+              50.6742382
+            ],
+            [
+              6.7640155,
+              50.6740524
+            ],
+            [
+              6.7640579,
+              50.6740527
+            ],
+            [
+              6.7640664,
+              50.6740578
+            ],
+            [
+              6.7640799,
+              50.6740499
+            ],
+            [
+              6.7640585,
+              50.6740367
+            ],
+            [
+              6.7640585,
+              50.6740254
+            ],
+            [
+              6.764125,
+              50.6739839
+            ],
+            [
+              6.7641413,
+              50.6739838
+            ],
+            [
+              6.7641627,
+              50.6739968
+            ],
+            [
+              6.7641761,
+              50.6739892
+            ],
+            [
+              6.7638573,
+              50.6737848
+            ],
+            [
+              6.7638573,
+              50.6737582
+            ],
+            [
+              6.7638667,
+              50.6737531
+            ],
+            [
+              6.7638532,
+              50.6737448
+            ],
+            [
+              6.7638336,
+              50.6737575
+            ],
+            [
+              6.7638147,
+              50.6737574
+            ],
+            [
+              6.76375,
+              50.6737161
+            ],
+            [
+              6.7637506,
+              50.6737046
+            ],
+            [
+              6.763771,
+              50.6736912
+            ],
+            [
+              6.7637579,
+              50.6736826
+            ],
+            [
+              6.7634377,
+              50.6738847
+            ],
+            [
+              6.7634347,
+              50.674055
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "place_id": 117409911,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 8851033735,
+      "lat": "50.6595815",
+      "lon": "6.7697196",
+      "category": "office",
+      "type": "government",
+      "place_rank": 30,
+      "importance": 0.24632300460320036,
+      "addresstype": "office",
+      "name": "Zentrum für Geoinformationswesen der Bundeswehr",
+      "display_name": "Zentrum für Geoinformationswesen der Bundeswehr, 188, Kommerner Straße, Euskirchen, Kreis Euskirchen, Nordrhein-Westfalen, 53879, Deutschland",
+      "address": {
+        "office": "Zentrum für Geoinformationswesen der Bundeswehr",
+        "house_number": "188",
+        "road": "Kommerner Straße",
+        "city_district": "Euskirchen",
+        "town": "Euskirchen",
+        "county": "Kreis Euskirchen",
+        "state": "Nordrhein-Westfalen",
+        "ISO3166-2-lvl4": "DE-NW",
+        "postcode": "53879",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "50.6595315",
+        "50.6596315",
+        "6.7696696",
+        "6.7697696"
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          6.7697196,
+          50.6595815
+        ]
+      }
+    }
+  ],
+  "Graf-Yorck-Kaserne (Cammin-Prangendorf)": [
+    {
+      "place_id": 147640368,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 22653060,
+      "lat": "54.0162976",
+      "lon": "12.3875526",
+      "category": "military",
+      "type": "barracks",
+      "place_rank": 30,
+      "importance": 5.377050431062818e-05,
+      "addresstype": "military",
+      "name": "Graf-Yorck-Kaserne",
+      "display_name": "Graf-Yorck-Kaserne, Hauptstraße, Prangendorf, Cammin, Tessin, Landkreis Rostock, Mecklenburg-Vorpommern, 18195, Deutschland",
+      "address": {
+        "military": "Graf-Yorck-Kaserne",
+        "road": "Hauptstraße",
+        "village": "Prangendorf",
+        "municipality": "Tessin",
+        "county": "Landkreis Rostock",
+        "state": "Mecklenburg-Vorpommern",
+        "ISO3166-2-lvl4": "DE-MV",
+        "postcode": "18195",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "54.0149567",
+        "54.0185038",
+        "12.3846946",
+        "12.3908543"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.3846946,
+              54.0157371
+            ],
+            [
+              12.3848158,
+              54.0156998
+            ],
+            [
+              12.3895529,
+              54.0149567
+            ],
+            [
+              12.3908543,
+              54.0177601
+            ],
+            [
+              12.3858751,
+              54.0185038
+            ],
+            [
+              12.385677,
+              54.0180907
+            ],
+            [
+              12.3859082,
+              54.0180614
+            ],
+            [
+              12.3858273,
+              54.0178414
+            ],
+            [
+              12.385596,
+              54.0178708
+            ],
+            [
+              12.3855739,
+              54.017818
+            ],
+            [
+              12.3856405,
+              54.0177352
+            ],
+            [
+              12.3856248,
+              54.0176644
+            ],
+            [
+              12.3855764,
+              54.0175591
+            ],
+            [
+              12.3854458,
+              54.0175019
+            ],
+            [
+              12.385165,
+              54.0168581
+            ],
+            [
+              12.3846946,
+              54.0157371
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Strelasund-Kaserne (Kramerhof, OT Parow)": [
+    {
+      "place_id": 146903258,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5615202419,
+      "lat": "54.3573690",
+      "lon": "13.0777017",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 4.5001144426596745e-05,
+      "addresstype": "highway",
+      "name": "Strelasund Kaserne",
+      "display_name": "Strelasund Kaserne, Pappelallee, Kramerhof, Altenpleen, Parow, Vorpommern-Rügen, Mecklenburg-Vorpommern, 18445, Deutschland",
+      "address": {
+        "highway": "Strelasund Kaserne",
+        "road": "Pappelallee",
+        "neighbourhood": "Kramerhof",
+        "hamlet": "Altenpleen",
+        "village": "Parow",
+        "county": "Vorpommern-Rügen",
+        "state": "Mecklenburg-Vorpommern",
+        "ISO3166-2-lvl4": "DE-MV",
+        "postcode": "18445",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "54.3573190",
+        "54.3574190",
+        "13.0776517",
+        "13.0777517"
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          13.0777017,
+          54.357369
+        ]
+      }
+    }
+  ],
+  "Elbe-Weser-Kaserne (Bremervörde)": [],
+  "Abgesetzter Technischer Zug 243 (Visselhövede)": [],
+  "Bundeswehrkrankenhaus Westerstede (Westerstede)": [
+    {
+      "place_id": 151446131,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 10233844619,
+      "lat": "53.2574925",
+      "lon": "7.9185221",
+      "category": "amenity",
+      "type": "hospital",
+      "place_rank": 30,
+      "importance": 0.22274623325780465,
+      "addresstype": "amenity",
+      "name": "Bundeswehrkrankenhaus Westerstede",
+      "display_name": "Bundeswehrkrankenhaus Westerstede, 38, Lange Straße, Hössen, Fikensolt, Westerstede, Landkreis Ammerland, Niedersachsen, 26655, Deutschland",
+      "address": {
+        "amenity": "Bundeswehrkrankenhaus Westerstede",
+        "house_number": "38",
+        "road": "Lange Straße",
+        "suburb": "Hössen",
+        "village": "Fikensolt",
+        "town": "Westerstede",
+        "county": "Landkreis Ammerland",
+        "state": "Niedersachsen",
+        "ISO3166-2-lvl4": "DE-NI",
+        "postcode": "26655",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "53.2574425",
+        "53.2575425",
+        "7.9184721",
+        "7.9185721"
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          7.9185221,
+          53.2574925
+        ]
+      }
+    }
+  ],
+  "Westfalen-Kaserne (Ahlen)": [
+    {
+      "place_id": 139997747,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3386168166,
+      "lat": "52.3210312",
+      "lon": "8.8730849",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 6.421683070110655e-05,
+      "addresstype": "highway",
+      "name": "Kaserne",
+      "display_name": "Kaserne, Holzhauser Straße, Kuhlenkamp, Minderheide, Minden, Kreis Minden-Lübbecke, Nordrhein-Westfalen, 32425, Deutschland",
+      "address": {
+        "highway": "Kaserne",
+        "road": "Holzhauser Straße",
+        "suburb": "Kuhlenkamp",
+        "town": "Minden",
+        "county": "Kreis Minden-Lübbecke",
+        "state": "Nordrhein-Westfalen",
+        "ISO3166-2-lvl4": "DE-NW",
+        "postcode": "32425",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "52.3209812",
+        "52.3210812",
+        "8.8730349",
+        "8.8731349"
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          8.8730849,
+          52.3210312
+        ]
+      }
+    },
+    {
+      "place_id": 116450783,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 314403101,
+      "lat": "50.8073431",
+      "lon": "7.1959514",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 5.8563363088380523e-05,
+      "addresstype": "highway",
+      "name": "Kaserne",
+      "display_name": "Kaserne, Luisenstraße, Siegburg, Brückberg, Siegburg, Rhein-Sieg-Kreis, Nordrhein-Westfalen, 53721, Deutschland",
+      "address": {
+        "highway": "Kaserne",
+        "road": "Luisenstraße",
+        "neighbourhood": "Siegburg",
+        "suburb": "Brückberg",
+        "town": "Siegburg",
+        "county": "Rhein-Sieg-Kreis",
+        "state": "Nordrhein-Westfalen",
+        "ISO3166-2-lvl4": "DE-NW",
+        "postcode": "53721",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "50.8072931",
+        "50.8073931",
+        "7.1959014",
+        "7.1960014"
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          7.1959514,
+          50.8073431
+        ]
+      }
+    },
+    {
+      "place_id": 140289269,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4441445685,
+      "lat": "51.7808233",
+      "lon": "9.3756563",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 5.6369115739635576e-05,
+      "addresstype": "highway",
+      "name": "Kaserne",
+      "display_name": "Kaserne, Brenkhäuser Straße, Höxter, Kreis Höxter, Nordrhein-Westfalen, 37671, Deutschland",
+      "address": {
+        "highway": "Kaserne",
+        "road": "Brenkhäuser Straße",
+        "suburb": "Höxter",
+        "town": "Höxter",
+        "municipality": "Höxter",
+        "county": "Kreis Höxter",
+        "state": "Nordrhein-Westfalen",
+        "ISO3166-2-lvl4": "DE-NW",
+        "postcode": "37671",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "51.7807733",
+        "51.7808733",
+        "9.3756063",
+        "9.3757063"
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          9.3756563,
+          51.7808233
+        ]
+      }
+    }
+  ],
+  "Dienstgebäude Clemens-August-Straße 15 (Arnsberg)": [],
+  "Dienstgebäude Universitätsstraße 90 (Bochum)": [],
+  "Dienstgebäude Heidenoldendorfer Straße 136 (Detmold)": [],
+  "Dienstgebäude Ostenhellweg 35 (Dortmund)": [],
+  "Dienstgebäude Körnerstraße 40 (Hagen)": [],
+  "Dienstgebäude Bismarckstraße 2 (Hamm)": [],
+  "Dienstgebäude Bäckerstraße 9 (Herford)": [],
+  "Liegenschaft Wilhelm-Johnen-Straße 1 (Jülich)": [],
+  "Dienstgebäude Hardter Straße 9 (Mönchengladbach)": [],
+  "Dienstgebäude Herner Straße 33–39 (Recklinghausen)": [],
+  "Luftverteidigungs-Anlage Uedem (Uedem)": [],
+  "Brauheck-Kaserne (Cochem)": [
+    {
+      "place_id": 117560440,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6464178921,
+      "lat": "50.1346295",
+      "lon": "7.1370376",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 5.7391470206714236e-05,
+      "addresstype": "highway",
+      "name": "Cochem-Brauheck Kaserne",
+      "display_name": "Cochem-Brauheck Kaserne, K 22, Brauheck, Cochem, Landkreis Cochem-Zell, Rheinland-Pfalz, 56812, Deutschland",
+      "address": {
+        "highway": "Cochem-Brauheck Kaserne",
+        "road": "K 22",
+        "city_district": "Brauheck",
+        "town": "Cochem",
+        "municipality": "Cochem",
+        "county": "Landkreis Cochem-Zell",
+        "state": "Rheinland-Pfalz",
+        "ISO3166-2-lvl4": "DE-RP",
+        "postcode": "56812",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "50.1345795",
+        "50.1346795",
+        "7.1369876",
+        "7.1370876"
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          7.1370376,
+          50.1346295
+        ]
+      }
+    }
+  ],
+  "Eifel-Kaserne (Gerolstein)": [
+    {
+      "place_id": 119814584,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6497030675,
+      "lat": "49.9655493",
+      "lon": "6.5327362",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 6.205157549396531e-05,
+      "addresstype": "highway",
+      "name": "Bitburg, Französische Kaserne",
+      "display_name": "Bitburg, Französische Kaserne, Mötscher Straße, Bitburg, Eifelkreis Bitburg-Prüm, Rheinland-Pfalz, 54634, Deutschland",
+      "address": {
+        "highway": "Bitburg, Französische Kaserne",
+        "road": "Mötscher Straße",
+        "town": "Bitburg",
+        "county": "Eifelkreis Bitburg-Prüm",
+        "state": "Rheinland-Pfalz",
+        "ISO3166-2-lvl4": "DE-RP",
+        "postcode": "54634",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "49.9654993",
+        "49.9655993",
+        "6.5326862",
+        "6.5327862"
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          6.5327362,
+          49.9655493
+        ]
+      }
+    },
+    {
+      "place_id": 119655498,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5723279031,
+      "lat": "49.9645941",
+      "lon": "6.5339567",
+      "category": "office",
+      "type": "government",
+      "place_rank": 30,
+      "importance": 6.205157549396531e-05,
+      "addresstype": "office",
+      "name": "Kreisverwaltung des Eifelkreises Bitburg-Prüm - Standort Alte Kaserne",
+      "display_name": "Kreisverwaltung des Eifelkreises Bitburg-Prüm - Standort Alte Kaserne, 7, Maria-Kundenreich-Straße, Bitburg, Eifelkreis Bitburg-Prüm, Rheinland-Pfalz, 54634, Deutschland",
+      "address": {
+        "office": "Kreisverwaltung des Eifelkreises Bitburg-Prüm - Standort Alte Kaserne",
+        "house_number": "7",
+        "road": "Maria-Kundenreich-Straße",
+        "town": "Bitburg",
+        "county": "Eifelkreis Bitburg-Prüm",
+        "state": "Rheinland-Pfalz",
+        "ISO3166-2-lvl4": "DE-RP",
+        "postcode": "54634",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "49.9645441",
+        "49.9646441",
+        "6.5339067",
+        "6.5340067"
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          6.5339567,
+          49.9645941
+        ]
+      }
+    }
+  ],
+  "Altmark-Kaserne (Gardelegen Letzlingen)": [
+    {
+      "place_id": 144760011,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 364447899,
+      "lat": "52.4468421",
+      "lon": "11.5333440",
+      "category": "military",
+      "type": "barracks",
+      "place_rank": 30,
+      "importance": 5.0070191500679294e-05,
+      "addresstype": "military",
+      "name": "Altmark-Kaserne",
+      "display_name": "Altmark-Kaserne, 1, Salchauer Chaussee, Letzlingen, Gardelegen, Altmarkkreis Salzwedel, Sachsen-Anhalt, 39638, Deutschland",
+      "address": {
+        "military": "Altmark-Kaserne",
+        "house_number": "1",
+        "road": "Salchauer Chaussee",
+        "village": "Letzlingen",
+        "town": "Gardelegen",
+        "county": "Altmarkkreis Salzwedel",
+        "state": "Sachsen-Anhalt",
+        "ISO3166-2-lvl4": "DE-ST",
+        "postcode": "39638",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "52.4413304",
+        "52.4524598",
+        "11.5290502",
+        "11.5468487"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.5290502,
+              52.4465169
+            ],
+            [
+              11.5301322,
+              52.4445058
+            ],
+            [
+              11.5307669,
+              52.4433302
+            ],
+            [
+              11.5316327,
+              52.4416557
+            ],
+            [
+              11.5347369,
+              52.441712
+            ],
+            [
+              11.5347374,
+              52.4416681
+            ],
+            [
+              11.534738,
+              52.4416152
+            ],
+            [
+              11.5347384,
+              52.4415832
+            ],
+            [
+              11.5347448,
+              52.4415039
+            ],
+            [
+              11.5347548,
+              52.4413304
+            ],
+            [
+              11.5356833,
+              52.4413522
+            ],
+            [
+              11.5356735,
+              52.4415544
+            ],
+            [
+              11.5385226,
+              52.4416012
+            ],
+            [
+              11.5385053,
+              52.4417653
+            ],
+            [
+              11.5383651,
+              52.4418451
+            ],
+            [
+              11.5356263,
+              52.4476212
+            ],
+            [
+              11.5468487,
+              52.4497659
+            ],
+            [
+              11.5463551,
+              52.4503936
+            ],
+            [
+              11.5443381,
+              52.4498967
+            ],
+            [
+              11.5438875,
+              52.4507337
+            ],
+            [
+              11.5409693,
+              52.4500798
+            ],
+            [
+              11.5398749,
+              52.4524598
+            ],
+            [
+              11.5377954,
+              52.4520221
+            ],
+            [
+              11.5333321,
+              52.4511435
+            ],
+            [
+              11.5312712,
+              52.4507356
+            ],
+            [
+              11.5331061,
+              52.4473228
+            ],
+            [
+              11.5323345,
+              52.4471673
+            ],
+            [
+              11.5290502,
+              52.4465169
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Liegenschaft Am Buckauer Tor 2 (Magdeburg)": [],
+  "Abgesetzter Technischer Zug 245 (Brekendorf)": [],
+  "Standortschießanlage Eggestedt": [
+    {
+      "place_id": 141754543,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 26845495,
+      "lat": "53.2466033",
+      "lon": "8.6394923",
+      "category": "military",
+      "type": "range",
+      "place_rank": 30,
+      "importance": 4.777523460741615e-05,
+      "addresstype": "military",
+      "name": "Standortschießanlage Eggestedt",
+      "display_name": "Standortschießanlage Eggestedt, Scharmbecker Weg, Hahle, Eggestedt, Schwanewede, Landkreis Osterholz, Niedersachsen, 28790, Deutschland",
+      "address": {
+        "military": "Standortschießanlage Eggestedt",
+        "road": "Scharmbecker Weg",
+        "hamlet": "Hahle",
+        "village": "Eggestedt",
+        "town": "Schwanewede",
+        "county": "Landkreis Osterholz",
+        "state": "Niedersachsen",
+        "ISO3166-2-lvl4": "DE-NI",
+        "postcode": "28790",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "53.2439478",
+        "53.2482766",
+        "8.6368599",
+        "8.6421010"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.6368599,
+              53.2458371
+            ],
+            [
+              8.6374392,
+              53.2443482
+            ],
+            [
+              8.6385725,
+              53.2439478
+            ],
+            [
+              8.6389562,
+              53.2440181
+            ],
+            [
+              8.6390551,
+              53.244089
+            ],
+            [
+              8.6391664,
+              53.244166
+            ],
+            [
+              8.6396152,
+              53.2444899
+            ],
+            [
+              8.6397192,
+              53.2445931
+            ],
+            [
+              8.642101,
+              53.2473694
+            ],
+            [
+              8.6390282,
+              53.2482766
+            ],
+            [
+              8.6368599,
+              53.2458371
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Standortschießanlage Groß Ippener": [
+    {
+      "place_id": 142147950,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 40236311,
+      "lat": "52.9584701",
+      "lon": "8.6360375",
+      "category": "military",
+      "type": "range",
+      "place_rank": 30,
+      "importance": 4.5336842908324066e-05,
+      "addresstype": "military",
+      "name": "Standortschießanlage Groß Ippener",
+      "display_name": "Standortschießanlage Groß Ippener, Kirchseelter Straße, Groß Ippener, Samtgemeinde Harpstedt, Landkreis Oldenburg, Niedersachsen, 27243, Deutschland",
+      "address": {
+        "military": "Standortschießanlage Groß Ippener",
+        "road": "Kirchseelter Straße",
+        "village": "Groß Ippener",
+        "municipality": "Samtgemeinde Harpstedt",
+        "county": "Landkreis Oldenburg",
+        "state": "Niedersachsen",
+        "ISO3166-2-lvl4": "DE-NI",
+        "postcode": "27243",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "52.9560945",
+        "52.9605808",
+        "8.6330422",
+        "8.6390197"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.6330422,
+              52.9575808
+            ],
+            [
+              8.6337653,
+              52.9574327
+            ],
+            [
+              8.6335641,
+              52.9569819
+            ],
+            [
+              8.6377664,
+              52.9560945
+            ],
+            [
+              8.6378744,
+              52.9563758
+            ],
+            [
+              8.6390197,
+              52.9593595
+            ],
+            [
+              8.6383545,
+              52.9594563
+            ],
+            [
+              8.6386284,
+              52.9601328
+            ],
+            [
+              8.63549,
+              52.9605808
+            ],
+            [
+              8.6342015,
+              52.9604898
+            ],
+            [
+              8.6330422,
+              52.9575808
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Bundeswehr StOSchAnl Kalbsburg": [
+    {
+      "place_id": 139711649,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 103920332,
+      "lat": "51.0977130",
+      "lon": "9.2542833",
+      "category": "military",
+      "type": "range",
+      "place_rank": 30,
+      "importance": 5.745098039211135e-05,
+      "addresstype": "military",
+      "name": "Bundeswehr StOSchAnl Kalbsburg",
+      "display_name": "Bundeswehr StOSchAnl Kalbsburg, L 3150, Kalbsburg, Fritzlar, Schwalm-Eder-Kreis, Hessen, 34582, Deutschland",
+      "address": {
+        "military": "Bundeswehr StOSchAnl Kalbsburg",
+        "road": "L 3150",
+        "neighbourhood": "Kalbsburg",
+        "town": "Fritzlar",
+        "municipality": "Fritzlar",
+        "county": "Schwalm-Eder-Kreis",
+        "state": "Hessen",
+        "ISO3166-2-lvl4": "DE-HE",
+        "postcode": "34582",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "51.0962738",
+        "51.0993159",
+        "9.2501768",
+        "9.2587248"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.2501768,
+              51.0980221
+            ],
+            [
+              9.2508471,
+              51.0967661
+            ],
+            [
+              9.2546171,
+              51.0974039
+            ],
+            [
+              9.2551881,
+              51.0962738
+            ],
+            [
+              9.2587248,
+              51.0968543
+            ],
+            [
+              9.2579853,
+              51.0981246
+            ],
+            [
+              9.2572289,
+              51.0990675
+            ],
+            [
+              9.256815,
+              51.098986
+            ],
+            [
+              9.2566359,
+              51.0992617
+            ],
+            [
+              9.2565997,
+              51.0993159
+            ],
+            [
+              9.2501768,
+              51.0980221
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Standortschießanlage Algenrodt": [
+    {
+      "place_id": 118269530,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 137635257,
+      "lat": "49.7228541",
+      "lon": "7.2803501",
+      "category": "military",
+      "type": "range",
+      "place_rank": 30,
+      "importance": 5.9021133745281414e-05,
+      "addresstype": "military",
+      "name": "Standortschießanlage Algenrodt",
+      "display_name": "Standortschießanlage Algenrodt, Im Stäbel, Algenrodt, Idar-Oberstein, Landkreis Birkenfeld, Rheinland-Pfalz, 55743, Deutschland",
+      "address": {
+        "military": "Standortschießanlage Algenrodt",
+        "road": "Im Stäbel",
+        "suburb": "Algenrodt",
+        "town": "Idar-Oberstein",
+        "county": "Landkreis Birkenfeld",
+        "state": "Rheinland-Pfalz",
+        "ISO3166-2-lvl4": "DE-RP",
+        "postcode": "55743",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "49.7217051",
+        "49.7250214",
+        "7.2761879",
+        "7.2831560"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.2761879,
+              49.7244044
+            ],
+            [
+              7.2762489,
+              49.7236632
+            ],
+            [
+              7.2800125,
+              49.7221709
+            ],
+            [
+              7.2811572,
+              49.7217051
+            ],
+            [
+              7.283156,
+              49.7235373
+            ],
+            [
+              7.2823696,
+              49.7238483
+            ],
+            [
+              7.2816754,
+              49.7239881
+            ],
+            [
+              7.2805596,
+              49.7242447
+            ],
+            [
+              7.2799878,
+              49.723675
+            ],
+            [
+              7.276945,
+              49.7250214
+            ],
+            [
+              7.2761879,
+              49.7244044
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Standorthallenschießanlage Berlin-Tegel": [
+    {
+      "place_id": 144720482,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 24919861,
+      "lat": "52.5523657",
+      "lon": "13.2566010",
+      "category": "military",
+      "type": "range",
+      "place_rank": 30,
+      "importance": 8.875486381318407e-05,
+      "addresstype": "military",
+      "name": "Standorthallenschießanlage",
+      "display_name": "Standorthallenschießanlage, Adlerweg, KGA Vor den Toren IV, Tegel, Reinickendorf, Berlin, 13629, Deutschland",
+      "address": {
+        "military": "Standorthallenschießanlage",
+        "road": "Adlerweg",
+        "allotments": "KGA Vor den Toren IV",
+        "suburb": "Tegel",
+        "borough": "Reinickendorf",
+        "city": "Berlin",
+        "ISO3166-2-lvl4": "DE-BE",
+        "postcode": "13629",
+        "country": "Deutschland",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "52.5508141",
+        "52.5539792",
+        "13.2498334",
+        "13.2634292"
+      ],
+      "geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.2498334,
+              52.5532406
+            ],
+            [
+              13.2501919,
+              52.5530822
+            ],
+            [
+              13.2510383,
+              52.5527062
+            ],
+            [
+              13.2514821,
+              52.5525052
+            ],
+            [
+              13.2516333,
+              52.5524427
+            ],
+            [
+              13.2517112,
+              52.552411
+            ],
+            [
+              13.2517619,
+              52.5524146
+            ],
+            [
+              13.2530145,
+              52.5519928
+            ],
+            [
+              13.2543103,
+              52.551588
+            ],
+            [
+              13.2549479,
+              52.5513938
+            ],
+            [
+              13.2570111,
+              52.5510204
+            ],
+            [
+              13.2572081,
+              52.5509928
+            ],
+            [
+              13.2589464,
+              52.5509001
+            ],
+            [
+              13.2590124,
+              52.550933
+            ],
+            [
+              13.2590615,
+              52.5509319
+            ],
+            [
+              13.259099,
+              52.5508923
+            ],
+            [
+              13.260668,
+              52.5508141
+            ],
+            [
+              13.2607725,
+              52.5512612
+            ],
+            [
+              13.2609037,
+              52.5516343
+            ],
+            [
+              13.2609664,
+              52.5517984
+            ],
+            [
+              13.2611402,
+              52.5521362
+            ],
+            [
+              13.2612571,
+              52.5523203
+            ],
+            [
+              13.2614422,
+              52.5525429
+            ],
+            [
+              13.2616649,
+              52.5527991
+            ],
+            [
+              13.2619693,
+              52.5531011
+            ],
+            [
+              13.2621002,
+              52.5532054
+            ],
+            [
+              13.2627395,
+              52.5536312
+            ],
+            [
+              13.2634292,
+              52.5539666
+            ],
+            [
+              13.2615479,
+              52.5539792
+            ],
+            [
+              13.2609587,
+              52.5539357
+            ],
+            [
+              13.2525723,
+              52.5531152
+            ],
+            [
+              13.250141,
+              52.5536304
+            ],
+            [
+              13.2500616,
+              52.5534986
+            ],
+            [
+              13.2500278,
+              52.5534411
+            ],
+            [
+              13.2499728,
+              52.5534492
+            ],
+            [
+              13.2499228,
+              52.5534446
+            ],
+            [
+              13.2498334,
+              52.5532406
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "Standort-Hallenschießanlage Bad Reichenhall/Bischofswiesen": []
+}

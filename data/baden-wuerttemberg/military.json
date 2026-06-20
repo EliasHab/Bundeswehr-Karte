@@ -5854,7 +5854,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "barracks"
+                "military": "barracks",
+                "name": "Standort bei Ilvesheim"
             }
         },
         {
@@ -6345,7 +6346,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Ummendorf"
             }
         },
         {
@@ -6443,7 +6445,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hartheim"
             }
         },
         {
@@ -6511,7 +6514,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hof Marstadt"
             }
         },
         {
@@ -6983,7 +6987,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Rehhof"
             }
         },
         {
@@ -7085,7 +7090,8 @@
             "tags": {
                 "landuse": "military",
                 "source": "bing",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Willinger Tal"
             }
         },
         {
@@ -7832,7 +7838,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Rust"
             }
         },
         {
@@ -9740,7 +9747,8 @@
             "tags": {
                 "landuse": "military",
                 "military": "training_area",
-                "note": "FIXME, estimated"
+                "note": "FIXME, estimated",
+                "name": "Standort bei Hügelheim"
             }
         },
         {
@@ -10119,7 +10127,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Dietenwengen"
             }
         },
         {
@@ -13933,7 +13942,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Neckarzimmern"
             }
         },
         {
@@ -14495,7 +14505,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Grißheim"
             }
         },
         {
@@ -14668,7 +14679,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Breithülen"
             }
         },
         {
@@ -16802,7 +16814,8 @@
             "tags": {
                 "landuse": "military",
                 "natural": "grassland",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Rust"
             }
         },
         {
@@ -18023,7 +18036,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Oberglashütte"
             }
         },
         {
@@ -19054,7 +19068,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Neckarzimmern"
             }
         },
         {
@@ -19182,7 +19197,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Bruchsal"
             }
         },
         {
@@ -19789,7 +19805,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Onstmettingen"
             }
         },
         {
@@ -20107,7 +20124,8 @@
                 "access": "no",
                 "fixme": "incomplete",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Frohnstetten"
             }
         },
         {
@@ -21260,7 +21278,8 @@
                 "check_date": "2023-12-07",
                 "description": "Standortübungsplatz",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Maxau"
             }
         },
         {
@@ -21303,7 +21322,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Heinstetten"
             }
         },
         {
@@ -21366,7 +21386,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Neckarzimmern"
             }
         },
         {
@@ -22413,7 +22434,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Wattenreute"
             }
         },
         {
@@ -25309,7 +25331,8 @@
             "tags": {
                 "landuse": "military",
                 "type": "multipolygon",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Heinstetten"
             }
         },
         {
@@ -25673,7 +25696,8 @@
             "tags": {
                 "landuse": "military",
                 "type": "multipolygon",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hochhausen"
             }
         }
     ]

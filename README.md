@@ -6,6 +6,12 @@ Kriegsfall darstellt. Rot markierte Bereiche kennzeichnen potenzielle Angriffszi
 (Puffer entlang der Anlagengrenze) gezogen. Weit herausgezoomt zeigt eine **Heatmap**
 die Risiko-Schwerpunkte, hineingezoomt die einzelnen Zonen und Anlagengrenzen.
 
+Die Seite besteht aus zwei Teilen:
+
+- **`index.html`** – Startseite / Landingpage: Hero, Funktionsübersicht, PDF-Bericht,
+  Datenquellen und FAQ. Erster Eindruck und Einstiegspunkt.
+- **`karte.html`** – die eigentliche interaktive Kartenanwendung (vormals `index.html`).
+
 > **Kein Anspruch auf Vollständigkeit.** Reiner Informationszweck.
 > Datenquelle: © OpenStreetMap-Mitwirkende (ODbL).
 
@@ -28,8 +34,10 @@ npx serve -l 8000
 ## Projektstruktur
 
 ```
-index.html            Grundgerüst, Bibliotheken (CDN), Hinweis-Banner
-css/styles.css        Layout, Legende, Popups
+index.html            Startseite / Landingpage (Hero, Funktionen, FAQ, Footer)
+karte.html            Kartenanwendung: Bibliotheken (CDN), Karte, Hinweis-Banner
+css/landing.css       Design-System der Startseite (getrennt von der Karten-CSS)
+css/styles.css        Layout der Karte, Legende, Popups
 js/config.js          Konfiguration: Karte, Farben, Kategorien, Zoom-Schwelle, Labels
 js/geo.js             Geometrie-Helfer (OSM -> GeoJSON, Puffer, Fläche)
 js/dataLoader.js      Manifest + Datendateien laden und normalisieren
@@ -63,6 +71,31 @@ die Dateien nach Kategorie benannt, z. B. `military.json`, `infrastructure.json`
 
 Fertig – beim nächsten Laden erscheinen die neuen Bereiche automatisch.
 (Vorlagen für weitere Einträge stehen im Feld `_examples` in `data/sources.json`.)
+
+## Standorte vorschlagen (Community)
+
+Besucher können über das Kartenpanel **„Standort vorschlagen"** fehlende Anlagen melden:
+Punkt setzen, Fläche zeichnen oder Adresse suchen, dann ein kurzes Formular ausfüllen
+(Name, Kategorie, Subtyp, Bundesland, Hinweis, optional Kontakt). Die Vorschläge werden
+**nicht** automatisch auf der Karte angezeigt, sondern per E-Mail an den Betreiber gesendet,
+der sie nach Prüfung manuell in `data/` übernimmt.
+
+Der E-Mail-Versand läuft über **[FormSubmit.co](https://formsubmit.co)** (kostenlos, kein Server):
+
+1. Endpoint in `js/config.js` → `submit.endpoint` setzen (Standard: die hinterlegte E-Mail).
+2. **Aktivierung:** Die allererste Einreichung löst eine Bestätigungs-E-Mail von FormSubmit
+   aus – den Link darin **einmal** anklicken. Danach kommt jede Einreichung an.
+3. **E-Mail verbergen (optional):** Nach der Aktivierung liefert FormSubmit einen Alias-String;
+   `submit.endpoint` dann auf `https://formsubmit.co/ajax/<alias>` umstellen, damit die Adresse
+   nicht im Quelltext steht.
+
+Jede E-Mail enthält ein fertiges **Übernahme-Snippet**:
+
+- **Punkt** → ein `points`-Eintrag `{ "name", "lat", "lon", "subtype", "category" }`, der in die
+  passende `data/<bundesland>/…json` (Format `points`) kopiert wird.
+- **Fläche** → ein GeoJSON-`Feature` für eine `osm_exact_military.geojson`-FeatureCollection.
+
+Abschalten lässt sich das Feature über `submit.enabled: false` in `js/config.js`.
 
 ## Unterstützte Datenformate
 
@@ -129,8 +162,11 @@ ggf. `subtypeTagKeys` und `subtypeLabels` in `js/config.js` ergänzen.
   defekte Zeichen (z. B. „Standorthallenschie?anlage" statt „…schießanlage"). Das
   stammt aus dem Quell-Export, nicht aus dieser Anwendung. Bei Bedarf lassen sich
   betroffene Namen direkt in der Datendatei korrigieren.
-- **Performance bei sehr vielen Objekten:** Die 1-km-Puffer werden aktuell im Browser
-  berechnet. Für deutschlandweit sehr große Datenmengen empfiehlt sich später, die
+- **Puffer / Gefahrenzonen:** Die interaktive Karte (`js/app.js`) zeichnet keine
+  1-km-Puffer mehr, sondern nur die gestrichelte Anlagenkontur (Detailansicht) bzw.
+  Kreis-Marker (Übersicht). `turf.buffer` läuft ausschließlich noch im PDF-Export
+  (`js/export.js`), also einmalig pro Bericht – kein Live-Performance-Thema mehr.
+  Sollten künftig wieder Zonen auf der Karte gezeigt werden, empfiehlt sich, die
   Puffer vorab (offline) in fertige GeoJSON-Dateien zu berechnen.
 
 ## Verwendete Bibliotheken (CDN)

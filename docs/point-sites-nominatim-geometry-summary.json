@@ -1,0 +1,213 @@
+{
+  "items": [
+    {
+      "name": "Karrierecenter der Bundeswehr (Nürnberg)",
+      "state": "Bayern",
+      "status": "no-local-area-match",
+      "sourceFile": "bayern/military_wikipedia_points.json",
+      "candidates": [
+        {
+          "display_name": "Karrierecenter der Bundeswehr, Allersberger Straße, Hummelstein, Weiterer Innenstadtgürtel Süd, Nürnberg, Bayern, 90461, Deutschland",
+          "osm_type": "way",
+          "osm_id": 143047757,
+          "category": "military",
+          "type": "KWEA",
+          "distanceKm": 2.174,
+          "lat": "49.4319994",
+          "lon": "11.0954299",
+          "geojsonType": "Polygon"
+        }
+      ]
+    },
+    {
+      "name": "Brandenburger Platz 59 (Cottbus)",
+      "state": "Brandenburg",
+      "status": "no-local-area-match",
+      "sourceFile": "brandenburg/military_wikipedia_points.json",
+      "candidates": [
+        {
+          "display_name": "59, Brandenburger Platz, Brunschwig - Brunšwik, Mitte, Cottbus - Chóśebuz, Brandenburg, 03046, Deutschland",
+          "osm_type": "way",
+          "osm_id": 130268151,
+          "category": "building",
+          "type": "apartments",
+          "distanceKm": 1.062,
+          "lat": "51.7570837",
+          "lon": "14.3342975",
+          "geojsonType": "Polygon"
+        }
+      ]
+    },
+    {
+      "name": "Hohe Bergstraße (Döbern)",
+      "state": "Brandenburg",
+      "status": "no-local-area-match",
+      "sourceFile": "brandenburg/military_wikipedia_points.json",
+      "candidates": [
+        {
+          "display_name": "Hohe Bergstraße, Eichwege, Döbern, Döbern-Land, Spree-Neiße - Sprjewja-Nysa, Brandenburg, 03159, Deutschland",
+          "osm_type": "way",
+          "osm_id": 150117452,
+          "category": "highway",
+          "type": "residential",
+          "distanceKm": 0.855,
+          "lat": "51.6129997",
+          "lon": "14.5891144",
+          "geojsonType": "LineString"
+        }
+      ]
+    },
+    {
+      "name": "Stendaler Straße 27 (Frankfurt)",
+      "state": "Brandenburg",
+      "status": "no-local-area-match",
+      "sourceFile": "brandenburg/military_wikipedia_points.json",
+      "candidates": [
+        {
+          "display_name": "Sportfördergruppe der Bundeswehr, 27, Stendaler Straße, Frankfurt (Oder) Nord, Hansa Nord, Frankfurt (Oder), Brandenburg, 15234, Deutschland",
+          "osm_type": "way",
+          "osm_id": 109722919,
+          "category": "building",
+          "type": "dormitory",
+          "distanceKm": 1.46,
+          "lat": "52.3555481",
+          "lon": "14.5305217",
+          "geojsonType": "Polygon"
+        }
+      ]
+    },
+    {
+      "name": "Wassmuthshäuser Straße 43 (Homberg)",
+      "state": "Hessen",
+      "status": "no-local-area-match",
+      "sourceFile": "hessen/military_wikipedia_points.json",
+      "candidates": [
+        {
+          "display_name": "43, Waßmuthshäuser Straße, Homberg (Efze), Schwalm-Eder-Kreis, Hessen, 34576, Deutschland",
+          "osm_type": "way",
+          "osm_id": 195425517,
+          "category": "building",
+          "type": "yes",
+          "distanceKm": 1.503,
+          "lat": "51.0221902",
+          "lon": "9.4123040",
+          "geojsonType": "Polygon"
+        }
+      ]
+    },
+    {
+      "name": "Altmark-Kaserne (Gardelegen Letzlingen)",
+      "state": "Sachsen-Anhalt",
+      "status": "no-local-area-match",
+      "sourceFile": "sachsen-anhalt/military_wikipedia_points.json",
+      "candidates": [
+        {
+          "display_name": "Altmark-Kaserne, 1, Salchauer Chaussee, Letzlingen, Gardelegen, Altmarkkreis Salzwedel, Sachsen-Anhalt, 39638, Deutschland",
+          "osm_type": "way",
+          "osm_id": 364447899,
+          "category": "military",
+          "type": "barracks",
+          "distanceKm": 0.0,
+          "lat": "52.4468421",
+          "lon": "11.5333440",
+          "geojsonType": "Polygon"
+        }
+      ]
+    },
+    {
+      "name": "Standortschießanlage Eggestedt",
+      "state": "Niedersachsen",
+      "status": "no-local-area-match",
+      "sourceFile": "niedersachsen/standortschiessanlagen_osm_points.json",
+      "candidates": [
+        {
+          "display_name": "Standortschießanlage Eggestedt, Scharmbecker Weg, Hahle, Eggestedt, Schwanewede, Landkreis Osterholz, Niedersachsen, 28790, Deutschland",
+          "osm_type": "way",
+          "osm_id": 26845495,
+          "category": "military",
+          "type": "range",
+          "distanceKm": 0.054,
+          "lat": "53.2466033",
+          "lon": "8.6394923",
+          "geojsonType": "Polygon"
+        }
+      ]
+    },
+    {
+      "name": "Standortschießanlage Groß Ippener",
+      "state": "Niedersachsen",
+      "status": "check-nearby",
+      "sourceFile": "niedersachsen/standortschiessanlagen_osm_points.json",
+      "candidates": [
+        {
+          "display_name": "Standortschießanlage Groß Ippener, Kirchseelter Straße, Groß Ippener, Samtgemeinde Harpstedt, Landkreis Oldenburg, Niedersachsen, 27243, Deutschland",
+          "osm_type": "way",
+          "osm_id": 40236311,
+          "category": "military",
+          "type": "range",
+          "distanceKm": 0.015,
+          "lat": "52.9584701",
+          "lon": "8.6360375",
+          "geojsonType": "Polygon"
+        }
+      ]
+    },
+    {
+      "name": "Bundeswehr StOSchAnl Kalbsburg",
+      "state": "Hessen",
+      "status": "no-local-area-match",
+      "sourceFile": "hessen/standortschiessanlagen_osm_points.json",
+      "candidates": [
+        {
+          "display_name": "Bundeswehr StOSchAnl Kalbsburg, L 3150, Kalbsburg, Fritzlar, Schwalm-Eder-Kreis, Hessen, 34582, Deutschland",
+          "osm_type": "way",
+          "osm_id": 103920332,
+          "category": "military",
+          "type": "range",
+          "distanceKm": 0.015,
+          "lat": "51.0977130",
+          "lon": "9.2542833",
+          "geojsonType": "Polygon"
+        }
+      ]
+    },
+    {
+      "name": "Standortschießanlage Algenrodt",
+      "state": "Rheinland-Pfalz",
+      "status": "no-local-area-match",
+      "sourceFile": "rheinland-pfalz/standortschiessanlagen_osm_points.json",
+      "candidates": [
+        {
+          "display_name": "Standortschießanlage Algenrodt, Im Stäbel, Algenrodt, Idar-Oberstein, Landkreis Birkenfeld, Rheinland-Pfalz, 55743, Deutschland",
+          "osm_type": "way",
+          "osm_id": 137635257,
+          "category": "military",
+          "type": "range",
+          "distanceKm": 0.074,
+          "lat": "49.7228541",
+          "lon": "7.2803501",
+          "geojsonType": "Polygon"
+        }
+      ]
+    },
+    {
+      "name": "Standorthallenschießanlage Berlin-Tegel",
+      "state": "Berlin",
+      "status": "check-nearby",
+      "sourceFile": "berlin/standortschiessanlagen_osm_points.json",
+      "candidates": [
+        {
+          "display_name": "Standorthallenschießanlage, Adlerweg, KGA Vor den Toren IV, Tegel, Reinickendorf, Berlin, 13629, Deutschland",
+          "osm_type": "way",
+          "osm_id": 24919861,
+          "category": "military",
+          "type": "range",
+          "distanceKm": 0.004,
+          "lat": "52.5523657",
+          "lon": "13.2566010",
+          "geojsonType": "Polygon"
+        }
+      ]
+    }
+  ]
+}

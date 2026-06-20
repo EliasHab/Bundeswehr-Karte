@@ -1,0 +1,81 @@
+{
+  "removedPointCount": 32,
+  "removedByFile": {
+    "baden-wuerttemberg/military_wikipedia_points.json": [
+      "Abgesetzter Technischer Zug 249 (Meßstetten)",
+      "Instandsetzungszentrum 12 (Ummendorf)"
+    ],
+    "bayern/military_wikipedia_points.json": [
+      "Franz-Josef-Strauß-Kaserne (Altenstadt)",
+      "Luitpold-Kaserne (Dillingen an der Donau)",
+      "Schweppermann-Kaserne (Kümmersbruck)",
+      "Karrierecenter der Bundeswehr (Nürnberg)",
+      "Mainfranken-Kaserne (Volkach)"
+    ],
+    "hessen/military_wikipedia_points.json": [
+      "Wassmuthshäuser Straße 43 (Homberg)",
+      "Herrenwald-Kaserne (Stadtallendorf)"
+    ],
+    "nordrhein-westfalen/military_wikipedia_points.json": [
+      "Dienstgebäude Emilienstraße 45 (Siegen)",
+      "Güteprüfstelle Bundeswehr Köln (Stolberg)",
+      "Bundeswehrstandort Winterberg"
+    ],
+    "sachsen/military_wikipedia_points.json": [
+      "Flugmedizinisches Institut der Luftwaffe – Abteilung Flugphysiologie (Königsbrück)"
+    ],
+    "sachsen-anhalt/military_wikipedia_points.json": [
+      "Altmark-Kaserne (Gardelegen Letzlingen)",
+      "Liegenschaft Kösener Straße 41–47, 50–52 (Naumburg)"
+    ],
+    "schleswig-holstein/military_wikipedia_points.json": [
+      "Truppenübungsplatzkommandantur Putlos (Oldenburg in Holstein)"
+    ],
+    "schleswig-holstein/standortschiessanlagen_osm_points.json": [
+      "Standortschießanlage Heist"
+    ],
+    "niedersachsen/standortschiessanlagen_osm_points.json": [
+      "Standortschießanlage Eggestedt",
+      "Standortschießanlage Langendamm",
+      "Standortschießanlage Groß Ippener"
+    ],
+    "nordrhein-westfalen/standortschiessanlagen_osm_points.json": [
+      "Standortschießanlage Stommeln",
+      "Standortschießanlage Billiger Wald",
+      "Standortschießanlage Geilenkirchen"
+    ],
+    "hessen/standortschiessanlagen_osm_points.json": [
+      "Standortschießanlage Stadtallendorf",
+      "Bundeswehr StOSchAnl Kalbsburg"
+    ],
+    "baden-wuerttemberg/standortschiessanlagen_osm_points.json": [
+      "Standortschießanlage Bruchsal"
+    ],
+    "thueringen/standortschiessanlagen_osm_points.json": [
+      "Standortschießbahn Sondershausen"
+    ],
+    "brandenburg/military_wikipedia_points.json": [
+      "Brandenburger Platz 59 (Cottbus)",
+      "Hohe Bergstraße (Döbern)",
+      "Stendaler Straße 27 (Frankfurt)"
+    ],
+    "rheinland-pfalz/standortschiessanlagen_osm_points.json": [
+      "Standortschießanlage Algenrodt"
+    ],
+    "berlin/standortschiessanlagen_osm_points.json": [
+      "Standorthallenschießanlage Berlin-Tegel"
+    ]
+  },
+  "duplicatePointCount": 21,
+  "exactGeometryCount": 11,
+  "exactGeometryFiles": {
+    "bayern/osm_exact_military.geojson": 1,
+    "brandenburg/osm_exact_military.geojson": 3,
+    "hessen/osm_exact_military.geojson": 2,
+    "sachsen-anhalt/osm_exact_military.geojson": 1,
+    "niedersachsen/osm_exact_military.geojson": 2,
+    "rheinland-pfalz/osm_exact_military.geojson": 1,
+    "berlin/osm_exact_military.geojson": 1
+  },
+  "skippedExactGeometries": []
+}

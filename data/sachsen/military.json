@@ -65,7 +65,8 @@
                 "hazard": "shooting_range",
                 "landuse": "military",
                 "ref": "8",
-                "military": "range"
+                "military": "range",
+                "name": "Standort bei Skerbersdorf - Skarbišecy"
             }
         },
         {
@@ -116,7 +117,8 @@
                 "hazard": "yes",
                 "landuse": "military",
                 "short_name": "FStR 2",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Weißkeißel - Wuskidź"
             }
         },
         {
@@ -167,7 +169,8 @@
                 "hazard": "yes",
                 "landuse": "military",
                 "short_name": "FStR 1",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Weißkeißel - Wuskidź"
             }
         },
         {
@@ -222,7 +225,8 @@
                 "hazard": "yes",
                 "landuse": "military",
                 "short_name": "WKB",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Werda - Wjerto"
             }
         },
         {
@@ -353,7 +357,8 @@
                 "hazard": "yes",
                 "landuse": "military",
                 "short_name": "FstR 4",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Schadendorf - Pakosnica"
             }
         },
         {
@@ -2494,7 +2499,8 @@
             "tags": {
                 "landuse": "military",
                 "operator": "Bundeswehr",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Dresden"
             }
         },
         {
@@ -5613,63 +5619,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
-            }
-        },
-        {
-            "type": "way",
-            "id": 343169066,
-            "bounds": {
-                "minlat": 50.655264,
-                "minlon": 13.15249,
-                "maxlat": 50.6563737,
-                "maxlon": 13.1541205
-            },
-            "nodes": [
-                3500602788,
-                3500571433,
-                3500602790,
-                3500602791,
-                3500602792,
-                3500603093,
-                3500602788
-            ],
-            "geometry": [
-                {
-                    "lat": 50.6560716,
-                    "lon": 13.1533533
-                },
-                {
-                    "lat": 50.6561116,
-                    "lon": 13.1532981
-                },
-                {
-                    "lat": 50.6563737,
-                    "lon": 13.1529392
-                },
-                {
-                    "lat": 50.6561264,
-                    "lon": 13.15249
-                },
-                {
-                    "lat": 50.655264,
-                    "lon": 13.153671
-                },
-                {
-                    "lat": 50.6555114,
-                    "lon": 13.1541205
-                },
-                {
-                    "lat": 50.6560716,
-                    "lon": 13.1533533
-                }
-            ],
-            "tags": {
-                "fixme": "Tag für Exerzierplatz gesucht",
-                "highway": "service",
-                "landuse": "military",
-                "surface": "paved",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Dautzschen"
             }
         },
         {
@@ -6121,7 +6072,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Dresden"
             }
         },
         {

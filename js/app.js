@@ -15,10 +15,12 @@ let map;
 let heatLayer       = null;
 let markerLayer     = null; // Kreis-Marker für Überblick (zoom < vectorZoomThreshold)
 let vectorLayer     = null;
-let legendControl   = null;
 let filterControl   = null;
 let editControl     = null;
+let searchControl   = null;
+let baseLayerControl = null;
 let drawingLayer    = null;
+let analysisLayer   = null;
 let allFeatures     = [];
 let displayedFeatures = [];
 let localFeatures   = [];
@@ -30,6 +32,10 @@ let vectorBuildAbort    = false; // true: laufenden Build abbrechen (bei Filter-
 
 // Steuert, ob kleine Infrastruktur-Anlagen (Flaeche <= Schwellwert) eingeblendet sind.
 let activeMilitarySubtypeFilter = "all";
+let activeBaseLayerKey = "standard";
+let activeBaseLayer = null;
+let labelOverlay = null; // transparente Ortsnamen-Beschriftung (nur ueber dem Satellit-Layer)
+let nearbyPickHandler = null;
 
 const LOCAL_FEATURES_STORAGE_KEY = "riskManager.localMilitaryAreas.v1";
 let editModeActive = false;
@@ -57,6 +63,221 @@ const FEDERAL_STATES = [
 document.addEventListener("DOMContentLoaded", init);
 
 // ---------------------------------------------------------------------------
+// Kartenhintergruende
+// ---------------------------------------------------------------------------
+
+function addBaseLayerControl() {
+  const configs = CONFIG.baseLayers || {
+    standard: Object.assign({ label: "Standard" }, CONFIG.tiles)
+  };
+  const layers = {};
+
+  Object.keys(configs).forEach((key) => {
+    const item = configs[key];
+    const layer = L.tileLayer(item.url, {
+      attribution: item.attribution,
+      maxZoom: item.maxZoom || CONFIG.tiles.maxZoom
+    });
+    layers[item.label || key] = layer;
+    if (key === activeBaseLayerKey) activeBaseLayer = layer;
+  });
+
+  if (!activeBaseLayer) {
+    const firstKey = Object.keys(configs)[0];
+    activeBaseLayerKey = firstKey;
+    activeBaseLayer = layers[configs[firstKey].label || firstKey];
+  }
+
+  activeBaseLayer.addTo(map);
+
+  // Transparente Beschriftung (Esri-Referenzlayer) – wie bei Google-Maps
+  // Hybrid-Ansicht ueber den Satellitenkacheln. Esri liegt auf demselben Host
+  // wie der Satellit (server.arcgisonline.com), wird daher auch dann geladen,
+  // wenn Tracking-Blocker andere Kachelanbieter (z. B. CartoDB) blockieren.
+  // Zwei Referenzlayer: Orts-/Grenznamen + Strassenbeschriftung. Hoher zIndex,
+  // damit die Labels ueber dem Basis-Layer liegen.
+  const labelTileOptions = {
+    attribution:
+      'Beschriftung &copy; <a href="https://www.esri.com">Esri</a> und weitere',
+    maxZoom: CONFIG.tiles.maxZoom
+  };
+  labelOverlay = L.layerGroup([
+    L.tileLayer(
+      "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
+      Object.assign({ zIndex: 400 }, labelTileOptions)
+    ),
+    L.tileLayer(
+      "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}",
+      Object.assign({ zIndex: 401 }, labelTileOptions)
+    )
+  ]);
+
+  baseLayerControl = L.control.layers(layers, null, {
+    position: "topright",
+    collapsed: true
+  });
+  baseLayerControl.addTo(map);
+
+  updateLabelOverlay();
+
+  map.on("baselayerchange", function (e) {
+    const foundKey = Object.keys(configs).find((key) => (configs[key].label || key) === e.name);
+    if (foundKey) activeBaseLayerKey = foundKey;
+    updateLabelOverlay();
+  });
+}
+
+// Beschriftungs-Overlay nur einblenden, wenn der Satellit-Layer aktiv ist.
+function updateLabelOverlay() {
+  if (!labelOverlay) return;
+  if (activeBaseLayerKey === "satellite") {
+    if (!map.hasLayer(labelOverlay)) labelOverlay.addTo(map);
+  } else {
+    if (map.hasLayer(labelOverlay)) map.removeLayer(labelOverlay);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Mobile Bedienpanels (Standort / Anlagentyp / Eigene Gebiete)
+// ---------------------------------------------------------------------------
+// Auf schmalen Bildschirmen verdecken die ausgeklappten Panels die Karte.
+// Daher werden sie hier zu antippbaren Titelleisten eingeklappt: tippen klappt
+// auf, immer nur ein Panel gleichzeitig. Auf Desktop bleibt alles unveraendert.
+// Der Klick-Listener haengt am dauerhaften Control-Container, ueberlebt also
+// das innerHTML-Neuaufbauen des Bearbeiten-Panels.
+
+function setupMobileControlPanels() {
+  const defs = [
+    { sel: ".search-control", titleSel: ".tool-title" },
+    { sel: ".filter-control", titleSel: ".filter-title" },
+    { sel: ".edit-control",   titleSel: ".edit-title" },
+    { sel: ".submit-control", titleSel: ".submit-title" }
+  ];
+
+  function eachControl(fn) {
+    defs.forEach((d) => {
+      const el = document.querySelector(d.sel);
+      if (el) fn(el, d);
+    });
+  }
+
+  function setCollapsed(el, collapsed) {
+    el.classList.toggle("is-collapsed", collapsed);
+  }
+
+  eachControl((el, d) => {
+    el.classList.add("is-collapsible");
+    if (!el._collapsibleWired) {
+      setCollapsed(el, true);
+      el.addEventListener("click", function (e) {
+        if (!e.target.closest(d.titleSel)) return;
+        const willOpen = el.classList.contains("is-collapsed");
+        if (willOpen) {
+          eachControl((other) => { if (other !== el) setCollapsed(other, true); });
+        }
+        setCollapsed(el, !willOpen);
+      });
+      el._collapsibleWired = true;
+    }
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Vollbild-Umschalter (Fullscreen API auf .map-embed)
+// ---------------------------------------------------------------------------
+
+function moveSidebarControls(toSidebar) {
+  const sidebar = document.getElementById("map-sidebar");
+  if (!sidebar) return;
+  const searchEl = document.querySelector(".search-control");
+  const filterEl = document.querySelector(".filter-control");
+  const submitEl = document.querySelector(".submit-control");
+  if (toSidebar) {
+    if (searchEl) sidebar.appendChild(searchEl);
+    if (filterEl) sidebar.appendChild(filterEl);
+    if (submitEl) sidebar.appendChild(submitEl);
+  } else {
+    const leftPane = document.querySelector("#map .leaflet-top.leaflet-left");
+    const rightPane = document.querySelector("#map .leaflet-top.leaflet-right");
+    if (searchEl && leftPane) leftPane.appendChild(searchEl);
+    if (filterEl && rightPane) rightPane.appendChild(filterEl);
+    if (submitEl && leftPane) leftPane.appendChild(submitEl);
+  }
+}
+
+function setupFullscreenToggle() {
+  const embed = document.querySelector(".map-embed");
+  const btn = document.getElementById("fullscreen-toggle");
+  if (!embed || !btn) return;
+
+  // Echte Fullscreen-API inkl. WebKit-Praefix (Safari). Gibt null zurueck,
+  // wenn der Browser die API nicht unterstuetzt (z. B. iOS-Safari).
+  function nativeRequest() {
+    return embed.requestFullscreen || embed.webkitRequestFullscreen || embed.webkitRequestFullScreen || null;
+  }
+  function nativeElement() {
+    return document.fullscreenElement || document.webkitFullscreenElement || null;
+  }
+  function nativeExit() {
+    const fn = document.exitFullscreen || document.webkitExitFullscreen;
+    if (fn) fn.call(document);
+  }
+
+  // CSS-Fallback fuer Browser ohne Fullscreen-API auf beliebigen Elementen.
+  function toggleCssFullscreen() {
+    const on = !embed.classList.contains("is-css-fullscreen");
+    embed.classList.toggle("is-css-fullscreen", on);
+    document.body.classList.toggle("has-css-fullscreen", on);
+    syncButton();
+  }
+
+  function isOpen() {
+    return nativeElement() === embed || embed.classList.contains("is-css-fullscreen");
+  }
+
+  function syncButton() {
+    const open = isOpen();
+    btn.classList.toggle("is-fullscreen", open);
+    btn.setAttribute("aria-pressed", String(open));
+    btn.setAttribute("aria-label", open ? "Vollbild beenden" : "Karte im Vollbild anzeigen");
+    moveSidebarControls(!open);
+    // Nach dem Layout-Wechsel die Kartengroesse neu berechnen.
+    if (map) setTimeout(function () { map.invalidateSize(); }, 100);
+  }
+
+  btn.addEventListener("click", function () {
+    // Bereits offen -> schliessen
+    if (nativeElement() === embed) { nativeExit(); return; }
+    if (embed.classList.contains("is-css-fullscreen")) { toggleCssFullscreen(); return; }
+
+    // Oeffnen: echte API bevorzugen, bei Fehler/Unsupport auf CSS ausweichen
+    const request = nativeRequest();
+    if (request) {
+      const result = request.call(embed);
+      if (result && typeof result.catch === "function") {
+        result.catch(function (e) {
+          console.warn("Echtes Vollbild nicht moeglich – CSS-Fallback wird genutzt:", e);
+          toggleCssFullscreen();
+        });
+      }
+    } else {
+      toggleCssFullscreen();
+    }
+  });
+
+  // Feuert bei Aktivierung, beim Klick auf den Button UND bei Esc.
+  document.addEventListener("fullscreenchange", syncButton);
+  document.addEventListener("webkitfullscreenchange", syncButton);
+
+  // Esc auch im CSS-Fallback abfangen (dort liefert der Browser kein fullscreenchange).
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && embed.classList.contains("is-css-fullscreen")) {
+      toggleCssFullscreen();
+    }
+  });
+}
+
+// ---------------------------------------------------------------------------
 // Init
 // ---------------------------------------------------------------------------
 
@@ -70,12 +291,11 @@ async function init() {
     zoomControl: true
   });
 
-  L.tileLayer(CONFIG.tiles.url, {
-    attribution: CONFIG.tiles.attribution,
-    maxZoom:     CONFIG.tiles.maxZoom
-  }).addTo(map);
+  addBaseLayerControl();
+  setupFullscreenToggle();
 
   drawingLayer = L.layerGroup().addTo(map);
+  analysisLayer = L.layerGroup().addTo(map);
   map.on("popupopen", handlePopupOpen);
 
   setStatus("Daten werden geladen …");
@@ -84,7 +304,7 @@ async function init() {
   // Kleine Infrastruktur-Features (_small=true) haben eine Bounds-Flaechenschaetzung
   // als _area und kein vollstaendiges Polygon – spart ~80 % Speicher und Kopierzeit.
   function onSourceProgress(feats, loaded, total) {
-    allFeatures = feats;
+    allFeatures = keepCurrentStationFeatures(feats);
     applyDisplayFilter();
     buildMarkerLayer(displayedFeatures);
     buildHeatmap(displayedFeatures);
@@ -92,7 +312,6 @@ async function init() {
       if (markerLayer && !map.hasLayer(markerLayer)) markerLayer.addTo(map);
       if (heatLayer   && !map.hasLayer(heatLayer))   heatLayer.addTo(map);
     }
-    updateLegend();
     setStatus("Lade Daten … " + loaded + " / " + total + " Quellen");
   }
 
@@ -110,7 +329,7 @@ async function init() {
   }
 
   localFeatures = loadLocalFeatures();
-  allFeatures = result.features.concat(localFeatures);
+  allFeatures = keepCurrentStationFeatures(result.features).concat(keepCurrentStationFeatures(localFeatures));
   const errors = result.errors;
 
   if (allFeatures.length === 0) {
@@ -132,9 +351,12 @@ async function init() {
   buildHeatmap(displayedFeatures);
   updateLayerVisibility();
   map.on("zoomend", handleZoom);
+  addSearchControl();
   addFilterControl();
   addEditControl();
-  addLegend();
+  addSubmitControl();
+  moveSidebarControls(true);
+  setupMobileControlPanels();
   setStatus("");
 
   if (errors.length) {
@@ -153,7 +375,13 @@ async function handleZoom() {
     !vectorLayerReady &&
     !vectorLayerBuilding
   ) {
-    await buildVectorLayerAsync(displayedFeatures);
+    try {
+      await buildVectorLayerAsync(displayedFeatures);
+    } catch (e) {
+      console.error("Vektor-Layer-Build fehlgeschlagen:", e);
+      vectorLayerBuilding = false;
+      setStatus("Detailansicht konnte nicht aufgebaut werden: " + e.message, true);
+    }
   }
   updateLayerVisibility();
 }
@@ -197,7 +425,7 @@ function buildMarkerLayer(features) {
   for (const f of features) {
     const style = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
     const marker = makeOverviewMarker(f, style);
-    marker.bindPopup(buildPopup(f), { maxWidth: 320 });
+    marker.bindPopup(() => buildPopup(f), { maxWidth: 320 });
     marker.addTo(markerLayer);
   }
 }
@@ -218,6 +446,16 @@ function makeOverviewMarker(f, style) {
     weight:      1.5,
     fillColor:   style.zoneFill,
     fillOpacity: 0.25
+  });
+}
+
+function makeDetailPointMarker(f, style) {
+  return L.circleMarker([f.center[0], f.center[1]], {
+    radius:      7,
+    color:       style.outlineColor,
+    weight:      2,
+    fillColor:   style.zoneFill,
+    fillOpacity: 0.85
   });
 }
 
@@ -255,7 +493,7 @@ async function buildVectorLayerAsync(features) {
     // Fortschritt anzeigen und Event-Loop freigeben
     const pct = Math.round(Math.min(i + CHUNK, total) / total * 100);
     setStatus(
-      "Gefahrenzonen werden berechnet … " +
+      "Anlagengrenzen werden berechnet … " +
       Math.min(i + CHUNK, total) + " / " + total +
       " (" + pct + " %)"
     );
@@ -273,7 +511,6 @@ async function buildVectorLayerAsync(features) {
     updateZoomHint(true);
   }
 
-  updateLegend();
 }
 
 function addFeatureToVectorLayer(f) {
@@ -296,21 +533,13 @@ function addFeatureToVectorLayer(f) {
     if (isRetainedMilitaryMarker(f)) {
       parts.push(makeOverviewMarker(f, style));
     } else {
-      parts.push(
-        L.circle([f.center[0], f.center[1]], {
-          radius:      f.riskRadiusMeters ?? 1000,
-          color:       style.outlineColor,
-          weight:      1.5,
-          fillColor:   style.zoneFill,
-          fillOpacity: 0.2
-        })
-      );
+      parts.push(makeDetailPointMarker(f, style));
     }
   }
 
   if (parts.length === 0) return;
   const group = L.featureGroup(parts);
-  group.bindPopup(buildPopup(f), { maxWidth: 320 });
+  group.bindPopup(() => buildPopup(f), { maxWidth: 320 });
   group.addTo(vectorLayer);
 }
 
@@ -344,6 +573,10 @@ function applyDisplayFilter() {
   });
 }
 
+function keepCurrentStationFeatures(features) {
+  return features.filter((f) => !isRetainedMilitaryMarker(f));
+}
+
 function matchesActiveMilitarySubtypeFilter(f) {
   if (!f) return false;
   if (f.category !== "military") return true;
@@ -368,12 +601,18 @@ async function rebuildDisplayLayers() {
   buildMarkerLayer(displayedFeatures);
   buildHeatmap(displayedFeatures);
   updateLayerVisibility();
-  updateLegend();
+  refreshNearbyAnalysis();
 
   // Wenn wir schon in der Detailansicht sind, sofort neu bauen
   if (map.getZoom() >= CONFIG.vectorZoomThreshold) {
     await buildVectorLayerAsync(displayedFeatures);
   }
+}
+
+function refreshNearbyAnalysis() {
+  const controlEl = document.querySelector(".search-control");
+  const marker = analysisLayer && analysisLayer._nearbyMarker;
+  if (controlEl && marker) runNearbyAnalysis(marker.getLatLng(), controlEl);
 }
 
 // ---------------------------------------------------------------------------
@@ -409,7 +648,7 @@ function updateZoomHint(showDetail) {
     hint.textContent = "Anlagengrenzen werden berechnet …";
   } else {
     hint.textContent =
-      "Überblick: rote Kreise = 1 km Gefahrenzone – auf ~10 km reinzoomen für genaue Umrisse";
+      "Überblick: rote Kreise zeigen Standorte – auf ~10 km reinzoomen für genaue Umrisse";
   }
 }
 
@@ -418,63 +657,13 @@ function updateZoomHint(showDetail) {
 // ---------------------------------------------------------------------------
 
 function buildPopup(f) {
-  const cat     = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
   const subtype = f.subtype ? CONFIG.subtypeLabels[f.subtype] || f.subtype : null;
-  const t       = f.tags || {};
+  const name    = f.name || "Unbenannter Standort";
+  const type    = subtype || "Nicht angegeben";
 
   const rows = [];
-  rows.push(
-    '<div class="popup-type">' + escapeHtml(cat.label) +
-    (subtype ? " · " + escapeHtml(subtype) : "") + "</div>"
-  );
-  if (f.name) {
-    rows.push('<div class="popup-title">' + escapeHtml(f.name) + "</div>");
-  }
-
-  if (f.bundesland) {
-    rows.push('<div class="popup-row">Bundesland: ' + escapeHtml(f.bundesland) + "</div>");
-  }
-
-  const street = [t["addr:street"], t["addr:housenumber"]].filter(Boolean).join(" ");
-  const city   = [t["addr:postcode"], t["addr:city"]].filter(Boolean).join(" ");
-  const addr   = [street, city].filter(Boolean).join(", ");
-  if (addr) rows.push('<div class="popup-row">📍 ' + escapeHtml(addr) + "</div>");
-
-  const detail = f._isLocal ? localTagDetail(t) : publicTagDetail(t);
-  if (detail) rows.push('<div class="popup-row">' + escapeHtml(detail) + "</div>");
-
-  if (f.riskRadiusMeters > 0) {
-    rows.push(
-      '<div class="popup-row">⚠️ Gefahrenzone: ' +
-      Math.round(f.riskRadiusMeters) + " m Puffer um die Anlage</div>"
-    );
-  }
-
-  const wiki = wikipediaUrl(t.wikipedia);
-  if (wiki) {
-    rows.push(
-      '<div class="popup-row"><a href="' + wiki +
-      '" target="_blank" rel="noopener">Wikipedia ↗</a></div>'
-    );
-  }
-  if (t.website) {
-    rows.push(
-      '<div class="popup-row"><a href="' + escapeAttr(t.website) +
-      '" target="_blank" rel="noopener">Website ↗</a></div>'
-    );
-  }
-  rows.push('<div class="popup-source">Quelle: ' + escapeHtml(f.sourceLabel) + "</div>");
-
-  if (f._isLocal) {
-    rows.push(
-      '<div class="popup-actions">' +
-      '<button type="button" data-local-action="edit" data-feature-id="' +
-      escapeAttr(f.id) + '">Bearbeiten</button>' +
-      '<button type="button" data-local-action="delete" data-feature-id="' +
-      escapeAttr(f.id) + '">Löschen</button>' +
-      "</div>"
-    );
-  }
+  rows.push('<div class="popup-row"><strong>Typ:</strong> ' + escapeHtml(type) + "</div>");
+  rows.push('<div class="popup-title">' + escapeHtml(name) + "</div>");
 
   return rows.join("");
 }
@@ -775,8 +964,8 @@ function showFeatureForm(feature, geometry) {
     "</select></label>" +
     '<label>Bundesland<select name="bundeslandSlug">' + buildFederalStateOptions(selectedStateSlug) +
     "</select></label>" +
-    '<label>Gefahrenzone<input name="riskRadiusMeters" type="number" min="0" max="50000" step="100" value="' +
-    escapeAttr(current.riskRadiusMeters ?? CONFIG.defaultRiskRadiusMeters) + '" /></label>' +
+    '<input name="riskRadiusMeters" type="hidden" value="' +
+    escapeAttr(current.riskRadiusMeters ?? CONFIG.defaultRiskRadiusMeters) + '" />' +
     '<label>Hinweis<textarea name="note" maxlength="500">' +
     escapeHtml(tags.note || "") + "</textarea></label>" +
     '<p class="feature-form-note">Nur öffentliche, nicht-operative Informationen eintragen.</p>' +
@@ -813,7 +1002,7 @@ function closeFeatureForm() {
 }
 
 function buildCategoryOptions(selected) {
-  return Object.keys(CONFIG.categories).map((key) => {
+  return Object.keys(CONFIG.categories).filter((key) => key !== "retained_military").map((key) => {
     const cat = CONFIG.categories[key];
     return '<option value="' + escapeAttr(key) + '"' +
       (key === selected ? " selected" : "") + ">" +
@@ -922,7 +1111,7 @@ function saveFeatureForm(existing, geometry, formData) {
   if (idx >= 0) localFeatures[idx] = feature;
   else localFeatures.push(feature);
 
-  refreshLocalFeatures();
+  refreshLocalFeatures().catch((e) => console.error(e));
 }
 
 function makeLocalFeature(data) {
@@ -996,7 +1185,9 @@ function saveLocalFeatures() {
 
 async function refreshLocalFeatures() {
   saveLocalFeatures();
-  allFeatures = allFeatures.filter((f) => !f._isLocal).concat(localFeatures);
+  allFeatures = allFeatures
+    .filter((f) => !f._isLocal)
+    .concat(keepCurrentStationFeatures(localFeatures));
   updateEditControl();
   await rebuildDisplayLayers();
 }
@@ -1199,7 +1390,7 @@ function isSupportedLocalGeometry(geometry) {
 function clearLocalFeatures() {
   if (!window.confirm("Alle eigenen Gebiete löschen?")) return;
   localFeatures = [];
-  refreshLocalFeatures();
+  refreshLocalFeatures().catch((e) => console.error(e));
 }
 
 function handlePopupOpen(e) {
@@ -1217,10 +1408,244 @@ function handlePopupOpen(e) {
         if (!window.confirm("Dieses eigene Gebiet löschen?")) return;
         localFeatures = localFeatures.filter((item) => item.id !== id);
         map.closePopup();
-        refreshLocalFeatures();
+        refreshLocalFeatures().catch((e) => console.error(e));
       }
     });
   });
+}
+
+// ---------------------------------------------------------------------------
+// Standortsuche und Naehe-Analyse
+// ---------------------------------------------------------------------------
+
+function addSearchControl() {
+  searchControl = L.control({ position: "topleft" });
+  searchControl.onAdd = function () {
+    const div = L.DomUtil.create("div", "search-control");
+    div.innerHTML =
+      '<div class="tool-title">Standort</div>' +
+      '<form class="location-search-form">' +
+      '<label class="sr-only" for="location-search-input">Adresse oder Ort suchen</label>' +
+      '<div class="location-search-row">' +
+      '<input id="location-search-input" name="q" type="search" autocomplete="street-address" placeholder="Adresse oder Ort" />' +
+      '<button type="submit" title="Suchen">Suchen</button>' +
+      "</div>" +
+      "</form>" +
+      '<div class="nearby-row">' +
+      '<select name="nearby-radius" aria-label="Umkreis">' +
+      '<option value="25">25 km</option>' +
+      '<option value="50" selected>50 km</option>' +
+      '<option value="100">100 km</option>' +
+      "</select>" +
+      '<button type="button" data-nearby-action="locate">Mein Standort</button>' +
+      '<button type="button" data-nearby-action="pick">Punkt setzen</button>' +
+      '<button type="button" data-nearby-action="clear">Zurücksetzen</button>' +
+      "</div>" +
+      '<div class="nearby-results" aria-live="polite">Noch kein Standort gesetzt.</div>';
+
+    L.DomEvent.disableClickPropagation(div);
+    L.DomEvent.disableScrollPropagation(div);
+
+    const form = div.querySelector(".location-search-form");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const input = form.querySelector('input[name="q"]');
+      geocodeLocation(String(input.value || "").trim(), div);
+    });
+
+    div.querySelector('[data-nearby-action="locate"]').addEventListener("click", function () {
+      locateUser(div);
+    });
+    div.querySelector('[data-nearby-action="pick"]').addEventListener("click", function () {
+      startNearbyPick(div);
+    });
+    div.querySelector('[data-nearby-action="clear"]').addEventListener("click", function () {
+      clearNearbyAnalysis(div);
+    });
+    div.querySelector('select[name="nearby-radius"]').addEventListener("change", function () {
+      const marker = analysisLayer && analysisLayer._nearbyMarker;
+      if (marker) runNearbyAnalysis(marker.getLatLng(), div);
+    });
+
+    return div;
+  };
+  searchControl.addTo(map);
+}
+
+async function geocodeLocation(query, controlEl) {
+  if (!query) {
+    setNearbyResults(controlEl, "Bitte einen Ort oder eine Adresse eingeben.");
+    return;
+  }
+
+  setNearbyResults(controlEl, "Suche läuft ...");
+  try {
+    const url = "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=de&q=" +
+      encodeURIComponent(query);
+    const res = await fetch(url, {
+      headers: { "Accept": "application/json" }
+    });
+    if (!res.ok) throw new Error("Geocoder nicht erreichbar");
+    const items = await res.json();
+    if (!Array.isArray(items) || items.length === 0) {
+      setNearbyResults(controlEl, "Kein Treffer gefunden.");
+      return;
+    }
+    const hit = items[0];
+    const latlng = L.latLng(Number(hit.lat), Number(hit.lon));
+    if (!Number.isFinite(latlng.lat) || !Number.isFinite(latlng.lng)) {
+      setNearbyResults(controlEl, "Treffer ohne gültige Koordinaten.");
+      return;
+    }
+    map.setView(latlng, Math.max(map.getZoom(), 13));
+    runNearbyAnalysis(latlng, controlEl, hit.display_name || query);
+  } catch (e) {
+    console.error(e);
+    setNearbyResults(controlEl, "Suche fehlgeschlagen. Bitte später erneut versuchen.");
+  }
+}
+
+function locateUser(controlEl) {
+  if (!navigator.geolocation) {
+    setNearbyResults(controlEl, "Der Browser unterstützt keine Standortfreigabe.");
+    return;
+  }
+  setNearbyResults(controlEl, "Standort wird angefragt ...");
+  navigator.geolocation.getCurrentPosition(
+    function (pos) {
+      const latlng = L.latLng(pos.coords.latitude, pos.coords.longitude);
+      map.setView(latlng, Math.max(map.getZoom(), 13));
+      runNearbyAnalysis(latlng, controlEl, "Mein Standort");
+    },
+    function () {
+      setNearbyResults(controlEl, "Standortfreigabe wurde nicht erteilt.");
+    },
+    { enableHighAccuracy: false, timeout: 12000, maximumAge: 300000 }
+  );
+}
+
+function startNearbyPick(controlEl) {
+  setNearbyResults(controlEl, "Bitte einen Punkt in der Karte anklicken.");
+  map.getContainer().classList.add("is-picking-location");
+  if (nearbyPickHandler) map.off("click", nearbyPickHandler);
+  nearbyPickHandler = function (e) {
+    map.getContainer().classList.remove("is-picking-location");
+    nearbyPickHandler = null;
+    runNearbyAnalysis(e.latlng, controlEl, "Gesetzter Punkt");
+  };
+  map.once("click", nearbyPickHandler);
+}
+
+function clearNearbyAnalysis(controlEl) {
+  if (nearbyPickHandler) {
+    map.off("click", nearbyPickHandler);
+    nearbyPickHandler = null;
+  }
+  map.getContainer().classList.remove("is-picking-location");
+  if (analysisLayer) {
+    analysisLayer.clearLayers();
+    analysisLayer._nearbyMarker = null;
+  }
+  setNearbyResults(controlEl, "Noch kein Standort gesetzt.");
+}
+
+function runNearbyAnalysis(latlng, controlEl, label) {
+  if (!analysisLayer) return;
+  if (nearbyPickHandler) {
+    map.off("click", nearbyPickHandler);
+    nearbyPickHandler = null;
+  }
+  map.getContainer().classList.remove("is-picking-location");
+  analysisLayer.clearLayers();
+  analysisLayer._nearbyMarker = L.marker(latlng).addTo(analysisLayer);
+
+  const radiusKm = getNearbyRadiusKm(controlEl);
+  L.circle(latlng, {
+    radius: radiusKm * 1000,
+    color: "#2563eb",
+    weight: 1.5,
+    fillColor: "#60a5fa",
+    fillOpacity: 0.08
+  }).addTo(analysisLayer);
+
+  const origin = [latlng.lng, latlng.lat];
+  const rows = displayedFeatures
+    .map((f) => {
+      const distanceKm = turf.distance(turf.point(origin), turf.point([f.center[1], f.center[0]]), {
+        units: "kilometers"
+      });
+      return { feature: f, distanceKm: distanceKm, direction: bearingDirection(origin, [f.center[1], f.center[0]]) };
+    })
+    .filter((item) => item.distanceKm <= radiusKm)
+    .sort((a, b) => a.distanceKm - b.distanceKm);
+
+  setNearbyResults(controlEl, buildNearbyResultsHtml(rows, radiusKm, label), true);
+}
+
+function getNearbyRadiusKm(controlEl) {
+  const select = controlEl && controlEl.querySelector('select[name="nearby-radius"]');
+  const value = select ? Number(select.value) : 50;
+  return Number.isFinite(value) ? value : 50;
+}
+
+function buildNearbyResultsHtml(rows, radiusKm, label) {
+  const title = label
+    ? escapeHtml(label).split(",").slice(0, 2).join(", ")
+    : "Ausgewählter Standort";
+  let html =
+    '<div class="nearby-summary"><b>' + rows.length + "</b> Anlage(n) im Umkreis von " +
+    radiusKm + " km</div>" +
+    '<div class="nearby-place">' + title + "</div>";
+
+  if (rows.length === 0) {
+    return html + '<div class="nearby-empty">Keine angezeigten Anlagen im gewählten Umkreis.</div>';
+  }
+
+  html += '<ol class="nearby-list">';
+  rows.slice(0, 8).forEach((item) => {
+    const f = item.feature;
+    const cat = CONFIG.categories[f.category] || CONFIG.fallbackCategory;
+    const name = f.name || unnamedFeatureTitle(cat, CONFIG.subtypeLabels[f.subtype] || f.subtype, f.tags);
+    html +=
+      '<li><button type="button" data-nearby-feature-id="' + escapeAttr(f.id) + '">' +
+      '<span>' + escapeHtml(name) + "</span>" +
+      '<b>' + formatDistanceKm(item.distanceKm) + " " + escapeHtml(item.direction) + "</b>" +
+      "</button></li>";
+  });
+  html += "</ol>";
+  if (rows.length > 8) {
+    html += '<div class="nearby-more">+' + (rows.length - 8) + " weitere Anlage(n)</div>";
+  }
+  return html;
+}
+
+function setNearbyResults(controlEl, content, isHtml) {
+  const el = controlEl && controlEl.querySelector(".nearby-results");
+  if (!el) return;
+  if (isHtml) el.innerHTML = content;
+  else el.textContent = content;
+  el.querySelectorAll("[data-nearby-feature-id]").forEach((button) => {
+    button.addEventListener("click", function () {
+      const feature = displayedFeatures.find((f) => f.id === button.getAttribute("data-nearby-feature-id"));
+      if (!feature) return;
+      map.setView([feature.center[0], feature.center[1]], Math.max(map.getZoom(), CONFIG.vectorZoomThreshold));
+      L.popup({ maxWidth: 320 })
+        .setLatLng([feature.center[0], feature.center[1]])
+        .setContent(buildPopup(feature))
+        .openOn(map);
+    });
+  });
+}
+
+function formatDistanceKm(km) {
+  if (km < 10) return km.toFixed(1).replace(".", ",") + " km";
+  return Math.round(km) + " km";
+}
+
+function bearingDirection(from, to) {
+  const bearing = (turf.bearing(turf.point(from), turf.point(to)) + 360) % 360;
+  const dirs = ["N", "NO", "O", "SO", "S", "SW", "W", "NW"];
+  return dirs[Math.round(bearing / 45) % 8];
 }
 
 // ---------------------------------------------------------------------------
@@ -1243,7 +1668,7 @@ function addFilterControl() {
     subtypeInputs.forEach((input) => {
       input.addEventListener("change", function () {
         activeMilitarySubtypeFilter = input.value;
-        rebuildDisplayLayers();
+        rebuildDisplayLayers().catch((e) => console.error(e));
       });
     });
 
@@ -1288,62 +1713,6 @@ function countFeaturesForMilitarySubtypeFilter(filter) {
 }
 
 // ---------------------------------------------------------------------------
-// Legende
-// ---------------------------------------------------------------------------
-
-function addLegend() {
-  legendControl = L.control({ position: "bottomright" });
-  legendControl.onAdd = function () {
-    const div = L.DomUtil.create("div", "legend");
-    updateLegendHtml(div);
-    return div;
-  };
-  legendControl.addTo(map);
-}
-
-function updateLegend() {
-  const div = document.querySelector(".legend");
-  if (div) updateLegendHtml(div);
-}
-
-function updateLegendHtml(div) {
-  const usedCats   = Array.from(new Set(displayedFeatures.map((f) => f.category)));
-  const activeFilter = getActiveMilitarySubtypeFilter();
-
-  let html = "<h4>Legende</h4>";
-
-  if (activeFilter && activeFilter.id !== "all") {
-    html +=
-      '<div class="legend-row legend-count">Filter: ' +
-      escapeHtml(activeFilter.label) +
-      "</div>";
-  }
-
-  for (const catKey of usedCats) {
-    const cat = CONFIG.categories[catKey] || CONFIG.fallbackCategory;
-    html +=
-      '<div class="legend-row">' +
-      '<span class="legend-swatch" style="background:' + cat.zoneFill +
-      ";border-color:" + cat.zoneColor + '"></span>' +
-      escapeHtml(cat.label) + "</div>";
-  }
-
-  html +=
-    '<div class="legend-row legend-note">Kreis = 1 km Gefahrenzone (Überblick)</div>' +
-    '<div class="legend-row legend-note">Gestrichelte Linie = Anlagengrenze (Detailansicht)</div>' +
-    '<div class="legend-row legend-note">Heatmap = Risiko-Überblick (weit herausgezoomt)</div>' +
-    '<div class="legend-row legend-count">' + displayedFeatures.length +
-    " Objekt(e) angezeigt</div>";
-
-  div.innerHTML = html;
-}
-
-function getActiveMilitarySubtypeFilter() {
-  const filters = CONFIG.militarySubtypeFilters || [];
-  return filters.find((item) => item.id === activeMilitarySubtypeFilter) || filters[0] || null;
-}
-
-// ---------------------------------------------------------------------------
 // Helfer
 // ---------------------------------------------------------------------------
 
@@ -1370,4 +1739,13 @@ function escapeHtml(s) {
 
 function escapeAttr(s) {
   return escapeHtml(s).replace(/'/g, "&#39;");
+}
+
+// Nur http(s)-URLs als anklickbaren Link zulassen (verhindert javascript:-Schemata
+// aus externen OSM-Daten). Gibt eine attribut-sichere URL oder null zurueck.
+function safeHttpUrl(value) {
+  if (!value || typeof value !== "string") return null;
+  const v = value.trim();
+  if (!/^https?:\/\//i.test(v)) return null;
+  return escapeAttr(v);
 }

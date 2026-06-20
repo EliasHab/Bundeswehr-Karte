@@ -2093,7 +2093,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Ravenstein"
             }
         },
         {
@@ -2156,7 +2157,8 @@
                 "military": "radar_facility",
                 "operator": "Bundeswehr",
                 "source": "Been on place (May 2011)",
-                "supervised": "yes"
+                "supervised": "yes",
+                "name": "Standort bei Berlin"
             }
         },
         {
@@ -2486,7 +2488,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "barracks"
+                "military": "barracks",
+                "name": "Standort bei Waldsiedlung"
             }
         },
         {
@@ -2584,7 +2587,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Berlin"
             }
         },
         {
@@ -2712,7 +2716,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Berlin"
             }
         },
         {
@@ -2955,7 +2960,7 @@
                 "fixme": "area size",
                 "icao": "EDDT",
                 "landuse": "military",
-                "military":"barracks",
+                "military": "barracks",
                 "name": "Flughafen Tegel",
                 "wikimedia_commons": "File:Flughafen Tegel - Militärischer Teil.jpg",
                 "wikipedia": "de:Flughafen Berlin-Tegel#Regierungsflughafen"
@@ -3056,7 +3061,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Siedlung Hubertus"
             }
         },
         {
@@ -3109,7 +3115,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Groß Glienicke"
             }
         },
         {
@@ -3182,7 +3189,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Berlin"
             }
         },
         {
@@ -3454,7 +3462,7 @@
                 "contact:mastodon": "https://social.bund.de/@Verteidigungsministerium",
                 "government": "ministry",
                 "landuse": "military",
-                "military":"office",
+                "military": "office",
                 "name": "Bundesministerium der Verteidigung",
                 "name:de": "Bundesministerium der Verteidigung",
                 "name:en": "German Ministry of Defense",

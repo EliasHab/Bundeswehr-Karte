@@ -1,0 +1,84 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.0949864,
+              49.4324183
+            ],
+            [
+              11.09505,
+              49.4323717
+            ],
+            [
+              11.0950897,
+              49.4323947
+            ],
+            [
+              11.0953394,
+              49.4322117
+            ],
+            [
+              11.0953522,
+              49.4317848
+            ],
+            [
+              11.0955205,
+              49.431787
+            ],
+            [
+              11.0955076,
+              49.4322137
+            ],
+            [
+              11.0958714,
+              49.4322184
+            ],
+            [
+              11.0958682,
+              49.4323261
+            ],
+            [
+              11.09547,
+              49.432321
+            ],
+            [
+              11.0954148,
+              49.4323203
+            ],
+            [
+              11.0951509,
+              49.4325137
+            ],
+            [
+              11.0949864,
+              49.4324183
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-143047757-karrierecenter-der-bundeswehr-nuernberg",
+        "name": "Karrierecenter der Bundeswehr (Nürnberg)",
+        "category": "military",
+        "subtype": "office",
+        "bundesland": "Bayern",
+        "bundeslandSlug": "bayern",
+        "riskRadiusMeters": 1000,
+        "source": "OpenStreetMap/Nominatim",
+        "source_url": "https://www.openstreetmap.org/way/143047757",
+        "osm_type": "way",
+        "osm_id": 143047757,
+        "osm_category": "military",
+        "osm_subtype": "KWEA",
+        "display_name": "Karrierecenter der Bundeswehr, Allersberger Straße, Hummelstein, Weiterer Innenstadtgürtel Süd, Nürnberg, Bayern, 90461, Deutschland",
+        "note": "Genaue Geometrie aus öffentlichem OSM/Nominatim-Treffer; ersetzt grobe Punktmarkierung."
+      }
+    }
+  ]
+}

@@ -1736,7 +1736,8 @@
             "tags": {
                 "access": "permissive",
                 "landuse": "military",
-                "military": "support"
+                "military": "support",
+                "name": "Standort bei Bandekow"
             }
         },
         {
@@ -1952,7 +1953,8 @@
                 "description": "Abgesetzter Technischer Zug 352",
                 "landuse": "military",
                 "operator": "Bundeswehr",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Cölpin"
             }
         },
         {
@@ -2963,7 +2965,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Drögeheide"
             }
         },
         {
@@ -3061,7 +3064,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Elmenhorst"
             }
         },
         {
@@ -5846,7 +5850,8 @@
             "tags": {
                 "landuse": "military",
                 "operator": "Flugabwehrraketengruppe 24",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Warbelow"
             }
         },
         {
@@ -5964,7 +5969,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Striesdorf"
             }
         },
         {
@@ -6283,7 +6289,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "shooting_range"
+                "military": "shooting_range",
+                "name": "Standort bei Achterfeld"
             }
         },
         {
@@ -6794,7 +6801,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Schwerin"
             }
         },
         {
@@ -7085,7 +7093,8 @@
             "tags": {
                 "landuse": "military",
                 "ref:MLIT_PLATEAU": "Platte/ Parplatz",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hesskamp"
             }
         },
         {
@@ -11545,7 +11554,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "obstacle_course"
+                "military": "obstacle_course",
+                "name": "Standort bei Drögeheide"
             }
         },
         {
@@ -11629,7 +11639,8 @@
             "tags": {
                 "access": "no",
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Bargensdorf"
             }
         },
         {

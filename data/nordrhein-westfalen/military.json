@@ -4024,7 +4024,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Kleinhau"
             }
         },
         {
@@ -8730,7 +8731,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Lavesum"
             }
         },
         {
@@ -8778,7 +8780,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Blechhof"
             }
         },
         {
@@ -10973,7 +10976,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "barracks"
+                "military": "barracks",
+                "name": "Standort bei Porta Westfalica"
             }
         },
         {
@@ -11929,7 +11933,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Winterberg"
             }
         },
         {
@@ -12178,7 +12183,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Dornbusch"
             }
         },
         {
@@ -13177,7 +13183,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Jössen"
             }
         },
         {
@@ -13736,7 +13743,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Höxter"
             }
         },
         {
@@ -13864,7 +13872,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Stilleking"
             }
         },
         {
@@ -14607,7 +14616,8 @@
                 "fence_type": "wire_mesh",
                 "landuse": "military",
                 "military": "ammunition",
-                "operational_status": "non_operational"
+                "operational_status": "non_operational",
+                "name": "Standort bei Reineberg"
             }
         },
         {
@@ -15165,7 +15175,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Libur"
             }
         },
         {
@@ -16372,7 +16383,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Antweiler"
             }
         },
         {
@@ -18669,7 +18681,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Kleinbouslar"
             }
         },
         {
@@ -18778,7 +18791,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Höxter"
             }
         },
         {
@@ -18981,7 +18995,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Lütmarsen"
             }
         },
         {
@@ -19719,7 +19734,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Oestrich"
             }
         },
         {
@@ -20268,7 +20284,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "office"
+                "military": "office",
+                "name": "Standort bei Höningen"
             }
         },
         {
@@ -21354,7 +21371,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Höningen"
             }
         },
         {
@@ -21946,7 +21964,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Siegen"
             }
         },
         {
@@ -22730,7 +22749,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Stockem"
             }
         },
         {
@@ -22793,7 +22813,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Lüllingen"
             }
         },
         {
@@ -23132,7 +23153,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Heine"
             }
         },
         {
@@ -23180,7 +23202,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Hagen"
             }
         },
         {
@@ -23298,7 +23321,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Kinderdorf Stephansheide"
             }
         },
         {
@@ -23446,7 +23470,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Berensberg"
             }
         },
         {
@@ -23679,7 +23704,8 @@
             ],
             "tags": {
                 "landuse": "military",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Würselen"
             }
         },
         {
@@ -34945,7 +34971,8 @@
             "tags": {
                 "landuse": "military",
                 "type": "multipolygon",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Warendorf"
             }
         },
         {
@@ -35097,7 +35124,8 @@
             "tags": {
                 "landuse": "military",
                 "type": "multipolygon",
-                "military": "training_area"
+                "military": "training_area",
+                "name": "Standort bei Frimmersdorf"
             }
         }
     ]
